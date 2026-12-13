@@ -6,9 +6,25 @@ This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each 
 
 ## [Unreleased]
 
+### Added
+
+- **Apache-2.0 for code** (`LICENSE`, verbatim upstream text) with the explicit patent grant of §3 and a 9-line `NOTICE`.
+- **`LICENSE-DATA.md`**: per-directory licence map for the corpora, the scoped ODbL-1.0 boundary on `old_norse_runic_inscriptions`, the SIL OFL-1.1 font bundle, and the external dependency notice (`pyswisseph` AGPL-3.0 / commercial, `uharfbuzz` Apache-2.0, nothing vendored).
+- **PEP 639 metadata**: `license = "Apache-2.0"`, `license-files`, `[project.scripts] hermetic-canon-mcp = "mcp_server.server:main"`, `[project.urls]`, authors/keywords, and no deprecated `License ::` classifiers.
+- `docs/ARCHITECTURE.md`, `CONTRIBUTING.md` (Apache §5 contribution terms, source-admission rules, anti-contamination policy), `SECURITY.md`, `CITATION.cff`, bug/errata issue templates and a PR checklist.
+- Bilingual flagship docs: `README.md` (English) and `README_zh.md`, both linking the 69-plate online inspector.
+- Three GitHub Actions workflows: `canon-ci.yml` (blank-clone + full reproducibility), `pages.yml`, `release.yml`.
+- 22nd test: `test_apache2_license_and_pep639_metadata`.
+
 ### Changed
 
-- Moved the release history into this file and added parallel English and Chinese guides for installation, the offline inspector and MCP clients.
+- Release history moved here from the README; the README is now the project overview.
+- Every renderer and ingester writes **LF explicitly** (`newline="\n"`), so SVG/JSON bytes are identical on Windows and Linux — the three visual baselines now reproduce without drift outside CI.
+
+### Fixed
+
+- Blank-clone smoke fixture deletes files that `--clean-smoke` created, instead of leaving a smoke `canon.sqlite` in the tree.
+- `test_v3_5_offline_static_inspector` skips on a blank clone and fails only under `REQUIRE_VERIFIED_CANON=1`.
 
 ## [v3.8.2] (0.10.2) 真神之印全套见证参数化复刻与双面实体制造升级
 
