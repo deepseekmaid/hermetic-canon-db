@@ -1,0 +1,78 @@
+{
+  "entity_id": "solomon:saturn:01",
+  "planet": "saturn",
+  "pentacle_number": 1,
+  "mathers_plate": "Plate II",
+  "mathers_figure": 11,
+  "traditional_purpose": "令灵体敬畏并顺服，用于威慑与约束。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "4x4 方阵按 Mathers 1889 读作 IHVH, ADNI, IIAI, AHIH。",
+  "ritual_spec": {
+    "color_hex": "#1B1B1E",
+    "color_name": "black",
+    "metal": "lead",
+    "day": "saturday",
+    "medium_note": "土星日与土星时，纯铅板或处女羊皮纸黑墨绘制。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "mode": "biblical_osis",
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0
+  },
+  "geometry_spec": {
+    "archetype": "letter_grid",
+    "grid_size": 4,
+    "box_scale": 0.5,
+    "reading_direction": "rtl",
+    "is_double_palindrome": false,
+    "cells": [
+      [
+        "י",
+        "ה",
+        "ו",
+        "ה"
+      ],
+      [
+        "א",
+        "ד",
+        "נ",
+        "י"
+      ],
+      [
+        "י",
+        "י",
+        "א",
+        "י"
+      ],
+      [
+        "א",
+        "ה",
+        "י",
+        "ה"
+      ]
+    ]
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate II, Fig. 11",
+  "resolved_outer_text": "לפניו יכרעו ציים ואיביו עפר ילחכו",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.72.9",
+      "mathers_citation": "Psalm lxxii. 9",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "לפניו יכרעו ציים ואיביו עפר ילחכו",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC 与 KJV 一致。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

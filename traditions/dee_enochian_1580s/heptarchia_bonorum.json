@@ -1,0 +1,591 @@
+{
+  "tradition_id": "dee_enochian_1580s",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7 (fols. 46v–50r) & Tabula Angelorum Bonorum 49 (fol. 51r)",
+  "primary_sources": [
+    {
+      "filename": "hm_sloane3191.htm",
+      "sha256": "9cabad394066eed677a5abce8d0248f265d9609d1c5924c1a29898fbe18959cd",
+      "role": "Transcription of BL Sloane MS 3191 De Heptarchia Mystica (Kings, Princes, Offices, 42 Ministers)"
+    },
+    {
+      "filename": "hm27.jpg",
+      "sha256": "4c655972945b2c56b5ee0789aa7a38f9966fb8b6fe1ff9306cccf35dae573e6a",
+      "role": "Facsimile plate of Tabula Angelorum Bonorum 49 (BL Sloane MS 3191, fol. 51r)"
+    }
+  ],
+  "tabula_bonorum_49": [
+    {
+      "angel_number": 1,
+      "row_idx": 0,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "BALIGON",
+      "role": "king"
+    },
+    {
+      "angel_number": 2,
+      "row_idx": 1,
+      "col_idx": 0,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "BORNOGO",
+      "role": "prince"
+    },
+    {
+      "angel_number": 3,
+      "row_idx": 2,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "Bapnido",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 4,
+      "row_idx": 3,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "Besgeme",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 5,
+      "row_idx": 4,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "Blumapo",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 6,
+      "row_idx": 5,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "Bmamgal",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 7,
+      "row_idx": 6,
+      "col_idx": 0,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "Basledf",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 8,
+      "row_idx": 0,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "BOBOGEL",
+      "role": "king"
+    },
+    {
+      "angel_number": 9,
+      "row_idx": 1,
+      "col_idx": 1,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "BEFAFES",
+      "role": "prince"
+    },
+    {
+      "angel_number": 10,
+      "row_idx": 2,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "Basmelo",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 11,
+      "row_idx": 3,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "Bernole",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 12,
+      "row_idx": 4,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "Branglo",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 13,
+      "row_idx": 5,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "Brisfli",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 14,
+      "row_idx": 6,
+      "col_idx": 1,
+      "sector_number": 2,
+      "planet": "sun",
+      "angel_name": "Bnagole",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 15,
+      "row_idx": 0,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "BABALEL",
+      "role": "king"
+    },
+    {
+      "angel_number": 16,
+      "row_idx": 1,
+      "col_idx": 2,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "BUTMONO",
+      "role": "prince"
+    },
+    {
+      "angel_number": 17,
+      "row_idx": 2,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "Bazpama",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 18,
+      "row_idx": 3,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "Blintom",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 19,
+      "row_idx": 4,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "Bragiop",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 20,
+      "row_idx": 5,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "Bermale",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 21,
+      "row_idx": 6,
+      "col_idx": 2,
+      "sector_number": 3,
+      "planet": "mars",
+      "angel_name": "Bonefon",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 22,
+      "row_idx": 0,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "BYNEPOR",
+      "role": "king"
+    },
+    {
+      "angel_number": 23,
+      "row_idx": 1,
+      "col_idx": 3,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "BLISDON",
+      "role": "prince"
+    },
+    {
+      "angel_number": 24,
+      "row_idx": 2,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "Balceor",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 25,
+      "row_idx": 3,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "Belmara",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 26,
+      "row_idx": 4,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "Benpagi",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 27,
+      "row_idx": 5,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "Barnafa",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 28,
+      "row_idx": 6,
+      "col_idx": 3,
+      "sector_number": 4,
+      "planet": "jupiter",
+      "angel_name": "Bmilges",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 29,
+      "row_idx": 0,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "BNASPOL",
+      "role": "king"
+    },
+    {
+      "angel_number": 30,
+      "row_idx": 1,
+      "col_idx": 4,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "BRORGES",
+      "role": "prince"
+    },
+    {
+      "angel_number": 31,
+      "row_idx": 2,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "Baspalo",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 32,
+      "row_idx": 3,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "Binodab",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 33,
+      "row_idx": 4,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "Bariges",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 34,
+      "row_idx": 5,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "Binofon",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 35,
+      "row_idx": 6,
+      "col_idx": 4,
+      "sector_number": 5,
+      "planet": "mercury",
+      "angel_name": "Baldago",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 36,
+      "row_idx": 0,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "BNAPSEN",
+      "role": "king"
+    },
+    {
+      "angel_number": 37,
+      "row_idx": 1,
+      "col_idx": 5,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "BRALGES",
+      "role": "prince"
+    },
+    {
+      "angel_number": 38,
+      "row_idx": 2,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "Bormila",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 39,
+      "row_idx": 3,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "Buscnab",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 40,
+      "row_idx": 4,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "Bminpol",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 41,
+      "row_idx": 5,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "Bartiro",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 42,
+      "row_idx": 6,
+      "col_idx": 5,
+      "sector_number": 6,
+      "planet": "saturn",
+      "angel_name": "Bliigan",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 43,
+      "row_idx": 0,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "BLUMAZA",
+      "role": "king"
+    },
+    {
+      "angel_number": 44,
+      "row_idx": 1,
+      "col_idx": 6,
+      "sector_number": 1,
+      "planet": "venus",
+      "angel_name": "BAGENOL",
+      "role": "prince"
+    },
+    {
+      "angel_number": 45,
+      "row_idx": 2,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "Bablibo",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 46,
+      "row_idx": 3,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "Busduna",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 47,
+      "row_idx": 4,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "Blingef",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 48,
+      "row_idx": 5,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "Barfort",
+      "role": "subordinate_angel"
+    },
+    {
+      "angel_number": 49,
+      "row_idx": 6,
+      "col_idx": 6,
+      "sector_number": 7,
+      "planet": "moon",
+      "angel_name": "Bamnode",
+      "role": "subordinate_angel"
+    }
+  ],
+  "planetary_hierarchy": [
+    {
+      "weekday": "Sunday",
+      "planet": "sun",
+      "king_name": "Bobogel",
+      "prince_name": "Bornogo",
+      "king_office": "Distributes wisdom, science, true philosophy, and the knowledge of divine mysteries and liberal arts.",
+      "prince_office": "Governs metals, the alteration of the corruption of nature, and the perfection of natural substances.",
+      "ministers_42_grid": [
+        "LEENARB",
+        "LNANAEB",
+        "ROEMNAB",
+        "LEAORIB",
+        "NEICIAB",
+        "AOIDIAB"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_sunday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 46v (Sunday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Monday",
+      "planet": "moon",
+      "king_name": "Blumaza",
+      "prince_name": "Bralges",
+      "king_office": "Rules the invisible creatures of the earth and spirits under his dominion ('Names without Numbers').",
+      "prince_office": "Ministers under King Blumaza over invisible elemental creatures and hidden lunar operations.",
+      "ministers_42_grid": [
+        "Names without Numbers (BL Sloane MS 3191, fol. 49v)"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_monday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49v (Monday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Tuesday",
+      "planet": "mars",
+      "king_name": "Babalel",
+      "prince_name": "Befafes",
+      "king_office": "King in the Waters; governs the seas, waters, and all treasures and secrets within them.",
+      "prince_office": "Prince of the Seas (Obelison); commands maritime spirits and the measure of the waters.",
+      "ministers_42_grid": [
+        "EILOMFO",
+        "NEOTPTA",
+        "SAGACIY",
+        "ONEDPON",
+        "NOONMAN",
+        "ETEVLGL"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_tuesday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 47v (Tuesday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Wednesday",
+      "planet": "mercury",
+      "king_name": "Bnaspol",
+      "prince_name": "Blisdon",
+      "king_office": "Governs the Earth, her bowels, hidden subterranean secrets, and terrestrial treasures.",
+      "prince_office": "Holds the keys of the mysteries of the Earth and opens her hidden caverns and veins.",
+      "ministers_42_grid": [
+        "ELGNSEB",
+        "NLINZVB",
+        "SFAMLLB",
+        "OOGOSRS",
+        "NRPCRRB",
+        "ERGDBAB"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_wednesday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48v (Wednesday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Thursday",
+      "planet": "jupiter",
+      "king_name": "Bynepor",
+      "prince_name": "Butmono",
+      "king_office": "Governs the general state and condition of all things, new worlds, new peoples, and kings.",
+      "prince_office": "Governs life and breath in all living creatures and the preservation of vital spirits.",
+      "ministers_42_grid": [
+        "BBARNFL",
+        "BBAIGAO",
+        "BBALPAE",
+        "BBANIFG",
+        "BBOSNIA",
+        "BBASNOD"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_thursday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48r (Thursday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Friday",
+      "planet": "venus",
+      "king_name": "Baligon",
+      "prince_name": "Bagenol",
+      "king_office": "Also called Carmara; governs aerial actions, the show-stone, and commands the 42 Ministers directly.",
+      "prince_office": "Prince of aerial operations, harmony, and the mysteries of the air under King Baligon.",
+      "ministers_42_grid": [
+        "AOAYNNL",
+        "LBBNAAV",
+        "IOAESPM",
+        "GGLPPSA",
+        "OEEOOEZ",
+        "NLLRLNA"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_friday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r (Friday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    },
+    {
+      "weekday": "Saturday",
+      "planet": "saturn",
+      "king_name": "Bnapsen",
+      "prince_name": "Brorges",
+      "king_office": "Casts out wicked spirits and reveals the secret doings and plots of evil men.",
+      "prince_office": "Governs fiery flames and judgment ('Novi Ianuam Mortis. Et percussit Gloria Dei Impiorum parietes').",
+      "ministers_42_grid": [
+        "BANSSZE",
+        "BYAPARE",
+        "BNAMGEN",
+        "BNVAGES",
+        "BLBOPOO",
+        "BABEPEN"
+      ],
+      "sigil_artifact_id": "enochian:heptarchia:sigillum_saturday",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r–50r (Saturday)",
+      "witness_id": "bl_sloane_ms_3191_dee"
+    }
+  ]
+}

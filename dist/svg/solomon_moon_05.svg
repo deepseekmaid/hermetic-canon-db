@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:moon:05 (Book I, Ch. XVIII, Plate XII, Fig. 53) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#4A6B82" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#4A6B82" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#4A6B82" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">יקום אלהים יפוצו אויביו וינוסו משנאיו מפניו</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <path d="M -0.74 -0.32 Q -0.60 -0.12 -0.46 -0.04 L -0.24 -0.04 L -0.24 0.14 Q -0.48 0.20 -0.74 0.08" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006968" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig53_sleeve"/>
+    <path d="M -0.26 -0.12 Q -0.14 -0.10 -0.14 0.04 Q -0.14 0.18 -0.26 0.22 Q -0.32 0.06 -0.26 -0.12 Z" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006689" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig53_cuff"/>
+    <path d="M -0.14 -0.04 L 0.08 -0.06 L 0.18 0.00 L 0.06 0.04 L -0.04 0.08 L -0.14 0.08" fill="none" stroke="#4A6B82" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig53_pointing_hand"/>
+    <line x1="0.1800" y1="0.0600" x2="0.5600" y2="0.0600" stroke="#4A6B82" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <circle cx="0.1800" cy="0.0600" r="0.0240" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.005017" data-role="inner_primitive"/>
+    <circle cx="0.5600" cy="0.0600" r="0.0240" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.005017" data-role="inner_primitive"/>
+    <line x1="0.4200" y1="-0.0200" x2="0.4200" y2="0.1400" stroke="#4A6B82" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.4200" y1="0.0600" x2="0.5000" y2="-0.0100" stroke="#4A6B82" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.4200" y1="0.0600" x2="0.5000" y2="0.1300" stroke="#4A6B82" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+  </g>
+  <text x="632.76" y="413.89" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="40.2" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:יהוה">יהוה</text>
+  <text x="632.76" y="464.12" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="40.2" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אלהים">אלהים</text>
+  <text x="632.76" y="586.11" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="40.2" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:יחדיאל">יחדיאל</text>
+  <text x="632.76" y="636.34" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="40.2" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:עזראל">עזראל</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:moon:05 | Book I, Ch. XVIII, Plate XII, Fig. 53 [exact_plate_transcription]</text>
+</svg>

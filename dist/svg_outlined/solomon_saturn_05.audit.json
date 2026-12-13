@@ -1,0 +1,65 @@
+{
+  "entity_id": "solomon:saturn:05",
+  "planet": "saturn",
+  "pentacle_number": 5,
+  "mathers_plate": "Plate III",
+  "mathers_figure": 15,
+  "traditional_purpose": "夜间召请土星灵体时提供护佑，并驱散守护财宝之灵。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "十字四象限刻 IHVH (יהוה)，外框四角刻 ALVH (אלוה)。",
+  "ritual_spec": {
+    "color_hex": "#1B1B1E",
+    "color_name": "black",
+    "metal": "lead",
+    "day": "saturday",
+    "medium_note": "土星日与土星时制作。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "mode": "biblical_osis",
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0
+  },
+  "geometry_spec": {
+    "archetype": "cross_in_square",
+    "square_scale": 0.52,
+    "cross_arm_ratio": 0.92,
+    "cross_quadrant_labels": [
+      "י",
+      "ה",
+      "ו",
+      "ה"
+    ],
+    "square_corner_labels": [
+      "א",
+      "ל",
+      "ו",
+      "ה"
+    ]
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate III, Fig. 15",
+  "resolved_outer_text": "האל הגדל הגבר והנורא",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Deut.10.17",
+      "mathers_citation": "Deuteronomy x. 17 (excerpt)",
+      "slice": [
+        8,
+        12
+      ],
+      "resolved_hebrew": "האל הגדל הגבר והנורא",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Deut.10.17 第 8~11 词。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.1315
+}

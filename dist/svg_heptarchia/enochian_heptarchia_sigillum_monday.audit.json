@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_monday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Monday — King Blumaza & Prince Bralges",
+  "planet": "moon",
+  "weekday": "Monday",
+  "king_name": "Blumaza",
+  "prince_name": "Bralges",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49v (Monday)",
+  "plate_source": "hm25.jpg",
+  "plate_sha256": "d7e92f77054de3ee4de9c93f709eff1b743b4e1ff758d27547b80bf89e3ccb23",
+  "primitives_sha256": "de76830911eeeb8db0d191c0e336236bec8ea4fc38ecb5db07dd449518f5531b",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4795,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        145.83,
+        68.65,
+        653.14,
+        195.825
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        207.794,
+        657.278,
+        594.134,
+        730.363
+      ],
+      "glyph_count": 38
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        180.382,
+        776.435,
+        619.524,
+        787.04
+      ],
+      "glyph_count": 66
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_monday.svg",
+  "svg_sha256": "8456b1b1503a6a536813cb96106c4a32904f2330fe75b04bbd301d2e09ed14cf"
+}

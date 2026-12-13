@@ -1,0 +1,147 @@
+{
+  "entity_id": "enochian:sigillum_dei_aemeth",
+  "side": "obverse",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3188_dee",
+  "locator": "Mysteriorum Libri Quinque (BL Sloane MS 3188), fol. 19a-22b & fol. 30a (verified via Whitby 1982 Vol. 2 pp. 51-70, 101)",
+  "theme": "wax_parchment",
+  "upright_bottom": false,
+  "ornament_crosses": true,
+  "edition_variant": "sloane_3188_text",
+  "edition_variant_note": "BL Sloane MS 3188 fol. 19a-22b dictated text: unvisited outer slots 6='n'(6), 21='y'(14), 35='o'(19); Filii Lucis top='E'.",
+  "with_manuscript_header": false,
+  "text_mode": "text",
+  "font_manifest_sha256": null,
+  "text_element_count": 286,
+  "geometry_radii_px": {
+    "r_outer_rim": 520.0,
+    "r_40_out": 513.76,
+    "r_ring_in_and_outer_heptagon": 446.16,
+    "r_h1_in": 406.2,
+    "w_ribbon_7_2": 30.0,
+    "ap_inner_hept_outer": 223.262,
+    "ap_inner_hept_mid": 196.262,
+    "ap_inner_hept_inner": 169.262,
+    "r_inner_heptagon_exact": 187.866,
+    "r_pentagram_5_2": 167.26,
+    "cross_arm_half_len": 38.0
+  },
+  "verified_automaton_traces": [
+    {
+      "start_slot": 1,
+      "raw_derived": "Galaas",
+      "canonical_pronunciation": "Galas",
+      "planet_attribution": "sun",
+      "slot_path": [
+        1,
+        10,
+        16,
+        8,
+        28,
+        36
+      ]
+    },
+    {
+      "start_slot": 17,
+      "raw_derived": "Gethog",
+      "canonical_pronunciation": "Gethog",
+      "planet_attribution": "moon",
+      "slot_path": [
+        17,
+        24,
+        3,
+        34,
+        20
+      ]
+    },
+    {
+      "start_slot": 0,
+      "raw_derived": "ThAaoth",
+      "canonical_pronunciation": "Thaoth",
+      "planet_attribution": "saturn",
+      "slot_path": [
+        0,
+        4,
+        26,
+        37,
+        32,
+        22,
+        11
+      ]
+    },
+    {
+      "start_slot": 19,
+      "raw_derived": "Horlwn",
+      "canonical_pronunciation": "Horlwn",
+      "planet_attribution": "mars",
+      "slot_path": [
+        19,
+        7,
+        29,
+        13,
+        39,
+        5
+      ]
+    },
+    {
+      "start_slot": 27,
+      "raw_derived": "Innon",
+      "canonical_pronunciation": "Innon",
+      "planet_attribution": "mercury",
+      "slot_path": [
+        27,
+        2,
+        9,
+        23,
+        15
+      ]
+    },
+    {
+      "start_slot": 26,
+      "raw_derived": "Aaoth",
+      "canonical_pronunciation": "Aaoth",
+      "planet_attribution": "jupiter",
+      "slot_path": [
+        26,
+        37,
+        32,
+        22,
+        11
+      ]
+    },
+    {
+      "start_slot": 33,
+      "raw_derived": "Galethog",
+      "canonical_pronunciation": "Galethog",
+      "planet_attribution": "venus",
+      "slot_path": [
+        33,
+        38,
+        14,
+        24,
+        3,
+        34,
+        20
+      ]
+    }
+  ],
+  "tabula_collecta_rows": [
+    "SAAIEME",
+    "BTZKASE",
+    "HEIDENE",
+    "DEIMOLA",
+    "IMEGCBE",
+    "ILAOIVN",
+    "IHRLAAL"
+  ],
+  "planetary_archangels": [
+    "Zabathiel",
+    "Zedekiel",
+    "Madimiel",
+    "Semeliel",
+    "Nogahiel",
+    "Corabiel",
+    "Levanael"
+  ],
+  "four_orders_28_angels_count": 28
+}

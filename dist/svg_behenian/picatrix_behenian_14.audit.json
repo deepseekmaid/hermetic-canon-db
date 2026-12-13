@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:14",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Vega (Vultur Cadens)",
+  "bayer_designation": "Alpha Lyrae",
+  "hipparcos_id": 91262,
+  "planetary_nature": [
+    "venus",
+    "mercury"
+  ],
+  "gemstone": "Chrysolite",
+  "herb": "Succory, Fumitory",
+  "woodcut_source": "op2_117.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "ce7f5d8bba1887e0a33c51c154e9740251e968103e69505c4f37ac75b7a71356",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        160.014,
+        67.43,
+        637.323,
+        179.507
+      ],
+      "glyph_count": 38
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        179.217,
+        639.296,
+        620.194,
+        730.914
+      ],
+      "glyph_count": 41
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_14.svg",
+  "svg_sha256": "016cf0425f7cfa2f21ff5837dd8a0607ccfa30ad1caff74f41bbe23f06371f24"
+}

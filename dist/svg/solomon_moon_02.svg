@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:moon:02 (Book I, Ch. XVIII, Plate XII, Fig. 50) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#4A6B82" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#4A6B82" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#4A6B82" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">באלהים בטחתי לא אירא מה יעשה אדם לי</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <path d="M -0.74 -0.34 Q -0.64 -0.10 -0.52 -0.06 L -0.26 -0.04 L -0.26 0.12 Q -0.56 0.14 -0.76 0.04" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006968" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig50_sleeve"/>
+    <path d="M -0.26 -0.10 Q -0.16 -0.08 -0.16 0.04 Q -0.16 0.18 -0.26 0.20 Q -0.32 0.08 -0.26 -0.10 Z" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006689" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig50_cuff"/>
+    <path d="M -0.18 -0.04 L 0.08 -0.06 L 0.20 0.00 L 0.08 0.02 L -0.02 0.04 L 0.06 0.08 L -0.04 0.10 L -0.18 0.08" fill="none" stroke="#4A6B82" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig50_pointing_hand"/>
+    <path d="M -0.62 -0.12 L -0.56 -0.04 M -0.46 0.02 L -0.40 0.09 M -0.34 0.04 L -0.30 0.10" fill="none" stroke="#4A6B82" stroke-width="0.004181" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig50_folds"/>
+  </g>
+  <text x="636.34" y="485.65" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="52.0" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אל">אל</text>
+  <text x="636.34" y="557.41" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="44.9" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אבריאל">אבריאל</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:moon:02 | Book I, Ch. XVIII, Plate XII, Fig. 50 [exact_plate_transcription]</text>
+</svg>

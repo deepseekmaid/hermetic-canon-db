@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:07",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Regulus (Cor Leonis)",
+  "bayer_designation": "Alpha Leonis",
+  "hipparcos_id": 49669,
+  "planetary_nature": [
+    "jupiter",
+    "mars"
+  ],
+  "gemstone": "Garnet (Granate)",
+  "herb": "Celandine, Mugwort, Mastic",
+  "woodcut_source": "op2_110.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "0fcd5a076390152aac8794674316b4f7ccdbbd5b9905298a528165214013bf48",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        160.975,
+        67.634,
+        636.967,
+        179.424
+      ],
+      "glyph_count": 39
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        132.632,
+        582.921,
+        668.173,
+        731.49
+      ],
+      "glyph_count": 53
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_07.svg",
+  "svg_sha256": "3b7239913b3826f0b199bfa8c2c9d9d9cc1d3d782ca237bcd69ff020a84f0e7b"
+}

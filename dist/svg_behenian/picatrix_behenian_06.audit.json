@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:06",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Procyon (Canis Minor)",
+  "bayer_designation": "Alpha Canis Minoris",
+  "hipparcos_id": 37279,
+  "planetary_nature": [
+    "mercury",
+    "mars"
+  ],
+  "gemstone": "Agate",
+  "herb": "Marigold Flowers, Pennyroyal",
+  "woodcut_source": "op2_109.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "184dc5dcc5ba7fafc4ae97be969c8021ab7043b9a33b242f31cb1a3b4e89bc0d",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        124.475,
+        68.009,
+        673.38,
+        222.81
+      ],
+      "glyph_count": 46
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        158.708,
+        614.992,
+        643.932,
+        730.956
+      ],
+      "glyph_count": 45
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_06.svg",
+  "svg_sha256": "a6026eddaf7c84ae3a2e62869eb4c394c98562e306d15a0993b0d228b2c39140"
+}

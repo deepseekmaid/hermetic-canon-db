@@ -1,0 +1,210 @@
+{
+  "entity_id": "solomon:jupiter:03",
+  "planet": "jupiter",
+  "pentacle_number": 3,
+  "mathers_plate": "Plate IV",
+  "mathers_figure": 20,
+  "traditional_purpose": "护佑并防卫召请灵体者；灵体显现时出示此符即刻顺服。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_IV.png (sha256:dab22dfc61b7ebe4; https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#1F4E8C",
+    "color_name": "blue",
+    "metal": "tin",
+    "day": "thursday",
+    "medium_note": "木星日与木星时，锡板或蓝墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 20,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.86,
+        "x2": 0,
+        "y2": 0.86,
+        "stroke_width": 3.0
+      },
+      {
+        "kind": "line",
+        "x1": -0.86,
+        "y1": 0,
+        "x2": 0.86,
+        "y2": 0,
+        "stroke_width": 3.0
+      },
+      {
+        "kind": "circle",
+        "cx": -0.38,
+        "cy": -0.38,
+        "r": 0.21,
+        "stroke_width": 2.4,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.56,
+        "y1": -0.56,
+        "x2": -0.2,
+        "y2": -0.2,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.56,
+        "y1": -0.2,
+        "x2": -0.2,
+        "y2": -0.56,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "circle",
+        "cx": -0.56,
+        "cy": -0.56,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.2,
+        "cy": -0.2,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.56,
+        "cy": -0.2,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.2,
+        "cy": -0.56,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.18 0.22 L -0.56 0.22 Q -0.62 0.28 -0.56 0.34 L -0.24 0.36 Q -0.18 0.42 -0.28 0.46 L -0.52 0.46 L -0.24 0.62",
+        "stroke_width": 2.6,
+        "fill_mode": "none",
+        "label_note": "fig20_serpentine"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.24,
+        "cy": 0.62,
+        "r": 0.032,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "אדני",
+        "x": 0.38,
+        "y": -0.36,
+        "font_size_ratio": 0.145,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יהוה",
+        "x": 0.38,
+        "y": 0.38,
+        "font_size_ratio": 0.145,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.38,
+        "y": -0.49,
+        "font_size_ratio": 0.068,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "י",
+        "x": -0.28,
+        "y": -0.38,
+        "font_size_ratio": 0.068,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.38,
+        "y": -0.26,
+        "font_size_ratio": 0.068,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ו",
+        "x": -0.48,
+        "y": -0.38,
+        "font_size_ratio": 0.068,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_IV.png (sha256:dab22dfc61b7ebe4; https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate IV Fig. 20: 4-quadrant cross with 'אדני' (TR), 'יהוה' (BR), crossed circle with 4 corner ringlets & 'יהוה' (TL), and ringed serpentine sigil (BL)."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IV, Fig. 20",
+  "resolved_outer_text": "שיר המעלות הבטחים ביהוה כהר ציון לא ימוט לעולם ישב",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.125.1",
+      "mathers_citation": "Psalm cxxv. 1",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "שיר המעלות הבטחים ביהוה כהר ציון לא ימוט לעולם ישב",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC 与 KJV 均为 125:1。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.3302
+}

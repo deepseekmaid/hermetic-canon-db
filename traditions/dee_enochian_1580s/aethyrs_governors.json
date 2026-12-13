@@ -1,0 +1,3896 @@
+{
+  "entity_id": "enochian:aethyrs_governors:91",
+  "tradition_id": "dee_enochian_1580s",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "Liber Scientiae, Auxilii, et Victoriae Terrestris (Sloane MS 3191, 30 Aethyrs & 91 Governors)",
+  "aethyrs": [
+    {
+      "aethyr_number": 1,
+      "name": "LIL",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 2,
+      "name": "ARN",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 3,
+      "name": "ZOM",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 4,
+      "name": "PAZ",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 5,
+      "name": "LIT",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 6,
+      "name": "MAZ",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 7,
+      "name": "DEO",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 8,
+      "name": "ZID",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 9,
+      "name": "ZIP",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 10,
+      "name": "ZAX",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 11,
+      "name": "ICH",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 12,
+      "name": "LOE",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 13,
+      "name": "ZIM",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 14,
+      "name": "VTA",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 15,
+      "name": "OXO",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 16,
+      "name": "LEA",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 17,
+      "name": "TAN",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 18,
+      "name": "ZEN",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 19,
+      "name": "POP",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 20,
+      "name": "CHR",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 21,
+      "name": "ASP",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 22,
+      "name": "LIN",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 23,
+      "name": "TOR",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 24,
+      "name": "NIA",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 25,
+      "name": "VTI",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 26,
+      "name": "DES",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 27,
+      "name": "ZAA",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 28,
+      "name": "BAG",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 29,
+      "name": "RII",
+      "expected_governor_count": 3
+    },
+    {
+      "aethyr_number": 30,
+      "name": "TEX",
+      "expected_governor_count": 4
+    }
+  ],
+  "governors": [
+    {
+      "governor_number": 1,
+      "name": "OCCODON",
+      "table_spelling_variant": null,
+      "aethyr_number": 1,
+      "aethyr_name": "LIL",
+      "home_domain": "water",
+      "earth_region": "Egypt",
+      "ministers": 7209,
+      "canonical_coords": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 2,
+      "name": "PASCOMB",
+      "table_spelling_variant": null,
+      "aethyr_number": 1,
+      "aethyr_name": "LIL",
+      "home_domain": "water",
+      "earth_region": "Syria",
+      "ministers": 2360,
+      "canonical_coords": [
+        [
+          4,
+          9
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 3,
+      "name": "VALGARS",
+      "table_spelling_variant": null,
+      "aethyr_number": 1,
+      "aethyr_name": "LIL",
+      "home_domain": "water",
+      "earth_region": "Northern Iraq",
+      "ministers": 5362,
+      "canonical_coords": [
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 4,
+      "name": "DOAGNIS",
+      "table_spelling_variant": null,
+      "aethyr_number": 2,
+      "aethyr_name": "ARN",
+      "home_domain": "water",
+      "earth_region": "Cappadocia",
+      "ministers": 3636,
+      "canonical_coords": [
+        [
+          8,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 5,
+      "name": "PACASNA",
+      "table_spelling_variant": null,
+      "aethyr_number": 2,
+      "aethyr_name": "ARN",
+      "home_domain": "water",
+      "earth_region": "Tuscia",
+      "ministers": 2362,
+      "canonical_coords": [
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 6,
+      "name": "DIALIVA",
+      "table_spelling_variant": "DIALIOA",
+      "aethyr_number": 2,
+      "aethyr_name": "ARN",
+      "home_domain": "water",
+      "earth_region": "Asia Minor",
+      "ministers": 8962,
+      "canonical_coords": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 / TFR 文本作 DIALIVA（Liber Chanokh fn. 21），1584 大表水塔拼作 DIALIOA / DIALOIA。"
+    },
+    {
+      "governor_number": 7,
+      "name": "SAMAPHA",
+      "table_spelling_variant": null,
+      "aethyr_number": 3,
+      "aethyr_name": "ZOM",
+      "home_domain": "water",
+      "earth_region": "Hyrcania",
+      "ministers": 4400,
+      "canonical_coords": [
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 8,
+      "name": "VIROOLI",
+      "table_spelling_variant": null,
+      "aethyr_number": 3,
+      "aethyr_name": "ZOM",
+      "home_domain": "water",
+      "earth_region": "Thracia",
+      "ministers": 3660,
+      "canonical_coords": [
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 9,
+      "name": "ANDISPI",
+      "table_spelling_variant": null,
+      "aethyr_number": 3,
+      "aethyr_name": "ZOM",
+      "home_domain": "water",
+      "earth_region": "Gosmam",
+      "ministers": 9236,
+      "canonical_coords": [
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 10,
+      "name": "THOTANF",
+      "table_spelling_variant": "THOTANP",
+      "aethyr_number": 4,
+      "aethyr_name": "PAZ",
+      "home_domain": "water",
+      "earth_region": "Thebaidi",
+      "ministers": 2360,
+      "canonical_coords": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Liber Scientiae / Crowley 传本作 THOTANF，1584 大表水塔作 THOTANP。"
+    },
+    {
+      "governor_number": 11,
+      "name": "AXZIARG",
+      "table_spelling_variant": null,
+      "aethyr_number": 4,
+      "aethyr_name": "PAZ",
+      "home_domain": "water",
+      "earth_region": "Parsadal",
+      "ministers": 3000,
+      "canonical_coords": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 12,
+      "name": "POTHNIR",
+      "table_spelling_variant": null,
+      "aethyr_number": 4,
+      "aethyr_name": "PAZ",
+      "home_domain": "water",
+      "earth_region": "Kushan",
+      "ministers": 6300,
+      "canonical_coords": [
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 13,
+      "name": "LAZDIXI",
+      "table_spelling_variant": null,
+      "aethyr_number": 5,
+      "aethyr_name": "LIT",
+      "home_domain": "water",
+      "earth_region": "Bactriane",
+      "ministers": 8630,
+      "canonical_coords": [
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          11,
+          0
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 14,
+      "name": "NOCAMAL",
+      "table_spelling_variant": null,
+      "aethyr_number": 5,
+      "aethyr_name": "LIT",
+      "home_domain": "water",
+      "earth_region": "Cilicia",
+      "ministers": 2306,
+      "canonical_coords": [
+        [
+          10,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 15,
+      "name": "TIARPAX",
+      "table_spelling_variant": null,
+      "aethyr_number": 5,
+      "aethyr_name": "LIT",
+      "home_domain": "water",
+      "earth_region": "Oxiana",
+      "ministers": 5802,
+      "canonical_coords": [
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 16,
+      "name": "SAXTOMP",
+      "table_spelling_variant": null,
+      "aethyr_number": 6,
+      "aethyr_name": "MAZ",
+      "home_domain": "fire",
+      "earth_region": "Numidia",
+      "ministers": 3620,
+      "canonical_coords": [
+        [
+          8,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 17,
+      "name": "VAVAAMP",
+      "table_spelling_variant": null,
+      "aethyr_number": 6,
+      "aethyr_name": "MAZ",
+      "home_domain": "fire",
+      "earth_region": "Cyprus",
+      "ministers": 9200,
+      "canonical_coords": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 18,
+      "name": "ZIRZIRD",
+      "table_spelling_variant": null,
+      "aethyr_number": 6,
+      "aethyr_name": "MAZ",
+      "home_domain": "fire",
+      "earth_region": "Parthia",
+      "ministers": 7220,
+      "canonical_coords": [
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "kondor.de HTML 脱漏末位 D 作 ZIRZIR，据 Sloane MS 3191 及 Liber Chanokh 复核为 ZIRZIRD"
+    },
+    {
+      "governor_number": 19,
+      "name": "OBMACAS",
+      "table_spelling_variant": "OPMACAS",
+      "aethyr_number": 7,
+      "aethyr_name": "DEO",
+      "home_domain": "fire",
+      "earth_region": "Getulia",
+      "ministers": 6363,
+      "canonical_coords": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Laycock CED / Sloane MS 3191 文本作 OBMACAS，1584 大表火塔作 OPMACAS。"
+    },
+    {
+      "governor_number": 20,
+      "name": "GENADOL",
+      "table_spelling_variant": null,
+      "aethyr_number": 7,
+      "aethyr_name": "DEO",
+      "home_domain": "fire",
+      "earth_region": "Arabia",
+      "ministers": 7706,
+      "canonical_coords": [
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 21,
+      "name": "ASPIAON",
+      "table_spelling_variant": null,
+      "aethyr_number": 7,
+      "aethyr_name": "DEO",
+      "home_domain": "fire",
+      "earth_region": "Phalagon",
+      "ministers": 6320,
+      "canonical_coords": [
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 22,
+      "name": "ZAMFRES",
+      "table_spelling_variant": null,
+      "aethyr_number": 8,
+      "aethyr_name": "ZID",
+      "home_domain": "fire",
+      "earth_region": "Mantiana",
+      "ministers": 4362,
+      "canonical_coords": [
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 23,
+      "name": "TODNAON",
+      "table_spelling_variant": null,
+      "aethyr_number": 8,
+      "aethyr_name": "ZID",
+      "home_domain": "fire",
+      "earth_region": "Soxia",
+      "ministers": 7236,
+      "canonical_coords": [
+        [
+          9,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 24,
+      "name": "PRISTAC",
+      "table_spelling_variant": null,
+      "aethyr_number": 8,
+      "aethyr_name": "ZID",
+      "home_domain": "fire",
+      "earth_region": "Gallia",
+      "ministers": 2302,
+      "canonical_coords": [
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 25,
+      "name": "ODDIORG",
+      "table_spelling_variant": null,
+      "aethyr_number": 9,
+      "aethyr_name": "ZIP",
+      "home_domain": "fire",
+      "earth_region": "Assyria",
+      "ministers": 9996,
+      "canonical_coords": [
+        [
+          11,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 26,
+      "name": "CRALPIR",
+      "table_spelling_variant": null,
+      "aethyr_number": 9,
+      "aethyr_name": "ZIP",
+      "home_domain": "fire",
+      "earth_region": "Sogdiana",
+      "ministers": 3620,
+      "canonical_coords": [
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 27,
+      "name": "DOANZIN",
+      "table_spelling_variant": null,
+      "aethyr_number": 9,
+      "aethyr_name": "ZIP",
+      "home_domain": "fire",
+      "earth_region": "Lydia",
+      "ministers": 4230,
+      "canonical_coords": [
+        [
+          11,
+          2
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 28,
+      "name": "LEXARPH",
+      "table_spelling_variant": null,
+      "aethyr_number": 10,
+      "aethyr_name": "ZAX",
+      "home_domain": "black_cross",
+      "earth_region": "Caspis",
+      "ministers": 8880,
+      "canonical_coords": null,
+      "coords_provenance": null,
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 29,
+      "name": "COMANAN",
+      "table_spelling_variant": null,
+      "aethyr_number": 10,
+      "aethyr_name": "ZAX",
+      "home_domain": "black_cross",
+      "earth_region": "Germania",
+      "ministers": 1230,
+      "canonical_coords": null,
+      "coords_provenance": null,
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 30,
+      "name": "TABITOM",
+      "table_spelling_variant": null,
+      "aethyr_number": 10,
+      "aethyr_name": "ZAX",
+      "home_domain": "black_cross",
+      "earth_region": "Trenam",
+      "ministers": 1617,
+      "canonical_coords": null,
+      "coords_provenance": null,
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 31,
+      "name": "MOLPAND",
+      "table_spelling_variant": null,
+      "aethyr_number": 11,
+      "aethyr_name": "ICH",
+      "home_domain": "water",
+      "earth_region": "Bithynia",
+      "ministers": 3472,
+      "canonical_coords": [
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 32,
+      "name": "VANARDA",
+      "table_spelling_variant": "USNARDA",
+      "aethyr_number": 11,
+      "aethyr_name": "ICH",
+      "home_domain": "water",
+      "earth_region": "Gr&aelig;cia",
+      "ministers": 7236,
+      "canonical_coords": [
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          10,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 / Liber Chanokh 文本作 VANARDA，1584 大表水塔作 USNARDA。"
+    },
+    {
+      "governor_number": 33,
+      "name": "PONODOL",
+      "table_spelling_variant": null,
+      "aethyr_number": 11,
+      "aethyr_name": "ICH",
+      "home_domain": "fire",
+      "earth_region": "Lacia",
+      "ministers": 5234,
+      "canonical_coords": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 34,
+      "name": "TAPAMAL",
+      "table_spelling_variant": null,
+      "aethyr_number": 12,
+      "aethyr_name": "LOE",
+      "home_domain": "fire",
+      "earth_region": "Onigap",
+      "ministers": 2658,
+      "canonical_coords": [
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 35,
+      "name": "GEDOONS",
+      "table_spelling_variant": null,
+      "aethyr_number": 12,
+      "aethyr_name": "LOE",
+      "home_domain": "fire",
+      "earth_region": "India",
+      "ministers": 7772,
+      "canonical_coords": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 36,
+      "name": "AMBRIAL",
+      "table_spelling_variant": "AMBRIOL",
+      "aethyr_number": 12,
+      "aethyr_name": "LOE",
+      "home_domain": "fire",
+      "earth_region": "Orchenii",
+      "ministers": 3391,
+      "canonical_coords": [
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 传本作 AMBRIAL，1584 大表火塔作 AMBRIOL。"
+    },
+    {
+      "governor_number": 37,
+      "name": "GECAOND",
+      "table_spelling_variant": null,
+      "aethyr_number": 13,
+      "aethyr_name": "ZIM",
+      "home_domain": "fire",
+      "earth_region": "Achaia",
+      "ministers": 8111,
+      "canonical_coords": [
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 38,
+      "name": "LAPARIN",
+      "table_spelling_variant": null,
+      "aethyr_number": 13,
+      "aethyr_name": "ZIM",
+      "home_domain": "fire",
+      "earth_region": "Armenia",
+      "ministers": 3360,
+      "canonical_coords": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 39,
+      "name": "DOCEPAX",
+      "table_spelling_variant": null,
+      "aethyr_number": 13,
+      "aethyr_name": "ZIM",
+      "home_domain": "fire",
+      "earth_region": "Nemrodiana",
+      "ministers": 4213,
+      "canonical_coords": [
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 40,
+      "name": "TEDOOND",
+      "table_spelling_variant": null,
+      "aethyr_number": 14,
+      "aethyr_name": "VTA",
+      "home_domain": "fire",
+      "earth_region": "Paphlogonia",
+      "ministers": 2673,
+      "canonical_coords": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 41,
+      "name": "VIVIPOS",
+      "table_spelling_variant": null,
+      "aethyr_number": 14,
+      "aethyr_name": "VTA",
+      "home_domain": "fire",
+      "earth_region": "Phasiana",
+      "ministers": 9236,
+      "canonical_coords": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 42,
+      "name": "OOANAMB",
+      "table_spelling_variant": null,
+      "aethyr_number": 14,
+      "aethyr_name": "VTA",
+      "home_domain": "fire",
+      "earth_region": "Chaldei",
+      "ministers": 8230,
+      "canonical_coords": [
+        [
+          2,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          1,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 43,
+      "name": "TAHANDO",
+      "table_spelling_variant": "TAHAMDO",
+      "aethyr_number": 15,
+      "aethyr_name": "OXO",
+      "home_domain": "air",
+      "earth_region": "Itergi",
+      "ministers": 1367,
+      "canonical_coords": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 传本作 TAHANDO，1584 大表风塔作 TAHAMDO。"
+    },
+    {
+      "governor_number": 44,
+      "name": "NOCIABI",
+      "table_spelling_variant": null,
+      "aethyr_number": 15,
+      "aethyr_name": "OXO",
+      "home_domain": "air",
+      "earth_region": "Macedonia",
+      "ministers": 1367,
+      "canonical_coords": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 45,
+      "name": "TASTOXO",
+      "table_spelling_variant": null,
+      "aethyr_number": 15,
+      "aethyr_name": "OXO",
+      "home_domain": "air",
+      "earth_region": "Garamannia",
+      "ministers": 1886,
+      "canonical_coords": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 46,
+      "name": "CUCARPT",
+      "table_spelling_variant": null,
+      "aethyr_number": 16,
+      "aethyr_name": "LEA",
+      "home_domain": "air",
+      "earth_region": "Sauromatica",
+      "ministers": 9920,
+      "canonical_coords": [
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 47,
+      "name": "LAVACON",
+      "table_spelling_variant": "LAUACON",
+      "aethyr_number": 16,
+      "aethyr_name": "LEA",
+      "home_domain": "air",
+      "earth_region": "Ethiopia",
+      "ministers": 9230,
+      "canonical_coords": [
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 文本作 LAVACON，1584 大表风塔以 V/U 折合作 LAUACON。"
+    },
+    {
+      "governor_number": 48,
+      "name": "SOCHIAL",
+      "table_spelling_variant": null,
+      "aethyr_number": 16,
+      "aethyr_name": "LEA",
+      "home_domain": "air",
+      "earth_region": "Fiacim",
+      "ministers": 9240,
+      "canonical_coords": [
+        [
+          12,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 49,
+      "name": "SIGMORF",
+      "table_spelling_variant": null,
+      "aethyr_number": 17,
+      "aethyr_name": "TAN",
+      "home_domain": "air",
+      "earth_region": "Colchica",
+      "ministers": 7623,
+      "canonical_coords": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 50,
+      "name": "AYDROPT",
+      "table_spelling_variant": "AVDROPT",
+      "aethyr_number": 17,
+      "aethyr_name": "TAN",
+      "home_domain": "air",
+      "earth_region": "Cireniaca",
+      "ministers": 7132,
+      "canonical_coords": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Liber Chanokh 文本作 AYDROPT，1584 大表风塔作 AVDROPT。"
+    },
+    {
+      "governor_number": 51,
+      "name": "TOCARZI",
+      "table_spelling_variant": null,
+      "aethyr_number": 17,
+      "aethyr_name": "TAN",
+      "home_domain": "air",
+      "earth_region": "Nasamoma",
+      "ministers": 2634,
+      "canonical_coords": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 52,
+      "name": "NABAOMI",
+      "table_spelling_variant": null,
+      "aethyr_number": 18,
+      "aethyr_name": "ZEN",
+      "home_domain": "air",
+      "earth_region": "Carthago",
+      "ministers": 2346,
+      "canonical_coords": [
+        [
+          10,
+          0
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 53,
+      "name": "ZAFASAI",
+      "table_spelling_variant": null,
+      "aethyr_number": 18,
+      "aethyr_name": "ZEN",
+      "home_domain": "air",
+      "earth_region": "Coxlant",
+      "ministers": 7689,
+      "canonical_coords": [
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 54,
+      "name": "YALPAMB",
+      "table_spelling_variant": null,
+      "aethyr_number": 18,
+      "aethyr_name": "ZEN",
+      "home_domain": "air",
+      "earth_region": "Adumea",
+      "ministers": 9276,
+      "canonical_coords": [
+        [
+          2,
+          8
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 55,
+      "name": "TORZOXI",
+      "table_spelling_variant": null,
+      "aethyr_number": 19,
+      "aethyr_name": "POP",
+      "home_domain": "air",
+      "earth_region": "Parstavia",
+      "ministers": 6236,
+      "canonical_coords": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 56,
+      "name": "ABRIOND",
+      "table_spelling_variant": null,
+      "aethyr_number": 19,
+      "aethyr_name": "POP",
+      "home_domain": "air",
+      "earth_region": "Celtica",
+      "ministers": 6732,
+      "canonical_coords": [
+        [
+          7,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 57,
+      "name": "OMAGRAP",
+      "table_spelling_variant": null,
+      "aethyr_number": 19,
+      "aethyr_name": "POP",
+      "home_domain": "air",
+      "earth_region": "Vinsan",
+      "ministers": 2388,
+      "canonical_coords": [
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 58,
+      "name": "ZILDRON",
+      "table_spelling_variant": null,
+      "aethyr_number": 20,
+      "aethyr_name": "CHR",
+      "home_domain": "air",
+      "earth_region": "Tolpam",
+      "ministers": 3626,
+      "canonical_coords": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 59,
+      "name": "PARZIBA",
+      "table_spelling_variant": null,
+      "aethyr_number": 20,
+      "aethyr_name": "CHR",
+      "home_domain": "air",
+      "earth_region": "Carcedoma",
+      "ministers": 7629,
+      "canonical_coords": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 60,
+      "name": "TOTOCAN",
+      "table_spelling_variant": null,
+      "aethyr_number": 20,
+      "aethyr_name": "CHR",
+      "home_domain": "air",
+      "earth_region": "Italia",
+      "ministers": 3634,
+      "canonical_coords": [
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 61,
+      "name": "CHIRZPA",
+      "table_spelling_variant": null,
+      "aethyr_number": 21,
+      "aethyr_name": "ASP",
+      "home_domain": "air",
+      "earth_region": "Brytania",
+      "ministers": 5536,
+      "canonical_coords": [
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 62,
+      "name": "TOANTOM",
+      "table_spelling_variant": null,
+      "aethyr_number": 21,
+      "aethyr_name": "ASP",
+      "home_domain": "air",
+      "earth_region": "Phenices",
+      "ministers": 5635,
+      "canonical_coords": [
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 63,
+      "name": "VTXPALG",
+      "table_spelling_variant": "VIXPALG",
+      "aethyr_number": 21,
+      "aethyr_name": "ASP",
+      "home_domain": "air",
+      "earth_region": "Comaginen",
+      "ministers": 5658,
+      "canonical_coords": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Liber Chanokh 文本作 VTXPALG，1584 大表风塔作 VIXPALG。"
+    },
+    {
+      "governor_number": 64,
+      "name": "OZIDAIA",
+      "table_spelling_variant": null,
+      "aethyr_number": 22,
+      "aethyr_name": "LIN",
+      "home_domain": "air",
+      "earth_region": "Apulia",
+      "ministers": 2232,
+      "canonical_coords": [
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 65,
+      "name": "PARAOAN",
+      "table_spelling_variant": "LAXDIZI",
+      "aethyr_number": 22,
+      "aethyr_name": "LIN",
+      "home_domain": "water",
+      "earth_region": "Marmarica",
+      "ministers": 2326,
+      "canonical_coords": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "1584 原典中 PARAOAN 本名由四塔 7 枚反转余格（火 P,A + 土 A,R + 风 A,O + 水 N）组成，水塔第 22 槽位则对应其异名/并行拼写 LAXDIZI（Liber Chanokh fn. 29），与水塔余格 L 严格满足 PARAOAN+L 守恒。"
+    },
+    {
+      "governor_number": 66,
+      "name": "CALZIRG",
+      "table_spelling_variant": null,
+      "aethyr_number": 22,
+      "aethyr_name": "LIN",
+      "home_domain": "earth",
+      "earth_region": "Concava Syria",
+      "ministers": 2367,
+      "canonical_coords": [
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 67,
+      "name": "RONOAMB",
+      "table_spelling_variant": "RONOOMB",
+      "aethyr_number": 23,
+      "aethyr_name": "TOR",
+      "home_domain": "earth",
+      "earth_region": "Gebal",
+      "ministers": 7320,
+      "canonical_coords": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 传本作 RONOAMB，1584 大表土塔作 RONOOMB。"
+    },
+    {
+      "governor_number": 68,
+      "name": "ONIZIMP",
+      "table_spelling_variant": null,
+      "aethyr_number": 23,
+      "aethyr_name": "TOR",
+      "home_domain": "earth",
+      "earth_region": "Elam",
+      "ministers": 7262,
+      "canonical_coords": [
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 69,
+      "name": "ZAXANIN",
+      "table_spelling_variant": null,
+      "aethyr_number": 23,
+      "aethyr_name": "TOR",
+      "home_domain": "earth",
+      "earth_region": "Adunia",
+      "ministers": 7333,
+      "canonical_coords": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 70,
+      "name": "ORCAMIR",
+      "table_spelling_variant": "ORCANIR",
+      "aethyr_number": 24,
+      "aethyr_name": "NIA",
+      "home_domain": "earth",
+      "earth_region": "Media",
+      "ministers": 8200,
+      "canonical_coords": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Equinox / Liber Chanokh 文本作 ORCAMIR（fn. 23），1584 大表土塔作 ORCANIR（1587 修订作 ORANCIR）。"
+    },
+    {
+      "governor_number": 71,
+      "name": "CHIALPS",
+      "table_spelling_variant": null,
+      "aethyr_number": 24,
+      "aethyr_name": "NIA",
+      "home_domain": "earth",
+      "earth_region": "Arriana",
+      "ministers": 8360,
+      "canonical_coords": [
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 72,
+      "name": "SOAGEEL",
+      "table_spelling_variant": null,
+      "aethyr_number": 24,
+      "aethyr_name": "NIA",
+      "home_domain": "earth",
+      "earth_region": "Chaldea",
+      "ministers": 8236,
+      "canonical_coords": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 73,
+      "name": "MIRZIND",
+      "table_spelling_variant": null,
+      "aethyr_number": 25,
+      "aethyr_name": "VTI",
+      "home_domain": "earth",
+      "earth_region": "Serica Populi",
+      "ministers": 5632,
+      "canonical_coords": [
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 74,
+      "name": "OBUAORS",
+      "table_spelling_variant": "OBVAORS",
+      "aethyr_number": 25,
+      "aethyr_name": "VTI",
+      "home_domain": "earth",
+      "earth_region": "Persia",
+      "ministers": 6333,
+      "canonical_coords": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 / Laycock CED 作 OBUAORS，1584 大表土塔以 U/V 折合作 OBVAORS。"
+    },
+    {
+      "governor_number": 75,
+      "name": "RANGLAM",
+      "table_spelling_variant": null,
+      "aethyr_number": 25,
+      "aethyr_name": "VTI",
+      "home_domain": "earth",
+      "earth_region": "Gogatha",
+      "ministers": 6236,
+      "canonical_coords": [
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 76,
+      "name": "POPHAND",
+      "table_spelling_variant": null,
+      "aethyr_number": 26,
+      "aethyr_name": "DES",
+      "home_domain": "earth",
+      "earth_region": "Gorsin",
+      "ministers": 9232,
+      "canonical_coords": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 77,
+      "name": "NIGRANA",
+      "table_spelling_variant": null,
+      "aethyr_number": 26,
+      "aethyr_name": "DES",
+      "home_domain": "earth",
+      "earth_region": "Hispania",
+      "ministers": 3620,
+      "canonical_coords": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 78,
+      "name": "BAZCHIM",
+      "table_spelling_variant": null,
+      "aethyr_number": 26,
+      "aethyr_name": "DES",
+      "home_domain": "earth",
+      "earth_region": "Pamphilia",
+      "ministers": 5637,
+      "canonical_coords": [
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 79,
+      "name": "SAZIAMI",
+      "table_spelling_variant": null,
+      "aethyr_number": 27,
+      "aethyr_name": "ZAA",
+      "home_domain": "earth",
+      "earth_region": "Oacidi",
+      "ministers": 7220,
+      "canonical_coords": [
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 80,
+      "name": "MATHVLA",
+      "table_spelling_variant": "MATHULA",
+      "aethyr_number": 27,
+      "aethyr_name": "ZAA",
+      "home_domain": "earth",
+      "earth_region": "Babylon",
+      "ministers": 7560,
+      "canonical_coords": [
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 文本作 MATHVLA，1584 大表土塔以 V/U 折合作 MATHULA。"
+    },
+    {
+      "governor_number": 81,
+      "name": "ORPANIB",
+      "table_spelling_variant": null,
+      "aethyr_number": 27,
+      "aethyr_name": "ZAA",
+      "home_domain": "earth",
+      "earth_region": "Median",
+      "ministers": 7263,
+      "canonical_coords": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "kondor.de HTML 误植首位 C 作 CRPANIB（1587 修订读法），据 Sloane MS 3191 及 1584 大表复核为 ORPANIB（Liber Chanokh fn. 24）"
+    },
+    {
+      "governor_number": 82,
+      "name": "LABNIXP",
+      "table_spelling_variant": null,
+      "aethyr_number": 28,
+      "aethyr_name": "BAG",
+      "home_domain": "earth",
+      "earth_region": "Adumian",
+      "ministers": 2630,
+      "canonical_coords": [
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 83,
+      "name": "FOCISNI",
+      "table_spelling_variant": "POCISNI",
+      "aethyr_number": 28,
+      "aethyr_name": "BAG",
+      "home_domain": "earth",
+      "earth_region": "Felix Arabia",
+      "ministers": 7236,
+      "canonical_coords": [
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 传本与 Kondor HTML 作 FOCISNI，1584 大表土塔作 POCISNI。"
+    },
+    {
+      "governor_number": 84,
+      "name": "OXLOPAR",
+      "table_spelling_variant": null,
+      "aethyr_number": 28,
+      "aethyr_name": "BAG",
+      "home_domain": "earth",
+      "earth_region": "Metagonitidim",
+      "ministers": 8200,
+      "canonical_coords": [
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 85,
+      "name": "VASTRIM",
+      "table_spelling_variant": null,
+      "aethyr_number": 29,
+      "aethyr_name": "RII",
+      "home_domain": "earth",
+      "earth_region": "Assyria",
+      "ministers": 9632,
+      "canonical_coords": [
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 86,
+      "name": "ODRAXTI",
+      "table_spelling_variant": null,
+      "aethyr_number": 29,
+      "aethyr_name": "RII",
+      "home_domain": "earth",
+      "earth_region": "Africa",
+      "ministers": 4236,
+      "canonical_coords": [
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 87,
+      "name": "GOMZIAM",
+      "table_spelling_variant": null,
+      "aethyr_number": 29,
+      "aethyr_name": "RII",
+      "home_domain": "earth",
+      "earth_region": "Bactriani",
+      "ministers": 7635,
+      "canonical_coords": [
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "kondor.de HTML 脱漏末位 M 作 GOMZIA，据 Sloane MS 3191 及 Liber Chanokh 复核为 GOMZIAM"
+    },
+    {
+      "governor_number": 88,
+      "name": "TAOAGLA",
+      "table_spelling_variant": null,
+      "aethyr_number": 30,
+      "aethyr_name": "TEX",
+      "home_domain": "water",
+      "earth_region": "Asnan",
+      "ministers": 4632,
+      "canonical_coords": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 89,
+      "name": "GEMNIMB",
+      "table_spelling_variant": null,
+      "aethyr_number": 30,
+      "aethyr_name": "TEX",
+      "home_domain": "water",
+      "earth_region": "Phrygia",
+      "ministers": 9636,
+      "canonical_coords": [
+        [
+          2,
+          10
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 90,
+      "name": "ADVORPT",
+      "table_spelling_variant": null,
+      "aethyr_number": 30,
+      "aethyr_name": "TEX",
+      "home_domain": "water",
+      "earth_region": "Creta",
+      "ministers": 7632,
+      "canonical_coords": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": ""
+    },
+    {
+      "governor_number": 91,
+      "name": "DOZINAL",
+      "table_spelling_variant": "DOXMAEL",
+      "aethyr_number": 30,
+      "aethyr_name": "TEX",
+      "home_domain": "water",
+      "earth_region": "Mauritania",
+      "ministers": 5632,
+      "canonical_coords": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "coords_provenance": "mrv_solver_tiling_1584",
+      "discrepancy_note": "Sloane MS 3191 (Liber Scientiae) 文本记作 DOZINAL / DOXINAL（Liber Chanokh fn. 26），1584 与 1587 双版大表均作 DOXMAEL。"
+    }
+  ]
+}

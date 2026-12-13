@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon-db.local/schema/enochian_angelic_keys.schema.json",
+  "title": "Enochian 48 Claves Angelicae (19 Base Calls + 30 Aethyr Expansion)",
+  "type": "object",
+  "required": ["tradition_id", "data_status", "witness_id", "primary_sources", "calls"],
+  "additionalProperties": false,
+  "properties": {
+    "tradition_id": { "const": "dee_enochian_1580s" },
+    "data_status": { "const": "verified_canon" },
+    "witness_id": { "const": "bl_sloane_ms_3191_dee" },
+    "primary_sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["filename", "sha256", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "filename": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "role": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "calls": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "call_number",
+          "title",
+          "scope_type",
+          "date_received",
+          "locator",
+          "witness_id",
+          "enochian_text",
+          "dee_english_text",
+          "words",
+          "variants"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "entity_id": { "type": "string", "pattern": "^enochian:call:(0[1-9]|1[0-9])$" },
+          "call_number": { "type": "integer", "minimum": 1, "maximum": 19 },
+          "title": { "type": "string", "minLength": 3 },
+          "scope_type": { "enum": ["call_1_to_18", "call_19_aethyr_template"] },
+          "date_received": { "type": "string", "minLength": 4 },
+          "locator": { "type": "string", "minLength": 4 },
+          "witness_id": { "const": "bl_sloane_ms_3191_dee" },
+          "enochian_text": { "type": "string", "minLength": 20 },
+          "dee_english_text": { "type": "string", "minLength": 20 },
+          "words": {
+            "type": "array",
+            "minItems": 20,
+            "items": {
+              "type": "object",
+              "required": ["word_order", "enochian_word", "dee_gloss"],
+              "additionalProperties": false,
+              "properties": {
+                "word_order": { "type": "integer", "minimum": 1 },
+                "enochian_word": { "type": "string", "minLength": 1 },
+                "dee_gloss": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["witness_id", "word_or_phrase", "reading", "note"],
+              "additionalProperties": false,
+              "properties": {
+                "witness_id": { "enum": ["eebo_casaubon_1659_a37357", "bl_sloane_ms_3191_dee"] },
+                "word_or_phrase": { "type": "string", "minLength": 1 },
+                "reading": { "type": "string", "minLength": 1 },
+                "note": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

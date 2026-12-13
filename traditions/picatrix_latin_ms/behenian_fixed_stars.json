@@ -1,0 +1,1445 @@
+[
+  {
+    "entity_id": "picatrix:behenian:01",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 1,
+    "traditional_name": "Algol (Caput Algol)",
+    "bayer_designation": "Beta Persei",
+    "hipparcos_id": 14576,
+    "ra_deg_j2000": 47.042219,
+    "dec_deg_j2000": 40.955647,
+    "pm_ra_mas_yr": 2.99,
+    "pm_dec_mas_yr": -1.66,
+    "planetary_nature": [
+      "saturn",
+      "jupiter"
+    ],
+    "gemstone": "Diamond",
+    "herb": "Black Hellebore, Mugwort",
+    "talismanic_image_summary": "Head of a man with a bloody neck; grants success to petitions, boldness, and defense against witchcraft.",
+    "latin_or_primary_excerpt": "Under the head of Algol, they made an image whose Figure was the head of a man with a bloody neck; they report that it bestoweth good success to Petitions, and maketh him who carrieth it bold and magnanimous, and preserveth the members of the body sound: also it helpeth against Witchcraft.",
+    "woodcut_source": "op2_104.gif (Agrippa 1651, Book II Ch. LII, p. 321)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "path",
+        "d": "M -0.78 -0.32 Q -0.52 0.0 -0.78 0.32",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.46,
+        "y1": -0.36,
+        "x2": -0.46,
+        "y2": 0.36,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.65,
+        "y1": 0.0,
+        "x2": 0.78,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.46,
+        "y1": -0.14,
+        "x2": 0.46,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.58,
+        "y1": -0.14,
+        "x2": 0.58,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.7,
+        "y1": -0.14,
+        "x2": 0.7,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.78,
+        "y1": 0.0,
+        "x2": 0.78,
+        "y2": 0.12,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.78,
+        "cy": -0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.78,
+        "cy": 0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.46,
+        "cy": -0.36,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.46,
+        "cy": 0.36,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.22,
+        "cy": 0.0,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:02",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 2,
+    "traditional_name": "Alcyone (Pleiades)",
+    "bayer_designation": "Eta Tauri",
+    "hipparcos_id": 17702,
+    "ra_deg_j2000": 56.871153,
+    "dec_deg_j2000": 24.105136,
+    "pm_ra_mas_yr": 19.34,
+    "pm_dec_mas_yr": -43.67,
+    "planetary_nature": [
+      "moon",
+      "mars"
+    ],
+    "gemstone": "Rock Crystal, Diodocus",
+    "herb": "Fennel, Frankincense, Diacedon",
+    "talismanic_image_summary": "A little Virgin or the figure of a Lamp; increases sight, assembles spirits, raises winds, and reveals hidden things.",
+    "latin_or_primary_excerpt": "Under the constellation of Pleiades, they made the image of a little Virgin, or the Figure of a Lamp; its reported to increase the light of the eyes, to assemble Spirits, to raise Winds, to reveal secret and hidden things.",
+    "woodcut_source": "op2_105.gif (Agrippa 1651, Book II Ch. LII, p. 321)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.68,
+        "y1": -0.05,
+        "x2": 0.02,
+        "y2": -0.05,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.52,
+        "y1": -0.22,
+        "x2": -0.52,
+        "y2": 0.12,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.38,
+        "y1": -0.22,
+        "x2": -0.38,
+        "y2": 0.12,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.24,
+        "y1": -0.22,
+        "x2": -0.24,
+        "y2": 0.12,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M 0.02 -0.05 L 0.02 0.32 L 0.66 0.32 L 0.66 -0.08",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.34,
+        "y1": 0.32,
+        "x2": 0.34,
+        "y2": 0.16,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.68,
+        "cy": -0.05,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.02,
+        "cy": -0.05,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.66,
+        "cy": -0.08,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:03",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 3,
+    "traditional_name": "Aldebaran (Aldaboram)",
+    "bayer_designation": "Alpha Tauri",
+    "hipparcos_id": 21421,
+    "ra_deg_j2000": 68.980163,
+    "dec_deg_j2000": 16.509302,
+    "pm_ra_mas_yr": 63.45,
+    "pm_dec_mas_yr": -188.94,
+    "planetary_nature": [
+      "mars",
+      "venus"
+    ],
+    "gemstone": "Carbuncle, Ruby",
+    "herb": "Milky Thistle, Matry-silva",
+    "talismanic_image_summary": "Likeness of God or a flying man; bestows riches and honor.",
+    "latin_or_primary_excerpt": "Under Adlebora [Aldeboran], they made an image after the likeness of God, or of a flying man; it giveth riches and honor.",
+    "woodcut_source": "op2_106.gif (Agrippa 1651, Book II Ch. LII, p. 321)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.38,
+        "y1": -0.28,
+        "x2": 0.38,
+        "y2": 0.28,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.38,
+        "y1": 0.28,
+        "x2": 0.38,
+        "y2": -0.28,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.38,
+        "cy": -0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.38,
+        "cy": 0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.38,
+        "cy": 0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.38,
+        "cy": -0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:04",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 4,
+    "traditional_name": "Capella (Hircus / Goat-Star)",
+    "bayer_designation": "Alpha Aurigae",
+    "hipparcos_id": 24608,
+    "ra_deg_j2000": 79.172328,
+    "dec_deg_j2000": 45.997991,
+    "pm_ra_mas_yr": 75.25,
+    "pm_dec_mas_yr": -426.89,
+    "planetary_nature": [
+      "jupiter",
+      "saturn"
+    ],
+    "gemstone": "Sapphire",
+    "herb": "Horehound, Mint, Mugwort, Mandrake",
+    "talismanic_image_summary": "A man making himself merry with musical instruments; grants honor before kings and relieves toothache.",
+    "latin_or_primary_excerpt": "Under the Goat they made an image, the Figure of which was, as it were, a man willing to make himself merry with musical instruments; it maketh him who carrieth it acceptable, honored and exalted before Kings and Princes; and helpeth the pain of the teeth.",
+    "woodcut_source": "op2_107.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.66,
+        "y1": -0.34,
+        "x2": 0.66,
+        "y2": 0.34,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.66,
+        "y1": 0.34,
+        "x2": 0.66,
+        "y2": -0.34,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.66,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.66,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:05",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 5,
+    "traditional_name": "Sirius (Canis Major)",
+    "bayer_designation": "Alpha Canis Majoris",
+    "hipparcos_id": 32349,
+    "ra_deg_j2000": 101.287155,
+    "dec_deg_j2000": -16.716116,
+    "pm_ra_mas_yr": -546.01,
+    "pm_dec_mas_yr": -1223.07,
+    "planetary_nature": [
+      "jupiter",
+      "mars"
+    ],
+    "gemstone": "Beryl",
+    "herb": "Savin, Mugwort, Dragonwort",
+    "talismanic_image_summary": "A Hound and a little Virgin; bestows honor, favor of men and aerial spirits, and peace among rulers.",
+    "latin_or_primary_excerpt": "Under the greater Dog-star, they made the image of an Hound and a little Virgin; it bestoweth honor and good will, and the favor of men, and Aerial spirits, and giveth power to pacifie and reconcile Kings, Princes, and other men.",
+    "woodcut_source": "op2_108.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.7,
+        "y1": -0.32,
+        "x2": -0.18,
+        "y2": 0.3,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.7,
+        "y1": 0.32,
+        "x2": -0.18,
+        "y2": -0.3,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.18 -0.30 L 0.14 0.0 L -0.18 0.30",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.14,
+        "y1": 0.0,
+        "x2": 0.76,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.36,
+        "y1": -0.18,
+        "x2": 0.36,
+        "y2": 0.18,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.5,
+        "y1": -0.18,
+        "x2": 0.5,
+        "y2": 0.18,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.64,
+        "y1": -0.18,
+        "x2": 0.64,
+        "y2": 0.18,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M 0.84 -0.12 Q 0.72 0.0 0.84 0.12",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.7,
+        "cy": -0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.7,
+        "cy": 0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.18,
+        "cy": -0.3,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.18,
+        "cy": 0.3,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:06",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 6,
+    "traditional_name": "Procyon (Canis Minor)",
+    "bayer_designation": "Alpha Canis Minoris",
+    "hipparcos_id": 37279,
+    "ra_deg_j2000": 114.825498,
+    "dec_deg_j2000": 5.224988,
+    "pm_ra_mas_yr": -714.59,
+    "pm_dec_mas_yr": -1036.8,
+    "planetary_nature": [
+      "mercury",
+      "mars"
+    ],
+    "gemstone": "Agate",
+    "herb": "Marigold Flowers, Pennyroyal",
+    "talismanic_image_summary": "A Cock or three little maids; confers favor of gods, spirits, and men, protects against witchcraft, and preserves health.",
+    "latin_or_primary_excerpt": "Under the lesser Dog-star they made the image of a Cock, or of three little maides; it conferreth the favor of the gods, of spirits, and men; it giveth power against Witchcrafts, and preserveth health.",
+    "woodcut_source": "op2_109.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": 0.0,
+        "y1": -0.3,
+        "x2": 0.0,
+        "y2": 0.42,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.18 0.62 Q 0.0 0.34 0.18 0.62",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.46 -0.32 Q -0.46 0.22 0.0 0.22 Q 0.46 0.22 0.46 -0.32",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.58,
+        "y1": -0.32,
+        "x2": -0.34,
+        "y2": -0.32,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.58,
+        "y1": -0.32,
+        "x2": -0.58,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.46,
+        "y1": -0.32,
+        "x2": -0.46,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.34,
+        "y1": -0.32,
+        "x2": -0.34,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.12,
+        "y1": -0.26,
+        "x2": 0.12,
+        "y2": -0.26,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.12,
+        "y1": -0.26,
+        "x2": -0.12,
+        "y2": -0.4,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.0,
+        "y1": -0.26,
+        "x2": 0.0,
+        "y2": -0.4,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.12,
+        "y1": -0.26,
+        "x2": 0.12,
+        "y2": -0.4,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.34,
+        "y1": -0.32,
+        "x2": 0.58,
+        "y2": -0.32,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.34,
+        "y1": -0.32,
+        "x2": 0.34,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.46,
+        "y1": -0.32,
+        "x2": 0.46,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.58,
+        "y1": -0.32,
+        "x2": 0.58,
+        "y2": -0.46,
+        "stroke_width": 0.045
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:07",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 7,
+    "traditional_name": "Regulus (Cor Leonis)",
+    "bayer_designation": "Alpha Leonis",
+    "hipparcos_id": 49669,
+    "ra_deg_j2000": 152.092962,
+    "dec_deg_j2000": 11.967209,
+    "pm_ra_mas_yr": -248.73,
+    "pm_dec_mas_yr": 5.59,
+    "planetary_nature": [
+      "jupiter",
+      "mars"
+    ],
+    "gemstone": "Garnet (Granate)",
+    "herb": "Celandine, Mugwort, Mastic",
+    "talismanic_image_summary": "A Lion or Cat, or an honorable person seated in a chair; grants temperance, appeases wrath, and brings favor.",
+    "latin_or_primary_excerpt": "Under the Heart of Leo, they made the image of a Lion or Cat, or the Figure of an honorable Person sitting in a Chair; it rendreth a man temperate, appeaseth wrath, and giveth favour.",
+    "woodcut_source": "op2_110.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "path",
+        "d": "M -0.58 -0.10 Q -0.40 0.14 -0.26 -0.22",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.26 -0.22 L -0.26 0.42 L -0.06 0.42 L -0.06 -0.24",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.06,
+        "y1": -0.24,
+        "x2": 0.54,
+        "y2": -0.24,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.54,
+        "y1": -0.24,
+        "x2": 0.54,
+        "y2": 0.42,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": 0.54,
+        "cy": -0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:08",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 8,
+    "traditional_name": "Alkaid (Benetnasch / Tail of the Bear)",
+    "bayer_designation": "Eta Ursae Majoris",
+    "hipparcos_id": 67301,
+    "ra_deg_j2000": 206.885157,
+    "dec_deg_j2000": 49.313267,
+    "pm_ra_mas_yr": -121.17,
+    "pm_dec_mas_yr": -14.91,
+    "planetary_nature": [
+      "moon",
+      "venus"
+    ],
+    "gemstone": "Lodestone (Loadstone)",
+    "herb": "Succory, Mugwort, Periwinkle",
+    "talismanic_image_summary": "A pensive Man, a Bull, or a Calf; avails against incantations and keeps the bearer safe in travels.",
+    "latin_or_primary_excerpt": "Under the tail of Ursa Major they made the image of a pensive Man, or of a Bull, or the Figure of a Calf; it availeth against incantations, and maketh him who carrieth it secure in his travels.",
+    "woodcut_source": "op2_111.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "path",
+        "d": "M -0.68 -0.22 Q -0.48 0.0 -0.68 0.22",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.46 -0.34 Q -0.20 0.0 -0.46 0.34",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.18 -0.46 Q 0.16 0.0 -0.18 0.46",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.56,
+        "y1": 0.0,
+        "x2": 0.72,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.68,
+        "cy": -0.22,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.68,
+        "cy": 0.22,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.46,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.46,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.18,
+        "cy": -0.46,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.18,
+        "cy": 0.46,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.72,
+        "cy": 0.0,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:09",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 9,
+    "traditional_name": "Algorab (Wing of the Crow)",
+    "bayer_designation": "Delta Corvi",
+    "hipparcos_id": 60965,
+    "ra_deg_j2000": 187.466064,
+    "dec_deg_j2000": -16.515433,
+    "pm_ra_mas_yr": -210.48,
+    "pm_dec_mas_yr": -138.62,
+    "planetary_nature": [
+      "saturn",
+      "mars"
+    ],
+    "gemstone": "Black Onyx",
+    "herb": "Bur, Henbane, Comfrey",
+    "talismanic_image_summary": "A Raven, Snake, or black man clothed in black; drives away or gathers evil spirits and guards against malice.",
+    "latin_or_primary_excerpt": "Under the wing of Corvus, they made the image of a Raven, or Snake, or of a black Man cloathed in black; also it giveth the power of driving away evil spirits, and of gathering them together; it is profitable against the malice of Men, Devils and Winds.",
+    "woodcut_source": "op2_112.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "path",
+        "d": "M -0.68 -0.26 Q -0.46 0.0 -0.68 0.26",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.36 -0.32 Q -0.10 0.0 -0.36 0.32",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.55,
+        "y1": 0.0,
+        "x2": 0.56,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": 0.62,
+        "cy": 0.0,
+        "r": 0.12,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": 0.62,
+        "cy": 0.0,
+        "r": 0.025,
+        "fill": "#1b140d",
+        "stroke_width": 0.02
+      },
+      {
+        "type": "path",
+        "d": "M 0.74 -0.05 L 0.86 -0.05 L 0.86 0.05 L 0.74 0.05 Z",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.68,
+        "cy": -0.26,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.68,
+        "cy": 0.26,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.36,
+        "cy": -0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.36,
+        "cy": 0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:10",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 10,
+    "traditional_name": "Spica (Azimech)",
+    "bayer_designation": "Alpha Virginis",
+    "hipparcos_id": 65474,
+    "ra_deg_j2000": 201.298247,
+    "dec_deg_j2000": -11.161319,
+    "pm_ra_mas_yr": -42.35,
+    "pm_dec_mas_yr": -30.67,
+    "planetary_nature": [
+      "venus",
+      "mercury"
+    ],
+    "gemstone": "Emerald",
+    "herb": "Sage, Trefoil, Periwinkle, Mugwort, Mandrake",
+    "talismanic_image_summary": "A Bird or a man laden with merchandise; confers riches, overcomes contentions, and removes scarcity.",
+    "latin_or_primary_excerpt": "Under the Spike they made the image of a Bird, or of a man laden with Merchandize; it conferreth riches, and maketh one overcome contentions, it taketh away scarcity and mischief.",
+    "woodcut_source": "op2_113.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "path",
+        "d": "M -0.66 -0.32 Q -0.40 0.0 -0.66 0.32",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.14 -0.34 Q -0.42 0.0 -0.14 0.34",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.52,
+        "y1": 0.0,
+        "x2": 0.74,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": -0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": 0.32,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.14,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.14,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.74,
+        "cy": 0.0,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:11",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 11,
+    "traditional_name": "Arcturus (Alchameth)",
+    "bayer_designation": "Alpha Bootis",
+    "hipparcos_id": 69673,
+    "ra_deg_j2000": 213.9153,
+    "dec_deg_j2000": 19.182409,
+    "pm_ra_mas_yr": -1093.45,
+    "pm_dec_mas_yr": -1999.4,
+    "planetary_nature": [
+      "jupiter",
+      "mars"
+    ],
+    "gemstone": "Jasper",
+    "herb": "Plantain",
+    "talismanic_image_summary": "A Horse or Wolf, or a man dancing; good against fevers and staunches blood.",
+    "latin_or_primary_excerpt": "Under Alchameth they made the image of an Horse or Wolf, or the Figure of a man dancing; it is good against Feavers, it astringeth and retaineth the bloud.",
+    "woodcut_source": "op2_114.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.66,
+        "y1": -0.34,
+        "x2": -0.66,
+        "y2": 0.28,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.66,
+        "y1": -0.02,
+        "x2": -0.52,
+        "y2": -0.02,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.66,
+        "y1": 0.28,
+        "x2": 0.72,
+        "y2": 0.28,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.02,
+        "y1": 0.28,
+        "x2": 0.02,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.66,
+        "cy": 0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.72,
+        "cy": 0.28,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:12",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 12,
+    "traditional_name": "Alphecca (Elpheia / Gemma)",
+    "bayer_designation": "Alpha Coronae Borealis",
+    "hipparcos_id": 76267,
+    "ra_deg_j2000": 233.67195,
+    "dec_deg_j2000": 26.714693,
+    "pm_ra_mas_yr": 120.27,
+    "pm_dec_mas_yr": -89.58,
+    "planetary_nature": [
+      "venus",
+      "mercury"
+    ],
+    "gemstone": "Topaz",
+    "herb": "Rosemary, Trefoil, Ivy",
+    "talismanic_image_summary": "A Hen, or a man crowned and advanced; bestows goodwill, love of men, and chastity.",
+    "latin_or_primary_excerpt": "Under Elphrya, they made the image of an Hen, or of a man crowned and advanced; it bestoweth the good will and love of men, and giveth chastity.",
+    "woodcut_source": "op2_115.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.6,
+        "y1": 0.42,
+        "x2": 0.02,
+        "y2": -0.38,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.56,
+        "y1": -0.34,
+        "x2": 0.02,
+        "y2": 0.36,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.02,
+        "y1": -0.38,
+        "x2": 0.64,
+        "y2": 0.4,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.24,
+        "y1": -0.1,
+        "x2": 0.14,
+        "y2": 0.02,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.36,
+        "y1": 0.05,
+        "x2": 0.26,
+        "y2": 0.17,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.6,
+        "cy": 0.42,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.56,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.02,
+        "cy": -0.38,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.02,
+        "cy": 0.36,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.64,
+        "cy": 0.4,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:13",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 13,
+    "traditional_name": "Antares (Cor Scorpionis)",
+    "bayer_designation": "Alpha Scorpii",
+    "hipparcos_id": 80763,
+    "ra_deg_j2000": 247.351915,
+    "dec_deg_j2000": -26.432003,
+    "pm_ra_mas_yr": -12.11,
+    "pm_dec_mas_yr": -23.3,
+    "planetary_nature": [
+      "mars",
+      "jupiter"
+    ],
+    "gemstone": "Sardonyx, Amethyst",
+    "herb": "Long Birthwort (Aristolochy), Saffron",
+    "talismanic_image_summary": "An armed man in a coat of mail, or a Scorpion; gives understanding, memory, good color, and power to bind evil spirits.",
+    "latin_or_primary_excerpt": "Under the Heart of Scorpio they made the image of a man armed, and with a coat of Male, or the Figure of a Scorpion; it giveth understanding and memory, it maketh a good colour, and aideth against evil spirits, and driveth them away, and bindeth them.",
+    "woodcut_source": "op2_116.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.72,
+        "y1": 0.04,
+        "x2": 0.72,
+        "y2": 0.04,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.54,
+        "y1": 0.04,
+        "x2": -0.54,
+        "y2": 0.2,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.5,
+        "y1": 0.04,
+        "x2": 0.5,
+        "y2": 0.2,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.32 0.38 L -0.32 -0.22 L 0.28 -0.22 L 0.28 0.38",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.72,
+        "cy": 0.04,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.72,
+        "cy": 0.04,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.32,
+        "cy": -0.22,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.28,
+        "cy": -0.22,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:14",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 14,
+    "traditional_name": "Vega (Vultur Cadens)",
+    "bayer_designation": "Alpha Lyrae",
+    "hipparcos_id": 91262,
+    "ra_deg_j2000": 279.234735,
+    "dec_deg_j2000": 38.783689,
+    "pm_ra_mas_yr": 200.94,
+    "pm_dec_mas_yr": 286.23,
+    "planetary_nature": [
+      "venus",
+      "mercury"
+    ],
+    "gemstone": "Chrysolite",
+    "herb": "Succory, Fumitory",
+    "talismanic_image_summary": "A Vulture, Hen, or Traveller; makes the bearer magnanimous and grants power over devils and beasts.",
+    "latin_or_primary_excerpt": "Under the Vulture, they made the image of a Vulture or Hen, or of a traveller; it maketh a man magnanimous and proud, it giveth power over devils and beasts.",
+    "woodcut_source": "op2_117.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.42,
+        "y1": -0.34,
+        "x2": 0.42,
+        "y2": 0.34,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.42,
+        "y1": 0.34,
+        "x2": 0.42,
+        "y2": -0.34,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.0,
+        "r": 0.16,
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.42,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.42,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.42,
+        "cy": 0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.42,
+        "cy": -0.34,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  },
+  {
+    "entity_id": "picatrix:behenian:15",
+    "tradition_id": "picatrix_latin_ms",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "star_index": 15,
+    "traditional_name": "Deneb Algedi (Tail of Capricorn)",
+    "bayer_designation": "Delta Capricorni",
+    "hipparcos_id": 107556,
+    "ra_deg_j2000": 326.760187,
+    "dec_deg_j2000": -16.127285,
+    "pm_ra_mas_yr": 263.26,
+    "pm_dec_mas_yr": -296.23,
+    "planetary_nature": [
+      "saturn",
+      "mercury"
+    ],
+    "gemstone": "Chalcedony",
+    "herb": "Marjoram, Mugwort, Catnip, Mandrake",
+    "talismanic_image_summary": "A Hart, Goat, or angry man; bestows prosperity and increases wrath.",
+    "latin_or_primary_excerpt": "Under the tail of Capricorn they made the image of an Hart, or Goate, or of an angry man; it bestoweth prosperity, and increaseth wrath.",
+    "woodcut_source": "op2_118.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+    "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+    "character_primitives": [
+      {
+        "type": "line",
+        "x1": -0.76,
+        "y1": -0.24,
+        "x2": -0.36,
+        "y2": 0.24,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.76,
+        "y1": 0.24,
+        "x2": -0.36,
+        "y2": -0.24,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "path",
+        "d": "M -0.36 -0.24 L 0.74 -0.24 L 0.74 0.24 L -0.36 0.24",
+        "fill": "none",
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": -0.56,
+        "y1": 0.0,
+        "x2": 0.44,
+        "y2": 0.0,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.24,
+        "y1": 0.0,
+        "x2": 0.24,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "line",
+        "x1": 0.38,
+        "y1": 0.0,
+        "x2": 0.38,
+        "y2": 0.14,
+        "stroke_width": 0.045
+      },
+      {
+        "type": "circle",
+        "cx": -0.76,
+        "cy": -0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.76,
+        "cy": 0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.36,
+        "cy": -0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": -0.36,
+        "cy": 0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.74,
+        "cy": -0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      },
+      {
+        "type": "circle",
+        "cx": 0.74,
+        "cy": 0.24,
+        "r": 0.065,
+        "fill": "#f8f4e8",
+        "stroke_width": 0.042
+      }
+    ]
+  }
+]

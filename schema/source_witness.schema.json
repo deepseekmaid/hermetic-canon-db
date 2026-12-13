@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/source_witness.schema.json",
+  "title": "SourceWitnessRegistry",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "witness_id",
+      "work_title",
+      "author",
+      "date_witness",
+      "archive",
+      "identifier",
+      "license",
+      "url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "witness_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+      "work_title": { "type": "string", "minLength": 2 },
+      "author": { "type": "string", "minLength": 2 },
+      "translator_or_scribe": { "type": "string" },
+      "date_composed": { "type": "integer" },
+      "date_witness": { "type": "integer" },
+      "language": { "type": "string" },
+      "archive": { "type": "string" },
+      "identifier": { "type": "string" },
+      "license": {
+        "type": "string",
+        "enum": ["PD", "PDM", "CC0-1.0", "MIT", "CC-BY-4.0", "CC-BY-SA-4.0", "ODbL-1.0"]
+      },
+      "attribution_notice": { "type": "string" },
+      "url": { "type": "string", "format": "uri" }
+    }
+  }
+}

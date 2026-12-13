@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_sunday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Sunday — King Bobogel & Prince Bornogo",
+  "planet": "sun",
+  "weekday": "Sunday",
+  "king_name": "Bobogel",
+  "prince_name": "Bornogo",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 46v (Sunday)",
+  "plate_source": "hm8.jpg",
+  "plate_sha256": "3f3bc8d45571408eb696a3bff42e69646368db739c1cf5592c8dccec446c5bc5",
+  "primitives_sha256": "a1a40513ae6b080c55dbf1e52328d32d5d4ea35fc8d8dde6c4dd766b3635dc1a",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4434,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        145.415,
+        68.558,
+        651.952,
+        196.304
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        239.811,
+        676.636,
+        562.153,
+        730.329
+      ],
+      "glyph_count": 31
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        183.532,
+        776.435,
+        616.373,
+        787.04
+      ],
+      "glyph_count": 65
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_sunday.svg",
+  "svg_sha256": "00c76a30477943a83fc0532d697c29fac4f68c43fc6f02dfa879946bc54c3108"
+}

@@ -1,0 +1,6479 @@
+{
+  "tradition_id": "dee_enochian_1580s",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "primary_sources": [
+    {
+      "filename": "laycock_enochian_dict.pdf",
+      "sha256": "606824f807e953540b86582e22c068c96307e61d091fa353c933cbacdaa03953",
+      "role": "Interlinear transcription of John Dee's 1584 Sloane MS 3191 48 Claves Angelicae (pp. 247-267)"
+    },
+    {
+      "filename": "pr_calls_sacred_texts.html",
+      "sha256": "866366e7d406cb5daf0558f70a4a7062ccd8a66021a740eb102b434dbb5fc733",
+      "role": "Cross-verification witness for Dee's Sloane MS 3191 / Casaubon 1659 Enochian orthography (modern pronunciation lines strictly excluded)"
+    }
+  ],
+  "calls": [
+    {
+      "entity_id": "enochian:call:01",
+      "call_number": 1,
+      "title": "The First Call (Clavis I)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-13",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 1 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Ol sonf vors g, goho Iad Balt, lansh calz vonpho; Sobra zol ror i ta nazpsad, graa ta malprg; Ds holq qaa nothoa zimz, od commah ta nobloh zien; Soba thil gnonp prge aldi; Ds urbs oboleh g rsam; Casarm ohorela taba Pir;Ds zonrensg cab erm iadnah. Pilah farzm znurza adna gono Iadpil, ds homtoh; Soba ipam, lu ipamis; Ds loholo vep zomd poamal, od bogpa aai ta piap piamol od vooan. Zacare, ca, od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "I reign over you, says the God of Justice, in power exalted above the firmaments of wrath; in Whose hands the sun is as a sword, and the m oon as a penetrating fire; Who measures your garments in the midst of my vestures, and trussed you together as the palms of my hands; Whose seats I garnished with the fire of gathering; Who beautified your garments with admiration; to Whom I made a law to govern the Holy Ones; Who delivered you a rod with the ark of knowledge. Moreover, you lifted up your voices and swore obedience and faith to Him that lives, and who triumphs; Whose beginning is not, nor end cannot be; Who shines as a flame in the midst of your palace, and reigns amongst you as the balance of righteousness and truth. Move, therefore, and show yourselves; open the mysteries of your creation; be friendly unto me; for I am the servant of the same Go the true worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Ol",
+          "dee_gloss": "I"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "sonf",
+          "dee_gloss": "reign"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "vors",
+          "dee_gloss": "over"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "g",
+          "dee_gloss": "you"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "goho",
+          "dee_gloss": "says"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "Iad",
+          "dee_gloss": "the God of"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "Balt",
+          "dee_gloss": "Justice"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "lansh",
+          "dee_gloss": "in power exalted"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "calz",
+          "dee_gloss": "above the firmaments"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "vonpho",
+          "dee_gloss": "of wrath"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "Sobra",
+          "dee_gloss": "in W"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "zol",
+          "dee_gloss": "hose hands"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ror",
+          "dee_gloss": "the sun"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "ta",
+          "dee_gloss": "as a"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "nazpsad",
+          "dee_gloss": "sword, and"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "graa",
+          "dee_gloss": "the m oon"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "ta",
+          "dee_gloss": "as a"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "malprg",
+          "dee_gloss": "penetrating fire"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "Ds",
+          "dee_gloss": "Who"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "holq",
+          "dee_gloss": "measures your"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "qaa",
+          "dee_gloss": "garments"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "nothoa",
+          "dee_gloss": "in the midst of"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "zimz",
+          "dee_gloss": "my vestures"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "commah",
+          "dee_gloss": "trussed you together"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "ta",
+          "dee_gloss": "as the"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "nobloh",
+          "dee_gloss": "palms of"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "zien",
+          "dee_gloss": "my hands"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "Soba",
+          "dee_gloss": "Whose"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "thil",
+          "dee_gloss": "seats"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "gnonp",
+          "dee_gloss": "I garnished with the"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "prge",
+          "dee_gloss": "fire"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "aldi",
+          "dee_gloss": "of gathering"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "Ds",
+          "dee_gloss": "Who"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "urbs",
+          "dee_gloss": "beautified"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "oboleh",
+          "dee_gloss": "your garm"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "g",
+          "dee_gloss": "ents with"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "rsam",
+          "dee_gloss": "admiration"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "Casarm",
+          "dee_gloss": "to Whom I"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "ohorela",
+          "dee_gloss": "made a"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "taba",
+          "dee_gloss": "law to govern"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "Pir;Ds",
+          "dee_gloss": "the Holy"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "zonrensg",
+          "dee_gloss": "Ones; Who delivered"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "cab",
+          "dee_gloss": "you a rod with"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "erm",
+          "dee_gloss": "the ark"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "iadnah",
+          "dee_gloss": "of knowledge"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "Pilah",
+          "dee_gloss": "Moreover"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "farzm",
+          "dee_gloss": "you lifted up your"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "znurza",
+          "dee_gloss": "voices and swore"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "adna",
+          "dee_gloss": "obedience"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "gono",
+          "dee_gloss": "and faith to"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "Iadpil",
+          "dee_gloss": "Him that"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "ds",
+          "dee_gloss": "lives, and who"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "homtoh",
+          "dee_gloss": "triumphs"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "Soba",
+          "dee_gloss": "Whose beginning"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "ipam",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "lu",
+          "dee_gloss": "not, nor"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "ipamis",
+          "dee_gloss": "end cannot"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "Ds",
+          "dee_gloss": "be; Who"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "loholo",
+          "dee_gloss": "shines as"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "vep",
+          "dee_gloss": "a flame in"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "zomd",
+          "dee_gloss": "the midst of"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "poamal",
+          "dee_gloss": "your palace"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "bogpa",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "aai",
+          "dee_gloss": "reigns amongst"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "ta",
+          "dee_gloss": "you as the"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "piap",
+          "dee_gloss": "balance"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "piamol",
+          "dee_gloss": "of righteousness"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "vooan",
+          "dee_gloss": "truth"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "Zacare",
+          "dee_gloss": "Move"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "ca",
+          "dee_gloss": "therefore"
+        },
+        {
+          "word_order": 75,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 76,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 77,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 78,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries"
+        },
+        {
+          "word_order": 79,
+          "enochian_word": "qaa",
+          "dee_gloss": "of your creation; be"
+        },
+        {
+          "word_order": 80,
+          "enochian_word": "zorge",
+          "dee_gloss": "friendly unto"
+        },
+        {
+          "word_order": 81,
+          "enochian_word": "lap",
+          "dee_gloss": "me; for"
+        },
+        {
+          "word_order": 82,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am"
+        },
+        {
+          "word_order": 83,
+          "enochian_word": "noco",
+          "dee_gloss": "the servant"
+        },
+        {
+          "word_order": 84,
+          "enochian_word": "Mad",
+          "dee_gloss": "of the same Go"
+        },
+        {
+          "word_order": 85,
+          "enochian_word": "hoath",
+          "dee_gloss": "the true worshipper"
+        },
+        {
+          "word_order": 86,
+          "enochian_word": "Iaida",
+          "dee_gloss": "of the H ighest"
+        }
+      ],
+      "variants": [
+        {
+          "witness_id": "eebo_casaubon_1659_a37357",
+          "word_or_phrase": "Iad",
+          "reading": "Yad",
+          "note": "Casaubon 1659 prints 'Yad' / 'Iad' interchangeably for Dee's consonantal I."
+        },
+        {
+          "witness_id": "eebo_casaubon_1659_a37357",
+          "word_or_phrase": "lansh",
+          "reading": "lonsh",
+          "note": "Sloane MS 3191 marginalia note 'lonsh' vs 'lansh'."
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:call:02",
+      "call_number": 2,
+      "title": "The Second Call (Clavis II)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-14",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 2 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Adgt upaah zong om faaip sald, viu L? Sobam ialprg izazaz piadph; Casarma abramg ta talho paracleda, q ta lorslq turbs ooge baltoh. Givi chis lusd orri, od micalp chis bia ozongon; lap noan trof cors ta ge, oq manin Iaidon. Torzu, gohe L; zacar, ca, c noqod; zamran micalzo, od ozazm urelp; lap zir Ioiad.",
+      "dee_english_text": "Can the wings of the winds understand your voices of wonder, o you the second of the First? Whom the burning flames have framed w ithin the depth of my jaws; Whom I have prepared as cups for a wedding, or as the flowers in their beauty for the chamber of righteousness. Stronger are your feet than the barren stone, and mightier are your voices than the manifold winds; for you are become a building such as is not, b u t in the mind of the All-Powerful. Arise, says the First; move, therefore, unto his servants; show yourselves in power, an make me a strong seething; for I am of Him that lives forever.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Adgt",
+          "dee_gloss": "Can the"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "upaah",
+          "dee_gloss": "wings of"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "zong",
+          "dee_gloss": "the winds"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "om",
+          "dee_gloss": "understand"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "faaip",
+          "dee_gloss": "your voices of"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "sald",
+          "dee_gloss": "wonder"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "viu",
+          "dee_gloss": "o you the second of"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "L",
+          "dee_gloss": "the First"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "Sobam",
+          "dee_gloss": "Whom the"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "ialprg",
+          "dee_gloss": "burning flames have"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "izazaz",
+          "dee_gloss": "framed w ithin the"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "piadph",
+          "dee_gloss": "depth of my jaws; W"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "Casarma",
+          "dee_gloss": "hom I have"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "abramg",
+          "dee_gloss": "prepared"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "talho",
+          "dee_gloss": "cups for"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "paracleda",
+          "dee_gloss": "a wedding"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "q",
+          "dee_gloss": "or"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "ta",
+          "dee_gloss": "as the"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "lorslq",
+          "dee_gloss": "flowers in"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "turbs",
+          "dee_gloss": "their beauty"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "ooge",
+          "dee_gloss": "for the chamber"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "baltoh",
+          "dee_gloss": "of righteousness"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "Givi",
+          "dee_gloss": "Stronger"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "chis",
+          "dee_gloss": "are your"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "lusd",
+          "dee_gloss": "feet than"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "orri",
+          "dee_gloss": "the barren stone"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "micalp",
+          "dee_gloss": "m"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "chis",
+          "dee_gloss": "ightier are"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "bia",
+          "dee_gloss": "your voices than the manifold"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "ozongon",
+          "dee_gloss": "winds"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "lap",
+          "dee_gloss": "for you"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "noan",
+          "dee_gloss": "are become"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "trof",
+          "dee_gloss": "a building"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "cors",
+          "dee_gloss": "such as"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "ta",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "ge",
+          "dee_gloss": "not"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "oq",
+          "dee_gloss": "b u t in"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "manin",
+          "dee_gloss": "the mind of"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "Iaidon",
+          "dee_gloss": "the All-Powerful"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "Torzu",
+          "dee_gloss": "Arise"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "gohe",
+          "dee_gloss": "says"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "L",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "zacar",
+          "dee_gloss": "First; move"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "ca",
+          "dee_gloss": "therefore"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "c",
+          "dee_gloss": "unto"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "noqod",
+          "dee_gloss": "his"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "zamran",
+          "dee_gloss": "servants; show"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "micalzo",
+          "dee_gloss": "yourselves in"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "od",
+          "dee_gloss": "power, an"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "ozazm",
+          "dee_gloss": "make me a"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "urelp",
+          "dee_gloss": "strong seething"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "lap",
+          "dee_gloss": "for"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "zir",
+          "dee_gloss": "I am o"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "Ioiad",
+          "dee_gloss": "f Him that lives forever"
+        }
+      ],
+      "variants": [
+        {
+          "witness_id": "eebo_casaubon_1659_a37357",
+          "word_or_phrase": "upaah",
+          "reading": "V-pa-ah",
+          "note": "Casaubon 1659 preserves Dee's syllable hyphens and initial V for U."
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:call:03",
+      "call_number": 3,
+      "title": "The Third Call (Clavis III)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-16",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 3 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Micma, goho Piad, zir comselh a zien biah os londoh. Norz chis othil gigipah, undl chis ta puim, q mospleh teloch, quiin toltorg chisi chis ge, m ozien, ds t brgda od torzul. I li eol balzarg, od aala thiln os netaab, dluga vomsarg lonsa capmiali vors cla, homil cocasb, fafen izizop od miinoag de g netaab, vaun nanaeel, panpir malpirgi caosg pild. Noan unalah balt od vooan. Dooiap Mad, goholor, gohus, amiran. Micma iehusoz cacacom, od dooain noar micaolz aai om; Casarmg gohia: Zacar, uniglag, od imvamar pugo plapli ananael qaan.",
+      "dee_english_text": "Behold, says your God, I am a circle on whose hands stand twelve kingdoms. Six are the seats of living breath, the rest are as sharp sickles, or the horns of death, wherein the creatures of the earth are and are not, except by my own hands, which also sleep and shall rise. In the first I made you stewards, and placed you in seats twelve of government, giving unto every one of you power successively over 456, the true ages of time, to the intent that, from the highest vessels and the corners of your governments, you m ight work my power, pouring down the fires of life and increase on the earth continually. Thus you are become the skirts of justice and truth. In the name of the same, your God, lift up, I say, yourselves. Behold His mercies flourish, and His Name is become mighty amongst us; in Whom we say: Move, descend, and apply yourselves unto us, as unto the partakers of the secret wisdom of your Creation.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Micma",
+          "dee_gloss": "Behold"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "goho",
+          "dee_gloss": "says"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "Piad",
+          "dee_gloss": "your God"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "zir",
+          "dee_gloss": "I am a"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "comselh",
+          "dee_gloss": "circle"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "a",
+          "dee_gloss": "on whose"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "zien",
+          "dee_gloss": "hands"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "biah",
+          "dee_gloss": "stand"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "os",
+          "dee_gloss": "twelve"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "londoh",
+          "dee_gloss": "kingdoms"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "Norz",
+          "dee_gloss": "Six"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "chis",
+          "dee_gloss": "are the"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "othil",
+          "dee_gloss": "seats of"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "gigipah",
+          "dee_gloss": "living breath, the"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "undl",
+          "dee_gloss": "rest"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ta",
+          "dee_gloss": "as sharp"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "puim",
+          "dee_gloss": "sickles"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "q",
+          "dee_gloss": "or the"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "mospleh",
+          "dee_gloss": "horns of"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "teloch",
+          "dee_gloss": "death"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "quiin",
+          "dee_gloss": "wherein"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "toltorg",
+          "dee_gloss": "the creatures of the"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "chisi",
+          "dee_gloss": "earth are and"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "ge",
+          "dee_gloss": "not"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "m",
+          "dee_gloss": "except by my"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "ozien",
+          "dee_gloss": "own hands"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "t",
+          "dee_gloss": "also"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "brgda",
+          "dee_gloss": "sleep"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "od",
+          "dee_gloss": "and shall"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "torzul",
+          "dee_gloss": "rise"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "I",
+          "dee_gloss": "In the"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "li",
+          "dee_gloss": "first"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "eol",
+          "dee_gloss": "I made you"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "balzarg",
+          "dee_gloss": "stewards"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "aala",
+          "dee_gloss": "placed"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "thiln",
+          "dee_gloss": "you in seats"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "os",
+          "dee_gloss": "twelve"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "netaab",
+          "dee_gloss": "of governm"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "dluga",
+          "dee_gloss": "ent, giving"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "vomsarg",
+          "dee_gloss": "unto every one of"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "lonsa",
+          "dee_gloss": "you power"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "capmiali",
+          "dee_gloss": "successively"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "vors",
+          "dee_gloss": "over"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "cla",
+          "dee_gloss": "456, the true"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "homil",
+          "dee_gloss": "ages o"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "cocasb",
+          "dee_gloss": "f time, to"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "fafen",
+          "dee_gloss": "the intent that, from"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "izizop",
+          "dee_gloss": "the highest vessels"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "miinoag",
+          "dee_gloss": "the corners"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "de",
+          "dee_gloss": "of"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "g",
+          "dee_gloss": "your"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "netaab",
+          "dee_gloss": "governments, you"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "vaun",
+          "dee_gloss": "m ight work my"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "nanaeel",
+          "dee_gloss": "power"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "panpir",
+          "dee_gloss": "pouring down"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "malpirgi",
+          "dee_gloss": "the fires of life and"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "caosg",
+          "dee_gloss": "increase on the earth"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "pild",
+          "dee_gloss": "continually. T"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "Noan",
+          "dee_gloss": "hus you are become"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "unalah",
+          "dee_gloss": "the skirts"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "balt",
+          "dee_gloss": "of"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "od",
+          "dee_gloss": "justice"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "vooan",
+          "dee_gloss": "and truth"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "Dooiap",
+          "dee_gloss": "In the name of the"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "Mad",
+          "dee_gloss": "same, your God"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "goholor",
+          "dee_gloss": "lift up"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "gohus",
+          "dee_gloss": "I say"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "amiran",
+          "dee_gloss": "yourselves"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "Micma",
+          "dee_gloss": "Behold His"
+        },
+        {
+          "word_order": 75,
+          "enochian_word": "iehusoz",
+          "dee_gloss": "mercies"
+        },
+        {
+          "word_order": 76,
+          "enochian_word": "cacacom",
+          "dee_gloss": "flourish"
+        },
+        {
+          "word_order": 77,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 78,
+          "enochian_word": "dooain",
+          "dee_gloss": "His N"
+        },
+        {
+          "word_order": 79,
+          "enochian_word": "noar",
+          "dee_gloss": "am e is"
+        },
+        {
+          "word_order": 80,
+          "enochian_word": "micaolz",
+          "dee_gloss": "become mighty"
+        },
+        {
+          "word_order": 81,
+          "enochian_word": "aai",
+          "dee_gloss": "amongst"
+        },
+        {
+          "word_order": 82,
+          "enochian_word": "om",
+          "dee_gloss": "us"
+        },
+        {
+          "word_order": 83,
+          "enochian_word": "Casarmg",
+          "dee_gloss": "in Whom"
+        },
+        {
+          "word_order": 84,
+          "enochian_word": "gohia",
+          "dee_gloss": "we say"
+        },
+        {
+          "word_order": 85,
+          "enochian_word": "Zacar",
+          "dee_gloss": "Move"
+        },
+        {
+          "word_order": 86,
+          "enochian_word": "uniglag",
+          "dee_gloss": "descend"
+        },
+        {
+          "word_order": 87,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 88,
+          "enochian_word": "imvamar",
+          "dee_gloss": "apply"
+        },
+        {
+          "word_order": 89,
+          "enochian_word": "pugo",
+          "dee_gloss": "yourselves unto us, as unto the"
+        },
+        {
+          "word_order": 90,
+          "enochian_word": "plapli",
+          "dee_gloss": "partakers of the"
+        },
+        {
+          "word_order": 91,
+          "enochian_word": "ananael",
+          "dee_gloss": "secret wisdom"
+        },
+        {
+          "word_order": 92,
+          "enochian_word": "qaan",
+          "dee_gloss": "of your Creation"
+        }
+      ],
+      "variants": [
+        {
+          "witness_id": "eebo_casaubon_1659_a37357",
+          "word_or_phrase": "comselh",
+          "reading": "Comselha",
+          "note": "Casaubon 1659 joins the article 'a' to 'comselh'."
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:call:04",
+      "call_number": 4,
+      "title": "The Fourth Call (Clavis IV)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-17",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 4 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Othil lasdi babage, od dorpha, gohol: g chis ge avavago cormp pd, ds sonf viu diu? Casarmi oali mapm, sobam ag cormpo crp l, casarmg croodzi chis od ugeg; ds t, capimali, chis capimaon; od lonshin chis ta lo cla. Torgu, nor quasahi, od f caosga; bagle zir enay Iad, ds i od apila. Dooaip Qaal, zacar, od zamran obelisong, rest el aaf nor molap.",
+      "dee_english_text": "I have set my feet in the south, and have looked about me, saying: are not the thunders of increase numbered 33, which reign in the second angle? U nder whom I have placed 9639, whom none has yet numbered but one, in whom the second beginning of things are and wax strong; which also successively, are the number of time; and their powers are as the first 456. Arise, you sons of pleasure, and visit the earth for I am the L ord your God, which is and lives. In the name of the C reator, move, and show yourselves as pleasant deliverers, that you may praise him amongst the sons of men.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Othil",
+          "dee_gloss": "I have set my"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "lasdi",
+          "dee_gloss": "feet in"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "babage",
+          "dee_gloss": "the south"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "od",
+          "dee_gloss": "and have"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "dorpha",
+          "dee_gloss": "looked about me"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "gohol",
+          "dee_gloss": "saying"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "g",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "ge",
+          "dee_gloss": "not the"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "avavago",
+          "dee_gloss": "thunders o"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "cormp",
+          "dee_gloss": "f increase num"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "pd",
+          "dee_gloss": "bered 33"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "sonf",
+          "dee_gloss": "reign in"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "viu",
+          "dee_gloss": "the second"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "diu",
+          "dee_gloss": "angle? U"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "Casarmi",
+          "dee_gloss": "nder whom I"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "oali",
+          "dee_gloss": "have placed"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "mapm",
+          "dee_gloss": "9639"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "sobam",
+          "dee_gloss": "whom"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "ag",
+          "dee_gloss": "none has"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "cormpo",
+          "dee_gloss": "yet numbered"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "crp",
+          "dee_gloss": "but"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "l",
+          "dee_gloss": "one, in"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "casarmg",
+          "dee_gloss": "whom the second"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "croodzi",
+          "dee_gloss": "beginning of"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "chis",
+          "dee_gloss": "things are"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "ugeg",
+          "dee_gloss": "wax"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "ds",
+          "dee_gloss": "strong; which"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "t",
+          "dee_gloss": "also"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "capimali",
+          "dee_gloss": "success-"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "chis",
+          "dee_gloss": "ively, are the"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "capimaon",
+          "dee_gloss": "number of"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "od",
+          "dee_gloss": "time; and their"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "lonshin",
+          "dee_gloss": "powers"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "chis",
+          "dee_gloss": "are as"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "ta",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "lo",
+          "dee_gloss": "first"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "cla",
+          "dee_gloss": "456"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "Torgu",
+          "dee_gloss": "Arise"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "nor",
+          "dee_gloss": "you sons"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "quasahi",
+          "dee_gloss": "of"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "od",
+          "dee_gloss": "pleasure, and"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "f",
+          "dee_gloss": "pleasure, and"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "caosga",
+          "dee_gloss": "visit the"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "bagle",
+          "dee_gloss": "earth for"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "zir",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "enay",
+          "dee_gloss": "L ord your"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "Iad",
+          "dee_gloss": "God"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "apila",
+          "dee_gloss": "lives. In"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "Dooaip",
+          "dee_gloss": "the name of the"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "Qaal",
+          "dee_gloss": "C reator"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves as"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "obelisong",
+          "dee_gloss": "pleasant deliverers"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "rest",
+          "dee_gloss": "that you may praise"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "el",
+          "dee_gloss": "him amongst"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "aaf",
+          "dee_gloss": "him amongst"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "nor",
+          "dee_gloss": "the sons o"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "molap",
+          "dee_gloss": "f men"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:05",
+      "call_number": 5,
+      "title": "The Fifth Call (Clavis V)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-18",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 5 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Sapah zimii d diu, od noas ta quanis Adroch, dorphal caosg, od faonts piripsol ta blior; casarm amipzi naz arth af, od dlugar zizop zlida caosgi tol torgi; od z chis esiasch l ta viu, od iaod thild, ds hubar peoal, soba cormfa chis ta la, uls od q cocasb. Ca niis od darbs qaas; f etharzi od bliora; iaial ednas deles, bagle ge Iad L.",
+      "dee_english_text": "The mighty sounds have entered in the th ird angle, and are become as olives on the M ount of Olives, looking with gladness upon the earth, and dwelling in the brightness of the heavens as com forters; unto whom I fastened pillars of gladness nineteen, and gave them vessels to water the earth with [all] her creatures; and they are the brothers of the first and second, and the beginning of their own seats, which are garnished with continual burning lamps 69636, whose numbers are as the first, the ends and the content of time. Therefore come and obey your creation; visit us in peace and comfort; include us as receivers of your mysteries, because our L ord and M aster is all One.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Sapah",
+          "dee_gloss": "The mighty sounds"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "zimii",
+          "dee_gloss": "have entered in"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "d",
+          "dee_gloss": "the th ird"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "diu",
+          "dee_gloss": "angle"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "od",
+          "dee_gloss": "and are"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "noas",
+          "dee_gloss": "become"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "quanis",
+          "dee_gloss": "olives on"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "Adroch",
+          "dee_gloss": "the M ount of"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "dorphal",
+          "dee_gloss": "Olives, looking with gladness"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "caosg",
+          "dee_gloss": "upon the earth"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "faonts",
+          "dee_gloss": "dwelling in the"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "piripsol",
+          "dee_gloss": "brightness of the heavens"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "blior",
+          "dee_gloss": "com forters"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "casarm",
+          "dee_gloss": "unto whom I"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "amipzi",
+          "dee_gloss": "fastened"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "naz",
+          "dee_gloss": "pillars"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "arth",
+          "dee_gloss": "of gladness"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "af",
+          "dee_gloss": "nineteen"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "dlugar",
+          "dee_gloss": "gave them"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "zizop",
+          "dee_gloss": "vessels"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "zlida",
+          "dee_gloss": "to water the"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "caosgi",
+          "dee_gloss": "earth w"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "tol",
+          "dee_gloss": "ith [all]"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "torgi",
+          "dee_gloss": "her creatures"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "z",
+          "dee_gloss": "they"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "chis",
+          "dee_gloss": "are the"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "esiasch",
+          "dee_gloss": "brothers o"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "l",
+          "dee_gloss": "f the first"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "ta",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "viu",
+          "dee_gloss": "second"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "iaod",
+          "dee_gloss": "beginning of"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "thild",
+          "dee_gloss": "their own seats"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "ds",
+          "dee_gloss": "which are garnished with continual"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "hubar",
+          "dee_gloss": "burning lamps"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "peoal",
+          "dee_gloss": "69636"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "cormfa",
+          "dee_gloss": "num"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "chis",
+          "dee_gloss": "bers"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "ta",
+          "dee_gloss": "are as"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "la",
+          "dee_gloss": "the first"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "uls",
+          "dee_gloss": "the ends"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "q",
+          "dee_gloss": "the content"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "cocasb",
+          "dee_gloss": "of"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "Ca",
+          "dee_gloss": "time"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "niis",
+          "dee_gloss": "Therefore come"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "darbs",
+          "dee_gloss": "obey your"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "qaas",
+          "dee_gloss": "creation"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "f",
+          "dee_gloss": "visit us"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "etharzi",
+          "dee_gloss": "in peace"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "bliora",
+          "dee_gloss": "comfort"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "iaial",
+          "dee_gloss": "include us"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "ednas",
+          "dee_gloss": "as receivers"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "deles",
+          "dee_gloss": "of your mysteries"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "bagle",
+          "dee_gloss": "because"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "ge",
+          "dee_gloss": "our"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "Iad",
+          "dee_gloss": "L ord and M"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "L",
+          "dee_gloss": "aster is all One"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:06",
+      "call_number": 6,
+      "title": "The Sixth Call (Clavis VI)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-19",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 6 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Gah s diu em, micalzo pilzin; sobam el harg mir babalon od obloc samvelg, dlugar malprg ar caosgi, od acam canal; sobol zar f bliard caosgi, od chis a netab od miam ta viu od d. Darsar solpeth bien; brita od zacam g micalzo sobha ath trian luiahe od ecrin M ad qaaon.",
+      "dee_english_text": "The spirits of the fourth angle are nine, mighty in the firm am ent of waters; whom the first has planted as a torm ent to the wicked and a garland to the righteous, giving unto them fiery darts to winnow the earth, and 7699 continual workmen; whose courses visit with comfort the earth, and are in government and continuance as the second and third. W herefore harken unto my voice; I have talked of you, and I move you in power and presence, you whose works shall be a song of honour and the praise of your God in your creation.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Gah",
+          "dee_gloss": "The spirits"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "s",
+          "dee_gloss": "of the fourth"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "diu",
+          "dee_gloss": "angle"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "em",
+          "dee_gloss": "are nine"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "micalzo",
+          "dee_gloss": "mighty in"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "pilzin",
+          "dee_gloss": "the firm am ent"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "sobam",
+          "dee_gloss": "of waters; whom"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "el",
+          "dee_gloss": "the first"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "harg",
+          "dee_gloss": "has planted"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "mir",
+          "dee_gloss": "as a torm ent to the"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "babalon",
+          "dee_gloss": "wicked"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "obloc",
+          "dee_gloss": "a garland to"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "samvelg",
+          "dee_gloss": "the righteous"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "dlugar",
+          "dee_gloss": "giving unto them"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "malprg",
+          "dee_gloss": "fiery darts"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ar",
+          "dee_gloss": "to winnow"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "caosgi",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "acam",
+          "dee_gloss": "7699 continual"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "canal",
+          "dee_gloss": "workmen"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "sobol",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "zar",
+          "dee_gloss": "courses"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "f",
+          "dee_gloss": "visit w"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "bliard",
+          "dee_gloss": "ith comfort the"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "caosgi",
+          "dee_gloss": "earth"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "a",
+          "dee_gloss": "in"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "netab",
+          "dee_gloss": "govern-"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "od",
+          "dee_gloss": "m ent and"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "miam",
+          "dee_gloss": "continuance"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "ta",
+          "dee_gloss": "as the"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "viu",
+          "dee_gloss": "second"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "d",
+          "dee_gloss": "third"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "Darsar",
+          "dee_gloss": "W herefore"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "solpeth",
+          "dee_gloss": "harken"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "bien",
+          "dee_gloss": "unto my voice; I"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "brita",
+          "dee_gloss": "have talked of"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "od",
+          "dee_gloss": "you, and I"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "zacam",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "g",
+          "dee_gloss": "you in"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "micalzo",
+          "dee_gloss": "power"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "sobha",
+          "dee_gloss": "and presence, you whose"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "ath",
+          "dee_gloss": "works"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "trian",
+          "dee_gloss": "shall be"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "luiahe",
+          "dee_gloss": "a song of"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "od",
+          "dee_gloss": "honour and the"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "ecrin",
+          "dee_gloss": "praise of"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "M",
+          "dee_gloss": "your G"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "ad",
+          "dee_gloss": "od in"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "qaaon",
+          "dee_gloss": "your creation"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:07",
+      "call_number": 7,
+      "title": "The Seventh Call (Clavis VII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-20",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 7 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Raas i salman paradiz, oecrimi aao ialpirgah, quiin Enay butmon, od i noas ni paradial, casarmg ugear chirlan; od zonae luciftian, cors ta vaul zirn tol hami; soba londoh od miam chis ta d od es, umadea od pi bliar, othil rit od miam. C noquol rit, zacar, zamran, oecrimi Qadah; od omicaolz aai om; bagle papnor i dlugam lonshi, od umplif ugegi bigliad.",
+      "dee_english_text": "The east is a house of virgins, singing praises amongst the flames of first glory, w herein the L ord has opened his mouth, and they are become 28 living dwellings,in whom the strength of man rejoices; and they are apparelled with ornam ents of brightness, such as work wonders on all creatures; whose kingdoms and continuance are as the th ird and fourth, strong towers and places of comfort, the seats of mercy and continuance. O you servants of mercy, move, appear, sing praises unto the Creator; and be mighty amongst us; for to this rem em brance is given power, and our strength waxes strong in our com forter.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Raas",
+          "dee_gloss": "The east"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "i",
+          "dee_gloss": "is a"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "salman",
+          "dee_gloss": "house of"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "paradiz",
+          "dee_gloss": "virgins"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "oecrimi",
+          "dee_gloss": "singing"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "aao",
+          "dee_gloss": "praises amongst the"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "ialpirgah",
+          "dee_gloss": "flames of first"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "quiin",
+          "dee_gloss": "glory, w herein"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "Enay",
+          "dee_gloss": "the L ord has opened"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "butmon",
+          "dee_gloss": "his mouth"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "i",
+          "dee_gloss": "they are"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "noas",
+          "dee_gloss": "become"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "ni",
+          "dee_gloss": "28 living"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "paradial",
+          "dee_gloss": "dwellings,in"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "casarmg",
+          "dee_gloss": "whom the"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ugear",
+          "dee_gloss": "strength"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "chirlan",
+          "dee_gloss": "of man rejoices"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "od",
+          "dee_gloss": "and they"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "zonae",
+          "dee_gloss": "are apparelled with ornam ents of"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "luciftian",
+          "dee_gloss": "brightness"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "cors",
+          "dee_gloss": "such"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "vaul",
+          "dee_gloss": "work"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "zirn",
+          "dee_gloss": "wonders"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "tol",
+          "dee_gloss": "on all"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "hami",
+          "dee_gloss": "creatures"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "londoh",
+          "dee_gloss": "kingdoms"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "miam",
+          "dee_gloss": "continuance"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "chis",
+          "dee_gloss": "are as"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "ta",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "d",
+          "dee_gloss": "th ird"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "es",
+          "dee_gloss": "fourth, strong"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "umadea",
+          "dee_gloss": "towers"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "pi",
+          "dee_gloss": "places"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "bliar",
+          "dee_gloss": "of comfort"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "othil",
+          "dee_gloss": "the seats o"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "rit",
+          "dee_gloss": "f mercy"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "miam",
+          "dee_gloss": "continu-"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "C",
+          "dee_gloss": "ance. O you"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "noquol",
+          "dee_gloss": "servants"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "rit",
+          "dee_gloss": "of mercy"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "zamran",
+          "dee_gloss": "appear"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "oecrimi",
+          "dee_gloss": "sing praises"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "Qadah",
+          "dee_gloss": "unto the Creator"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "od",
+          "dee_gloss": "and be"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "omicaolz",
+          "dee_gloss": "mighty"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "aai",
+          "dee_gloss": "amongst"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "om",
+          "dee_gloss": "us"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "bagle",
+          "dee_gloss": "for to this"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "papnor",
+          "dee_gloss": "rem em"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "i",
+          "dee_gloss": "brance is"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "dlugam",
+          "dee_gloss": "given"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "lonshi",
+          "dee_gloss": "power"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "od",
+          "dee_gloss": "and our"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "umplif",
+          "dee_gloss": "strength"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "ugegi",
+          "dee_gloss": "waxes"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "bigliad",
+          "dee_gloss": "strong in our com forter"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:08",
+      "call_number": 8,
+      "title": "The Eighth Call (Clavis VIII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-21",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 8 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Bazm, elo, i ta piripson oln naz avabh ox, casarmg uran chis ugeg; ds abramig baltoha, goho Iad; soba mian trian ta lolcis abai vovin, od aziagiar rior. Irgil chis da ds paaox busd caosgo, ds chis, od ip uran teloah cacrg oi salman loncho, od vovina carbaf! Niiso, bagle avavago gohon; niiso, bagle momao siaion, od mabza Iado i, as, momar, poilp. Niis, zamran ciaofi caosgo, od bliors, od cors i ta abramig.",
+      "dee_english_text": "The midday, the first, is as the third heaven made of pillars of hyacinth 26, in whom the elders are become strong; which I have prepared for my own righteousness, says the Lord; whose long continuance shall be as bucklers to the stooping dragon, and like unto the harvest of a widow. How many are there which remain in the glory of the earth, which are, and shall not see death until this house fall, and the dragon sink! Come away, for the thunders have spoken; come away, for the crowns of the tem ple, and the coat of Him that is, was, and shall be crow ned, are divided. Come, appear to the terror of the earth, and to our comfort, and of such as are prepared.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Bazm",
+          "dee_gloss": "The midday"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "elo",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "i",
+          "dee_gloss": "first"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "ta",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "piripson",
+          "dee_gloss": "as the third"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "oln",
+          "dee_gloss": "heaven"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "naz",
+          "dee_gloss": "made of pillars"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "avabh",
+          "dee_gloss": "of hyacinth"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "ox",
+          "dee_gloss": "26"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "casarmg",
+          "dee_gloss": "in whom the"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "uran",
+          "dee_gloss": "elders"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ugeg",
+          "dee_gloss": "become strong"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "ds",
+          "dee_gloss": "which I"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "abramig",
+          "dee_gloss": "have prepared for"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "baltoha",
+          "dee_gloss": "my own righteousness"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "goho",
+          "dee_gloss": "says the"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "Iad",
+          "dee_gloss": "Lord"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "mian",
+          "dee_gloss": "long continuance"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "trian",
+          "dee_gloss": "shall"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "ta",
+          "dee_gloss": "be as"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "lolcis",
+          "dee_gloss": "bucklers to"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "abai",
+          "dee_gloss": "the stooping"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "vovin",
+          "dee_gloss": "dragon"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "od",
+          "dee_gloss": "and like unto"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "aziagiar",
+          "dee_gloss": "the harvest of"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "rior",
+          "dee_gloss": "a widow"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "Irgil",
+          "dee_gloss": "How many"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "da",
+          "dee_gloss": "there"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "paaox",
+          "dee_gloss": "remain"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "busd",
+          "dee_gloss": "in the glory of"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "caosgo",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "ip",
+          "dee_gloss": "shall not"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "uran",
+          "dee_gloss": "see"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "teloah",
+          "dee_gloss": "death"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "cacrg",
+          "dee_gloss": "until"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "oi",
+          "dee_gloss": "this"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "salman",
+          "dee_gloss": "house"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "loncho",
+          "dee_gloss": "fall"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "vovina",
+          "dee_gloss": "dragon"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "carbaf",
+          "dee_gloss": "sink"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "Niiso",
+          "dee_gloss": "Come away"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "bagle",
+          "dee_gloss": "for the"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "avavago",
+          "dee_gloss": "thunders"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "gohon",
+          "dee_gloss": "have spoken"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "niiso",
+          "dee_gloss": "come away"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "bagle",
+          "dee_gloss": "for the"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "momao",
+          "dee_gloss": "crowns of"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "siaion",
+          "dee_gloss": "the tem ple"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "mabza",
+          "dee_gloss": "coat"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "Iado",
+          "dee_gloss": "of Him th"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "i",
+          "dee_gloss": "at is"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "as",
+          "dee_gloss": "was, and"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "momar",
+          "dee_gloss": "shall be crow ned"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "poilp",
+          "dee_gloss": "are divided"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "Niis",
+          "dee_gloss": "Come"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "zamran",
+          "dee_gloss": "appear to the"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "ciaofi",
+          "dee_gloss": "terror of"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "caosgo",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "od",
+          "dee_gloss": "and to"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "bliors",
+          "dee_gloss": "our comfort"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "cors",
+          "dee_gloss": "of such"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "i",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "abramig",
+          "dee_gloss": "are prepared"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:09",
+      "call_number": 9,
+      "title": "The Ninth Call (Clavis IX)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-23",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 9 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Micaolz bransg prgel, napta ialpor (ds brin efafafe p vonpho olani od obza, sobca upaah chis tat an, od tranan balye) alar lusda sobol, od chis holq c noquodi cial. Unal aldon mom caosgo ta las ollor gnay limlal. Amma chiis sobca madrid z chis! Ooanoan chis aviny drilpi caosgin, od butmoni parm zumvi cnila: daziz ethamz a childao, od mire ozol chi pidiai collal. Ulcinin a sobam ucim, bagle Iad Baltoh chirlan par. Niiso (od ip ofafafe)! Bagle a cocasb i cors ca unig blior.",
+      "dee_english_text": "A mighty guard of fire, with tw o-edged swords flaming (which have vials eight of wrath for tw o times and ahalf, whose wings are of wormwood, and of the m arrow of salt), have settled their feet in the west, and were m easured with their m in 9996. These gather up the moss of the earth as the rich man does his treasure. C ursed are they whose iniquities they are! In their eyes are millstones greater than the earth, and from their m ouths rain seas of blood: their heads are covered with diam onds, and upon their hands are m arble sleeves. H appy is he on whom they frown not, because the God of Righteousness rejoices in them. Come away (and not your vials)! For the time is such as requires comfort.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Micaolz",
+          "dee_gloss": "A mighty"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "bransg",
+          "dee_gloss": "guard"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "prgel",
+          "dee_gloss": "of fire, with tw"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "napta",
+          "dee_gloss": "o-edged swords"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "ialpor",
+          "dee_gloss": "flaming"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "ds",
+          "dee_gloss": "(which"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "brin",
+          "dee_gloss": "have"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "efafafe",
+          "dee_gloss": "vials"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "p",
+          "dee_gloss": "eight"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "vonpho",
+          "dee_gloss": "of wrath"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "olani",
+          "dee_gloss": "for tw o"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "od",
+          "dee_gloss": "times"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "obza",
+          "dee_gloss": "and ahalf"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "sobca",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "upaah",
+          "dee_gloss": "wings"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "tat",
+          "dee_gloss": "of"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "an",
+          "dee_gloss": "wormwood"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "od",
+          "dee_gloss": "and of the m"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "tranan",
+          "dee_gloss": "arrow of"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "balye",
+          "dee_gloss": "salt)"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "alar",
+          "dee_gloss": "have settled"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "lusda",
+          "dee_gloss": "their feet in"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "sobol",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "od",
+          "dee_gloss": "west"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "chis",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "holq",
+          "dee_gloss": "were"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "c",
+          "dee_gloss": "m easured"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "noquodi",
+          "dee_gloss": "with their m in"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "cial",
+          "dee_gloss": "9996"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "Unal",
+          "dee_gloss": "These"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "aldon",
+          "dee_gloss": "gather up"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "mom",
+          "dee_gloss": "the moss of"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "caosgo",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "ta",
+          "dee_gloss": "as the"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "las",
+          "dee_gloss": "rich"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "ollor",
+          "dee_gloss": "man"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "gnay",
+          "dee_gloss": "does his"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "limlal",
+          "dee_gloss": "treasure"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "Amma",
+          "dee_gloss": "C ursed"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "chiis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "sobca",
+          "dee_gloss": "they whose"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "madrid",
+          "dee_gloss": "iniquities"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "z",
+          "dee_gloss": "they"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "Ooanoan",
+          "dee_gloss": "In their eyes"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "aviny",
+          "dee_gloss": "millstones"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "drilpi",
+          "dee_gloss": "greater than"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "caosgin",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "butmoni",
+          "dee_gloss": "from their m ouths"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "parm",
+          "dee_gloss": "rain"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "zumvi",
+          "dee_gloss": "seas"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "cnila",
+          "dee_gloss": "of blood"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "daziz",
+          "dee_gloss": "their heads are"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "ethamz",
+          "dee_gloss": "covered"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "a",
+          "dee_gloss": "with"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "childao",
+          "dee_gloss": "diam onds"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "mire",
+          "dee_gloss": "upon their"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "ozol",
+          "dee_gloss": "hands"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "chi",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "pidiai",
+          "dee_gloss": "m arble"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "collal",
+          "dee_gloss": "sleeves"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "Ulcinin",
+          "dee_gloss": "H appy"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "a",
+          "dee_gloss": "is he on"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "sobam",
+          "dee_gloss": "whom they"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "ucim",
+          "dee_gloss": "frown"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "bagle",
+          "dee_gloss": "not"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "Iad",
+          "dee_gloss": "because the G"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "Baltoh",
+          "dee_gloss": "od of Righteousness"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "chirlan",
+          "dee_gloss": "rejoices"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "par",
+          "dee_gloss": "in them"
+        },
+        {
+          "word_order": 75,
+          "enochian_word": "Niiso",
+          "dee_gloss": "Come"
+        },
+        {
+          "word_order": 76,
+          "enochian_word": "od",
+          "dee_gloss": "away (and"
+        },
+        {
+          "word_order": 77,
+          "enochian_word": "ip",
+          "dee_gloss": "not your"
+        },
+        {
+          "word_order": 78,
+          "enochian_word": "ofafafe",
+          "dee_gloss": "vials)"
+        },
+        {
+          "word_order": 79,
+          "enochian_word": "Bagle",
+          "dee_gloss": "For"
+        },
+        {
+          "word_order": 80,
+          "enochian_word": "a",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 81,
+          "enochian_word": "cocasb",
+          "dee_gloss": "tim"
+        },
+        {
+          "word_order": 82,
+          "enochian_word": "i",
+          "dee_gloss": "e is"
+        },
+        {
+          "word_order": 83,
+          "enochian_word": "cors",
+          "dee_gloss": "such"
+        },
+        {
+          "word_order": 84,
+          "enochian_word": "ca",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 85,
+          "enochian_word": "unig",
+          "dee_gloss": "requires"
+        },
+        {
+          "word_order": 86,
+          "enochian_word": "blior",
+          "dee_gloss": "comfort"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:10",
+      "call_number": 10,
+      "title": "The Tenth Call (Clavis X)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-25",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 10 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Coraxo chis cormp od blans lucal aziazior paeb, soba lilonon chis virq op eophan od raclir maasi bagle caosgi, ds ialpon dosig od basgim, od oxex dazis siatris, od salbrox cynxir faboan. Unal chis const ds daox cocasg ol oanio yor eors vohim gizyax, od math cocasg plosi molvi, ds page ip, larag om droln matorb cocasb. Emna l patralx yolci matb, nomig monons olora gnay angelard. Ohio Ohio Ohio Ohio Ohio Ohio, noib, Ohio caosgon, bagle madrid i, zirop, chiso drilpa. Niiso - crip ip nidali.",
+      "dee_english_text": "The thunders of judgment and wrath are numbered and are harboured in the north in the likeness of an oak, whose branches are nests 22 of lam entation and weeping laid up for the earth, which b u rn night and day, and vom it out the heads of scorpions, and live sulphur m ingled with poison. These are the thunders that 5678 times in the 24th part of a m om ent roar with a hundred mighty earthquakes, and a thousand times as many surges, which rest not, nor know any echoing time. H ere one rock brings forth a thousand, even as the heart of man does his thoughts. Woe Woe Woe Woe Woe Woe, yes, Woe be to the earth, for her iniquity is, was, and shall be great. Come away — b u t not your noises.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Coraxo",
+          "dee_gloss": "The thunders of judgm"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "chis",
+          "dee_gloss": "ent and wrath are"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "cormp",
+          "dee_gloss": "numbered"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "od",
+          "dee_gloss": "and are"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "blans",
+          "dee_gloss": "harboured in"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "lucal",
+          "dee_gloss": "the north in the"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "aziazior",
+          "dee_gloss": "likeness of"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "paeb",
+          "dee_gloss": "an oak"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "lilonon",
+          "dee_gloss": "branches"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "virq",
+          "dee_gloss": "nests"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "op",
+          "dee_gloss": "22 of"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "eophan",
+          "dee_gloss": "lam entation"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "raclir",
+          "dee_gloss": "weeping"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "maasi",
+          "dee_gloss": "laid up"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "bagle",
+          "dee_gloss": "for the"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "caosgi",
+          "dee_gloss": "earth"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "ialpon",
+          "dee_gloss": "b u rn"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "dosig",
+          "dee_gloss": "night"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "basgim",
+          "dee_gloss": "day"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "oxex",
+          "dee_gloss": "vom it out"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "dazis",
+          "dee_gloss": "the heads o"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "siatris",
+          "dee_gloss": "f scorpions"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "od",
+          "dee_gloss": "and live"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "salbrox",
+          "dee_gloss": "sulphur"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "cynxir",
+          "dee_gloss": "m ingled w"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "faboan",
+          "dee_gloss": "ith poison"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "Unal",
+          "dee_gloss": "These"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "chis",
+          "dee_gloss": "are the"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "const",
+          "dee_gloss": "thunders"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "ds",
+          "dee_gloss": "that"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "daox",
+          "dee_gloss": "5678 times"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "cocasg",
+          "dee_gloss": "in the"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "ol",
+          "dee_gloss": "24th part"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "oanio",
+          "dee_gloss": "of a m om ent"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "yor",
+          "dee_gloss": "roar with"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "eors",
+          "dee_gloss": "a hundred"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "vohim",
+          "dee_gloss": "mighty"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "gizyax",
+          "dee_gloss": "earthquakes"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "od",
+          "dee_gloss": "and a"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "math",
+          "dee_gloss": "thousand"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "cocasg",
+          "dee_gloss": "times as"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "plosi",
+          "dee_gloss": "many"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "molvi",
+          "dee_gloss": "surges"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "page",
+          "dee_gloss": "rest"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "ip",
+          "dee_gloss": "not"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "larag",
+          "dee_gloss": "nor"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "om",
+          "dee_gloss": "know"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "droln",
+          "dee_gloss": "any"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "matorb",
+          "dee_gloss": "echoing"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "cocasb",
+          "dee_gloss": "time"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "Emna",
+          "dee_gloss": "H ere"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "l",
+          "dee_gloss": "one"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "patralx",
+          "dee_gloss": "rock"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "yolci",
+          "dee_gloss": "brings forth a"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "matb",
+          "dee_gloss": "thousand"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "nomig",
+          "dee_gloss": "even as"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "monons",
+          "dee_gloss": "the heart"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "olora",
+          "dee_gloss": "of man"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "gnay",
+          "dee_gloss": "does his"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "angelard",
+          "dee_gloss": "thoughts"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "Ohio",
+          "dee_gloss": "Woe"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "Ohio",
+          "dee_gloss": "Woe Woe"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "Ohio",
+          "dee_gloss": "Woe"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "Ohio",
+          "dee_gloss": "Woe"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "Ohio",
+          "dee_gloss": "Woe"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "Ohio",
+          "dee_gloss": "yes"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "noib",
+          "dee_gloss": "Woe be"
+        },
+        {
+          "word_order": 75,
+          "enochian_word": "Ohio",
+          "dee_gloss": "to the"
+        },
+        {
+          "word_order": 76,
+          "enochian_word": "caosgon",
+          "dee_gloss": "earth"
+        },
+        {
+          "word_order": 77,
+          "enochian_word": "bagle",
+          "dee_gloss": "for"
+        },
+        {
+          "word_order": 78,
+          "enochian_word": "madrid",
+          "dee_gloss": "her iniquity"
+        },
+        {
+          "word_order": 79,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 80,
+          "enochian_word": "zirop",
+          "dee_gloss": "was"
+        },
+        {
+          "word_order": 81,
+          "enochian_word": "chiso",
+          "dee_gloss": "and shall be"
+        },
+        {
+          "word_order": 82,
+          "enochian_word": "drilpa",
+          "dee_gloss": "great"
+        },
+        {
+          "word_order": 83,
+          "enochian_word": "Niiso",
+          "dee_gloss": "Come away"
+        },
+        {
+          "word_order": 84,
+          "enochian_word": "crip",
+          "dee_gloss": "b u"
+        },
+        {
+          "word_order": 85,
+          "enochian_word": "ip",
+          "dee_gloss": "t not"
+        },
+        {
+          "word_order": 86,
+          "enochian_word": "nidali",
+          "dee_gloss": "your noises"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:11",
+      "call_number": 11,
+      "title": "The Eleventh Call (Clavis XI)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-26",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 11 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Oxiayal holdo od zirom o coraxo ds zildar raasy, od vabzir camliax od bahal: Niiso! salman teloch; casarman holq, od t i ta z chis soba cormf i ga. Niisa! Bagle abramg noncp. Zacare, ca, od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "The mighty seat groaned and there were five thunders which flew into the east, and the Eagle spake and cried with a loud voice: Come away! A nd they gathered themselves together and became the house of death; of whom it is m easured, and it is as they are whose number is 31. Come away!For I prepare for you. Move, therefore, and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the tru e worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Oxiayal",
+          "dee_gloss": "The mighty seat"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "holdo",
+          "dee_gloss": "groaned"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "zirom",
+          "dee_gloss": "there were"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "o",
+          "dee_gloss": "five"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "coraxo",
+          "dee_gloss": "thunders"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "zildar",
+          "dee_gloss": "flew into"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "raasy",
+          "dee_gloss": "the east"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "vabzir",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "camliax",
+          "dee_gloss": "Eagle"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "od",
+          "dee_gloss": "spake"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "bahal",
+          "dee_gloss": "and cried"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "Niiso",
+          "dee_gloss": "with a loud voice: Come away! A nd they gathered themselves"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "salman",
+          "dee_gloss": "together and became the house"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "teloch",
+          "dee_gloss": "of death"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "casarman",
+          "dee_gloss": "of whom it"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "holq",
+          "dee_gloss": "is m easured"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "t",
+          "dee_gloss": "it"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "z",
+          "dee_gloss": "they"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "chis",
+          "dee_gloss": "they"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "soba",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "cormf",
+          "dee_gloss": "whose num"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "i",
+          "dee_gloss": "ber"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "ga",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "Niisa",
+          "dee_gloss": "31. Come"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "Bagle",
+          "dee_gloss": "away!For"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "abramg",
+          "dee_gloss": "I prepare"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "noncp",
+          "dee_gloss": "for you"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "Zacare",
+          "dee_gloss": "Move"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "ca",
+          "dee_gloss": "therefore"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries of"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "lap",
+          "dee_gloss": "me, for"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "noco",
+          "dee_gloss": "servant of"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "hoath",
+          "dee_gloss": "the tru e worshipper"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "Iaida",
+          "dee_gloss": "of the H ighest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:12",
+      "call_number": 12,
+      "title": "The Twelfth Call (Clavis XII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-27",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 12 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Nonci ds sonf babage, od chis ob, hubaio tibibp allar atraah, od ef! Drix fafen mian, ar Enay ovof, Soba dooain aai i Vonph. Zacar, gohus, od zamran; odo cicle qaa; zorge lap zirdo noco Mad, hoath laida.",
+      "dee_english_text": "O you that reign in the south, and are 28, the lanterns of sorrow bind up your girdles, and visit us! Bring down your followers 3663, that the L ord may be magnified, Whose name amongst you is W rath. Move, I say, and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Nonci",
+          "dee_gloss": "O you"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "ds",
+          "dee_gloss": "th"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "sonf",
+          "dee_gloss": "at reign in"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "babage",
+          "dee_gloss": "the south"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "ob",
+          "dee_gloss": "28, the"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "hubaio",
+          "dee_gloss": "lanterns"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "tibibp",
+          "dee_gloss": "of sorrow"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "allar",
+          "dee_gloss": "bind up"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "atraah",
+          "dee_gloss": "your girdles"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ef",
+          "dee_gloss": "visit"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "Drix",
+          "dee_gloss": "us! Bring down"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "fafen",
+          "dee_gloss": "your followers"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "mian",
+          "dee_gloss": "3663"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ar",
+          "dee_gloss": "that"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "Enay",
+          "dee_gloss": "the L ord may"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "ovof",
+          "dee_gloss": "be magnified"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "Soba",
+          "dee_gloss": "Whose"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "dooain",
+          "dee_gloss": "name"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "aai",
+          "dee_gloss": "amongst"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "i",
+          "dee_gloss": "you is"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "Vonph",
+          "dee_gloss": "W rath"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "Zacar",
+          "dee_gloss": "Move"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "gohus",
+          "dee_gloss": "I say"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "zamran",
+          "dee_gloss": "show"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "odo",
+          "dee_gloss": "yourselves; open"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "cicle",
+          "dee_gloss": "the mysteries of"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "lap",
+          "dee_gloss": "unto me, for"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "noco",
+          "dee_gloss": "the servant of"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you, the true"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "hoath",
+          "dee_gloss": "worshipper"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "laida",
+          "dee_gloss": "of the H ighest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:13",
+      "call_number": 13,
+      "title": "The Thirteenth Call (Clavis XIII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-28",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 13 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Napeai babagen, ds brin vx ooaona lring vonph doalim, eolis ollog orsba ds chis affa; micma isro Mad, od Ionshi Tox, ds i umd aai grosb; zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath laida.",
+      "dee_english_text": "O you swords of the south, which have 42 eyes to stir up the wrath of sin, making men drunken which are empty; behold the prom ise of God, and the power of Him, which is called amongst you a bitter sting; move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the Highest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Napeai",
+          "dee_gloss": "O you swords of"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "babagen",
+          "dee_gloss": "the south"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "brin",
+          "dee_gloss": "have"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "vx",
+          "dee_gloss": "42"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "ooaona",
+          "dee_gloss": "eyes"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "lring",
+          "dee_gloss": "to stir up"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "vonph",
+          "dee_gloss": "the wrath"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "doalim",
+          "dee_gloss": "of sin"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "eolis",
+          "dee_gloss": "making"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "ollog",
+          "dee_gloss": "men"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "orsba",
+          "dee_gloss": "drunken"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "affa",
+          "dee_gloss": "empty"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "micma",
+          "dee_gloss": "behold"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "isro",
+          "dee_gloss": "the prom ise"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "Mad",
+          "dee_gloss": "of God"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "Ionshi",
+          "dee_gloss": "power of"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "Tox",
+          "dee_gloss": "Him"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "umd",
+          "dee_gloss": "called"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "aai",
+          "dee_gloss": "amongst you"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "grosb",
+          "dee_gloss": "a bitter sting"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries of"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto me"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "lap",
+          "dee_gloss": "for"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "noco",
+          "dee_gloss": "servant of"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you, the true"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "hoath",
+          "dee_gloss": "worshipper o"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "laida",
+          "dee_gloss": "f the Highest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:14",
+      "call_number": 14,
+      "title": "The Fourteenth Call (Clavis XIV)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-04-30",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 14 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Noromi bagie, pasbs Oiad, ds trim mire ol thil, dods tol ham caosgo homin; ds brin oroch quar; miema bial Oiad, a isro Tox, ds i um aai Baltim; zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "O you sons of fury, the daughters of the Just, which sit upon 24 seats, vexing all creatures of the earth with age; which have under you 1636; behold the voice of God, the prom ise of Him, which is called amongst you extreme justice; move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the Highest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Noromi",
+          "dee_gloss": "O you sons"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "bagie",
+          "dee_gloss": "of fury"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "pasbs",
+          "dee_gloss": "the daughters"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "Oiad",
+          "dee_gloss": "of the"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "ds",
+          "dee_gloss": "Just"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "trim",
+          "dee_gloss": "which sit"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "mire",
+          "dee_gloss": "upon"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "ol",
+          "dee_gloss": "24"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "thil",
+          "dee_gloss": "seats"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "dods",
+          "dee_gloss": "vexing"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "tol",
+          "dee_gloss": "all creatures"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "ham",
+          "dee_gloss": "all creatures"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "caosgo",
+          "dee_gloss": "of the earth with"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "homin",
+          "dee_gloss": "age"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "brin",
+          "dee_gloss": "have"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "oroch",
+          "dee_gloss": "under you"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "quar",
+          "dee_gloss": "1636"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "miema",
+          "dee_gloss": "behold"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "bial",
+          "dee_gloss": "the voice o"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "Oiad",
+          "dee_gloss": "f God"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "a",
+          "dee_gloss": "the"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "isro",
+          "dee_gloss": "prom ise"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "Tox",
+          "dee_gloss": "of Him"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "i",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "um",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "aai",
+          "dee_gloss": "called amongst you"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "Baltim",
+          "dee_gloss": "extreme justice"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries of"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "lap",
+          "dee_gloss": "me, for"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "noco",
+          "dee_gloss": "servant of"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "hoath",
+          "dee_gloss": "the true worshipper"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "Iaida",
+          "dee_gloss": "of the Highest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:15",
+      "call_number": 15,
+      "title": "The Fifteenth Call (Clavis XV)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-05-01",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 15 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Ils tabaan l ialprt, casarman upaahi chis darg, ds oado caosgi orscor, ds omax monasci Baeovib od emetgis iaiadix: zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "O thou the governor of the first flame, u n d er whose wings are 6379, which weave the earth with dryness, who knowest the great name Righteousness and the seal of honour: move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the Highest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Ils",
+          "dee_gloss": "O thou"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "tabaan",
+          "dee_gloss": "the governor o"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "l",
+          "dee_gloss": "f the first"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "ialprt",
+          "dee_gloss": "flame, u n d"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "casarman",
+          "dee_gloss": "er whose"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "upaahi",
+          "dee_gloss": "wings"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "darg",
+          "dee_gloss": "6379"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "oado",
+          "dee_gloss": "weave the"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "caosgi",
+          "dee_gloss": "earth with"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "orscor",
+          "dee_gloss": "dryness"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "ds",
+          "dee_gloss": "who"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "omax",
+          "dee_gloss": "knowest the"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "monasci",
+          "dee_gloss": "great name"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "Baeovib",
+          "dee_gloss": "Righteousness"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "emetgis",
+          "dee_gloss": "seal"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "iaiadix",
+          "dee_gloss": "of honour"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "qaa",
+          "dee_gloss": "of your creation"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "lap",
+          "dee_gloss": "me, for"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "noco",
+          "dee_gloss": "servant"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "Mad",
+          "dee_gloss": "of the same God as you"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "hoath",
+          "dee_gloss": "the true worshipper o"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "Iaida",
+          "dee_gloss": "f the Highest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:16",
+      "call_number": 16,
+      "title": "The Sixteenth Call (Clavis XVI)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-05-02",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 16 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Ils viu ialprt salman balt, ds acroodzi busd, od bliorax balit; ds insi caosg lusdan emod ds om od tliob: drilpa geh ils M ad Zilodarp. Zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "O thou second flame, the house of justice, who hast thy beginning in glory, and shall comfort the just; who walkest on the earth with feet 8763 that understand and separate creatures: great art thou in the God of Stretch-forth-andC onquer. Move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the tru e worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Ils",
+          "dee_gloss": "O thou"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "viu",
+          "dee_gloss": "second"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "ialprt",
+          "dee_gloss": "flame, the"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "salman",
+          "dee_gloss": "house of"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "balt",
+          "dee_gloss": "justice"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "ds",
+          "dee_gloss": "who hast thy"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "acroodzi",
+          "dee_gloss": "beginning"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "busd",
+          "dee_gloss": "in glory"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "od",
+          "dee_gloss": "and shall"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "bliorax",
+          "dee_gloss": "comfort"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "balit",
+          "dee_gloss": "the just"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "ds",
+          "dee_gloss": "who"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "insi",
+          "dee_gloss": "walkest"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "caosg",
+          "dee_gloss": "on the earth w"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "lusdan",
+          "dee_gloss": "ith feet"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "emod",
+          "dee_gloss": "8763"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ds",
+          "dee_gloss": "that"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "om",
+          "dee_gloss": "understand"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "tliob",
+          "dee_gloss": "separate"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "drilpa",
+          "dee_gloss": "creatures: great"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "geh",
+          "dee_gloss": "art"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "ils",
+          "dee_gloss": "thou in"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "M",
+          "dee_gloss": "the G"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "ad",
+          "dee_gloss": "od of"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "Zilodarp",
+          "dee_gloss": "Stretch-forth-and-"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "Zacar",
+          "dee_gloss": "C onquer. Move"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "odo",
+          "dee_gloss": "open"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "cicle",
+          "dee_gloss": "the mysteries of"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "lap",
+          "dee_gloss": "me, for"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "noco",
+          "dee_gloss": "the servant of the"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "Mad",
+          "dee_gloss": "same God as you"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "hoath",
+          "dee_gloss": "the tru e worshipper o"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "Iaida",
+          "dee_gloss": "f the H ighest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:17",
+      "call_number": 17,
+      "title": "The Seventeenth Call (Clavis XVII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-05-04",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 17 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Ils d ialprt, soba upaah chis nanba zixlay dodsih, od brint taxs hubaro tustax ylsi, soba Iad I vonpo unph: aldon dax il od toatar. Zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath laida.",
+      "dee_english_text": "0 thou th ird flame, whose wings are thorns to stir up vexation, and who hast 7336 living lamps going before thee, whose God is wrath in anger: gird up the loins of thee and harken. Move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Ils",
+          "dee_gloss": "0 thou"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "d",
+          "dee_gloss": "th ird"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "ialprt",
+          "dee_gloss": "flame"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "upaah",
+          "dee_gloss": "wings"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "nanba",
+          "dee_gloss": "thorns to"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "zixlay",
+          "dee_gloss": "stir up"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "dodsih",
+          "dee_gloss": "vexation"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "od",
+          "dee_gloss": "and who"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "brint",
+          "dee_gloss": "hast"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "taxs",
+          "dee_gloss": "7336 living"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "hubaro",
+          "dee_gloss": "lamps"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "tustax",
+          "dee_gloss": "going before"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "ylsi",
+          "dee_gloss": "thee"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "soba",
+          "dee_gloss": "whose"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "Iad",
+          "dee_gloss": "God"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "I",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "vonpo",
+          "dee_gloss": "wrath"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "unph",
+          "dee_gloss": "in"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "aldon",
+          "dee_gloss": "anger: gird"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "dax",
+          "dee_gloss": "up the loins"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "il",
+          "dee_gloss": "of thee"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "toatar",
+          "dee_gloss": "harken"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "Zacar",
+          "dee_gloss": "M"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "od",
+          "dee_gloss": "ove and"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "odo",
+          "dee_gloss": "open"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "cicle",
+          "dee_gloss": "the mysteries of"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "lap",
+          "dee_gloss": "unto me, for"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "noco",
+          "dee_gloss": "servant of"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you, the true"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "hoath",
+          "dee_gloss": "worshipper"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "laida",
+          "dee_gloss": "of the H ighest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:18",
+      "call_number": 18,
+      "title": "The Eighteenth Call (Clavis XVIII)",
+      "scope_type": "call_1_to_18",
+      "date_received": "1584-05-05",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 18 (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Ils micaolz olpirt ialprg bliors, ds odo busdir Oiad ovoars caosgo; casarmg laiad eran brints cafafam; ds i umd a q loadohi M oz, od maoffas: bolp como bliort pambt. Zacar od zamran; odo cicle qaa; zorge, lap zirdo noco Mad, hoath Iaida.",
+      "dee_english_text": "O thou mighty light and burning flame of comfort, which openest the glory of God to the centre of the earth; in whom the secrets of truth 6332 have their abiding; which is called in thy kingdom Joy, and not to be measured: be thou a window of comfort unto me. Move and show yourselves; open the mysteries of your creation; be friendly unto me, for I am the servant of the same God as you, the true worshipper of the H ighest.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Ils",
+          "dee_gloss": "O thou"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "micaolz",
+          "dee_gloss": "mighty"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "olpirt",
+          "dee_gloss": "light and burning"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "ialprg",
+          "dee_gloss": "flame o"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "bliors",
+          "dee_gloss": "f comfort"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "odo",
+          "dee_gloss": "openest"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "busdir",
+          "dee_gloss": "the glory of"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "Oiad",
+          "dee_gloss": "God to"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "ovoars",
+          "dee_gloss": "the centre of"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "caosgo",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "casarmg",
+          "dee_gloss": "in whom the"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "laiad",
+          "dee_gloss": "secrets of"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "eran",
+          "dee_gloss": "truth 6332"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "brints",
+          "dee_gloss": "have their"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "cafafam",
+          "dee_gloss": "abiding"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "i",
+          "dee_gloss": "is"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "umd",
+          "dee_gloss": "called"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "a",
+          "dee_gloss": "called"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "q",
+          "dee_gloss": "in thy"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "loadohi",
+          "dee_gloss": "kingdom"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "M",
+          "dee_gloss": "Joy"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "oz",
+          "dee_gloss": "and not to"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "od",
+          "dee_gloss": "and not to"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "maoffas",
+          "dee_gloss": "be measured"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "bolp",
+          "dee_gloss": "be thou"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "como",
+          "dee_gloss": "a window of"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "bliort",
+          "dee_gloss": "comfort"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "pambt",
+          "dee_gloss": "unto me"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "Zacar",
+          "dee_gloss": "Move"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "zamran",
+          "dee_gloss": "show yourselves"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries of"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "zorge",
+          "dee_gloss": "be friendly unto"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "lap",
+          "dee_gloss": "me, for"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "zirdo",
+          "dee_gloss": "I am the"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "noco",
+          "dee_gloss": "servant of"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "Mad",
+          "dee_gloss": "the same God as you"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "hoath",
+          "dee_gloss": "the true worshipper of the"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "Iaida",
+          "dee_gloss": "H ighest"
+        }
+      ],
+      "variants": []
+    },
+    {
+      "entity_id": "enochian:call:19",
+      "call_number": 19,
+      "title": "The Nineteenth Call — Call of the Thirty Aethyrs (Claves XIX–XLVIII)",
+      "scope_type": "call_19_aethyr_template",
+      "date_received": "1584-05-10",
+      "locator": "BL Sloane MS 3191, 48 Claves Angelicae, Call 19 / 30 Aethyrs (Cracow, 1584)",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "enochian_text": "Madriax ds praf {AETHYR_NAME}, chis micaolz saanir caosgo, od fifis balzizras Iaida!. Nonca gohulim: Micma adoian Mad, iaod bliorb, Soba ooaona chis luciftias peripsol; Ds abraasa noncf netaaib caosgi, od tilb adphaht damploz, tooat noncf g micalz oma, trasd tofglo marb yarry Idoigo; od torzulp iaodaf, gohul: caosga, tabaord saanir, od christeos yrpoil tiobl, busdir tilb noaln paid orsba od dodrmni zylna. Elzap tilb, parm gi peripsax, od ta qurlst booapis. L ribin, oucho symp; od christeos ag toltorn mire q tiobl lei. Ton paombd, dilzmo aspian; od christeos ag l toltorn parach a symp. Cordziz, dodpal od fifa lz l smnad; od fargt, bams omaoas. Conisbra od avavox, tonug. Orsca tbl, noasmi tabges levithmong; unchi omp tilb ors. Bagle? Moooah ol cordziz. L capimao ixomaxip, od ca cocasb gosaa; baglen pi tianta a babalond, od faorgt teloc vovim. Madriiax, torzu! Oadriax orocha, aboapri. Tabaori priaz ar tabas; adrpan cors ta dobix;yolcam priazi ar coazior, od quasb qting. Ripir paaoxt saga cor; uml od prdzar, cacrg aoiveae cormpt. Torzu, zacar, od zamran aspt sibsi butmona, ds surzas Tia baltan; odo cicle qaa, od ozazma plapli iadnamad.",
+      "dee_english_text": "O you heavens which dwell in the {AETHYR_NAME}, which are mighty in the parts of the earth, and which execute the judgment of the Highest! To you it is said: Behold the face of your God, the beginning of comfort, Whose eyes are the brightness of heavens; Who provided you for the government of the earth, and her unspeakable variety, furnishing you with a power of understanding, to dispose all things according to the providence of Him that sits on the Holy Throne; and Who rose up in the beginning, saying: the earth, let her be governed by her parts, and let there be division in her, that the glory of her may be always drunken and vexed in itself. The course of her, let it run with the heavens, and as a handmaid let her serve them. O ne season, let it confound another; and let there be no creature upon or w ithin her the same. All her members, let them differ in their qualities; and let there be no one creature equal with another. The reasonable creatures of the earth, let them vex and weed out one another; and the dwelling places, let them forget their names. The works of man and his pomp, let them be defaced. The buildings of her, let them become caves for the beasts of the field; confound the understanding of her with darkness. Why? I regret that I made man. One while let her be known, and another while a stranger; because she is the bed of a harlot, and the dwelling place of him-that-is-fallen. O you heavens, arise! The lower heavens underneath you, let them serve you. Govern those that govern; cast down such as fall; bring forth with those that increase, and destroy the rotten. No place let it remain in one number; add and diminish, until the stars be numbered. Arise, move, and appear before the covenant of His mouth, which He has sworn unto us in His justice; open the mysteries of your creation, and make us partakers of undefiled knowledge.",
+      "words": [
+        {
+          "word_order": 1,
+          "enochian_word": "Madriax",
+          "dee_gloss": "O you heavens"
+        },
+        {
+          "word_order": 2,
+          "enochian_word": "ds",
+          "dee_gloss": "which"
+        },
+        {
+          "word_order": 3,
+          "enochian_word": "praf",
+          "dee_gloss": "dwell in"
+        },
+        {
+          "word_order": 4,
+          "enochian_word": "{AETHYR_NAME}",
+          "dee_gloss": "the {AETHYR_NAME}"
+        },
+        {
+          "word_order": 5,
+          "enochian_word": "chis",
+          "dee_gloss": "which are"
+        },
+        {
+          "word_order": 6,
+          "enochian_word": "micaolz",
+          "dee_gloss": "mighty in"
+        },
+        {
+          "word_order": 7,
+          "enochian_word": "saanir",
+          "dee_gloss": "the parts of"
+        },
+        {
+          "word_order": 8,
+          "enochian_word": "caosgo",
+          "dee_gloss": "the earth"
+        },
+        {
+          "word_order": 9,
+          "enochian_word": "od",
+          "dee_gloss": "and which"
+        },
+        {
+          "word_order": 10,
+          "enochian_word": "fifis",
+          "dee_gloss": "execute the"
+        },
+        {
+          "word_order": 11,
+          "enochian_word": "balzizras",
+          "dee_gloss": "judgment of"
+        },
+        {
+          "word_order": 12,
+          "enochian_word": "Iaida",
+          "dee_gloss": "the Highest"
+        },
+        {
+          "word_order": 13,
+          "enochian_word": "Nonca",
+          "dee_gloss": "To you it is"
+        },
+        {
+          "word_order": 14,
+          "enochian_word": "gohulim",
+          "dee_gloss": "said"
+        },
+        {
+          "word_order": 15,
+          "enochian_word": "Micma",
+          "dee_gloss": "Behold the"
+        },
+        {
+          "word_order": 16,
+          "enochian_word": "adoian",
+          "dee_gloss": "face of"
+        },
+        {
+          "word_order": 17,
+          "enochian_word": "Mad",
+          "dee_gloss": "your God"
+        },
+        {
+          "word_order": 18,
+          "enochian_word": "iaod",
+          "dee_gloss": "the beginning"
+        },
+        {
+          "word_order": 19,
+          "enochian_word": "bliorb",
+          "dee_gloss": "of comfort"
+        },
+        {
+          "word_order": 20,
+          "enochian_word": "Soba",
+          "dee_gloss": "Whose"
+        },
+        {
+          "word_order": 21,
+          "enochian_word": "ooaona",
+          "dee_gloss": "eyes"
+        },
+        {
+          "word_order": 22,
+          "enochian_word": "chis",
+          "dee_gloss": "are"
+        },
+        {
+          "word_order": 23,
+          "enochian_word": "luciftias",
+          "dee_gloss": "the brightness o"
+        },
+        {
+          "word_order": 24,
+          "enochian_word": "peripsol",
+          "dee_gloss": "f heavens"
+        },
+        {
+          "word_order": 25,
+          "enochian_word": "Ds",
+          "dee_gloss": "Who"
+        },
+        {
+          "word_order": 26,
+          "enochian_word": "abraasa",
+          "dee_gloss": "provided"
+        },
+        {
+          "word_order": 27,
+          "enochian_word": "noncf",
+          "dee_gloss": "you for"
+        },
+        {
+          "word_order": 28,
+          "enochian_word": "netaaib",
+          "dee_gloss": "the govern-"
+        },
+        {
+          "word_order": 29,
+          "enochian_word": "caosgi",
+          "dee_gloss": "m ent of the earth"
+        },
+        {
+          "word_order": 30,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 31,
+          "enochian_word": "tilb",
+          "dee_gloss": "her"
+        },
+        {
+          "word_order": 32,
+          "enochian_word": "adphaht",
+          "dee_gloss": "unspeakable"
+        },
+        {
+          "word_order": 33,
+          "enochian_word": "damploz",
+          "dee_gloss": "variety"
+        },
+        {
+          "word_order": 34,
+          "enochian_word": "tooat",
+          "dee_gloss": "furnishing"
+        },
+        {
+          "word_order": 35,
+          "enochian_word": "noncf",
+          "dee_gloss": "you w"
+        },
+        {
+          "word_order": 36,
+          "enochian_word": "g",
+          "dee_gloss": "ith a"
+        },
+        {
+          "word_order": 37,
+          "enochian_word": "micalz",
+          "dee_gloss": "power of"
+        },
+        {
+          "word_order": 38,
+          "enochian_word": "oma",
+          "dee_gloss": "understanding"
+        },
+        {
+          "word_order": 39,
+          "enochian_word": "trasd",
+          "dee_gloss": "to dispose"
+        },
+        {
+          "word_order": 40,
+          "enochian_word": "tofglo",
+          "dee_gloss": "all things"
+        },
+        {
+          "word_order": 41,
+          "enochian_word": "marb",
+          "dee_gloss": "according"
+        },
+        {
+          "word_order": 42,
+          "enochian_word": "yarry",
+          "dee_gloss": "to the providence"
+        },
+        {
+          "word_order": 43,
+          "enochian_word": "Idoigo",
+          "dee_gloss": "of Him that sits on the Holy Throne"
+        },
+        {
+          "word_order": 44,
+          "enochian_word": "od",
+          "dee_gloss": "and W"
+        },
+        {
+          "word_order": 45,
+          "enochian_word": "torzulp",
+          "dee_gloss": "ho rose up in"
+        },
+        {
+          "word_order": 46,
+          "enochian_word": "iaodaf",
+          "dee_gloss": "the beginning"
+        },
+        {
+          "word_order": 47,
+          "enochian_word": "gohul",
+          "dee_gloss": "saying"
+        },
+        {
+          "word_order": 48,
+          "enochian_word": "caosga",
+          "dee_gloss": "the earth, let her"
+        },
+        {
+          "word_order": 49,
+          "enochian_word": "tabaord",
+          "dee_gloss": "be governed by"
+        },
+        {
+          "word_order": 50,
+          "enochian_word": "saanir",
+          "dee_gloss": "her parts"
+        },
+        {
+          "word_order": 51,
+          "enochian_word": "od",
+          "dee_gloss": "and let"
+        },
+        {
+          "word_order": 52,
+          "enochian_word": "christeos",
+          "dee_gloss": "there be"
+        },
+        {
+          "word_order": 53,
+          "enochian_word": "yrpoil",
+          "dee_gloss": "division in"
+        },
+        {
+          "word_order": 54,
+          "enochian_word": "tiobl",
+          "dee_gloss": "her, that"
+        },
+        {
+          "word_order": 55,
+          "enochian_word": "busdir",
+          "dee_gloss": "the glory"
+        },
+        {
+          "word_order": 56,
+          "enochian_word": "tilb",
+          "dee_gloss": "of her"
+        },
+        {
+          "word_order": 57,
+          "enochian_word": "noaln",
+          "dee_gloss": "may be always"
+        },
+        {
+          "word_order": 58,
+          "enochian_word": "paid",
+          "dee_gloss": "drunken"
+        },
+        {
+          "word_order": 59,
+          "enochian_word": "orsba",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 60,
+          "enochian_word": "od",
+          "dee_gloss": "vexed"
+        },
+        {
+          "word_order": 61,
+          "enochian_word": "dodrmni",
+          "dee_gloss": "in"
+        },
+        {
+          "word_order": 62,
+          "enochian_word": "zylna",
+          "dee_gloss": "itself. T"
+        },
+        {
+          "word_order": 63,
+          "enochian_word": "Elzap",
+          "dee_gloss": "he course"
+        },
+        {
+          "word_order": 64,
+          "enochian_word": "tilb",
+          "dee_gloss": "of her, let"
+        },
+        {
+          "word_order": 65,
+          "enochian_word": "parm",
+          "dee_gloss": "it run"
+        },
+        {
+          "word_order": 66,
+          "enochian_word": "gi",
+          "dee_gloss": "with the"
+        },
+        {
+          "word_order": 67,
+          "enochian_word": "peripsax",
+          "dee_gloss": "heavens"
+        },
+        {
+          "word_order": 68,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 69,
+          "enochian_word": "ta",
+          "dee_gloss": "as a"
+        },
+        {
+          "word_order": 70,
+          "enochian_word": "qurlst",
+          "dee_gloss": "handmaid let"
+        },
+        {
+          "word_order": 71,
+          "enochian_word": "booapis",
+          "dee_gloss": "her serve them"
+        },
+        {
+          "word_order": 72,
+          "enochian_word": "L",
+          "dee_gloss": "O ne"
+        },
+        {
+          "word_order": 73,
+          "enochian_word": "ribin",
+          "dee_gloss": "season, let"
+        },
+        {
+          "word_order": 74,
+          "enochian_word": "oucho",
+          "dee_gloss": "it confound"
+        },
+        {
+          "word_order": 75,
+          "enochian_word": "symp",
+          "dee_gloss": "another"
+        },
+        {
+          "word_order": 76,
+          "enochian_word": "od",
+          "dee_gloss": "and let"
+        },
+        {
+          "word_order": 77,
+          "enochian_word": "christeos",
+          "dee_gloss": "there be no"
+        },
+        {
+          "word_order": 78,
+          "enochian_word": "ag",
+          "dee_gloss": "there be no"
+        },
+        {
+          "word_order": 79,
+          "enochian_word": "toltorn",
+          "dee_gloss": "creature"
+        },
+        {
+          "word_order": 80,
+          "enochian_word": "mire",
+          "dee_gloss": "upon"
+        },
+        {
+          "word_order": 81,
+          "enochian_word": "q",
+          "dee_gloss": "or w"
+        },
+        {
+          "word_order": 82,
+          "enochian_word": "tiobl",
+          "dee_gloss": "ithin her"
+        },
+        {
+          "word_order": 83,
+          "enochian_word": "lei",
+          "dee_gloss": "the same"
+        },
+        {
+          "word_order": 84,
+          "enochian_word": "Ton",
+          "dee_gloss": "All her"
+        },
+        {
+          "word_order": 85,
+          "enochian_word": "paombd",
+          "dee_gloss": "members, let"
+        },
+        {
+          "word_order": 86,
+          "enochian_word": "dilzmo",
+          "dee_gloss": "them differ in"
+        },
+        {
+          "word_order": 87,
+          "enochian_word": "aspian",
+          "dee_gloss": "their qualities"
+        },
+        {
+          "word_order": 88,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 89,
+          "enochian_word": "christeos",
+          "dee_gloss": "let there be"
+        },
+        {
+          "word_order": 90,
+          "enochian_word": "ag",
+          "dee_gloss": "no"
+        },
+        {
+          "word_order": 91,
+          "enochian_word": "l",
+          "dee_gloss": "one"
+        },
+        {
+          "word_order": 92,
+          "enochian_word": "toltorn",
+          "dee_gloss": "creature"
+        },
+        {
+          "word_order": 93,
+          "enochian_word": "parach",
+          "dee_gloss": "equal"
+        },
+        {
+          "word_order": 94,
+          "enochian_word": "a",
+          "dee_gloss": "with"
+        },
+        {
+          "word_order": 95,
+          "enochian_word": "symp",
+          "dee_gloss": "another. The"
+        },
+        {
+          "word_order": 96,
+          "enochian_word": "Cordziz",
+          "dee_gloss": "reasonable creatures of"
+        },
+        {
+          "word_order": 97,
+          "enochian_word": "dodpal",
+          "dee_gloss": "the earth, let them vex"
+        },
+        {
+          "word_order": 98,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 99,
+          "enochian_word": "fifa",
+          "dee_gloss": "weed"
+        },
+        {
+          "word_order": 100,
+          "enochian_word": "lz",
+          "dee_gloss": "out"
+        },
+        {
+          "word_order": 101,
+          "enochian_word": "l",
+          "dee_gloss": "one"
+        },
+        {
+          "word_order": 102,
+          "enochian_word": "smnad",
+          "dee_gloss": "another"
+        },
+        {
+          "word_order": 103,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 104,
+          "enochian_word": "fargt",
+          "dee_gloss": "dwelling places"
+        },
+        {
+          "word_order": 105,
+          "enochian_word": "bams",
+          "dee_gloss": "let them forget their"
+        },
+        {
+          "word_order": 106,
+          "enochian_word": "omaoas",
+          "dee_gloss": "names. The"
+        },
+        {
+          "word_order": 107,
+          "enochian_word": "Conisbra",
+          "dee_gloss": "works of"
+        },
+        {
+          "word_order": 108,
+          "enochian_word": "od",
+          "dee_gloss": "man and his"
+        },
+        {
+          "word_order": 109,
+          "enochian_word": "avavox",
+          "dee_gloss": "pomp, let"
+        },
+        {
+          "word_order": 110,
+          "enochian_word": "tonug",
+          "dee_gloss": "them be defaced"
+        },
+        {
+          "word_order": 111,
+          "enochian_word": "Orsca",
+          "dee_gloss": "The buildings"
+        },
+        {
+          "word_order": 112,
+          "enochian_word": "tbl",
+          "dee_gloss": "of her, let"
+        },
+        {
+          "word_order": 113,
+          "enochian_word": "noasmi",
+          "dee_gloss": "them become"
+        },
+        {
+          "word_order": 114,
+          "enochian_word": "tabges",
+          "dee_gloss": "caves for"
+        },
+        {
+          "word_order": 115,
+          "enochian_word": "levithmong",
+          "dee_gloss": "the beasts of the"
+        },
+        {
+          "word_order": 116,
+          "enochian_word": "unchi",
+          "dee_gloss": "field; confound"
+        },
+        {
+          "word_order": 117,
+          "enochian_word": "omp",
+          "dee_gloss": "the understanding"
+        },
+        {
+          "word_order": 118,
+          "enochian_word": "tilb",
+          "dee_gloss": "of her w"
+        },
+        {
+          "word_order": 119,
+          "enochian_word": "ors",
+          "dee_gloss": "ith darkness"
+        },
+        {
+          "word_order": 120,
+          "enochian_word": "Bagle",
+          "dee_gloss": "Why"
+        },
+        {
+          "word_order": 121,
+          "enochian_word": "Moooah",
+          "dee_gloss": "I regret"
+        },
+        {
+          "word_order": 122,
+          "enochian_word": "ol",
+          "dee_gloss": "that I made"
+        },
+        {
+          "word_order": 123,
+          "enochian_word": "cordziz",
+          "dee_gloss": "man"
+        },
+        {
+          "word_order": 124,
+          "enochian_word": "L",
+          "dee_gloss": "One"
+        },
+        {
+          "word_order": 125,
+          "enochian_word": "capimao",
+          "dee_gloss": "while let"
+        },
+        {
+          "word_order": 126,
+          "enochian_word": "ixomaxip",
+          "dee_gloss": "her be known"
+        },
+        {
+          "word_order": 127,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 128,
+          "enochian_word": "ca",
+          "dee_gloss": "another"
+        },
+        {
+          "word_order": 129,
+          "enochian_word": "cocasb",
+          "dee_gloss": "while a"
+        },
+        {
+          "word_order": 130,
+          "enochian_word": "gosaa",
+          "dee_gloss": "stranger"
+        },
+        {
+          "word_order": 131,
+          "enochian_word": "baglen",
+          "dee_gloss": "because"
+        },
+        {
+          "word_order": 132,
+          "enochian_word": "pi",
+          "dee_gloss": "she is the"
+        },
+        {
+          "word_order": 133,
+          "enochian_word": "tianta",
+          "dee_gloss": "bed"
+        },
+        {
+          "word_order": 134,
+          "enochian_word": "a",
+          "dee_gloss": "of a"
+        },
+        {
+          "word_order": 135,
+          "enochian_word": "babalond",
+          "dee_gloss": "harlot"
+        },
+        {
+          "word_order": 136,
+          "enochian_word": "od",
+          "dee_gloss": "and the"
+        },
+        {
+          "word_order": 137,
+          "enochian_word": "faorgt",
+          "dee_gloss": "dwelling place"
+        },
+        {
+          "word_order": 138,
+          "enochian_word": "teloc",
+          "dee_gloss": "of him"
+        },
+        {
+          "word_order": 139,
+          "enochian_word": "vovim",
+          "dee_gloss": "-that-is-fallen. O"
+        },
+        {
+          "word_order": 140,
+          "enochian_word": "Madriiax",
+          "dee_gloss": "you heavens"
+        },
+        {
+          "word_order": 141,
+          "enochian_word": "torzu",
+          "dee_gloss": "arise! The"
+        },
+        {
+          "word_order": 142,
+          "enochian_word": "Oadriax",
+          "dee_gloss": "lower heavens"
+        },
+        {
+          "word_order": 143,
+          "enochian_word": "orocha",
+          "dee_gloss": "underneath you"
+        },
+        {
+          "word_order": 144,
+          "enochian_word": "aboapri",
+          "dee_gloss": "let them serve you"
+        },
+        {
+          "word_order": 145,
+          "enochian_word": "Tabaori",
+          "dee_gloss": "Govern"
+        },
+        {
+          "word_order": 146,
+          "enochian_word": "priaz",
+          "dee_gloss": "those"
+        },
+        {
+          "word_order": 147,
+          "enochian_word": "ar",
+          "dee_gloss": "that"
+        },
+        {
+          "word_order": 148,
+          "enochian_word": "tabas",
+          "dee_gloss": "govern"
+        },
+        {
+          "word_order": 149,
+          "enochian_word": "adrpan",
+          "dee_gloss": "cast"
+        },
+        {
+          "word_order": 150,
+          "enochian_word": "cors",
+          "dee_gloss": "down such"
+        },
+        {
+          "word_order": 151,
+          "enochian_word": "ta",
+          "dee_gloss": "as"
+        },
+        {
+          "word_order": 152,
+          "enochian_word": "dobix;yolcam",
+          "dee_gloss": "fall; bring forth"
+        },
+        {
+          "word_order": 153,
+          "enochian_word": "priazi",
+          "dee_gloss": "with those"
+        },
+        {
+          "word_order": 154,
+          "enochian_word": "ar",
+          "dee_gloss": "that"
+        },
+        {
+          "word_order": 155,
+          "enochian_word": "coazior",
+          "dee_gloss": "increase"
+        },
+        {
+          "word_order": 156,
+          "enochian_word": "od",
+          "dee_gloss": "and destroy"
+        },
+        {
+          "word_order": 157,
+          "enochian_word": "quasb",
+          "dee_gloss": "and destroy"
+        },
+        {
+          "word_order": 158,
+          "enochian_word": "qting",
+          "dee_gloss": "the rotten"
+        },
+        {
+          "word_order": 159,
+          "enochian_word": "Ripir",
+          "dee_gloss": "No place let it"
+        },
+        {
+          "word_order": 160,
+          "enochian_word": "paaoxt",
+          "dee_gloss": "remain in"
+        },
+        {
+          "word_order": 161,
+          "enochian_word": "saga",
+          "dee_gloss": "one num"
+        },
+        {
+          "word_order": 162,
+          "enochian_word": "cor",
+          "dee_gloss": "ber"
+        },
+        {
+          "word_order": 163,
+          "enochian_word": "uml",
+          "dee_gloss": "add"
+        },
+        {
+          "word_order": 164,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 165,
+          "enochian_word": "prdzar",
+          "dee_gloss": "diminish"
+        },
+        {
+          "word_order": 166,
+          "enochian_word": "cacrg",
+          "dee_gloss": "until"
+        },
+        {
+          "word_order": 167,
+          "enochian_word": "aoiveae",
+          "dee_gloss": "the stars be"
+        },
+        {
+          "word_order": 168,
+          "enochian_word": "cormpt",
+          "dee_gloss": "numbered"
+        },
+        {
+          "word_order": 169,
+          "enochian_word": "Torzu",
+          "dee_gloss": "Arise"
+        },
+        {
+          "word_order": 170,
+          "enochian_word": "zacar",
+          "dee_gloss": "move"
+        },
+        {
+          "word_order": 171,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 172,
+          "enochian_word": "zamran",
+          "dee_gloss": "appear before"
+        },
+        {
+          "word_order": 173,
+          "enochian_word": "aspt",
+          "dee_gloss": "appear before"
+        },
+        {
+          "word_order": 174,
+          "enochian_word": "sibsi",
+          "dee_gloss": "the covenant of His"
+        },
+        {
+          "word_order": 175,
+          "enochian_word": "butmona",
+          "dee_gloss": "mouth"
+        },
+        {
+          "word_order": 176,
+          "enochian_word": "ds",
+          "dee_gloss": "which He"
+        },
+        {
+          "word_order": 177,
+          "enochian_word": "surzas",
+          "dee_gloss": "has sworn unto"
+        },
+        {
+          "word_order": 178,
+          "enochian_word": "Tia",
+          "dee_gloss": "us in His"
+        },
+        {
+          "word_order": 179,
+          "enochian_word": "baltan",
+          "dee_gloss": "justice"
+        },
+        {
+          "word_order": 180,
+          "enochian_word": "odo",
+          "dee_gloss": "open the"
+        },
+        {
+          "word_order": 181,
+          "enochian_word": "cicle",
+          "dee_gloss": "mysteries of"
+        },
+        {
+          "word_order": 182,
+          "enochian_word": "qaa",
+          "dee_gloss": "your creation"
+        },
+        {
+          "word_order": 183,
+          "enochian_word": "od",
+          "dee_gloss": "and"
+        },
+        {
+          "word_order": 184,
+          "enochian_word": "ozazma",
+          "dee_gloss": "make"
+        },
+        {
+          "word_order": 185,
+          "enochian_word": "plapli",
+          "dee_gloss": "us partakers of undefiled"
+        },
+        {
+          "word_order": 186,
+          "enochian_word": "iadnamad",
+          "dee_gloss": "knowledge"
+        }
+      ],
+      "variants": [
+        {
+          "witness_id": "eebo_casaubon_1659_a37357",
+          "word_or_phrase": "{AETHYR_NAME}",
+          "reading": "LIL (1st Aethyr) .. TEX (30th Aethyr)",
+          "note": "In Sloane MS 3191 and Casaubon 1659, the 19th Call is recited 30 times substituting each Aethyr name to yield 18 + 30 = 48 Claves Angelicae."
+        }
+      ]
+    }
+  ]
+}

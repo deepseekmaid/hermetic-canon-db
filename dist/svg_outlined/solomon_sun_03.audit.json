@@ -1,0 +1,235 @@
+{
+  "entity_id": "solomon:sun:03",
+  "planet": "sun",
+  "pentacle_number": 3,
+  "mathers_plate": "Plate VIII",
+  "mathers_figure": 34,
+  "traditional_purpose": "获取权柄、威望与荣耀，借十二重四字神名 Tetragrammaton 之威能。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#C88A14",
+    "color_name": "yellow",
+    "metal": "gold",
+    "day": "sunday",
+    "medium_note": "太阳日与太阳时，纯金板或金黄墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 34,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.6,
+            -0.6
+          ],
+          [
+            0.6,
+            -0.6
+          ],
+          [
+            0.6,
+            0.6
+          ],
+          [
+            -0.6,
+            0.6
+          ]
+        ],
+        "stroke_width": 2.8,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.6
+          ],
+          [
+            0.6,
+            0.0
+          ],
+          [
+            0.0,
+            0.6
+          ],
+          [
+            -0.6,
+            0.0
+          ]
+        ],
+        "stroke_width": 2.6,
+        "closed": true,
+        "fill_mode": "none"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "יהוה",
+        "x": 0.0,
+        "y": -0.71,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יהוה",
+        "x": 0.71,
+        "y": 0.0,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": 90.0
+      },
+      {
+        "text": "יהוה",
+        "x": 0.0,
+        "y": 0.71,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יהוה",
+        "x": -0.71,
+        "y": 0.0,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": -90.0
+      },
+      {
+        "text": "יהוה",
+        "x": 0.34,
+        "y": -0.34,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": 45.0
+      },
+      {
+        "text": "יהוה",
+        "x": 0.24,
+        "y": -0.24,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": 45.0
+      },
+      {
+        "text": "יהוה",
+        "x": 0.34,
+        "y": 0.34,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": -45.0
+      },
+      {
+        "text": "יהוה",
+        "x": 0.24,
+        "y": 0.24,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": -45.0
+      },
+      {
+        "text": "יהוה",
+        "x": -0.34,
+        "y": 0.34,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": 45.0
+      },
+      {
+        "text": "יהוה",
+        "x": -0.24,
+        "y": 0.24,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": 45.0
+      },
+      {
+        "text": "יהוה",
+        "x": -0.34,
+        "y": -0.34,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": -45.0
+      },
+      {
+        "text": "יהוה",
+        "x": -0.24,
+        "y": -0.24,
+        "font_size_ratio": 0.082,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true,
+        "rotate_deg": -45.0
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate VIII Fig. 34: outer square enclosing an inscribed diamond with the Tetragrammaton 'יהוה' repeated 12 times (4 outer sides + 8 along diamond edges)."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate VIII, Fig. 34",
+  "resolved_outer_text": "מלכותך מלכות כל עלמים וממשלתך בכל דור ודור",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.145.13",
+      "mathers_citation": "Psalm cxlv. 13 (cf. Daniel iv. 34)",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "מלכותך מלכות כל עלמים וממשלתך בכל דור ודור",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC Ps.145.13 对应拉丁抄本 Regnum... omnium saeculorum。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.2821
+}

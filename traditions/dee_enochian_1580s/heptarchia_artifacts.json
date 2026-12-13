@@ -1,0 +1,1046 @@
+{
+  "tradition_id": "dee_enochian_1580s",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "artifacts": [
+    {
+      "entity_id": "enochian:heptarchia:tabula_sancta",
+      "artifact_type": "holy_table",
+      "name": "Tabula Sancta (Holy Table of Practice)",
+      "planet": "all",
+      "weekday": "All Days",
+      "king_name": "All Seven Kings",
+      "prince_name": "All Seven Princes",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3188, fol. 95r & BL Sloane MS 3191, De Heptarchia Mystica (Tabula Sancta)",
+      "plate_source": "holytab_closer_corrected.jpg",
+      "plate_sha256": "b5d08899f44fda932d9661aa610fd5df0850304a114cf714939bbdf47e6c4797",
+      "inscription_text": "OSONSSL · 12x7 KINGS & PRINCES MATRIX · 3x4 HEART SQUARE",
+      "description": "John Dee's two-cubit square Holy Table bordered by the 21-letter perimeter ('osonssl...' in fronte tabulae), enclosing the 12x7 table of the Seven Kings and Seven Princes (omitting initial B) around the central 3x4 heart square and flanked by the Seven Ensigns of Creation.",
+      "primitives": [
+        {
+          "type": "rect",
+          "x": -0.86,
+          "y": -0.86,
+          "width": 1.72,
+          "height": 1.72,
+          "fill": "none",
+          "stroke_width": 0.032,
+          "note": "Outer Holy Table frame (2 cubits square)"
+        },
+        {
+          "type": "rect",
+          "x": -0.72,
+          "y": -0.72,
+          "width": 1.44,
+          "height": 1.44,
+          "fill": "none",
+          "stroke_width": 0.022,
+          "note": "Inner perimeter band holding 21-letter border (osonssl...)"
+        },
+        {
+          "type": "rect",
+          "x": -0.54,
+          "y": -0.34,
+          "width": 1.08,
+          "height": 0.68,
+          "fill": "none",
+          "stroke_width": 0.024,
+          "note": "Central 12x7 Tabula Sancta matrix frame"
+        },
+        {
+          "type": "rect",
+          "x": -0.22,
+          "y": -0.17,
+          "width": 0.44,
+          "height": 0.34,
+          "fill": "none",
+          "stroke_width": 0.03,
+          "note": "Inner 3x4 heart square (12 core letters)"
+        },
+        {
+          "type": "line",
+          "x1": -0.45,
+          "y1": -0.34,
+          "x2": -0.45,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.36,
+          "y1": -0.34,
+          "x2": -0.36,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.27,
+          "y1": -0.34,
+          "x2": -0.27,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.18,
+          "y1": -0.34,
+          "x2": -0.18,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.09,
+          "y1": -0.34,
+          "x2": -0.09,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.34,
+          "x2": 0.0,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.09,
+          "y1": -0.34,
+          "x2": 0.09,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.18,
+          "y1": -0.34,
+          "x2": 0.18,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.27,
+          "y1": -0.34,
+          "x2": 0.27,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.36,
+          "y1": -0.34,
+          "x2": 0.36,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": 0.45,
+          "y1": -0.34,
+          "x2": 0.45,
+          "y2": 0.34,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": -0.2429,
+          "x2": 0.54,
+          "y2": -0.2429,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": -0.1457,
+          "x2": 0.54,
+          "y2": -0.1457,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": -0.0486,
+          "x2": 0.54,
+          "y2": -0.0486,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": 0.0486,
+          "x2": 0.54,
+          "y2": 0.0486,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": 0.1457,
+          "x2": 0.54,
+          "y2": 0.1457,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "line",
+          "x1": -0.54,
+          "y1": 0.2429,
+          "x2": 0.54,
+          "y2": 0.2429,
+          "stroke_width": 0.01
+        },
+        {
+          "type": "rect",
+          "x": -0.85,
+          "y": -0.85,
+          "width": 0.12,
+          "height": 0.12,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "rect",
+          "x": -0.85,
+          "y": 0.73,
+          "width": 0.12,
+          "height": 0.12,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "rect",
+          "x": 0.73,
+          "y": -0.85,
+          "width": 0.12,
+          "height": 0.12,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "rect",
+          "x": 0.73,
+          "y": 0.73,
+          "width": 0.12,
+          "height": 0.12,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": -0.42,
+          "cy": -0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": -0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": 0.42,
+          "cy": -0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": -0.48,
+          "cy": 0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": -0.16,
+          "cy": 0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": 0.16,
+          "cy": 0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        },
+        {
+          "type": "circle",
+          "cx": 0.48,
+          "cy": 0.53,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.018
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:pele_ring",
+      "artifact_type": "ring",
+      "name": "Annulus Pele (Ring of Solomon / Pele Ring)",
+      "planet": "all",
+      "weekday": "All Days",
+      "king_name": "All Seven Kings",
+      "prince_name": "All Seven Princes",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "Bodleian Ashmole MS 1790, fol. 27rb & BL Sloane MS 3191, De Heptarchia Mystica (Cap. 2)",
+      "plate_source": "pele_ring_Ash1790_27rb.jpg",
+      "plate_sha256": "505e53bf5314a89f69df696a43fc51e7baa31eb1b780e0a548a34aedb3a75544",
+      "inscription_text": "P E | L E  (PELE — 'He who worketh wonders')",
+      "description": "The golden Ring of Solomon revealed by Archangel Michael, featuring a circular band with central square bezel quartered by a cross into four cells holding P, E, L, E (PELE), with the characteristic V-chevron band-mounts on the ring shoulders.",
+      "primitives": [
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": 0.12,
+          "r": 0.68,
+          "fill": "none",
+          "stroke_width": 0.042,
+          "note": "Outer gold ring hoop"
+        },
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": 0.12,
+          "r": 0.5,
+          "fill": "none",
+          "stroke_width": 0.032,
+          "note": "Inner gold ring hoop"
+        },
+        {
+          "type": "rect",
+          "x": -0.34,
+          "y": -0.82,
+          "width": 0.68,
+          "height": 0.58,
+          "fill": "#f8f4e8",
+          "stroke_width": 0.038,
+          "note": "Square bezel plate at crown of ring"
+        },
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.82,
+          "x2": 0.0,
+          "y2": -0.24,
+          "stroke_width": 0.028,
+          "note": "Bezel vertical divider"
+        },
+        {
+          "type": "line",
+          "x1": -0.34,
+          "y1": -0.53,
+          "x2": 0.34,
+          "y2": -0.53,
+          "stroke_width": 0.028,
+          "note": "Bezel horizontal divider"
+        },
+        {
+          "type": "path",
+          "d": "M -0.22 -0.58 L -0.22 -0.76 L -0.11 -0.76 Q -0.05 -0.76 -0.05 -0.70 Q -0.05 -0.64 -0.11 -0.64 L -0.22 -0.64",
+          "fill": "none",
+          "stroke_width": 0.026,
+          "note": "Letter P"
+        },
+        {
+          "type": "path",
+          "d": "M 0.22 -0.76 L 0.09 -0.76 L 0.09 -0.58 L 0.22 -0.58 M 0.09 -0.67 L 0.19 -0.67",
+          "fill": "none",
+          "stroke_width": 0.026,
+          "note": "Letter E (upper)"
+        },
+        {
+          "type": "path",
+          "d": "M -0.22 -0.47 L -0.22 -0.30 L -0.08 -0.30",
+          "fill": "none",
+          "stroke_width": 0.026,
+          "note": "Letter L"
+        },
+        {
+          "type": "path",
+          "d": "M 0.22 -0.47 L 0.09 -0.47 L 0.09 -0.30 L 0.22 -0.30 M 0.09 -0.385 L 0.19 -0.385",
+          "fill": "none",
+          "stroke_width": 0.026,
+          "note": "Letter E (lower)"
+        },
+        {
+          "type": "path",
+          "d": "M -0.58 -0.22 L -0.46 -0.36 L -0.34 -0.24",
+          "fill": "none",
+          "stroke_width": 0.026
+        },
+        {
+          "type": "path",
+          "d": "M 0.58 -0.22 L 0.46 -0.36 L 0.34 -0.24",
+          "fill": "none",
+          "stroke_width": 0.026
+        },
+        {
+          "type": "path",
+          "d": "M -0.10 0.66 L 0.0 0.78 L 0.10 0.66",
+          "fill": "none",
+          "stroke_width": 0.024
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_sunday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Sunday — King Bobogel & Prince Bornogo",
+      "planet": "sun",
+      "weekday": "Sunday",
+      "king_name": "Bobogel",
+      "prince_name": "Bornogo",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 46v (Sunday)",
+      "plate_source": "hm8.jpg",
+      "plate_sha256": "3f3bc8d45571408eb696a3bff42e69646368db739c1cf5592c8dccec446c5bc5",
+      "inscription_text": "BOBOGEL · BORNOGO · AUE (SUNDAY / SOL)",
+      "description": "Planetary Ensign of Sunday for King Bobogel and Prince Bornogo (Sloane MS 3191 fol. 46v): domed vertical standard with twin descending outer struts, double horizontal tie-bars, lower fork, and central 'Aue' glyph.",
+      "primitives": [
+        {
+          "type": "path",
+          "d": "M -0.36 -0.22 Q -0.36 -0.78 0.0 -0.78 Q 0.36 -0.78 0.36 -0.22",
+          "fill": "none",
+          "stroke_width": 0.042,
+          "note": "Upper solar arch dome"
+        },
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.78,
+          "x2": 0.0,
+          "y2": 0.76,
+          "stroke_width": 0.04,
+          "note": "Central axial pillar"
+        },
+        {
+          "type": "line",
+          "x1": -0.36,
+          "y1": -0.22,
+          "x2": -0.58,
+          "y2": 0.56,
+          "stroke_width": 0.034,
+          "note": "Left splayed strut"
+        },
+        {
+          "type": "line",
+          "x1": 0.36,
+          "y1": -0.22,
+          "x2": 0.58,
+          "y2": 0.56,
+          "stroke_width": 0.034,
+          "note": "Right splayed strut"
+        },
+        {
+          "type": "line",
+          "x1": -0.44,
+          "y1": 0.06,
+          "x2": 0.44,
+          "y2": 0.06,
+          "stroke_width": 0.034,
+          "note": "Upper cross-bar"
+        },
+        {
+          "type": "line",
+          "x1": -0.52,
+          "y1": 0.34,
+          "x2": 0.52,
+          "y2": 0.34,
+          "stroke_width": 0.032,
+          "note": "Lower cross-bar"
+        },
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": -0.46,
+          "r": 0.13,
+          "fill": "none",
+          "stroke_width": 0.028,
+          "note": "Inner solar disc"
+        },
+        {
+          "type": "path",
+          "d": "M -0.18 0.76 L 0.0 0.56 L 0.18 0.76",
+          "fill": "none",
+          "stroke_width": 0.034,
+          "note": "Base chevron finial"
+        },
+        {
+          "type": "circle",
+          "cx": -0.58,
+          "cy": 0.56,
+          "r": 0.055,
+          "fill": "none",
+          "stroke_width": 0.024
+        },
+        {
+          "type": "circle",
+          "cx": 0.58,
+          "cy": 0.56,
+          "r": 0.055,
+          "fill": "none",
+          "stroke_width": 0.024
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_monday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Monday — King Blumaza & Prince Bralges",
+      "planet": "moon",
+      "weekday": "Monday",
+      "king_name": "Blumaza",
+      "prince_name": "Bralges",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49v (Monday)",
+      "plate_source": "hm25.jpg",
+      "plate_sha256": "d7e92f77054de3ee4de9c93f709eff1b743b4e1ff758d27547b80bf89e3ccb23",
+      "inscription_text": "BLUMAZA · BRALGES · ILE / ME / SE (MONDAY / LUNA)",
+      "description": "Planetary Ensign of Monday for King Blumaza and Prince Bralges (Sloane MS 3191 fol. 49v): three-tiered diagonal zigzag sceptre with paired crosslets and inscribed lunar syllables Ile, me, se.",
+      "primitives": [
+        {
+          "type": "path",
+          "d": "M -0.46 -0.74 L 0.34 -0.42 L -0.38 -0.06 L 0.42 0.28 L -0.34 0.72",
+          "fill": "none",
+          "stroke_width": 0.044,
+          "note": "Primary triple-bent zigzag sceptre"
+        },
+        {
+          "type": "line",
+          "x1": -0.58,
+          "y1": -0.6,
+          "x2": -0.3,
+          "y2": -0.84,
+          "stroke_width": 0.032,
+          "note": "Upper left crosslet"
+        },
+        {
+          "type": "line",
+          "x1": 0.22,
+          "y1": -0.56,
+          "x2": 0.46,
+          "y2": -0.28,
+          "stroke_width": 0.032,
+          "note": "Upper right cross-bar"
+        },
+        {
+          "type": "line",
+          "x1": -0.52,
+          "y1": -0.18,
+          "x2": -0.24,
+          "y2": 0.08,
+          "stroke_width": 0.032,
+          "note": "Middle left cross-bar"
+        },
+        {
+          "type": "line",
+          "x1": 0.28,
+          "y1": 0.14,
+          "x2": 0.56,
+          "y2": 0.42,
+          "stroke_width": 0.032,
+          "note": "Lower right cross-bar"
+        },
+        {
+          "type": "path",
+          "d": "M -0.50 0.64 Q -0.34 0.86 -0.18 0.64",
+          "fill": "none",
+          "stroke_width": 0.034,
+          "note": "Lower lunar crescent foot"
+        },
+        {
+          "type": "circle",
+          "cx": -0.46,
+          "cy": -0.74,
+          "r": 0.06,
+          "fill": "none",
+          "stroke_width": 0.024
+        },
+        {
+          "type": "circle",
+          "cx": 0.42,
+          "cy": 0.28,
+          "r": 0.06,
+          "fill": "none",
+          "stroke_width": 0.024
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_tuesday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Tuesday — King Babalel & Prince Befafes",
+      "planet": "mars",
+      "weekday": "Tuesday",
+      "king_name": "Babalel",
+      "prince_name": "Befafes",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 47v (Tuesday)",
+      "plate_source": "hm11.jpg",
+      "plate_sha256": "4993fe7f11a549e41e75ae6094ad0a356b327e08aa8c7b43da4983906d749e59",
+      "inscription_text": "BABALEL · BEFAFES · M / LIBA (TUESDAY / MARS)",
+      "description": "Planetary Ensign of Tuesday for King Babalel and Prince Befafes (Sloane MS 3191 fol. 47v): pointed martial spear-blade crest, M-shaped twin prongs, horizontal guard-bar, and hooked lower trident foot.",
+      "primitives": [
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.78,
+          "x2": 0.0,
+          "y2": 0.72,
+          "stroke_width": 0.042,
+          "note": "Central martial spear shaft"
+        },
+        {
+          "type": "polygon",
+          "points": [
+            [
+              0.0,
+              -0.82
+            ],
+            [
+              -0.26,
+              -0.36
+            ],
+            [
+              0.26,
+              -0.36
+            ]
+          ],
+          "fill": "none",
+          "stroke_width": 0.036,
+          "note": "Upper triangular spearhead"
+        },
+        {
+          "type": "path",
+          "d": "M -0.52 0.14 L -0.52 -0.22 L -0.26 0.02 L 0.0 -0.22 L 0.26 0.02 L 0.52 -0.22 L 0.52 0.14",
+          "fill": "none",
+          "stroke_width": 0.036,
+          "note": "Double-M martial cross-guard"
+        },
+        {
+          "type": "line",
+          "x1": -0.44,
+          "y1": 0.34,
+          "x2": 0.44,
+          "y2": 0.34,
+          "stroke_width": 0.034,
+          "note": "Lower horizontal bar"
+        },
+        {
+          "type": "path",
+          "d": "M -0.32 0.54 Q 0.0 0.86 0.32 0.54",
+          "fill": "none",
+          "stroke_width": 0.036,
+          "note": "Curved maritime hook at base"
+        },
+        {
+          "type": "circle",
+          "cx": -0.52,
+          "cy": 0.14,
+          "r": 0.055,
+          "fill": "none",
+          "stroke_width": 0.024
+        },
+        {
+          "type": "circle",
+          "cx": 0.52,
+          "cy": 0.14,
+          "r": 0.055,
+          "fill": "none",
+          "stroke_width": 0.024
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_wednesday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Wednesday — King Bnaspol & Prince Blisdon",
+      "planet": "mercury",
+      "weekday": "Wednesday",
+      "king_name": "Bnaspol",
+      "prince_name": "Blisdon",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48v (Wednesday)",
+      "plate_source": "hm17.jpg",
+      "plate_sha256": "a8a9e8c5bd2ba524b5f47235ce5fc2b1035e11c9abfd40462484e83887955124",
+      "inscription_text": "BNASPOL · BLISDON · AN (WEDNESDAY / MERCURY)",
+      "description": "Planetary Ensign of Wednesday for King Bnaspol and Prince Blisdon (Sloane MS 3191 fol. 48v): double-arched subterranean hood enclosing the 'An' vault, central key-pillar, and symmetrical outward scrolled hooks.",
+      "primitives": [
+        {
+          "type": "path",
+          "d": "M -0.58 0.48 L -0.58 -0.18 Q -0.58 -0.78 0.0 -0.78 Q 0.58 -0.78 0.58 -0.18 L 0.58 0.48",
+          "fill": "none",
+          "stroke_width": 0.042,
+          "note": "Outer arched hood"
+        },
+        {
+          "type": "path",
+          "d": "M -0.36 0.48 L -0.36 -0.14 Q -0.36 -0.54 0.0 -0.54 Q 0.36 -0.54 0.36 -0.14 L 0.36 0.48",
+          "fill": "none",
+          "stroke_width": 0.032,
+          "note": "Inner concentric vault"
+        },
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.54,
+          "x2": 0.0,
+          "y2": 0.74,
+          "stroke_width": 0.036,
+          "note": "Central key shaft"
+        },
+        {
+          "type": "line",
+          "x1": -0.58,
+          "y1": 0.16,
+          "x2": 0.58,
+          "y2": 0.16,
+          "stroke_width": 0.03,
+          "note": "Mid-arch tie bar"
+        },
+        {
+          "type": "path",
+          "d": "M -0.58 0.48 Q -0.74 0.64 -0.54 0.74",
+          "fill": "none",
+          "stroke_width": 0.034,
+          "note": "Left outward scroll"
+        },
+        {
+          "type": "path",
+          "d": "M 0.58 0.48 Q 0.74 0.64 0.54 0.74",
+          "fill": "none",
+          "stroke_width": 0.034,
+          "note": "Right outward scroll"
+        },
+        {
+          "type": "line",
+          "x1": -0.18,
+          "y1": 0.62,
+          "x2": 0.18,
+          "y2": 0.62,
+          "stroke_width": 0.032,
+          "note": "Key bit cross-bar"
+        },
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": -0.78,
+          "r": 0.065,
+          "fill": "none",
+          "stroke_width": 0.026
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_thursday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Thursday — King Bynepor & Prince Butmono",
+      "planet": "jupiter",
+      "weekday": "Thursday",
+      "king_name": "Bynepor",
+      "prince_name": "Butmono",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48r (Thursday)",
+      "plate_source": "hm14.jpg",
+      "plate_sha256": "52664b6149c34648d4d6f832a3cdee3a8996e63060bd6088b7c46c38a5bad52d",
+      "inscription_text": "BYNEPOR · BUTMONO · IZED / ROCLE (THURSDAY / JUPITER)",
+      "description": "Planetary Ensign of Thursday for King Bynepor and Prince Butmono (Sloane MS 3191 fol. 48r): horned swallowtail pennant banner flying right from a tall staff, crowned with curved jovian horns and inscribed Ized / Rocle.",
+      "primitives": [
+        {
+          "type": "line",
+          "x1": -0.46,
+          "y1": -0.78,
+          "x2": -0.46,
+          "y2": 0.78,
+          "stroke_width": 0.044,
+          "note": "Left vertical banner staff"
+        },
+        {
+          "type": "path",
+          "d": "M -0.46 -0.56 L 0.58 -0.40 L 0.24 -0.10 L 0.58 0.20 L -0.46 0.34",
+          "fill": "none",
+          "stroke_width": 0.04,
+          "note": "Swallowtail horned pennant outline"
+        },
+        {
+          "type": "path",
+          "d": "M -0.68 -0.64 Q -0.46 -0.92 -0.24 -0.64",
+          "fill": "none",
+          "stroke_width": 0.036,
+          "note": "Crowning jovian horn arc"
+        },
+        {
+          "type": "line",
+          "x1": -0.46,
+          "y1": -0.1,
+          "x2": 0.24,
+          "y2": -0.1,
+          "stroke_width": 0.03,
+          "note": "Central horizontal pennant rib"
+        },
+        {
+          "type": "line",
+          "x1": -0.64,
+          "y1": 0.54,
+          "x2": -0.28,
+          "y2": 0.54,
+          "stroke_width": 0.034,
+          "note": "Lower staff cross-bar"
+        },
+        {
+          "type": "circle",
+          "cx": -0.12,
+          "cy": -0.28,
+          "r": 0.075,
+          "fill": "none",
+          "stroke_width": 0.026
+        },
+        {
+          "type": "circle",
+          "cx": -0.12,
+          "cy": 0.08,
+          "r": 0.075,
+          "fill": "none",
+          "stroke_width": 0.026
+        },
+        {
+          "type": "circle",
+          "cx": 0.58,
+          "cy": -0.4,
+          "r": 0.05,
+          "fill": "none",
+          "stroke_width": 0.024
+        },
+        {
+          "type": "circle",
+          "cx": 0.58,
+          "cy": 0.2,
+          "r": 0.05,
+          "fill": "none",
+          "stroke_width": 0.024
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_friday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Friday — King Baligon & Prince Bagenol",
+      "planet": "venus",
+      "weekday": "Friday",
+      "king_name": "Baligon",
+      "prince_name": "Bagenol",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r (Friday)",
+      "plate_source": "hm23.jpg",
+      "plate_sha256": "13f03e9c4a803e94c8df776f3f7cb82809472e804c9a5e383fb4e9ffdfcab757",
+      "inscription_text": "BALIGON · BAGENOL · EL (FRIDAY / VENUS)",
+      "description": "Planetary Ensign of Friday for King Baligon (Carmara) and Prince Bagenol (Sloane MS 3191 fol. 49r): right-angled triangular ensign with interior parallel rib, perpendicular brace, corner rings, and inscribed 'el'.",
+      "primitives": [
+        {
+          "type": "polygon",
+          "points": [
+            [
+              -0.56,
+              -0.68
+            ],
+            [
+              -0.56,
+              0.62
+            ],
+            [
+              0.64,
+              0.62
+            ]
+          ],
+          "fill": "none",
+          "stroke_width": 0.044,
+          "note": "Primary right-angled triangular ensign"
+        },
+        {
+          "type": "line",
+          "x1": -0.34,
+          "y1": -0.3,
+          "x2": 0.34,
+          "y2": 0.42,
+          "stroke_width": 0.032,
+          "note": "Interior hypotenuse rib"
+        },
+        {
+          "type": "line",
+          "x1": -0.56,
+          "y1": 0.14,
+          "x2": 0.12,
+          "y2": 0.14,
+          "stroke_width": 0.03,
+          "note": "Interior horizontal chord"
+        },
+        {
+          "type": "line",
+          "x1": -0.18,
+          "y1": -0.26,
+          "x2": -0.18,
+          "y2": 0.62,
+          "stroke_width": 0.03,
+          "note": "Interior vertical strut"
+        },
+        {
+          "type": "circle",
+          "cx": -0.56,
+          "cy": -0.68,
+          "r": 0.075,
+          "fill": "none",
+          "stroke_width": 0.028,
+          "note": "Apex terminal ring"
+        },
+        {
+          "type": "circle",
+          "cx": -0.56,
+          "cy": 0.62,
+          "r": 0.075,
+          "fill": "none",
+          "stroke_width": 0.028,
+          "note": "Right-angle corner ring"
+        },
+        {
+          "type": "circle",
+          "cx": 0.64,
+          "cy": 0.62,
+          "r": 0.075,
+          "fill": "none",
+          "stroke_width": 0.028,
+          "note": "Base right terminal ring"
+        },
+        {
+          "type": "line",
+          "x1": -0.56,
+          "y1": 0.62,
+          "x2": -0.74,
+          "y2": 0.78,
+          "stroke_width": 0.03,
+          "note": "Corner spur"
+        }
+      ]
+    },
+    {
+      "entity_id": "enochian:heptarchia:sigillum_saturday",
+      "artifact_type": "planetary_ensign",
+      "name": "Ensign of Saturday — King Bnapsen & Prince Brorges",
+      "planet": "saturn",
+      "weekday": "Saturday",
+      "king_name": "Bnapsen",
+      "prince_name": "Brorges",
+      "witness_id": "bl_sloane_ms_3191_dee",
+      "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r (Saturday)",
+      "plate_source": "hm20.jpg",
+      "plate_sha256": "9ecbe6b6edff39a79c4b309cbb75ade68570904b171cfe4f058bf72da4e39e2e",
+      "inscription_text": "BNAPSEN · BRORGES · HAGONEL (SATURDAY / SATURN)",
+      "description": "Planetary Ensign of Saturday for King Bnapsen and Prince Brorges (Sloane MS 3191 fol. 49r): architectural canopy frame inscribed HAGONEL, surmounted by a saltire-crossed circular crest and resting on twin stepped columns.",
+      "primitives": [
+        {
+          "type": "circle",
+          "cx": 0.0,
+          "cy": -0.64,
+          "r": 0.16,
+          "fill": "none",
+          "stroke_width": 0.036,
+          "note": "Crowning circular crest"
+        },
+        {
+          "type": "line",
+          "x1": -0.11,
+          "y1": -0.75,
+          "x2": 0.11,
+          "y2": -0.53,
+          "stroke_width": 0.028,
+          "note": "Saltire diagonal 1"
+        },
+        {
+          "type": "line",
+          "x1": 0.11,
+          "y1": -0.75,
+          "x2": -0.11,
+          "y2": -0.53,
+          "stroke_width": 0.028,
+          "note": "Saltire diagonal 2"
+        },
+        {
+          "type": "line",
+          "x1": 0.0,
+          "y1": -0.48,
+          "x2": 0.0,
+          "y2": -0.32,
+          "stroke_width": 0.036,
+          "note": "Crest neck"
+        },
+        {
+          "type": "rect",
+          "x": -0.56,
+          "y": -0.32,
+          "width": 1.12,
+          "height": 0.42,
+          "fill": "none",
+          "stroke_width": 0.04,
+          "note": "HAGONEL canopy lintel panel"
+        },
+        {
+          "type": "line",
+          "x1": -0.44,
+          "y1": 0.1,
+          "x2": -0.44,
+          "y2": 0.72,
+          "stroke_width": 0.04,
+          "note": "Left canopy pillar"
+        },
+        {
+          "type": "line",
+          "x1": 0.44,
+          "y1": 0.1,
+          "x2": 0.44,
+          "y2": 0.72,
+          "stroke_width": 0.04,
+          "note": "Right canopy pillar"
+        },
+        {
+          "type": "line",
+          "x1": -0.62,
+          "y1": 0.72,
+          "x2": -0.26,
+          "y2": 0.72,
+          "stroke_width": 0.036,
+          "note": "Left plinth"
+        },
+        {
+          "type": "line",
+          "x1": 0.26,
+          "y1": 0.72,
+          "x2": 0.62,
+          "y2": 0.72,
+          "stroke_width": 0.036,
+          "note": "Right plinth"
+        },
+        {
+          "type": "path",
+          "d": "M -0.44 0.36 Q 0.0 0.14 0.44 0.36",
+          "fill": "none",
+          "stroke_width": 0.03,
+          "note": "Interior arch span"
+        }
+      ]
+    }
+  ]
+}

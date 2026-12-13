@@ -1,0 +1,985 @@
+[
+  {
+    "entity_id": "solomon:mercury:01",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mercury",
+    "pentacle_number": 1,
+    "mathers_plate": "Plate X",
+    "mathers_figure": 44,
+    "traditional_purpose": "召请穹苍之下所属之水星灵体。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#6B2D8C",
+      "color_name": "purple",
+      "metal": "mercury_alloy",
+      "day": "wednesday",
+      "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "angelic_names",
+      "literal_entries": [
+        "יקהאל",
+        "אגיאל"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 44,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": -0.72,
+          "x2": 0.4232,
+          "y2": 0.5825,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": 0.6848,
+          "y1": -0.2225,
+          "x2": -0.4232,
+          "y2": 0.5825,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": 0.4232,
+          "y1": 0.5825,
+          "x2": -0.6848,
+          "y2": -0.2225,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": -0.4232,
+          "y1": 0.5825,
+          "x2": 0.0,
+          "y2": -0.72,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": -0.6848,
+          "y1": -0.2225,
+          "x2": 0.6848,
+          "y2": -0.2225,
+          "stroke_width": 2.6
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "א",
+          "x": 0.0,
+          "y": -0.44,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ג",
+          "x": 0.4185,
+          "y": -0.136,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": 0.2586,
+          "y": 0.356,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": -0.2586,
+          "y": 0.356,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ל",
+          "x": -0.4185,
+          "y": -0.136,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.4467,
+          "y": -0.6149,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": 0.7228,
+          "y": 0.2349,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": 0.0,
+          "y": 0.76,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "כ",
+          "x": -0.7228,
+          "y": 0.2349,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ל",
+          "x": -0.4467,
+          "y": -0.6149,
+          "font_size_ratio": 0.095,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate X, Fig. 44",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate X Fig. 44: {5/2} pentagram with inner point letters 'א/ג/א/י/ל' and outer recess letters 'ה/י/א/כ/ל' (forming Yekahel) positioned safely at r=0.76 (<=0.86)."
+    }
+  },
+  {
+    "entity_id": "solomon:mercury:02",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mercury",
+    "pentacle_number": 2,
+    "mathers_plate": "Plate X",
+    "mathers_figure": 45,
+    "traditional_purpose": "召请 Boel 等水星灵体，主应答迅捷与非常规事务之成就。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#6B2D8C",
+      "color_name": "purple",
+      "metal": "mercury_alloy",
+      "day": "wednesday",
+      "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "angelic_names",
+      "literal_entries": [
+        "בואל"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 45,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": -0.76,
+          "y1": -0.14,
+          "x2": 0.76,
+          "y2": -0.14,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.76,
+          "y1": 0.14,
+          "x2": 0.76,
+          "y2": 0.14,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": -0.14,
+          "x2": 0.0,
+          "y2": 0.14,
+          "stroke_width": 2.2
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "בואל",
+          "x": -0.34,
+          "y": 0.01,
+          "font_size_ratio": 0.135,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יבב",
+          "x": 0.34,
+          "y": 0.01,
+          "font_size_ratio": 0.135,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": 0.0,
+          "y": -0.52,
+          "font_size_ratio": 0.135,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ו",
+          "x": 0.62,
+          "y": -0.34,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ל",
+          "x": 0.0,
+          "y": 0.52,
+          "font_size_ratio": 0.135,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ב",
+          "x": -0.62,
+          "y": 0.34,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate X, Fig. 45",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate X Fig. 45: central horizontal spirit-name band bearing 'בואל' (Böel) and 'יבב', flanked by four cardinal letters 'א' (N), 'ו' (E), 'ל' (S), 'ב' (W); placeholder 'כוכב' removed from outer ring."
+    }
+  },
+  {
+    "entity_id": "solomon:mercury:03",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mercury",
+    "pentacle_number": 3,
+    "mathers_plate": "Plate XI",
+    "mathers_figure": 46,
+    "traditional_purpose": "召请受水星统辖之灵体，尤以护符内所书四天使为首。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#6B2D8C",
+      "color_name": "purple",
+      "metal": "mercury_alloy",
+      "day": "wednesday",
+      "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "angelic_names",
+      "literal_entries": [
+        "כוכביאל",
+        "גדוריה",
+        "סבניה",
+        "חכמהיאל"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 46,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0,
+          "y1": -0.72,
+          "x2": 0,
+          "y2": 0.72,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.72,
+          "y1": 0,
+          "x2": 0.72,
+          "y2": 0,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": -0.5091,
+          "x2": 0.5091,
+          "y2": 0.5091,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": 0.5091,
+          "x2": 0.5091,
+          "y2": -0.5091,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.12,
+          "y1": -0.64,
+          "x2": 0.12,
+          "y2": -0.64,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "circle",
+          "cx": -0.12,
+          "cy": -0.64,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.12,
+          "cy": -0.64,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.08,
+          "y1": -0.74,
+          "x2": 0.08,
+          "y2": -0.74,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.44 -0.62 Q 0.58 -0.58 0.62 -0.44",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig46_ne_arc"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.58,
+          "cy": -0.58,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "stroke"
+        },
+        {
+          "kind": "line",
+          "x1": 0.56,
+          "y1": -0.1,
+          "x2": 0.56,
+          "y2": 0.1,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.64,
+          "y1": -0.12,
+          "x2": 0.64,
+          "y2": 0.12,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.72,
+          "y1": -0.08,
+          "x2": 0.72,
+          "y2": 0.08,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.4384,
+          "y1": 0.297,
+          "x2": 0.297,
+          "y2": 0.4384,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.5091,
+          "y1": 0.3394,
+          "x2": 0.3394,
+          "y2": 0.5091,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              -0.08,
+              0.58
+            ],
+            [
+              0.08,
+              0.58
+            ],
+            [
+              0.08,
+              0.74
+            ],
+            [
+              -0.08,
+              0.74
+            ]
+          ],
+          "stroke_width": 2.2,
+          "closed": true,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.44 0.62 Q -0.62 0.60 -0.62 0.44",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig46_sw_hook"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.62,
+          "cy": 0.44,
+          "r": 0.026,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.66,
+          "cy": 0.0,
+          "r": 0.072,
+          "stroke_width": 2.2,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.66,
+          "y1": -0.1,
+          "x2": -0.66,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.54,
+          "y1": -0.54,
+          "x2": -0.66,
+          "y2": -0.48,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": -0.54,
+          "y1": -0.54,
+          "x2": -0.48,
+          "y2": -0.66,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "circle",
+          "cx": -0.66,
+          "cy": -0.48,
+          "r": 0.025,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.48,
+          "cy": -0.66,
+          "r": 0.025,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        }
+      ],
+      "inscriptions": []
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XI, Fig. 46",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XI Fig. 46: 8-spoke wheel of Mercury matching Plate XI Fig. 46 terminals: N double-ringed bar, NE crescent-dot, E triple-bar trident, SE double-cross, S square-loop, SW hooked-crescent, W ringed-cross, NW forked-bar."
+    }
+  },
+  {
+    "entity_id": "solomon:mercury:04",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mercury",
+    "pentacle_number": 4,
+    "mathers_plate": "Plate XI",
+    "mathers_figure": 47,
+    "traditional_purpose": "获取万物之知解、洞察隐秘并差遣传讯灵体 Allatori 履行使命。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#6B2D8C",
+      "color_name": "purple",
+      "metal": "mercury_alloy",
+      "day": "wednesday",
+      "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "latin_formula",
+      "literal_entries": [
+        "Sapientia et virtus in domo eius, et scientia omnium rerum apud eum in saecula saeculorum"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 47,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": -0.8,
+          "x2": 0.4,
+          "y2": 0.6928,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.4,
+          "y1": -0.6928,
+          "x2": 0.0,
+          "y2": 0.8,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.6928,
+          "y1": -0.4,
+          "x2": -0.4,
+          "y2": 0.6928,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.8,
+          "y1": 0.0,
+          "x2": -0.6928,
+          "y2": 0.4,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.6928,
+          "y1": 0.4,
+          "x2": -0.8,
+          "y2": 0.0,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.4,
+          "y1": 0.6928,
+          "x2": -0.6928,
+          "y2": -0.4,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": 0.8,
+          "x2": -0.4,
+          "y2": -0.6928,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.4,
+          "y1": 0.6928,
+          "x2": 0.0,
+          "y2": -0.8,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.6928,
+          "y1": 0.4,
+          "x2": 0.4,
+          "y2": -0.6928,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.8,
+          "y1": 0.0,
+          "x2": 0.6928,
+          "y2": -0.4,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.6928,
+          "y1": -0.4,
+          "x2": 0.8,
+          "y2": 0.0,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.4,
+          "y1": -0.6928,
+          "x2": 0.6928,
+          "y2": 0.4,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": 0.0,
+          "r": 0.24,
+          "stroke_width": 2.4,
+          "fill_mode": "bg"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אל",
+          "x": 0.0,
+          "y": 0.02,
+          "font_size_ratio": 0.135,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": 0.0,
+          "y": -0.64,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.32,
+          "y": -0.5543,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ו",
+          "x": 0.5543,
+          "y": -0.32,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.64,
+          "y": 0.0,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": 0.5543,
+          "y": 0.32,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ד",
+          "x": 0.32,
+          "y": 0.5543,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "נ",
+          "x": 0.0,
+          "y": 0.64,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": -0.32,
+          "y": 0.5543,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": -0.5543,
+          "y": 0.32,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": -0.64,
+          "y": 0.0,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": -0.5543,
+          "y": -0.32,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": -0.32,
+          "y": -0.5543,
+          "font_size_ratio": 0.085,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XI, Fig. 47",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XI Fig. 47: {12/5} dodecagram with central circle inscribed 'אל' (El) and 12 Hebrew letters in the twelve star bays."
+    }
+  },
+  {
+    "entity_id": "solomon:mercury:05",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mercury",
+    "pentacle_number": 5,
+    "mathers_plate": "Plate XI",
+    "mathers_figure": 48,
+    "traditional_purpose": "统御水星灵体，开启一切紧闭之门户，无物可阻。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#6B2D8C",
+      "color_name": "purple",
+      "metal": "mercury_alloy",
+      "day": "wednesday",
+      "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.24.7",
+          "mathers_citation": "Psalm xxiv. 7",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 均为 24:7。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 48,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": -0.76,
+          "x2": 0.0,
+          "y2": 0.76,
+          "stroke_width": 3.0
+        },
+        {
+          "kind": "line",
+          "x1": -0.76,
+          "y1": 0.0,
+          "x2": 0.76,
+          "y2": 0.0,
+          "stroke_width": 3.0
+        },
+        {
+          "kind": "line",
+          "x1": -0.08,
+          "y1": -0.76,
+          "x2": 0.08,
+          "y2": -0.76,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": -0.08,
+          "y1": 0.76,
+          "x2": 0.08,
+          "y2": 0.76,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": -0.76,
+          "y1": -0.08,
+          "x2": -0.76,
+          "y2": 0.08,
+          "stroke_width": 2.6
+        },
+        {
+          "kind": "line",
+          "x1": 0.76,
+          "y1": -0.08,
+          "x2": 0.76,
+          "y2": 0.08,
+          "stroke_width": 2.6
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אב",
+          "x": -0.34,
+          "y": -0.32,
+          "font_size_ratio": 0.165,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אל",
+          "x": 0.34,
+          "y": -0.32,
+          "font_size_ratio": 0.165,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "וה",
+          "x": -0.34,
+          "y": 0.36,
+          "font_size_ratio": 0.165,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יה",
+          "x": 0.34,
+          "y": 0.36,
+          "font_size_ratio": 0.165,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XI, Fig. 48",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XI Fig. 48: 4-quadrant flared Greek cross with 'אל' (TR), 'אב' (TL) forming 'אל אב', and 'יה' (BR), 'וה' (BL) forming 'יהוה' (fixing prior 'דד' error)."
+    }
+  }
+]

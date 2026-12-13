@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:pele_ring",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "ring",
+  "name": "Annulus Pele (Ring of Solomon / Pele Ring)",
+  "planet": "all",
+  "weekday": "All Days",
+  "king_name": "All Seven Kings",
+  "prince_name": "All Seven Princes",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "Bodleian Ashmole MS 1790, fol. 27rb & BL Sloane MS 3191, De Heptarchia Mystica (Cap. 2)",
+  "plate_source": "pele_ring_Ash1790_27rb.jpg",
+  "plate_sha256": "505e53bf5314a89f69df696a43fc51e7baa31eb1b780e0a548a34aedb3a75544",
+  "primitives_sha256": "766fc2e8339679dccd31449932b75ae132d6cd484d662c57b45130158c6fff3a",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4146,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        186.355,
+        68.561,
+        616.055,
+        161.047
+      ],
+      "glyph_count": 35
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        221.097,
+        665.907,
+        580.802,
+        730.338
+      ],
+      "glyph_count": 33
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        142.582,
+        776.435,
+        657.324,
+        787.04
+      ],
+      "glyph_count": 78
+    }
+  ],
+  "svg_file": "enochian_heptarchia_pele_ring.svg",
+  "svg_sha256": "4cea010d232e62f92c4d0e0f48e46202a3ba0f58b9785808cb794591802762ac"
+}

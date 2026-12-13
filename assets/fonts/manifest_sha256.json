@@ -1,0 +1,54 @@
+{
+  "total_files": 6,
+  "total_bytes": 1702036,
+  "fonts": [
+    {
+      "filename": "NotoSerifHebrew-Regular.ttf",
+      "bytes": 30288,
+      "sha256": "dfd5a6aefe97a99f68fe43388342913d50bb9fbf6d3afc4d2c7725661bc4a2b1",
+      "source_url": "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSerifHebrew/hinted/ttf/NotoSerifHebrew-Regular.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "hebrew_square_regular"
+    },
+    {
+      "filename": "NotoSerifHebrew-Bold.ttf",
+      "bytes": 31024,
+      "sha256": "9dc92fcff313103397ec593cfda58e68f88ee71ff2d4a32aa9cff5a8b2725ea1",
+      "source_url": "https://raw.githubusercontent.com/notofonts/notofonts.github.io/main/fonts/NotoSerifHebrew/hinted/ttf/NotoSerifHebrew-Bold.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "hebrew_square_bold"
+    },
+    {
+      "filename": "EBGaramond-Regular.ttf",
+      "bytes": 627304,
+      "sha256": "2028dc06d3c130b4761693481436a32a8e35ed500bf58c25c53de004106125b8",
+      "source_url": "https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-Regular.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "latin_serif_regular"
+    },
+    {
+      "filename": "EBGaramond-Bold.ttf",
+      "bytes": 687396,
+      "sha256": "0cfed122e51e3fd44ccedaef7637efed6d5bdc4ad89a6117d70241510309a186",
+      "source_url": "https://raw.githubusercontent.com/octaviopardo/EBGaramond12/master/fonts/ttf/EBGaramond-Bold.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "latin_serif_bold"
+    },
+    {
+      "filename": "NotoSansRunic-Regular.ttf",
+      "bytes": 55800,
+      "sha256": "615b6c1166a8c51816dc1536784acbf486547e3bed03dbfdd70910e10066793b",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansrunic/NotoSansRunic-Regular.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "old_norse_runic"
+    },
+    {
+      "filename": "JetBrainsMono-Regular.ttf",
+      "bytes": 270224,
+      "sha256": "e6fd0d7e91550b3ed2b735d4312474362c4716edc4fc0577a0f61ed782d5aed1",
+      "source_url": "https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Regular.ttf",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "script_role": "monospace_ui"
+    }
+  ]
+}

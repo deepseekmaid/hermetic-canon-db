@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:saturn:03 (Book I, Ch. XVIII, Plate II, Fig. 13) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#1B1B1E" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#1B1B1E" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#1B1B1E" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">עומליאל · ענכיאל · אראוכיה · אנזכיה</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="0.0000" y1="-0.7400" x2="0.0000" y2="0.7400" stroke="#1B1B1E" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.7400" y1="0.0000" x2="0.7400" y2="0.0000" stroke="#1B1B1E" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.5233" y1="-0.5233" x2="0.5233" y2="0.5233" stroke="#1B1B1E" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.5233" y1="0.5233" x2="0.5233" y2="-0.5233" stroke="#1B1B1E" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.0800" y1="-0.7400" x2="0.1000" y2="-0.7400" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.0800" y1="-0.6000" x2="0.0800" y2="-0.6000" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <circle cx="-0.0800" cy="-0.6000" r="0.0220" fill="#FAF6EE" stroke="#1B1B1E" stroke-width="0.005017" data-role="inner_primitive"/>
+    <circle cx="0.1000" cy="-0.7400" r="0.0220" fill="#FAF6EE" stroke="#1B1B1E" stroke-width="0.005017" data-role="inner_primitive"/>
+    <path d="M 0.34 -0.58 L 0.56 -0.44 L 0.38 -0.34 L 0.52 -0.58" fill="none" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig13_ne_seal"/>
+    <path d="M 0.74 -0.10 Q 0.56 -0.10 0.56 0.0 Q 0.56 0.10 0.74 0.10" fill="none" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig13_e_trident"/>
+    <line x1="0.5600" y1="0.0000" x2="0.7600" y2="0.0000" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <path d="M 0.36 0.52 L 0.44 0.34 L 0.54 0.50 L 0.62 0.34" fill="none" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig13_se_zigzag"/>
+    <line x1="-0.1000" y1="0.5800" x2="0.1000" y2="0.5800" stroke="#1B1B1E" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.1200" y1="0.6600" x2="0.1200" y2="0.6600" stroke="#1B1B1E" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <path d="M -0.16 0.74 Q -0.08 0.80 0.0 0.72 Q 0.08 0.80 0.16 0.74" fill="none" stroke="#1B1B1E" stroke-width="0.006132" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig13_s_scroll"/>
+    <circle cx="-0.5000" cy="0.5000" r="0.0950" fill="#FAF6EE" stroke="#1B1B1E" stroke-width="0.006132" data-role="inner_primitive"/>
+    <line x1="-0.5600" y1="0.4400" x2="-0.4400" y2="0.5600" stroke="#1B1B1E" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <polygon points="-0.7600,0.0000 -0.5400,-0.1100 -0.5400,0.1100" fill="#FAF6EE" stroke="#1B1B1E" stroke-width="0.006410" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <line x1="-0.7600" y1="0.0000" x2="-0.5400" y2="0.0000" stroke="#1B1B1E" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.6000" y1="-0.4400" x2="-0.4400" y2="-0.6000" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.5400" y1="-0.3800" x2="-0.3800" y2="-0.5400" stroke="#1B1B1E" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+  </g>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:saturn:03 | Book I, Ch. XVIII, Plate II, Fig. 13 [exact_plate_transcription]</text>
+</svg>

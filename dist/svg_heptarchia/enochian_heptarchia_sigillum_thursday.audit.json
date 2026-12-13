@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_thursday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Thursday — King Bynepor & Prince Butmono",
+  "planet": "jupiter",
+  "weekday": "Thursday",
+  "king_name": "Bynepor",
+  "prince_name": "Butmono",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48r (Thursday)",
+  "plate_source": "hm14.jpg",
+  "plate_sha256": "52664b6149c34648d4d6f832a3cdee3a8996e63060bd6088b7c46c38a5bad52d",
+  "primitives_sha256": "76c9a29dcb72790ece966cd7cef31847b786712280817167a00ecc38a40cef2a",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.5236,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        135.298,
+        68.642,
+        662.168,
+        208.584
+      ],
+      "glyph_count": 42
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        185.042,
+        640.279,
+        616.727,
+        730.317
+      ],
+      "glyph_count": 44
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        174.082,
+        776.435,
+        625.823,
+        787.04
+      ],
+      "glyph_count": 68
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_thursday.svg",
+  "svg_sha256": "0bd3509bb13d6da84614d9bbc68b4425d015838b3459d6e000481b42532cccff"
+}

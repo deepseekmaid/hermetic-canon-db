@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:tabula_sancta",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "holy_table",
+  "name": "Tabula Sancta (Holy Table of Practice)",
+  "planet": "all",
+  "weekday": "All Days",
+  "king_name": "All Seven Kings",
+  "prince_name": "All Seven Princes",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3188, fol. 95r & BL Sloane MS 3191, De Heptarchia Mystica (Tabula Sancta)",
+  "plate_source": "holytab_closer_corrected.jpg",
+  "plate_sha256": "b5d08899f44fda932d9661aa610fd5df0850304a114cf714939bbdf47e6c4797",
+  "primitives_sha256": "230f561fb994f6ccfa324dad21a5bf0bf650a1f7191a5517b9a37254456f70a4",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4518,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        196.304,
+        68.209,
+        601.728,
+        150.047
+      ],
+      "glyph_count": 33
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        174.927,
+        633.387,
+        623.365,
+        730.243
+      ],
+      "glyph_count": 46
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        123.682,
+        776.435,
+        676.224,
+        787.04
+      ],
+      "glyph_count": 84
+    }
+  ],
+  "svg_file": "enochian_heptarchia_tabula_sancta.svg",
+  "svg_sha256": "d19deb07abee46df1160bf850fae5fd01bb091c09ca1a24195dfc138b703ec3c"
+}

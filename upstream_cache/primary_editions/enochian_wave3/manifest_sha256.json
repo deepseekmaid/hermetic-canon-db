@@ -1,0 +1,175 @@
+{
+  "count": 34,
+  "files": [
+    {
+      "filename": "Fig0017new.jpg",
+      "bytes": 19121,
+      "sha256": "d810b86034b5c10299b7a2a75543e95a37175072076dbcb3e7135f17394fc38a"
+    },
+    {
+      "filename": "hm10.jpg",
+      "bytes": 42571,
+      "sha256": "a12a7cc4c255ed02af4042bdd0796ae14c537e8fefad77faeaea62fbc8ab5241"
+    },
+    {
+      "filename": "hm11.jpg",
+      "bytes": 15109,
+      "sha256": "4993fe7f11a549e41e75ae6094ad0a356b327e08aa8c7b43da4983906d749e59"
+    },
+    {
+      "filename": "hm12.jpg",
+      "bytes": 5105,
+      "sha256": "d54368fab4903b8e301f32d3608be0aadc5c3a065822edb84f61edbc908bf012"
+    },
+    {
+      "filename": "hm13.jpg",
+      "bytes": 51066,
+      "sha256": "241772c5c17641ea9bf2b26832b227eeda6e2ace18c0276fee587969a88b8454"
+    },
+    {
+      "filename": "hm14.jpg",
+      "bytes": 26680,
+      "sha256": "52664b6149c34648d4d6f832a3cdee3a8996e63060bd6088b7c46c38a5bad52d"
+    },
+    {
+      "filename": "hm15.jpg",
+      "bytes": 6219,
+      "sha256": "19be9f2a2acc75b0c7692df0c2dca82916f83d83d014624e1191b1b8a2b1ebb4"
+    },
+    {
+      "filename": "hm16.jpg",
+      "bytes": 50475,
+      "sha256": "9b67f75034ac43fb040ee351ce4b8187a23f8f2238f8dd7736f5ee7889859990"
+    },
+    {
+      "filename": "hm17.jpg",
+      "bytes": 18398,
+      "sha256": "a8a9e8c5bd2ba524b5f47235ce5fc2b1035e11c9abfd40462484e83887955124"
+    },
+    {
+      "filename": "hm18.jpg",
+      "bytes": 5076,
+      "sha256": "e50d3b2417acb5beccc698e20670285f2976afc6cd74ba4aec6f8319e791875a"
+    },
+    {
+      "filename": "hm19.jpg",
+      "bytes": 55748,
+      "sha256": "da1f448bd06d94803aa6fffe9bfb3d898f3a3e1346b29fe18aef90a476ff5aa7"
+    },
+    {
+      "filename": "hm20.jpg",
+      "bytes": 23415,
+      "sha256": "9ecbe6b6edff39a79c4b309cbb75ade68570904b171cfe4f058bf72da4e39e2e"
+    },
+    {
+      "filename": "hm21.jpg",
+      "bytes": 6376,
+      "sha256": "6efcb3d13b2b920a4524cf7cfa6336efe9f1374a185d4df39ab0ff30294fd458"
+    },
+    {
+      "filename": "hm22.jpg",
+      "bytes": 54504,
+      "sha256": "3207775128b2ad48c3317dd9a647607db533cce178c8c27788677f8e7e63ddfc"
+    },
+    {
+      "filename": "hm23.jpg",
+      "bytes": 9346,
+      "sha256": "13f03e9c4a803e94c8df776f3f7cb82809472e804c9a5e383fb4e9ffdfcab757"
+    },
+    {
+      "filename": "hm24.jpg",
+      "bytes": 61962,
+      "sha256": "52f5cd28ebaa0068f4b3dcc85b2d5e1ec9d0a60abe548d89194bc0850e3eeeaf"
+    },
+    {
+      "filename": "hm25.jpg",
+      "bytes": 19877,
+      "sha256": "d7e92f77054de3ee4de9c93f709eff1b743b4e1ff758d27547b80bf89e3ccb23"
+    },
+    {
+      "filename": "hm26b.jpg",
+      "bytes": 8951,
+      "sha256": "7600f188846905dcda0802681dc068ebdb84a419c5db629a8881b3031c09cc14"
+    },
+    {
+      "filename": "hm27.gif",
+      "bytes": 80,
+      "sha256": "77c0be4e66ff3556b65d2921c28efba3973481f637dc3f4e4a1eec8075e3e5b5"
+    },
+    {
+      "filename": "hm27.jpg",
+      "bytes": 410103,
+      "sha256": "4c655972945b2c56b5ee0789aa7a38f9966fb8b6fe1ff9306cccf35dae573e6a"
+    },
+    {
+      "filename": "hm4.gif",
+      "bytes": 284,
+      "sha256": "405495ae5215f89ad830bbbcb9d1b9b4a3e0b79aa3a6ce9726a2de118bdfcb03"
+    },
+    {
+      "filename": "hm5.jpg",
+      "bytes": 2178,
+      "sha256": "ced960386318e1bca7e0d4e3a274cadd87744144d734b01c42cc2df3a0b0a2aa"
+    },
+    {
+      "filename": "hm6.jpg",
+      "bytes": 19596,
+      "sha256": "c689ee057e730342124357a353f9eb54cc39067f7da453d07ada906aa8e92507"
+    },
+    {
+      "filename": "hm7.jpg",
+      "bytes": 43009,
+      "sha256": "243242d8e91364d32139fef0a2be0360490f71b05b7cbbf775ee148bfa874507"
+    },
+    {
+      "filename": "hm8.jpg",
+      "bytes": 17390,
+      "sha256": "3f3bc8d45571408eb696a3bff42e69646368db739c1cf5592c8dccec446c5bc5"
+    },
+    {
+      "filename": "hm9.jpg",
+      "bytes": 5559,
+      "sha256": "bbdfdd9cbe601ad194e873670806a56421e40e0e6640606194bbef00e2b0ebc4"
+    },
+    {
+      "filename": "hm_ashmole1790.htm",
+      "bytes": 23204,
+      "sha256": "40e5c6b4ecbd003415009910e338a63af4d3f06f8b39ca3887847b5f9a94871a"
+    },
+    {
+      "filename": "hm_sloane3191.htm",
+      "bytes": 80811,
+      "sha256": "9cabad394066eed677a5abce8d0248f265d9609d1c5924c1a29898fbe18959cd"
+    },
+    {
+      "filename": "holytab.htm",
+      "bytes": 15524,
+      "sha256": "fa3030c7931eb169e374954b32418aadac91e53a8c4db33fa003387b3aab2caf"
+    },
+    {
+      "filename": "holytab.jpg",
+      "bytes": 387972,
+      "sha256": "e29ed9953a9c8de6dd0d7bd7fe095688e32c7503f69beffb256126255644a06a"
+    },
+    {
+      "filename": "holytab_closer_corrected.jpg",
+      "bytes": 27915,
+      "sha256": "b5d08899f44fda932d9661aa610fd5df0850304a114cf714939bbdf47e6c4797"
+    },
+    {
+      "filename": "laycock_enochian_dict.pdf",
+      "bytes": 7030934,
+      "sha256": "606824f807e953540b86582e22c068c96307e61d091fa353c933cbacdaa03953"
+    },
+    {
+      "filename": "pele_ring_Ash1790_27rb.jpg",
+      "bytes": 15908,
+      "sha256": "505e53bf5314a89f69df696a43fc51e7baa31eb1b780e0a548a34aedb3a75544"
+    },
+    {
+      "filename": "pr_calls_sacred_texts.html",
+      "bytes": 382052,
+      "sha256": "866366e7d406cb5daf0558f70a4a7062ccd8a66021a740eb102b434dbb5fc733"
+    }
+  ]
+}

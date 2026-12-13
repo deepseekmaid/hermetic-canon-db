@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:sun:04 (Book I, Ch. XVIII, Plate VIII, Fig. 35) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#C88A14" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#C88A14" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#C88A14" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">האירה עיני פן אישן המות ✦ פן יאמר איבי יכלתיו</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="0.0000" y1="-0.5600" x2="0.0000" y2="0.5600" stroke="#C88A14" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.5600" y1="0.0000" x2="0.5600" y2="0.0000" stroke="#C88A14" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.3960" y1="-0.3960" x2="0.3960" y2="0.3960" stroke="#C88A14" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.3960" y1="0.3960" x2="0.3960" y2="-0.3960" stroke="#C88A14" stroke-width="0.006410" stroke-linecap="round" data-role="inner_primitive"/>
+    <polygon points="0.0000,-0.4200 -0.0845,-0.5334 0.0845,-0.5334" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M -0.0492 -0.721 L 0.0451 -0.721 L 0.0451 -0.6267 M -0.0369 -0.721 L -0.0369 -0.739 M -0.0123 -0.721 L -0.0123 -0.739 M 0.0123 -0.721 L 0.0123 -0.739" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Yod"/>
+    <polygon points="0.2970,-0.2970 0.3174,-0.4369 0.4369,-0.3174" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M 0.4837 -0.5475 L 0.4141 -0.4779 M 0.4837 -0.5475 L 0.5475 -0.4837 M 0.4489 -0.5127 L 0.5069 -0.4547 M 0.4141 -0.4779 L 0.4808 -0.4112" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:He"/>
+    <polygon points="0.4200,0.0000 0.5334,-0.0845 0.5334,0.0845" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M 0.6759 -0.0533 Q 0.6185 0.0 0.6759 0.0533 M 0.6759 0.0533 Q 0.7087 0.0574 0.7169 0.0287" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Vau"/>
+    <circle cx="0.6759" cy="-0.0533" r="0.0131" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <polygon points="0.2970,0.2970 0.4369,0.3174 0.3174,0.4369" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M 0.5475 0.4837 L 0.4779 0.4141 M 0.5475 0.4837 L 0.4837 0.5475 M 0.5127 0.4489 L 0.4547 0.5069 M 0.4779 0.4141 L 0.4112 0.4808" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:He"/>
+    <polygon points="0.0000,0.4200 0.0845,0.5334 -0.0845,0.5334" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M 0.0533 0.6349 Q 0.0451 0.7415 -0.0082 0.7169 M -0.0082 0.7169 Q -0.0451 0.6923 -0.0451 0.6308 M -0.0082 0.7169 Q -0.0533 0.7333 -0.0533 0.7005" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Aleph"/>
+    <circle cx="0.0533" cy="0.6349" r="0.0123" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <circle cx="-0.0451" cy="0.6308" r="0.0123" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <polygon points="-0.2970,0.2970 -0.3174,0.4369 -0.4369,0.3174" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M -0.4808 0.5446 L -0.5446 0.4808 L -0.475 0.4112 M -0.4518 0.504 L -0.5098 0.446" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Daleth"/>
+    <circle cx="-0.4808" cy="0.5446" r="0.0123" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <circle cx="-0.4518" cy="0.5040" r="0.0115" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <polygon points="-0.4200,0.0000 -0.5334,0.0845 -0.5334,-0.0845" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M -0.7251 0.0451 L -0.6923 -0.0492 L -0.6308 0.0451" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Nun"/>
+    <circle cx="-0.7251" cy="0.0451" r="0.0123" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <circle cx="-0.6308" cy="0.0451" r="0.0123" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.004459" data-role="inner_primitive"/>
+    <polygon points="-0.2970,-0.2970 -0.4369,-0.3174 -0.3174,-0.4369" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.005574" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <path d="M -0.5446 -0.475 L -0.4779 -0.5417 L -0.4112 -0.475 M -0.5359 -0.4837 L -0.5486 -0.4965 M -0.5185 -0.5011 L -0.5312 -0.5139 M -0.5011 -0.5185 L -0.5139 -0.5312" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="transitus_fluvii:Yod"/>
+  </g>
+  <text x="535.88" y="449.77" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="25.8" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="557.41" y="528.70" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="25.8" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="464.12" y="557.41" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="25.8" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ו">ו</text>
+  <text x="442.59" y="471.30" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="25.8" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:sun:04 | Book I, Ch. XVIII, Plate VIII, Fig. 35 [exact_plate_transcription]</text>
+</svg>

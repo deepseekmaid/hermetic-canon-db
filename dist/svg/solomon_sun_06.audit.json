@@ -1,0 +1,582 @@
+{
+  "entity_id": "solomon:sun:06",
+  "planet": "sun",
+  "pentacle_number": 6,
+  "mathers_plate": "Plate VIII",
+  "mathers_figure": 37,
+  "traditional_purpose": "古典原典载主隐身之术。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#C88A14",
+    "color_name": "yellow",
+    "metal": "gold",
+    "day": "sunday",
+    "medium_note": "太阳日与太阳时，纯金板或金黄墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 37,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "celestial",
+        "transitus_fluvii",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.8
+          ],
+          [
+            0.6928,
+            0.4
+          ],
+          [
+            -0.6928,
+            0.4
+          ]
+        ],
+        "stroke_width": 2.6,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.06,
+        "r": 0.34,
+        "stroke_width": 2.4,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.06,
+        "r": 0.28,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.14
+          ],
+          [
+            0.1732,
+            0.16
+          ],
+          [
+            -0.1732,
+            0.16
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": -0.14,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.1732,
+        "cy": 0.16,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.1732,
+        "cy": 0.16,
+        "r": 0.028,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.0 -0.4925 L -0.051 -0.3935 L 0.051 -0.3935 Z",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "celestial:Yod"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": -0.4925,
+        "r": 0.0112,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.051,
+        "cy": -0.3935,
+        "r": 0.0112,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.051,
+        "cy": -0.3935,
+        "r": 0.0112,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.3784 0.2228 L -0.34 0.3022 L -0.3016 0.2228 M -0.34 0.2228 L -0.34 0.3022",
+        "stroke_width": 1.9,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Shin"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3784,
+        "cy": 0.2228,
+        "r": 0.0093,
+        "stroke_width": 1.52,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.34,
+        "cy": 0.2228,
+        "r": 0.0093,
+        "stroke_width": 1.52,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3016,
+        "cy": 0.2228,
+        "r": 0.0093,
+        "stroke_width": 1.52,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.3028 0.229 L 0.3741 0.229 L 0.3741 0.3003 M 0.3121 0.229 L 0.3121 0.2154 M 0.3307 0.229 L 0.3307 0.2154 M 0.3493 0.229 L 0.3493 0.2154",
+        "stroke_width": 1.9,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.5656 0.0681 L 0.5876 0.1062 L 0.5494 0.1282 L 0.5274 0.0901",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Beth"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.5656,
+        "cy": 0.0681,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.5274,
+        "cy": 0.0901,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.519 -0.0205 Q 0.538 0.0124 0.5062 0.0054 M 0.5062 0.0054 Q 0.5002 0.0389 0.473 0.0038",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Resh"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.519,
+        "cy": -0.0205,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.4154 -0.1039 Q 0.4625 -0.1264 0.4651 -0.0979 M 0.4651 -0.0979 Q 0.4637 -0.0763 0.4377 -0.0613 M 0.4651 -0.0979 Q 0.483 -0.0829 0.4692 -0.0749",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4154,
+        "cy": -0.1039,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4377,
+        "cy": -0.0613,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.4009 -0.2211 L 0.3689 -0.174 L 0.4257 -0.1782 M 0.4133 -0.1996 L 0.3689 -0.174",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Shin"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4009,
+        "cy": -0.2211,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4133,
+        "cy": -0.1996,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4257,
+        "cy": -0.1782,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.3428 -0.3137 L 0.3658 -0.2738 L 0.326 -0.2508 M 0.3458 -0.3085 L 0.3534 -0.3129 M 0.3518 -0.2981 L 0.3594 -0.3025 M 0.3578 -0.2877 L 0.3654 -0.2921",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.2926 -0.4047 L 0.2527 -0.3817 M 0.2886 -0.4117 L 0.3126 -0.3701 M 0.2735 -0.3937 L 0.2915 -0.3626 M 0.2527 -0.3817 L 0.2747 -0.3436",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Tau"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.2886,
+        "cy": -0.4117,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.2747,
+        "cy": -0.3436,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.2808 -0.4207 L -0.261 -0.455 L -0.2267 -0.4352 L -0.2465 -0.4009",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Beth"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.2808,
+        "cy": -0.4207,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.2465,
+        "cy": -0.4009,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.3269 -0.348 Q -0.3098 -0.3776 -0.301 -0.3497 M -0.301 -0.3497 Q -0.2722 -0.3601 -0.2873 -0.3231",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Resh"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3269,
+        "cy": -0.348,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.3433 -0.2332 Q -0.382 -0.2598 -0.361 -0.2746 M -0.361 -0.2746 Q -0.3435 -0.2833 -0.3201 -0.2698 M -0.361 -0.2746 Q -0.3573 -0.2954 -0.3448 -0.2882",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3433,
+        "cy": -0.2332,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3201,
+        "cy": -0.2698,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.3908 -0.151 Q -0.4295 -0.1775 -0.4085 -0.1924 M -0.4085 -0.1924 Q -0.391 -0.201 -0.3676 -0.1875 M -0.4085 -0.1924 Q -0.4048 -0.2131 -0.3923 -0.2059",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3908,
+        "cy": -0.151,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3676,
+        "cy": -0.1875,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.4706 -0.0956 Q -0.4508 -0.1299 -0.4444 -0.1013 M -0.4444 -0.1013 Q -0.4171 -0.1126 -0.4298 -0.0763",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Lamed"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4706,
+        "cy": -0.0956,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4298,
+        "cy": -0.0763,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.5199 -0.0102 L -0.4824 0.0114 M -0.5199 -0.0102 L -0.5001 -0.0445 M -0.5011 0.0006 L -0.4832 -0.0306 M -0.4824 0.0114 L -0.4617 -0.0245",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:He"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.5651 0.0754 L -0.5444 0.0395 L -0.5086 0.0602 M -0.5624 0.0707 L -0.5693 0.0668 M -0.557 0.0614 L -0.5639 0.0574 M -0.5516 0.052 L -0.5585 0.048",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.6088 0.1474 L -0.5917 0.1178 L -0.5637 0.1485 L -0.5808 0.1781 Z",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Mem"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.2903 0.5209 Q 0.2941 0.4715 0.3188 0.4829 M 0.3188 0.4829 Q 0.3359 0.4943 0.3359 0.5228 M 0.3188 0.4829 Q 0.3397 0.4753 0.3397 0.4905",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.2903,
+        "cy": 0.5209,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.3359,
+        "cy": 0.5228,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.1929 0.4791 L 0.1929 0.5228 M 0.1853 0.4791 L 0.2309 0.4791 M 0.1929 0.5 L 0.2271 0.5 M 0.1929 0.5228 L 0.2347 0.5228",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Tau"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.1853,
+        "cy": 0.4791,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.2347,
+        "cy": 0.5228,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.0841 0.4772 L 0.0841 0.5228 M 0.0841 0.4772 L 0.1259 0.4772 M 0.0841 0.5 L 0.1221 0.5 M 0.0841 0.5228 L 0.1278 0.5228",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:He"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.0236 0.4772 L 0.0 0.5258 L 0.0236 0.4772 M 0.0 0.4772 L 0.0 0.5258",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Shin"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0236,
+        "cy": 0.4772,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.4772,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0236,
+        "cy": 0.4772,
+        "r": 0.008,
+        "stroke_width": 1.44,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.1164 0.4791 L -0.0803 0.4791 L -0.0936 0.5209 L -0.1297 0.5209 Z",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Mem"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.2328 0.481 L -0.1891 0.481 L -0.1891 0.5247 M -0.2271 0.481 L -0.2271 0.4726 M -0.2157 0.481 L -0.2157 0.4726 M -0.2043 0.481 L -0.2043 0.4726",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.3264 0.4791 L -0.2903 0.4791 L -0.3036 0.5209 L -0.3397 0.5209 Z",
+        "stroke_width": 1.8,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Mem"
+      }
+    ],
+    "inscriptions": []
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate VIII Fig. 37: central ringed triangle inside double circle, framed by equilateral triangle with Plate XV Celestial Yod at top, Transitus Fluvii 'שדי' in lower corners, and Gen 1:1 in Transitus Fluvii along the three outer borders."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate VIII, Fig. 37",
+  "resolved_outer_text": "תחשכנה עיניהם מראות ומתניהם תמיד המעד ✦ עינים להם ולא יראו",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.69.24",
+      "mathers_citation": "Psalm lxix. 23",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "תחשכנה עיניהם מראות ומתניהם תמיד המעד",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV Ps.69:23 -> WLC Ps.69.24（第 1 节为标题节）。"
+    },
+    {
+      "seq_order": 2,
+      "osis_id": "Ps.135.16",
+      "mathers_citation": "Psalm cxxxv. 16 (latter clause)",
+      "slice": [
+        4,
+        8
+      ],
+      "resolved_hebrew": "עינים להם ולא יראו",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Ps.135.16 第 4~7 词。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

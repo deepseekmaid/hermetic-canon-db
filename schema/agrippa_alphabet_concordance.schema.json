@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agrippa Book III Ch. XXX-XXXI vs Mathers 1889 Plate XV Mystic Alphabet Concordance Schema",
+  "type": "array",
+  "minItems": 22,
+  "maxItems": 22,
+  "items": {
+    "type": "object",
+    "required": [
+      "letter_index",
+      "tradition_id",
+      "hebrew_letter",
+      "letter_name",
+      "standard_gematria",
+      "agrippa_witness_id",
+      "agrippa_locator",
+      "mathers_witness_id",
+      "mathers_locator",
+      "celestial",
+      "malachim",
+      "transitus_fluvii"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "letter_index": { "type": "integer", "minimum": 1, "maximum": 22 },
+      "tradition_id": { "type": "string", "const": "agrippa_1533" },
+      "hebrew_letter": { "type": "string", "minLength": 1, "maxLength": 1 },
+      "letter_name": { "type": "string", "minLength": 2 },
+      "standard_gematria": { "type": "integer", "minimum": 1, "maximum": 400 },
+      "agrippa_witness_id": { "type": "string", "const": "eebo_agrippa_1651_a26565" },
+      "agrippa_locator": { "type": "string", "minLength": 6 },
+      "mathers_witness_id": { "type": "string", "const": "mathers_1889_key_of_solomon" },
+      "mathers_locator": { "type": "string", "minLength": 6 },
+      "celestial": { "$ref": "#/$defs/scriptEntry" },
+      "malachim": { "$ref": "#/$defs/scriptEntry" },
+      "transitus_fluvii": { "$ref": "#/$defs/scriptEntry" }
+    }
+  },
+  "$defs": {
+    "scriptEntry": {
+      "type": "object",
+      "required": ["mathers_plate15_label_note", "agreement_level", "historical_variant_note"],
+      "additionalProperties": false,
+      "properties": {
+        "mathers_plate15_label_note": { "type": "string", "minLength": 4 },
+        "agreement_level": {
+          "type": "string",
+          "enum": ["identical_topology", "minor_woodcut_variant", "known_edition_divergence"]
+        },
+        "historical_variant_note": { "type": "string", "minLength": 10 }
+      }
+    }
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "entity_id": "solomon:venus:04",
+  "planet": "venus",
+  "pentacle_number": 4,
+  "mathers_plate": "Plate X",
+  "mathers_figure": 42,
+  "traditional_purpose": "令金星灵体顺服，促使心仪之人前来相聚。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#1E6B43",
+    "color_name": "green",
+    "metal": "copper",
+    "day": "friday",
+    "medium_note": "金星日与金星时，红铜板或绿墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 42,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.78
+          ],
+          [
+            0.78,
+            0.0
+          ],
+          [
+            0.0,
+            0.78
+          ],
+          [
+            -0.78,
+            0.0
+          ]
+        ],
+        "stroke_width": 2.6,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.0,
+        "r": 0.52,
+        "stroke_width": 2.4,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.12,
+            -0.52
+          ],
+          [
+            0.12,
+            -0.52
+          ],
+          [
+            0.12,
+            -0.12
+          ],
+          [
+            -0.12,
+            -0.12
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.12,
+            -0.12
+          ],
+          [
+            0.52,
+            -0.12
+          ],
+          [
+            0.52,
+            0.12
+          ],
+          [
+            0.12,
+            0.12
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.12,
+            0.12
+          ],
+          [
+            0.12,
+            0.12
+          ],
+          [
+            0.12,
+            0.52
+          ],
+          [
+            -0.12,
+            0.52
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.52,
+            -0.12
+          ],
+          [
+            -0.12,
+            -0.12
+          ],
+          [
+            -0.12,
+            0.12
+          ],
+          [
+            -0.52,
+            0.12
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "none"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "הה",
+        "x": 0.0,
+        "y": -0.32,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "שי",
+        "x": 0.32,
+        "y": 0.0,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יב",
+        "x": 0.0,
+        "y": 0.32,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "צל",
+        "x": -0.32,
+        "y": 0.0,
+        "font_size_ratio": 0.095,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "י",
+        "x": 0.0,
+        "y": -0.64,
+        "font_size_ratio": 0.09,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.64,
+        "y": 0.0,
+        "font_size_ratio": 0.09,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ו",
+        "x": 0.0,
+        "y": 0.64,
+        "font_size_ratio": 0.09,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.64,
+        "y": 0.0,
+        "font_size_ratio": 0.09,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate X Fig. 42: outer diamond enclosing circle and 4-arm boxed cross bearing the four 2-letter pairs ('יב', 'שי', 'צל', 'הה') + outer corner letters of 'יהוה'."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate X, Fig. 42",
+  "resolved_outer_text": "זאת הפעם עצם מעצמי ובשר מבשרי ✦ והיו לבשר אחד",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Gen.2.23",
+      "mathers_citation": "Genesis ii. 23 (excerpt)",
+      "slice": [
+        2,
+        8
+      ],
+      "resolved_hebrew": "זאת הפעם עצם מעצמי ובשר מבשרי",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Gen.2.23 第 2~7 词。"
+    },
+    {
+      "seq_order": 2,
+      "osis_id": "Gen.2.24",
+      "mathers_citation": "Genesis ii. 24 (latter clause)",
+      "slice": [
+        10,
+        13
+      ],
+      "resolved_hebrew": "והיו לבשר אחד",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Gen.2.24 第 10~12 词。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.3092
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/lunar_mansion.schema.json",
+  "title": "LunarMansionList",
+  "type": "array",
+  "minItems": 28,
+  "maxItems": 28,
+  "items": {
+    "type": "object",
+    "required": [
+      "entity_id", "tradition_id", "mansion_index", "arabic_name_translit", "latin_name",
+      "zodiac_bounds_tropical", "primary_purposes", "prohibited_purposes", "witness_id", "locator"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "entity_id": { "type": "string", "pattern": "^picatrix:mansion:(0[1-9]|1[0-9]|2[0-8])$" },
+      "tradition_id": { "const": "picatrix_latin_ms" },
+      "mansion_index": { "type": "integer", "minimum": 1, "maximum": 28 },
+      "arabic_name_translit": { "type": "string" },
+      "latin_name": { "type": "string" },
+      "zodiac_bounds_tropical": {
+        "type": "object", "required": ["start_deg", "end_deg"], "additionalProperties": false,
+        "properties": {
+          "start_deg": { "type": "number", "minimum": 0, "maximum": 360 },
+          "end_deg": { "type": "number", "minimum": 0, "maximum": 360 }
+        }
+      },
+      "primary_purposes": { "type": "array", "items": { "type": "string" } },
+      "prohibited_purposes": { "type": "array", "items": { "type": "string" } },
+      "manuscript_folio": { "type": "string" },
+      "talismanic_image": {
+        "type": "object",
+        "required": ["latin_excerpt", "excerpt_witness_id", "excerpt_language", "iconography_summary", "material_medium", "wax_or_ink_color"],
+        "additionalProperties": false,
+        "properties": {
+          "latin_excerpt": { "type": "string" },
+          "excerpt_witness_id": { "type": "string" },
+          "excerpt_language": { "type": "string", "enum": ["la", "en-EarlyModern", "ar"] },
+          "iconography_summary": { "type": "string" },
+          "material_medium": { "type": "string" },
+          "wax_or_ink_color": { "type": "string" }
+        }
+      },
+      "suffumigation": {
+        "type": "object",
+        "required": ["ingredients", "latin_terms", "ritual_note"],
+        "additionalProperties": false,
+        "properties": {
+          "ingredients": { "type": "array", "items": { "type": "string" } },
+          "latin_terms": { "type": "array", "items": { "type": "string" } },
+          "ritual_note": { "type": "string" }
+        }
+      },
+      "correspondences": {
+        "type": "object",
+        "required": ["incense_aromatics", "ring_or_seal_metal", "associated_entities"],
+        "additionalProperties": false,
+        "properties": {
+          "incense_aromatics": { "type": "array", "items": { "type": "string" } },
+          "ring_or_seal_metal": { "type": "string" },
+          "associated_entities": { "type": "array", "items": { "type": "string" } }
+        }
+      },
+      "witness_id": { "type": "string" },
+      "locator": { "type": "string" },
+      "variants": {
+        "type": "array",
+        "items": {
+          "type": "object", "required": ["witness_id", "locator", "diff_note"], "additionalProperties": false,
+          "properties": {
+            "witness_id": { "type": "string" },
+            "locator": { "type": "string" },
+            "diff_note": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

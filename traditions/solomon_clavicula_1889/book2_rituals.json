@@ -1,0 +1,286 @@
+[
+  {
+    "entity_id": "solomon:book2:planetary_hours_perfection",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "I",
+    "category": "timing_and_hours",
+    "title": "At What Hour the Exercise of the Art Should Be Brought to Perfection",
+    "planetary_correspondence": "Seven Classical Planets (Days and Hours of the Art)",
+    "materials": [
+      "Prepared planetary instruments and pentacles",
+      "Almanac or ephemeris of planetary days and hours"
+    ],
+    "procedure_summary": "确立术艺收尾与行法的行星日时规程：一切必要器具与护符完备后，须依所求事项对应之行星日与行星时执行召请与收功；若事项跨越多日，须于同属吉时延续并保持仪轨连贯。",
+    "consecration_excerpt_en": "The Days and Hours have already been treated of, in general, in the First Book. It is now necessary to notice in particular at what hour accomplishment and perfection should be given to the Arts, all things necessary having been previously prepared.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter I"
+  },
+  {
+    "entity_id": "solomon:book2:fasting_and_abstinence",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "IV",
+    "category": "purification_and_fasting",
+    "title": "Concerning the Fasting, Care, and Things to Be Observed",
+    "planetary_correspondence": "Nine-day preparatory cycle prior to planetary operation",
+    "materials": [
+      "Simple pure diet for nine days",
+      "Clean linen and secluded oratory"
+    ],
+    "procedure_summary": "主祭于开法前九日须持戒斋戒、远离不洁与俗务，晨昏诵念忏悔与洁净祷文，并以谦卑之心祈求至高神明赦免过犯。",
+    "consecration_excerpt_en": "O Lord God Almighty, be propitious unto me a miserable sinner, for I am not worthy to raise mine eyes unto heaven, because of the iniquity of my sins and the multitude of my faults.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.51.1", "mathers_citation": "Psalm li. (Miserere mei Deus)" }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter IV"
+  },
+  {
+    "entity_id": "solomon:book2:ritual_bath_exorcism",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "V",
+    "category": "purification_and_fasting",
+    "title": "Concerning the Baths, and How They Are to Be Arranged",
+    "planetary_correspondence": "Day and hour proper to the operation",
+    "materials": [
+      "Running stream water or warm water in a secluded tub",
+      "Exorcised salt",
+      "Clean white linen towel"
+    ],
+    "procedure_summary": "行法前须于流水或密室温水浴盆中沐浴净身；宽衣时诵《诗篇》第 14、102、103 篇等，并以神圣之名祝圣浴水与盐，涤除身心浊气。",
+    "consecration_excerpt_en": "Adonai, Agla, On, El, Tetragrammaton, Shema, Aresion, Anaphaxeton, Segilaton, Primeumaton: I exorcise Thee, O Creature of Water.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.14.1", "mathers_citation": "Psalm xiv." },
+      { "seq_order": 2, "osis_id": "Ps.102.1", "mathers_citation": "Psalm cii." },
+      { "seq_order": 3, "osis_id": "Ps.103.1", "mathers_citation": "Psalm ciii." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter V"
+  },
+  {
+    "entity_id": "solomon:book2:garments_shoes_and_crown",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "VI",
+    "category": "vestments_and_crown",
+    "title": "Of the Garments, Shoes, and Crown of the Art",
+    "planetary_correspondence": "White linen/silk vestments consecrated before entering the Circle",
+    "materials": [
+      "White linen or silk outer and inner vestments",
+      "Red silk thread and Needle of Art (for Figure 55 breast characters)",
+      "White leather shoes",
+      "Virgin paper crown inscribed with YHVH, Adonai, El, Elohim"
+    ],
+    "procedure_summary": "主祭内外法袍须用处女所纺白亚麻或白丝绸制成，胸前以术艺之针与红丝线绣制图 55 秘字符，配白革履与书有四神名的处女纸圣冠，着衣时诵《诗篇》第 15 篇。",
+    "consecration_excerpt_en": "The exterior habiliments which the Master of the Art should wear ought to be of linen, as well as those which he weareth beneath them, and if he hath the means they should be of Silk. Inscribe Jehovah in front, Adonai behind, El on the right, and Elohim on the left.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.15.1", "mathers_citation": "Psalm xv." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter VI"
+  },
+  {
+    "entity_id": "solomon:book2:knives_sword_sickle_wand",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "VIII",
+    "category": "instruments_and_weapons",
+    "title": "Of the White-Hilted Knife, Black-Hilted Knife, Sword, Sickle, Wand, and Staff",
+    "planetary_correspondence": "Mercury (White-Hilted Knife, Mars in Aries/Scorpio); Saturn (Black-Hilted Knife); Jupiter/Mercury (Sword & Wand)",
+    "materials": [
+      "Steel blade forged for the White-Hilted Knife (Figure 61)",
+      "Black-Hilted Knife (Arthana / Bolline) for tracing circles",
+      "Sword of Art, Sickle, Poniard, Dagger, and Short Lance",
+      "Virgin hazel or elder wood for Wand and Staff"
+    ],
+    "procedure_summary": "规定白柄刀（水星日时且火星入白羊/天蝎锻造，用于切割法材）、黑柄刀（用于画圆与刻符）、术艺之剑、镰刀、短矛及榛木/接骨木魔杖与法杖的打造时辰、铭刻神名与祝圣祷文。",
+    "consecration_excerpt_en": "Adonai, Most Holy, deign to bless and to consecrate this Wand, and this Staff, that they may obtain the necessary virtue, through Thee, O Most Holy Adonai, whose kingdom endureth unto the Ages of the Ages.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.2.1", "mathers_citation": "Psalm ii. (preparatory recitation of sacred power)" }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter VIII"
+  },
+  {
+    "entity_id": "solomon:book2:formation_of_the_circle",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "IX",
+    "category": "circle_and_space",
+    "title": "Of the Formation of the Circle",
+    "planetary_correspondence": "Aligned to the four cardinal quarters and current planetary hour",
+    "materials": [
+      "Sickle or Scimitar of Art",
+      "Nine-foot measuring cord",
+      "Consecrated Sword of Art",
+      "Chalk or burin for tracing concentric circle rings and Divine Names"
+    ],
+    "procedure_summary": "选定僻静净地后，以术艺镰刀钉入圆心，系九英尺长绳划出外圆与内圆，于四方门户刻写神名与天使名，并留出进出通道，入圆后即闭合防线。",
+    "consecration_excerpt_en": "Take thou the Sickle or Scimitar of Art and stick it into the centre of the place where the Circle is to be made; then take a cord of nine feet in length, fasten one end thereof unto the Sickle, and with the other end trace out the circumference of the Circle.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter IX"
+  },
+  {
+    "entity_id": "solomon:book2:incense_and_suffumigations",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "X",
+    "category": "suffumigations_and_water",
+    "title": "Concerning Incense, Suffumigations, Perfumes, and Odours",
+    "planetary_correspondence": "Sweet aromatics for benefic spirits; planetary incense matched to target sphere",
+    "materials": [
+      "Frankincense (incense), aloeswood, nutmeg, benzoin (benjamin), musk",
+      "Saffron, myrrh, mastic, and fragrant spices",
+      "New earthen or brass censer with live charcoal"
+    ],
+    "procedure_summary": "善灵行法须用乳香、沉香、肉豆蔻、安息香、麝香等芬芳香料配制熏香；燃香前以洁净祷文祝圣香料与香炉，使其升烟达于天庭并净化法坛器具。",
+    "consecration_excerpt_en": "For perfumes of good odour, take thou incense, aloes, nutmeg, benjamin, musk, and other fragrant spices, and bless them in the Name of Adonai, Who livest and reignest unto the Ages of the Ages.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter X"
+  },
+  {
+    "entity_id": "solomon:book2:water_salt_and_hyssop",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XI",
+    "category": "suffumigations_and_water",
+    "title": "Of the Water, the Salt, and the Hyssop Sprinkler",
+    "planetary_correspondence": "Day and hour of Mercury",
+    "materials": [
+      "Clear spring water in a brass, lead, or glazed earthen vessel",
+      "Pure salt for exorcism",
+      "Aspergillum (sprinkler) of vervain, fennel, lavender, sage, valerian, mint, basil, rosemary, and hyssop bound with virgin-spun thread",
+      "Handle of virgin hazel wood"
+    ],
+    "procedure_summary": "于水星日时备妥香炉、清泉水、净盐与九草牛膝洒水拂，先分别驱邪祝圣净盐与清水，再投盐入水并诵《诗篇》第 102 与 54 篇，用以洒净法坛与全部器具。",
+    "consecration_excerpt_en": "O God, Who art the Truth and the Life, deign to bless and sanctify this Creature of Salt, to serve unto us for help, protection, and assistance in this Art, experiment, and operation, and may it be a succour unto us.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.102.1", "mathers_citation": "Psalm cii." },
+      { "seq_order": 2, "osis_id": "Ps.54.1", "mathers_citation": "Psalm liv." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XI"
+  },
+  {
+    "entity_id": "solomon:book2:light_candles_and_fire",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XII",
+    "category": "suffumigations_and_water",
+    "title": "Of the Light, Virgin Wax Candles, and Fire",
+    "planetary_correspondence": "Day and hour of Mercury",
+    "materials": [
+      "Virgin beeswax candles",
+      "Wicks spun by a young maiden",
+      "New flint and steel for striking virgin fire",
+      "Lanterns for protecting flames within the Circle"
+    ],
+    "procedure_summary": "于水星日时以处女蜂蜡与少女纺制灯芯制作圣烛，以新燧石击出未曾俗用之净火点燃，并以神名祝圣火与光明，用于法圆照明与燃香诵咒。",
+    "consecration_excerpt_en": "He should make candles of virgin wax in the day and hour of Mercury, the wicks should have been made by a young girl, and the candles should be made when the Moon is on the increase, of the weight of half a pound each.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.150.1", "mathers_citation": "Psalms of Praise (Mathers Ch. XII cites Psalm cli. in Vulgate/LXX tradition; mapped to Masoretic final praise Ps.150.1)" }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XII"
+  },
+  {
+    "entity_id": "solomon:book2:pen_ink_and_colours",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XIV",
+    "category": "writing_and_parchment",
+    "title": "Of the Pen, Ink, and Planetary Colours",
+    "planetary_correspondence": "Day and hour of Mercury (or planet of the pentacle)",
+    "materials": [
+      "Third feather of the right wing of a male gosling",
+      "New earthen inkhorn",
+      "River water, gall-nuts, green vitriol (copperas), gum arabic",
+      "Planetary mineral pigments (gold, silver, vermilion, saffron, indigo, etc.)"
+    ],
+    "procedure_summary": "取雄性幼鹅右翼第三羽，拔羽时诵驱谬神名祷文，以术艺之刀削成鹅毛笔；配制全新未用之铁胆墨水与对应七大行星的天然矿物颜料，经熏香洒水祝圣后方可用于书写护符与秘字。",
+    "consecration_excerpt_en": "Thou shalt take a male gosling, from which thou shalt pluck the third feather of the right wing, and in plucking it thou shalt say: Adrai, Hahlii, Tamaii, Tilonas, Athamas, Zianor, Adonai, banish from this pen all deceit and error, so that it may be of virtue and efficacy to write all that I desire.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XIV"
+  },
+  {
+    "entity_id": "solomon:book2:virgin_parchment_preparation",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XVII",
+    "category": "writing_and_parchment",
+    "title": "Of Virgin Parchment, or Virgin Paper, and How It Should Be Prepared",
+    "planetary_correspondence": "Day and hour of Mercury (or Moon increasing)",
+    "materials": [
+      "Virgin parchment (skin of a young animal never yet mated) or pure virgin paper",
+      "White-Hilted Knife of Art inscribed with Figure 87",
+      "Pure spring water, lime, and pumice stone",
+      "Consecrated incense and hyssop water"
+    ],
+    "procedure_summary": "区分处女羊皮纸（Virgin）与未生羊皮纸（Unborn）；须用刻有图 87 神名的术艺白柄刀裁制刮净，诵《诗篇》第 72 篇并经熏香洒水祝圣，专供绘制所罗门护符与契约。",
+    "consecration_excerpt_en": "Virgin paper, or card, is that which is new, pure, clean, and exorcised, never having served for any other purpose. Virgin parchment is necessary in many Magical Operations, and should be properly prepared and consecrated through Adonai, Elohi (Figure 87).",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.72.1", "mathers_citation": "Psalm lxxii." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XVII"
+  },
+  {
+    "entity_id": "solomon:book2:virgin_wax_and_earth",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XVIII",
+    "category": "wax_and_wrapping",
+    "title": "Of Virgin Wax and Virgin Earth",
+    "planetary_correspondence": "Moon increasing; proper planetary hour",
+    "materials": [
+      "Virgin beeswax from bees that have made honey only once",
+      "Virgin earth dug with bare hands untouched by any iron tool",
+      "Consecrated water and sweet incense"
+    ],
+    "procedure_summary": "塑像与圣烛所用之蜡须取自初酿蜂巢之净蜡，净土须徒手掘取不沾铁器，揉和成膏后诵《诗篇》第 131 篇并施洒净熏香祝圣。",
+    "consecration_excerpt_en": "The Earth should be dug up with thine own hands, and reduced to a paste, without touching it with any instrument whatever, so that it be not defiled thereby. The Wax should be taken from bees which have only made it for the first time.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.131.1", "mathers_citation": "Psalm cxxxi." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XVIII"
+  },
+  {
+    "entity_id": "solomon:book2:needle_and_burin_consecration",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XIX",
+    "category": "instruments_and_weapons",
+    "title": "Concerning the Needle, Burin, and Other Steel Instruments",
+    "planetary_correspondence": "Day and hour of Jupiter",
+    "materials": [
+      "Steel sewing needle (Needle of Art)",
+      "Steel burin / graver for engraving metal talismans",
+      "Consecrated incense and sprinkling water"
+    ],
+    "procedure_summary": "刺绣法袍之钢针与镌刻金属护符之刻刀须于木星日时打造完成，诵《诗篇》第 3、9 篇及钢铁祝圣咒文，熏香洒水后以丝绸包裹收存。",
+    "consecration_excerpt_en": "Thou shalt make such instruments in the day and hour of Jupiter, and when it is finished thou shalt say: I conjure thee, O Instrument of Steel, by God the Father Almighty, by the Virtue of the Heavens, of the Stars, and of the Angels who preside over them.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.3.1", "mathers_citation": "Psalm iii." },
+      { "seq_order": 2, "osis_id": "Ps.9.1", "mathers_citation": "Psalm ix." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XIX"
+  },
+  {
+    "entity_id": "solomon:book2:silken_wrapping_cloth",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XX",
+    "category": "wax_and_wrapping",
+    "title": "Concerning the Silken Cloth for Wrapping Consecrated Instruments",
+    "planetary_correspondence": "Seven-day preservation cycle with sweet spices",
+    "materials": [
+      "Pure silk cloth of any colour except black or grey",
+      "Consecrated pen and ink (for Figure 90 characters)",
+      "Sweet incense, hyssop water, and fragrant spices"
+    ],
+    "procedure_summary": "一切祝圣完毕之法具与护符均须以非黑非灰之纯丝绸包裹收存；绸上书写图 90 神名与字符，施熏香洒水并诵《诗篇》第 82、72、134、64 篇，同香料静置七日后启用。",
+    "consecration_excerpt_en": "Take, then, silk of any colour except black or grey, whereon write the words and Characters in Figure 90. Perfume it with incense of good odour, sprinkle it, and recite Psalms lxxxii., lxxii., cxxxiv., lxiv. After this thou shalt put it aside for seven days with sweet spices.",
+    "verse_refs": [
+      { "seq_order": 1, "osis_id": "Ps.82.1", "mathers_citation": "Psalm lxxxii." },
+      { "seq_order": 2, "osis_id": "Ps.72.1", "mathers_citation": "Psalm lxxii." },
+      { "seq_order": 3, "osis_id": "Ps.134.1", "mathers_citation": "Psalm cxxxiv." },
+      { "seq_order": 4, "osis_id": "Ps.64.1", "mathers_citation": "Psalm lxiv." }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XX"
+  }
+]

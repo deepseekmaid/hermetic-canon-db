@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:02",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Alcyone (Pleiades)",
+  "bayer_designation": "Eta Tauri",
+  "hipparcos_id": 17702,
+  "planetary_nature": [
+    "moon",
+    "mars"
+  ],
+  "gemstone": "Rock Crystal, Diodocus",
+  "herb": "Fennel, Frankincense, Diacedon",
+  "woodcut_source": "op2_105.gif (Agrippa 1651, Book II Ch. LII, p. 321)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "e2d1cf1c67adca51dad82b7a49c859177a48357ace2987216bd021c2dc03fb4c",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        191.001,
+        67.504,
+        611.546,
+        157.267
+      ],
+      "glyph_count": 35
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        109.348,
+        552.1,
+        690.437,
+        730.832
+      ],
+      "glyph_count": 59
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_02.svg",
+  "svg_sha256": "60ac5848f0fe231595ccce2f1de8a6f234ea5133b95d62d370cf1a7a7dcd20f5"
+}

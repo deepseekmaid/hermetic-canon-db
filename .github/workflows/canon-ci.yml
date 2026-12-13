@@ -1,0 +1,33 @@
+name: Canon audit and end-to-end tests
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-certify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip "setuptools>=77.0.3"
+          python -m pip install -e ".[dev,fabrication]"
+          python -m pip install resvg-py==0.5.0
+      - run: python -m compileall -q scripts mcp_server tests
+      - name: Test a clean checkout and check for changes
+        run: |
+          pytest -v tests/test_end_to_end_pipeline.py
+          status=$(git status --porcelain)
+          test -z "$status" || { printf "%s\n" "$status"; exit 1; }
+      - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
+      - run: python scripts/build_static_inspector.py
+      - run: python scripts/render_sigillum_dei_svg.py --self-test --require-outline
+      - run: python scripts/export_fabrication.py --self-test
+      - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/test_end_to_end_pipeline.py

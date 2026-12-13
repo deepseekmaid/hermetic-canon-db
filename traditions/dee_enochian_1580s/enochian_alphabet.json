@@ -1,0 +1,205 @@
+{
+  "tradition_id": "dee_enochian_1580s",
+  "witness_id": "bl_sloane_ms_3188_dee",
+  "locator": "Liber Mysteriis Sextus / 26 March 1583",
+  "canonical_count": 21,
+  "latin_folding_aliases": {
+    "K": "C",
+    "J": "I",
+    "Y": "I",
+    "V": "U",
+    "W": "U"
+  },
+  "letters": [
+    {
+      "order": 1,
+      "family": "Pa",
+      "canonical_latin": "B",
+      "name": "Pa",
+      "alt_names": [
+        "Pe"
+      ],
+      "aliases": []
+    },
+    {
+      "order": 2,
+      "family": "Pa",
+      "canonical_latin": "C",
+      "name": "Veh",
+      "alt_names": [],
+      "aliases": [
+        "K"
+      ]
+    },
+    {
+      "order": 3,
+      "family": "Pa",
+      "canonical_latin": "G",
+      "name": "Ged",
+      "alt_names": [],
+      "aliases": [
+        "J"
+      ]
+    },
+    {
+      "order": 4,
+      "family": "Pa",
+      "canonical_latin": "D",
+      "name": "Gal",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 5,
+      "family": "Pa",
+      "canonical_latin": "F",
+      "name": "Or",
+      "alt_names": [
+        "Orth"
+      ],
+      "aliases": []
+    },
+    {
+      "order": 6,
+      "family": "Pa",
+      "canonical_latin": "A",
+      "name": "Un",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 7,
+      "family": "Pa",
+      "canonical_latin": "E",
+      "name": "Graph",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 8,
+      "family": "Tal",
+      "canonical_latin": "M",
+      "name": "Tal",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 9,
+      "family": "Tal",
+      "canonical_latin": "I",
+      "name": "Gon",
+      "alt_names": [],
+      "aliases": [
+        "J",
+        "Y"
+      ]
+    },
+    {
+      "order": 10,
+      "family": "Tal",
+      "canonical_latin": "H",
+      "name": "Na",
+      "alt_names": [
+        "Na-hath"
+      ],
+      "aliases": []
+    },
+    {
+      "order": 11,
+      "family": "Tal",
+      "canonical_latin": "L",
+      "name": "Ur",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 12,
+      "family": "Tal",
+      "canonical_latin": "P",
+      "name": "Mals",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 13,
+      "family": "Tal",
+      "canonical_latin": "Q",
+      "name": "Ger",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 14,
+      "family": "Tal",
+      "canonical_latin": "N",
+      "name": "Drux",
+      "alt_names": [
+        "Drun"
+      ],
+      "aliases": []
+    },
+    {
+      "order": 15,
+      "family": "Pal",
+      "canonical_latin": "X",
+      "name": "Pal",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 16,
+      "family": "Pal",
+      "canonical_latin": "O",
+      "name": "Med",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 17,
+      "family": "Pal",
+      "canonical_latin": "R",
+      "name": "Don",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 18,
+      "family": "Pal",
+      "canonical_latin": "Z",
+      "name": "Ceph",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 19,
+      "family": "Pal",
+      "canonical_latin": "U",
+      "name": "Van",
+      "alt_names": [
+        "Vau"
+      ],
+      "aliases": [
+        "V",
+        "W"
+      ]
+    },
+    {
+      "order": 20,
+      "family": "Pal",
+      "canonical_latin": "S",
+      "name": "Fam",
+      "alt_names": [],
+      "aliases": []
+    },
+    {
+      "order": 21,
+      "family": "Pal",
+      "canonical_latin": "T",
+      "name": "Gisg",
+      "alt_names": [
+        "Gisa"
+      ],
+      "aliases": []
+    }
+  ]
+}

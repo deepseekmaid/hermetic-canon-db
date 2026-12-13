@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:moon:01 (Book I, Ch. XVIII, Plate XI, Fig. 49) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#4A6B82" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#4A6B82" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#4A6B82" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">כי שבר דלתות נחשת ובריחי ברזל גדע</textPath></text>
+  <rect x="299.07" y="299.07" width="401.86" height="401.86" fill="none" stroke="#4A6B82" stroke-width="5" data-role="inner_primitive"/>
+  <line x1="319.16" y1="500.00" x2="680.84" y2="500.00" stroke="#4A6B82" stroke-width="6" data-role="inner_primitive"/>
+  <line x1="500.00" y1="319.16" x2="500.00" y2="680.84" stroke="#4A6B82" stroke-width="6" data-role="inner_primitive"/>
+  <text x="399.54" y="399.54" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.7" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="quadrant:יהו · יהוה">יהו · יהוה</text>
+  <text x="600.46" y="399.54" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="40.0" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="quadrant:אל · יהה">אל · יהה</text>
+  <text x="600.46" y="600.46" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="28.2" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="quadrant:שיאואל · ואול">שיאואל · ואול</text>
+  <text x="399.54" y="600.46" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="28.2" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="quadrant:ישיאל · והיאל">ישיאל · והיאל</text>
+  <text x="274.96" y="274.96" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="32.0" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="corner:י">י</text>
+  <text x="725.04" y="274.96" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="32.0" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="corner:ה">ה</text>
+  <text x="725.04" y="725.04" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="32.0" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="corner:ו">ו</text>
+  <text x="274.96" y="725.04" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="32.0" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="corner:א">א</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:moon:01 | Book I, Ch. XVIII, Plate XI, Fig. 49 [exact_plate_transcription]</text>
+</svg>

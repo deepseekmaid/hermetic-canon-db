@@ -1,0 +1,134 @@
+{
+  "entity_id": "solomon:mercury:02",
+  "planet": "mercury",
+  "pentacle_number": 2,
+  "mathers_plate": "Plate X",
+  "mathers_figure": 45,
+  "traditional_purpose": "召请 Boel 等水星灵体，主应答迅捷与非常规事务之成就。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#6B2D8C",
+    "color_name": "purple",
+    "metal": "mercury_alloy",
+    "day": "wednesday",
+    "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+  },
+  "outer_ring_mode": "angelic_names",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "angelic_names",
+    "literal_entries": [
+      "בואל"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 45,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": -0.76,
+        "y1": -0.14,
+        "x2": 0.76,
+        "y2": -0.14,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.76,
+        "y1": 0.14,
+        "x2": 0.76,
+        "y2": 0.14,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": 0.0,
+        "y1": -0.14,
+        "x2": 0.0,
+        "y2": 0.14,
+        "stroke_width": 2.2
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "בואל",
+        "x": -0.34,
+        "y": 0.01,
+        "font_size_ratio": 0.135,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יבב",
+        "x": 0.34,
+        "y": 0.01,
+        "font_size_ratio": 0.135,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "א",
+        "x": 0.0,
+        "y": -0.52,
+        "font_size_ratio": 0.135,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ו",
+        "x": 0.62,
+        "y": -0.34,
+        "font_size_ratio": 0.115,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ל",
+        "x": 0.0,
+        "y": 0.52,
+        "font_size_ratio": 0.135,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ב",
+        "x": -0.62,
+        "y": 0.34,
+        "font_size_ratio": 0.115,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_X.png (sha256:4bc73132381a5fa4; https://upload.wikimedia.org/wikipedia/commons/2/2e/Pentacles_of_Venus_and_Mercury_%28Plate_X%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate X Fig. 45: central horizontal spirit-name band bearing 'בואל' (Böel) and 'יבב', flanked by four cardinal letters 'א' (N), 'ו' (E), 'ל' (S), 'ב' (W); placeholder 'כוכב' removed from outer ring."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate X, Fig. 45",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

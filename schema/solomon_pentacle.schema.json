@@ -1,0 +1,864 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/solomon_pentacle.schema.json",
+  "title": "SolomonPlanetaryPentacleList",
+  "type": "array",
+  "minItems": 1,
+  "maxItems": 44,
+  "items": {
+    "type": "object",
+    "required": [
+      "entity_id",
+      "tradition_id",
+      "planet",
+      "pentacle_number",
+      "mathers_plate",
+      "mathers_figure",
+      "traditional_purpose",
+      "inner_geometry_fidelity",
+      "ritual_spec",
+      "outer_ring",
+      "geometry_spec",
+      "witness_id",
+      "locator"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "entity_id": {
+        "type": "string",
+        "pattern": "^solomon:[a-z]+:0[1-7]$"
+      },
+      "tradition_id": {
+        "const": "solomon_clavicula_1889"
+      },
+      "planet": {
+        "type": "string",
+        "enum": [
+          "saturn",
+          "jupiter",
+          "mars",
+          "sun",
+          "venus",
+          "mercury",
+          "moon"
+        ]
+      },
+      "pentacle_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 7
+      },
+      "mathers_plate": {
+        "type": "string"
+      },
+      "mathers_figure": {
+        "type": "integer",
+        "minimum": 11,
+        "maximum": 54
+      },
+      "traditional_purpose": {
+        "type": "string",
+        "minLength": 4
+      },
+      "inner_geometry_fidelity": {
+        "type": "string",
+        "enum": [
+          "exact_plate_transcription",
+          "schematic_placeholder"
+        ]
+      },
+      "orthography_note": {
+        "type": "string"
+      },
+      "ritual_spec": {
+        "type": "object",
+        "required": [
+          "color_hex",
+          "color_name",
+          "metal",
+          "day",
+          "medium_note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "color_hex": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "color_name": {
+            "type": "string"
+          },
+          "metal": {
+            "type": "string"
+          },
+          "day": {
+            "type": "string"
+          },
+          "medium_note": {
+            "type": "string"
+          }
+        }
+      },
+      "outer_ring": {
+        "type": "object",
+        "required": [
+          "mode",
+          "ring_ratio_outer",
+          "ring_ratio_inner",
+          "start_angle_deg"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "biblical_osis",
+              "angelic_names",
+              "latin_formula"
+            ]
+          },
+          "ring_ratio_outer": {
+            "type": "number",
+            "minimum": 0.75,
+            "maximum": 0.98
+          },
+          "ring_ratio_inner": {
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 0.9
+          },
+          "start_angle_deg": {
+            "type": "number",
+            "minimum": -360,
+            "maximum": 360
+          },
+          "verse_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "seq_order",
+                "osis_id",
+                "mathers_citation"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "seq_order": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "osis_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9]+\\.[0-9]+\\.[0-9]+$"
+                },
+                "mathers_citation": {
+                  "type": "string"
+                },
+                "word_start": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "word_end": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "numbering_note": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "literal_entries": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "geometry_spec": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "grid_size",
+              "box_scale",
+              "cells",
+              "reading_direction",
+              "is_double_palindrome"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "letter_grid"
+              },
+              "grid_size": {
+                "type": "integer",
+                "minimum": 3,
+                "maximum": 6
+              },
+              "box_scale": {
+                "type": "number",
+                "minimum": 0.3,
+                "maximum": 0.72
+              },
+              "reading_direction": {
+                "type": "string",
+                "enum": [
+                  "rtl",
+                  "ltr"
+                ]
+              },
+              "is_double_palindrome": {
+                "type": "boolean"
+              },
+              "cells": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "radius_ratio",
+              "center_text",
+              "outer_vertex_labels",
+              "inner_angle_labels"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "hexagram"
+              },
+              "radius_ratio": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 0.72
+              },
+              "center_text": {
+                "type": "string"
+              },
+              "outer_vertex_labels": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "inner_angle_labels": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "square_scale",
+              "cross_arm_ratio",
+              "cross_quadrant_labels",
+              "square_corner_labels"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "cross_in_square"
+              },
+              "square_scale": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 0.7
+              },
+              "cross_arm_ratio": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 0.95
+              },
+              "cross_quadrant_labels": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 4,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "square_corner_labels": {
+                "type": "array",
+                "minItems": 0,
+                "maxItems": 4,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "arm_length_ratio",
+              "arm_width_ratio",
+              "arm_labels",
+              "center_symbol"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "cardinal_cross"
+              },
+              "arm_length_ratio": {
+                "type": "number",
+                "minimum": 0.4,
+                "maximum": 0.72
+              },
+              "arm_width_ratio": {
+                "type": "number",
+                "minimum": 0.12,
+                "maximum": 0.32
+              },
+              "arm_labels": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "center_symbol": {
+                "type": "string"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "radius_ratio",
+              "center_text",
+              "vertex_labels",
+              "reentrant_labels"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "pentagram"
+              },
+              "radius_ratio": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 0.72
+              },
+              "center_text": {
+                "type": "string"
+              },
+              "vertex_labels": {
+                "type": "array",
+                "minItems": 5,
+                "maxItems": 5,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "reentrant_labels": {
+                "type": "array",
+                "minItems": 5,
+                "maxItems": 5,
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "ring_ratios",
+              "ring_texts",
+              "center_text",
+              "radial_spokes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "concentric_rings"
+              },
+              "ring_ratios": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 4,
+                "items": {
+                  "type": "number",
+                  "minimum": 0.25,
+                  "maximum": 0.9
+                }
+              },
+              "ring_texts": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "center_text": {
+                "type": "string"
+              },
+              "radial_spokes": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 12
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "points",
+              "step",
+              "radius_ratio",
+              "center_text",
+              "vertex_labels"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "geometric_star"
+              },
+              "points": {
+                "type": "integer",
+                "minimum": 5,
+                "maximum": 12
+              },
+              "step": {
+                "type": "integer",
+                "minimum": 2,
+                "maximum": 5
+              },
+              "radius_ratio": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 0.75
+              },
+              "center_text": {
+                "type": "string"
+              },
+              "vertex_labels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "frame_shape",
+              "scale_ratio",
+              "center_text",
+              "sector_labels",
+              "sigil_nodes"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "mystic_characters"
+              },
+              "frame_shape": {
+                "type": "string",
+                "enum": [
+                  "circle",
+                  "square",
+                  "octagon",
+                  "vesica"
+                ]
+              },
+              "scale_ratio": {
+                "type": "number",
+                "minimum": 0.35,
+                "maximum": 0.75
+              },
+              "center_text": {
+                "type": "string"
+              },
+              "sector_labels": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "sigil_nodes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "x_norm",
+                    "y_norm",
+                    "glyph_label"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "x_norm": {
+                      "type": "number",
+                      "minimum": -1.0,
+                      "maximum": 1.0
+                    },
+                    "y_norm": {
+                      "type": "number",
+                      "minimum": -1.0,
+                      "maximum": 1.0
+                    },
+                    "glyph_label": {
+                      "type": "string"
+                    },
+                    "has_terminal_ring": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": [
+              "archetype",
+              "coord_space",
+              "plate_reference",
+              "primitives",
+              "inscriptions"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "archetype": {
+                "const": "exact_vector_plate"
+              },
+              "coord_space": {
+                "const": "normalized_unit_circle"
+              },
+              "plate_reference": {
+                "type": "object",
+                "required": [
+                  "edition",
+                  "figure_number",
+                  "script_families"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "edition": {
+                    "type": "string",
+                    "minLength": 4
+                  },
+                  "figure_number": {
+                    "type": "integer",
+                    "minimum": 11,
+                    "maximum": 54
+                  },
+                  "plate_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "script_families": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "hebrew_square",
+                        "latin",
+                        "transitus_fluvii",
+                        "malachim",
+                        "celestial",
+                        "geometric_seal"
+                      ]
+                    }
+                  }
+                }
+              },
+              "primitives": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "x1",
+                        "y1",
+                        "x2",
+                        "y2"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "const": "line"
+                        },
+                        "x1": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "y1": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "x2": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "y2": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "stroke_width": {
+                          "type": "number",
+                          "minimum": 0.5,
+                          "maximum": 12.0
+                        },
+                        "dashed": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "cx",
+                        "cy",
+                        "r"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "const": "circle"
+                        },
+                        "cx": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "cy": {
+                          "type": "number",
+                          "minimum": -1.05,
+                          "maximum": 1.05
+                        },
+                        "r": {
+                          "type": "number",
+                          "minimum": 0.005,
+                          "maximum": 1.05
+                        },
+                        "fill_mode": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "bg",
+                            "stroke"
+                          ]
+                        },
+                        "stroke_width": {
+                          "type": "number",
+                          "minimum": 0.5,
+                          "maximum": 12.0
+                        }
+                      }
+                    },
+                    {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "points"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "const": "polygon"
+                        },
+                        "points": {
+                          "type": "array",
+                          "minItems": 3,
+                          "items": {
+                            "type": "array",
+                            "minItems": 2,
+                            "maxItems": 2,
+                            "items": {
+                              "type": "number",
+                              "minimum": -1.05,
+                              "maximum": 1.05
+                            }
+                          }
+                        },
+                        "closed": {
+                          "type": "boolean"
+                        },
+                        "fill_mode": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "bg"
+                          ]
+                        },
+                        "stroke_width": {
+                          "type": "number",
+                          "minimum": 0.5,
+                          "maximum": 12.0
+                        }
+                      }
+                    },
+                    {
+                      "type": "object",
+                      "required": [
+                        "kind",
+                        "d_norm"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "const": "path"
+                        },
+                        "d_norm": {
+                          "type": "string",
+                          "minLength": 4,
+                          "pattern": "^[MmLlHhVvCcSsQqTtAaZz0-9\\s,\\.\\-\\+]+$"
+                        },
+                        "fill_mode": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "bg",
+                            "stroke"
+                          ]
+                        },
+                        "stroke_width": {
+                          "type": "number",
+                          "minimum": 0.5,
+                          "maximum": 12.0
+                        },
+                        "label_note": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "inscriptions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "text",
+                    "x",
+                    "y"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "x": {
+                      "type": "number",
+                      "minimum": -1.05,
+                      "maximum": 1.05
+                    },
+                    "y": {
+                      "type": "number",
+                      "minimum": -1.05,
+                      "maximum": 1.05
+                    },
+                    "rotate_deg": {
+                      "type": "number",
+                      "minimum": -360.0,
+                      "maximum": 360.0
+                    },
+                    "font_size_ratio": {
+                      "type": "number",
+                      "minimum": 0.02,
+                      "maximum": 0.28
+                    },
+                    "script": {
+                      "type": "string",
+                      "enum": [
+                        "hebrew_square",
+                        "latin"
+                      ]
+                    },
+                    "anchor": {
+                      "type": "string",
+                      "enum": [
+                        "middle",
+                        "start",
+                        "end"
+                      ]
+                    },
+                    "bold": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "witness_id": {
+        "type": "string"
+      },
+      "locator": {
+        "type": "string"
+      },
+      "plate_verification": {
+        "type": "object",
+        "required": [
+          "plate_image_source",
+          "verified_by"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "plate_image_source": {
+            "type": "string",
+            "minLength": 4
+          },
+          "verified_by": {
+            "type": "string",
+            "minLength": 2
+          },
+          "verification_note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

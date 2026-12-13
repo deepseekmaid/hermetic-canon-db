@@ -1,0 +1,574 @@
+[
+  {
+    "letter_index": 1,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "א",
+    "letter_name": "Aleph",
+    "standard_gematria": 1,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Aleph)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Aleph)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Aleph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Aleph."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Aleph",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Agrippa 1533/1651 Malachim Aleph and Mathers 1889 Plate XV share the same crossed-bar + terminal ringlet form with slight angle difference."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Aleph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Aleph."
+    }
+  },
+  {
+    "letter_index": 2,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ב",
+    "letter_name": "Beth",
+    "standard_gematria": 2,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Beth)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Beth)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Beth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Beth."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Beth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Beth."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Beth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Beth."
+    }
+  },
+  {
+    "letter_index": 3,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ג",
+    "letter_name": "Gimel",
+    "standard_gematria": 3,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Gimel)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Gimel)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Gimel",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Gimel."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Gimel",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Gimel."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Gimel",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Gimel."
+    }
+  },
+  {
+    "letter_index": 4,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ד",
+    "letter_name": "Daleth",
+    "standard_gematria": 4,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Daleth)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Daleth)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Daleth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Daleth."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Daleth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Daleth."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Daleth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Daleth."
+    }
+  },
+  {
+    "letter_index": 5,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ה",
+    "letter_name": "He",
+    "standard_gematria": 5,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: He)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: He)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:He",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Agrippa 1533/1651 woodcut draws Celestial He with slightly shorter lower crossbar; Mathers 1889 Plate XV keeps identical three-ringlet stellar topology."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:He",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim He."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:He",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii He."
+    }
+  },
+  {
+    "letter_index": 6,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ו",
+    "letter_name": "Vau",
+    "standard_gematria": 6,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Vau)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Vau)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Vau",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Vau."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Vau",
+      "agreement_level": "known_edition_divergence",
+      "historical_variant_note": "Early 1533/1651 Agrippa woodcuts sometimes print Vau and Zayin with closely similar single-stem ringlet glyphs; Mathers 1889 Plate XV differentiates their terminal loops."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Vau",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Vau."
+    }
+  },
+  {
+    "letter_index": 7,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ז",
+    "letter_name": "Zain",
+    "standard_gematria": 7,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Zain)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Zain)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Zain",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Zain."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Zain",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Zain."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Zain",
+      "agreement_level": "known_edition_divergence",
+      "historical_variant_note": "Agrippa 1651 Book III Ch. XXX woodcut shows minor inversion compared to later 19th-century engravings; Mathers 1889 Plate XV preserves the vertical ringed shaft form."
+    }
+  },
+  {
+    "letter_index": 8,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ח",
+    "letter_name": "Cheth",
+    "standard_gematria": 8,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Cheth)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Cheth)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Cheth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Cheth."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Cheth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Cheth."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Cheth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Cheth."
+    }
+  },
+  {
+    "letter_index": 9,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ט",
+    "letter_name": "Teth",
+    "standard_gematria": 9,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Teth)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Teth)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Teth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Teth."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Teth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Teth."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Teth",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Teth."
+    }
+  },
+  {
+    "letter_index": 10,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "י",
+    "letter_name": "Yod",
+    "standard_gematria": 10,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Yod)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Yod)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Yod",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Yod."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Yod",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Yod."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Yod",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Yod."
+    }
+  },
+  {
+    "letter_index": 11,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "כ",
+    "letter_name": "Kaph",
+    "standard_gematria": 20,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Kaph)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Kaph)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Kaph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Kaph."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Kaph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Kaph."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Kaph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Kaph."
+    }
+  },
+  {
+    "letter_index": 12,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ל",
+    "letter_name": "Lamed",
+    "standard_gematria": 30,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Lamed)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Lamed)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Lamed",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Lamed."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Lamed",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Lamed."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Lamed",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Lamed."
+    }
+  },
+  {
+    "letter_index": 13,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "מ",
+    "letter_name": "Mem",
+    "standard_gematria": 40,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Mem)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Mem)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Mem",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Agrippa 1533/1651 woodcut vs Mathers 1889 Plate XV share the same closed-frame stellar outline with minor ringlet spacing variance."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Mem",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Mem."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Mem",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Mem."
+    }
+  },
+  {
+    "letter_index": 14,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "נ",
+    "letter_name": "Nun",
+    "standard_gematria": 50,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Nun)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Nun)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Nun",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Nun."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Nun",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Nun."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Nun",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Nun."
+    }
+  },
+  {
+    "letter_index": 15,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ס",
+    "letter_name": "Samekh",
+    "standard_gematria": 60,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Samekh)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Samekh)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Samekh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Samekh."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Samekh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Samekh."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Samekh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Samekh."
+    }
+  },
+  {
+    "letter_index": 16,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ע",
+    "letter_name": "Ayin",
+    "standard_gematria": 70,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Ayin)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Ayin)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Ayin",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Ayin."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Ayin",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Ayin."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Ayin",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Transitus Fluvii Ayin shares the twin-arm ringed fork in both Agrippa 1651 and Mathers 1889 Plate XV with minor serif curvature variance."
+    }
+  },
+  {
+    "letter_index": 17,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "פ",
+    "letter_name": "Pe",
+    "standard_gematria": 80,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Pe)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Pe)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Pe",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Pe."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Pe",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Pe."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Pe",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Pe."
+    }
+  },
+  {
+    "letter_index": 18,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "צ",
+    "letter_name": "Tzaddi",
+    "standard_gematria": 90,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Tzaddi)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Tzaddi)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Tzaddi",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Tzaddi."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Tzaddi",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Malachim Tzaddi retains the same forked upper stem and terminal ringlets in both Agrippa 1651 and Mathers 1889 Plate XV."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Tzaddi",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Tzaddi."
+    }
+  },
+  {
+    "letter_index": 19,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ק",
+    "letter_name": "Qoph",
+    "standard_gematria": 100,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Qoph)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Qoph)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Qoph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Qoph."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Qoph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Qoph."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Qoph",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Qoph."
+    }
+  },
+  {
+    "letter_index": 20,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ר",
+    "letter_name": "Resh",
+    "standard_gematria": 200,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Resh)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Resh)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Resh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Resh."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Resh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Resh."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Resh",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Resh."
+    }
+  },
+  {
+    "letter_index": 21,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ש",
+    "letter_name": "Shin",
+    "standard_gematria": 300,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Shin)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Shin)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Shin",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Three-pronged stellar crown topology matches between Agrippa 1533/1651 and Mathers 1889 Plate XV; central prong height varies slightly in woodcut."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Shin",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Shin."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Shin",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Transitus Fluvii Shin."
+    }
+  },
+  {
+    "letter_index": 22,
+    "tradition_id": "agrippa_1533",
+    "hebrew_letter": "ת",
+    "letter_name": "Tau",
+    "standard_gematria": 400,
+    "agrippa_witness_id": "eebo_agrippa_1651_a26565",
+    "agrippa_locator": "Book III, Chapter XXX-XXXI (Mystical Characters: Tau)",
+    "mathers_witness_id": "mathers_1889_key_of_solomon",
+    "mathers_locator": "Plate XV (The Mystical Alphabets: Tau)",
+    "celestial": {
+      "mathers_plate15_label_note": "celestial:Tau",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Celestial Tau."
+    },
+    "malachim": {
+      "mathers_plate15_label_note": "malachim:Tau",
+      "agreement_level": "identical_topology",
+      "historical_variant_note": "Both Agrippa 1533/1651 Book III Ch. XXX-XXXI and Mathers 1889 Plate XV present matching stroke-and-ringlet topology for Malachim Tau."
+    },
+    "transitus_fluvii": {
+      "mathers_plate15_label_note": "transitus_fluvii:Tau",
+      "agreement_level": "minor_woodcut_variant",
+      "historical_variant_note": "Transitus Fluvii Tav preserves the bridged two-pillar ringlet structure across both Agrippa 1651 and Mathers 1889 Plate XV."
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "entity_id": "solomon:moon:01",
+  "planet": "moon",
+  "pentacle_number": 1,
+  "mathers_plate": "Plate XI",
+  "mathers_figure": 49,
+  "traditional_purpose": "召请月亮灵体，并开启一切紧锁门户。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "门扉象形构图：中心为 יהוא (IHVA)，右侧为 יהו, יהוה, אל, יהה，左侧为天使 Schioel, Vaol, Yashiel, Vehiel；外环取《诗篇》107:16。",
+  "ritual_spec": {
+    "color_hex": "#4A6B82",
+    "color_name": "silver",
+    "metal": "silver",
+    "day": "monday",
+    "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "cross_in_square",
+    "square_scale": 0.56,
+    "cross_arm_ratio": 0.9,
+    "cross_quadrant_labels": [
+      "יהו · יהוה",
+      "אל · יהה",
+      "שיאואל · ואול",
+      "ישיאל · והיאל"
+    ],
+    "square_corner_labels": [
+      "י",
+      "ה",
+      "ו",
+      "א"
+    ]
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate XI, Fig. 49",
+  "resolved_outer_text": "כי שבר דלתות נחשת ובריחי ברזל גדע",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.107.16",
+      "mathers_citation": "Psalm cvii. 16",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "כי שבר דלתות נחשת ובריחי ברזל גדע",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC 与 KJV 均为 107:16。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.215
+}

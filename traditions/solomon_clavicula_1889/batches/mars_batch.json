@@ -1,0 +1,1637 @@
+[
+  {
+    "entity_id": "solomon:mars:01",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 1,
+    "mathers_plate": "Plate V",
+    "mathers_figure": 25,
+    "traditional_purpose": "召请火星性质灵体，尤以护符内所书四天使为首。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_V.png (sha256:b0367f26a7ac141b; https://upload.wikimedia.org/wikipedia/commons/7/7d/Pentacles_of_Jupiter_and_Mars_%28Plate_V%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "angelic_names",
+      "literal_entries": [
+        "מאדימיאל",
+        "ברצחיה",
+        "אשיאל",
+        "איתוריאל"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 25,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pentacles_of_Jupiter_and_Mars_%28Plate_V%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0,
+          "y1": -0.72,
+          "x2": 0,
+          "y2": 0.72,
+          "stroke_width": 2.5
+        },
+        {
+          "kind": "line",
+          "x1": -0.72,
+          "y1": 0,
+          "x2": 0.72,
+          "y2": 0,
+          "stroke_width": 2.5
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": -0.5091,
+          "x2": 0.5091,
+          "y2": 0.5091,
+          "stroke_width": 2.5
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": 0.5091,
+          "x2": 0.5091,
+          "y2": -0.5091,
+          "stroke_width": 2.5
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.0,
+              -0.78
+            ],
+            [
+              -0.09,
+              -0.62
+            ],
+            [
+              0.09,
+              -0.62
+            ]
+          ],
+          "stroke_width": 2.2,
+          "closed": true,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.1,
+          "y1": -0.54,
+          "x2": 0.1,
+          "y2": -0.54,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "circle",
+          "cx": 0.56,
+          "cy": -0.56,
+          "r": 0.052,
+          "stroke_width": 2.2,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": 0.3041,
+          "y1": -0.4313,
+          "x2": 0.4313,
+          "y2": -0.3041,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.74 -0.12 Q 0.58 -0.10 0.58 0.0 Q 0.58 0.10 0.74 0.12",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig25_e_trident"
+        },
+        {
+          "kind": "line",
+          "x1": 0.64,
+          "y1": -0.12,
+          "x2": 0.64,
+          "y2": 0.12,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.56,
+              0.56
+            ],
+            [
+              0.46,
+              0.58
+            ],
+            [
+              0.58,
+              0.46
+            ]
+          ],
+          "stroke_width": 2.2,
+          "closed": true,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": 0.4384,
+          "y1": 0.297,
+          "x2": 0.297,
+          "y2": 0.4384,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.14,
+          "y1": 0.72,
+          "x2": 0.14,
+          "y2": 0.72,
+          "stroke_width": 2.3
+        },
+        {
+          "kind": "circle",
+          "cx": -0.14,
+          "cy": 0.72,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.14,
+          "cy": 0.72,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.08,
+          "y1": 0.6,
+          "x2": 0.08,
+          "y2": 0.6,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.44 0.62 L -0.58 0.58 L -0.62 0.44",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig25_sw_hook"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.44,
+          "cy": 0.62,
+          "r": 0.025,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.58 -0.12 Q -0.74 -0.10 -0.74 0.0 Q -0.74 0.10 -0.58 0.12",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig25_w_trident"
+        },
+        {
+          "kind": "line",
+          "x1": -0.64,
+          "y1": -0.1,
+          "x2": -0.64,
+          "y2": 0.1,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": -0.52,
+          "y1": -0.52,
+          "x2": -0.64,
+          "y2": -0.5,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": -0.52,
+          "y1": -0.52,
+          "x2": -0.5,
+          "y2": -0.64,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "circle",
+          "cx": -0.52,
+          "cy": -0.52,
+          "r": 0.028,
+          "stroke_width": 1.9,
+          "fill_mode": "bg"
+        }
+      ],
+      "inscriptions": []
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate V, Fig. 25",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_V.png (sha256:b0367f26a7ac141b; https://upload.wikimedia.org/wikipedia/commons/7/7d/Pentacles_of_Jupiter_and_Mars_%28Plate_V%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate V Fig. 25: 8-spoke wheel of Mars matching Plate V Fig. 25: N double-bar arrow, NE looped hook, E cross-trident, SE crossed-bar, S double-ringed T, SW angled hook, W trident-bar, NW ringed fork."
+    }
+  },
+  {
+    "entity_id": "solomon:mars:02",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 2,
+    "mathers_plate": "Plate VI",
+    "mathers_figure": 26,
+    "traditional_purpose": "敷于患处以疗愈诸般疾病。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "latin_formula",
+      "literal_entries": [
+        "In ipso vita erat, et vita erat lux hominum (John 1:4)"
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 26,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.0,
+              -0.8
+            ],
+            [
+              0.6928,
+              0.4
+            ],
+            [
+              -0.6928,
+              0.4
+            ]
+          ],
+          "stroke_width": 2.8,
+          "closed": true,
+          "fill_mode": "none"
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.0,
+              0.8
+            ],
+            [
+              -0.6928,
+              -0.4
+            ],
+            [
+              0.6928,
+              -0.4
+            ]
+          ],
+          "stroke_width": 2.8,
+          "closed": true,
+          "fill_mode": "none"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "ה",
+          "x": 0.0,
+          "y": -0.58,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.48,
+          "y": -0.28,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.48,
+          "y": 0.28,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": 0.0,
+          "y": 0.58,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": -0.48,
+          "y": 0.28,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": -0.48,
+          "y": -0.28,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יהוה",
+          "x": 0.0,
+          "y": -0.26,
+          "font_size_ratio": 0.105,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יהשוה",
+          "x": 0.0,
+          "y": 0.0,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אלהים",
+          "x": 0.0,
+          "y": 0.26,
+          "font_size_ratio": 0.105,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VI, Fig. 26",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate VI Fig. 26: hexagram ({6/2}) with 6 outer 'ה' in the six points and central 'יהוה', 'יהשוה' (Yeheshuah), and 'אלהים' (Elohim)."
+    }
+  },
+  {
+    "entity_id": "solomon:mars:03",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 3,
+    "mathers_plate": "Plate VI",
+    "mathers_figure": 27,
+    "traditional_purpose": "抵御敌手、震慑叛逆灵体，原典亦载主激发战意与争端。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.77.14",
+          "mathers_citation": "Psalm lxxvii. 13 (latter clause)",
+          "word_start": 3,
+          "word_end": 7,
+          "numbering_note": "KJV Ps.77:13 -> WLC Ps.77.14（第 1 节为标题节），截取第 3~6 词。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 27,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.0,
+              -0.82
+            ],
+            [
+              0.7101,
+              0.41
+            ],
+            [
+              -0.7101,
+              0.41
+            ]
+          ],
+          "stroke_width": 2.8,
+          "closed": true,
+          "fill_mode": "none"
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.355,
+              -0.205
+            ],
+            [
+              0.0,
+              0.41
+            ],
+            [
+              -0.355,
+              -0.205
+            ]
+          ],
+          "stroke_width": 2.4,
+          "closed": true,
+          "fill_mode": "none"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "ל",
+          "x": 0.0,
+          "y": -0.44,
+          "font_size_ratio": 0.13,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ו",
+          "x": 0.0,
+          "y": 0.04,
+          "font_size_ratio": 0.13,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ה",
+          "x": -0.34,
+          "y": 0.24,
+          "font_size_ratio": 0.13,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": 0.34,
+          "y": 0.24,
+          "font_size_ratio": 0.13,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ש",
+          "x": 0.44,
+          "y": -0.14,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ד",
+          "x": -0.44,
+          "y": -0.14,
+          "font_size_ratio": 0.1,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": 0.0,
+          "y": 0.5,
+          "font_size_ratio": 0.09,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VI, Fig. 27",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate VI Fig. 27: equilateral triangle subdivided into 4 equilateral triangles bearing the letters of 'אלוה' (top ל, center ו, bottom-left ה, bottom-right א) and 'שדי' (vertices ש, ד, י)."
+    }
+  },
+  {
+    "entity_id": "solomon:mars:04",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 4,
+    "mathers_plate": "Plate VI",
+    "mathers_figure": 28,
+    "traditional_purpose": "赋予战阵克胜之力与勇毅威能。",
+    "orthography_note": "中心为圣名 אגלא (Agla)，左右为 יהוה，上下为 אל (El)；外环取《诗篇》110:5。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.110.5",
+          "mathers_citation": "Psalm cx. 5",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 均为 110:5。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "cardinal_cross",
+      "arm_length_ratio": 0.66,
+      "arm_width_ratio": 0.2,
+      "arm_labels": [
+        "אל",
+        "יהוה",
+        "אל",
+        "יהוה"
+      ],
+      "center_symbol": "אגלא"
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VI, Fig. 28",
+    "inner_geometry_fidelity": "exact_plate_transcription"
+  },
+  {
+    "entity_id": "solomon:mars:05",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 5,
+    "mathers_plate": "Plate VI",
+    "mathers_figure": 29,
+    "traditional_purpose": "震慑恶灵使其顺服，书于处女羊皮纸或白纸。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.91.13",
+          "mathers_citation": "Psalm xci. 13",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 均为 91:13。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 29,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "path",
+          "d_norm": "M -0.24 0.06 Q -0.04 -0.10 0.24 -0.04 Q 0.36 0.02 0.24 0.14 Q -0.04 0.18 -0.24 0.06 Z",
+          "stroke_width": 2.4,
+          "fill_mode": "none",
+          "label_note": "fig29_scorpion_body"
+        },
+        {
+          "kind": "line",
+          "x1": -0.1,
+          "y1": -0.05,
+          "x2": -0.1,
+          "y2": 0.13,
+          "stroke_width": 1.8
+        },
+        {
+          "kind": "line",
+          "x1": 0.02,
+          "y1": -0.06,
+          "x2": 0.02,
+          "y2": 0.14,
+          "stroke_width": 1.8
+        },
+        {
+          "kind": "line",
+          "x1": 0.14,
+          "y1": -0.05,
+          "x2": 0.14,
+          "y2": 0.13,
+          "stroke_width": 1.8
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.24 0.04 Q -0.46 -0.04 -0.44 -0.26 Q -0.40 -0.44 -0.16 -0.40 Q -0.04 -0.38 0.02 -0.32",
+          "stroke_width": 2.8,
+          "fill_mode": "none",
+          "label_note": "fig29_scorpion_tail"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.02 -0.32 L 0.10 -0.36 L 0.04 -0.26",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig29_stinger"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.24 -0.02 Q 0.42 -0.14 0.48 -0.26 Q 0.56 -0.32 0.60 -0.22 Q 0.54 -0.14 0.44 -0.16",
+          "stroke_width": 2.4,
+          "fill_mode": "none",
+          "label_note": "fig29_pincer_top"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.24 0.12 Q 0.42 0.24 0.48 0.36 Q 0.56 0.42 0.60 0.32 Q 0.54 0.24 0.44 0.26",
+          "stroke_width": 2.4,
+          "fill_mode": "none",
+          "label_note": "fig29_pincer_bot"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.14 -0.04 L -0.22 -0.18 M -0.02 -0.06 L -0.06 -0.22 M 0.10 -0.05 L 0.12 -0.22 M 0.20 -0.04 L 0.28 -0.18",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "fig29_legs_top"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.14 0.12 L -0.24 0.28 M -0.02 0.14 L -0.08 0.32 M 0.10 0.13 L 0.12 0.32 M 0.20 0.12 L 0.28 0.28",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "fig29_legs_bot"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "הול",
+          "x": 0.0,
+          "y": -0.68,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "הול",
+          "x": 0.66,
+          "y": 0.05,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "הול",
+          "x": 0.0,
+          "y": 0.68,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "הול",
+          "x": -0.64,
+          "y": 0.05,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VI, Fig. 29",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate VI Fig. 29: central engraving of a scorpion facing right with raised tail and pincers, surrounded by the Hebrew word 'הול' (HVL) repeated at N, E, S, W."
+    }
+  },
+  {
+    "entity_id": "solomon:mars:06",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 6,
+    "mathers_plate": "Plate VII",
+    "mathers_figure": 30,
+    "traditional_purpose": "佩带防身免遭刀兵所伤，并令敌方武器反制其身。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.37.15",
+          "mathers_citation": "Psalm xxxvii. 15",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 均为 37:15。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 30,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "malachim",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0,
+          "y1": -0.52,
+          "x2": 0,
+          "y2": 0.52,
+          "stroke_width": 2.3
+        },
+        {
+          "kind": "line",
+          "x1": -0.52,
+          "y1": 0,
+          "x2": 0.52,
+          "y2": 0,
+          "stroke_width": 2.3
+        },
+        {
+          "kind": "line",
+          "x1": -0.3677,
+          "y1": -0.3677,
+          "x2": 0.3677,
+          "y2": 0.3677,
+          "stroke_width": 2.3
+        },
+        {
+          "kind": "line",
+          "x1": -0.3677,
+          "y1": 0.3677,
+          "x2": 0.3677,
+          "y2": -0.3677,
+          "stroke_width": 2.3
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": -0.46,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.0523 -0.7117 L -0.0523 -0.5883 M 0.0 -0.7117 L 0.0 -0.5883 M 0.0523 -0.7117 L 0.0523 -0.5883 M -0.0665 -0.6671 L 0.0665 -0.6671 M -0.0665 -0.6329 L 0.0665 -0.6329",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Aleph"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.0523,
+          "cy": -0.7117,
+          "r": 0.0133,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0523,
+          "cy": -0.7117,
+          "r": 0.0133,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.0523,
+          "cy": -0.5883,
+          "r": 0.0133,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": -0.5883,
+          "r": 0.0133,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0523,
+          "cy": -0.5883,
+          "r": 0.0133,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.3253,
+          "cy": -0.3253,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.4462 -0.4932 L 0.4126 -0.4596 M 0.4126 -0.4596 Q 0.4059 -0.3924 0.473 -0.4059 M 0.473 -0.4059 L 0.5369 -0.4697",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Lamed"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.4462,
+          "cy": -0.4932,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.5369,
+          "cy": -0.4697,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.46,
+          "cy": 0.0,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.5883 -0.0523 L 0.7117 -0.0523 L 0.5883 0.0523 L 0.7117 0.0523",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:He"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.7117,
+          "cy": -0.0523,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.5883,
+          "cy": 0.0523,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.3253,
+          "cy": 0.3253,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.4932 0.5133 Q 0.3991 0.4999 0.4462 0.3857",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Yod"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.4932,
+          "cy": 0.5133,
+          "r": 0.0152,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.4462,
+          "cy": 0.3857,
+          "r": 0.0152,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": 0.46,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.0523 0.7117 L 0.0522 0.5883 M -0.0522 0.7117 L -0.0523 0.5883 M 0.0523 0.65 L -0.0523 0.65",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Mem"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0523,
+          "cy": 0.7117,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.0522,
+          "cy": 0.7117,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0522,
+          "cy": 0.5883,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.0523,
+          "cy": 0.5883,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.3253,
+          "cy": 0.3253,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.4596 0.5402 L -0.4059 0.4865 M -0.4059 0.4865 Q -0.4025 0.4025 -0.4865 0.4059 M -0.4865 0.4059 L -0.5402 0.4596 M -0.4999 0.4999 L -0.4294 0.4294",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Qoph"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.4596,
+          "cy": 0.5402,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.4999,
+          "cy": 0.4999,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.5402,
+          "cy": 0.4596,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.46,
+          "cy": 0.0,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.707 0.0618 L -0.631 0.0618 M -0.631 0.0618 Q -0.5693 -0.0 -0.631 -0.0618 M -0.631 -0.0618 L -0.707 -0.0617 M -0.707 0.0 L -0.6025 -0.0",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Beth"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.707,
+          "cy": 0.0618,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.707,
+          "cy": 0.0,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.707,
+          "cy": -0.0617,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.3253,
+          "cy": -0.3253,
+          "r": 0.036,
+          "stroke_width": 2.0,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.5416 -0.4583 L -0.4159 -0.4159 L -0.4583 -0.5416",
+          "stroke_width": 2.0,
+          "fill_mode": "none",
+          "label_note": "malachim:Resh"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.5416,
+          "cy": -0.4583,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.4159,
+          "cy": -0.4159,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.4583,
+          "cy": -0.5416,
+          "r": 0.0142,
+          "stroke_width": 1.6,
+          "fill_mode": "bg"
+        }
+      ],
+      "inscriptions": []
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VII, Fig. 30",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate VII Fig. 30: 8-spoke wheel terminating in the 8 Plate XV Malachim letters of 'אלהים קבר' (Elohim Qabar), each spoke bearing an inner concentric ringlet."
+    }
+  },
+  {
+    "entity_id": "solomon:mars:07",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "mars",
+    "pentacle_number": 7,
+    "mathers_plate": "Plate VII",
+    "mathers_figure": 31,
+    "traditional_purpose": "古典原典载火星日时以蝙蝠血书于处女羊皮纸，召请暴风与冰雹。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#9E1B1B",
+      "color_name": "red",
+      "metal": "iron",
+      "day": "tuesday",
+      "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.105.32",
+          "mathers_citation": "Psalm cv. 32",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 一致。"
+        },
+        {
+          "seq_order": 2,
+          "osis_id": "Ps.105.33",
+          "mathers_citation": "Psalm cv. 33 (opening clause)",
+          "word_start": 0,
+          "word_end": 3,
+          "numbering_note": "截取 WLC Ps.105.33 第 0~2 词。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 31,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "celestial",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": -0.8,
+          "x2": 0.5657,
+          "y2": 0.5657,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": 0.5657,
+          "y1": -0.5657,
+          "x2": 0.0,
+          "y2": 0.8,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": 0.8,
+          "y1": 0.0,
+          "x2": -0.5657,
+          "y2": 0.5657,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": 0.5657,
+          "y1": 0.5657,
+          "x2": -0.8,
+          "y2": 0.0,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": 0.0,
+          "y1": 0.8,
+          "x2": -0.5657,
+          "y2": -0.5657,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5657,
+          "y1": 0.5657,
+          "x2": 0.0,
+          "y2": -0.8,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.8,
+          "y1": 0.0,
+          "x2": 0.5657,
+          "y2": -0.5657,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5657,
+          "y1": -0.5657,
+          "x2": 0.8,
+          "y2": 0.0,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.1905 -0.6232 Q 0.2373 -0.5836 0.2841 -0.526 M 0.2841 -0.6232 Q 0.2373 -0.5836 0.1905 -0.526",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Aleph"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.1905,
+          "cy": -0.526,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.2841,
+          "cy": -0.526,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.5728 -0.2877 L 0.526 -0.2337 L 0.6196 -0.2337 L 0.5728 -0.1869",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Lamed"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.5728,
+          "cy": -0.2877,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.6196,
+          "cy": -0.2337,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.5728,
+          "cy": -0.1869,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.5224 0.1977 L 0.6232 0.1977 M 0.5404 0.1977 L 0.5404 0.2877 M 0.6052 0.1977 L 0.6052 0.2877",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:He"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.5224,
+          "cy": 0.1977,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.6232,
+          "cy": 0.1977,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.2373 0.5224 L 0.1883 0.6174 L 0.2863 0.6174 Z",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Yod"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.2373,
+          "cy": 0.5224,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.1883,
+          "cy": 0.6174,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.2863,
+          "cy": 0.6174,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.2373 0.5224 L -0.2373 0.6232",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Vau"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.2373,
+          "cy": 0.5224,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.2373,
+          "cy": 0.6232,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.6196 0.1941 L -0.6196 0.2553 M -0.6196 0.2553 Q -0.5728 0.2985 -0.526 0.2553 M -0.526 0.2553 L -0.526 0.1941 M -0.5728 0.1941 L -0.5728 0.2769",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Shin"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.6196,
+          "cy": 0.1941,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.5728,
+          "cy": 0.1941,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.526,
+          "cy": 0.1941,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.6196 -0.2805 L -0.5332 -0.2805 L -0.5332 -0.1869",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Daleth"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.6196,
+          "cy": -0.2805,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.5332,
+          "cy": -0.1869,
+          "r": 0.0115,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.2805 -0.616 L -0.1941 -0.616 L -0.1941 -0.526 M -0.1941 -0.616 L -0.2805 -0.526",
+          "stroke_width": 1.9,
+          "fill_mode": "none",
+          "label_note": "celestial:Tau"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.2805,
+          "cy": -0.616,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": -0.2805,
+          "cy": -0.526,
+          "r": 0.0108,
+          "stroke_width": 1.52,
+          "fill_mode": "bg"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אל",
+          "x": 0.0,
+          "y": -0.1,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ייאי",
+          "x": 0.0,
+          "y": 0.1,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "י",
+          "x": 0.0,
+          "y": -0.46,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ל",
+          "x": 0.3253,
+          "y": -0.3253,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ו",
+          "x": 0.46,
+          "y": 0.0,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "נ",
+          "x": 0.3253,
+          "y": 0.3253,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "מ",
+          "x": 0.0,
+          "y": 0.46,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ח",
+          "x": -0.3253,
+          "y": 0.3253,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "א",
+          "x": -0.46,
+          "y": 0.0,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "ש",
+          "x": -0.3253,
+          "y": -0.3253,
+          "font_size_ratio": 0.088,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate VII, Fig. 31",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate VII Fig. 31: {8/3} octagram with central 'אל' & 'ייאי', 8 inner point Hebrew letters (י/ל/ו/נ/ח/א/ש/ד), and 8 outer Plate XV Celestial characters."
+    }
+  }
+]

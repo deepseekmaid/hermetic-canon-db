@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_tuesday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Tuesday — King Babalel & Prince Befafes",
+  "planet": "mars",
+  "weekday": "Tuesday",
+  "king_name": "Babalel",
+  "prince_name": "Befafes",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 47v (Tuesday)",
+  "plate_source": "hm11.jpg",
+  "plate_sha256": "4993fe7f11a549e41e75ae6094ad0a356b327e08aa8c7b43da4983906d749e59",
+  "primitives_sha256": "99cc7060f0dc908d2add67035e34a7a5f8be0025d3ea73eaeaa8c140c5d54586",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4474,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        152.262,
+        68.527,
+        646.691,
+        188.649
+      ],
+      "glyph_count": 41
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        227.289,
+        669.638,
+        574.686,
+        730.345
+      ],
+      "glyph_count": 36
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        177.232,
+        776.435,
+        622.673,
+        787.04
+      ],
+      "glyph_count": 67
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_tuesday.svg",
+  "svg_sha256": "59feb6eda94cf5e04c18e39d87fc53cbfa096a320e3ae3a946845977e9bc6206"
+}

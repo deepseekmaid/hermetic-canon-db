@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:01",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Algol (Caput Algol)",
+  "bayer_designation": "Beta Persei",
+  "hipparcos_id": 14576,
+  "planetary_nature": [
+    "saturn",
+    "jupiter"
+  ],
+  "gemstone": "Diamond",
+  "herb": "Black Hellebore, Mugwort",
+  "woodcut_source": "op2_104.gif (Agrippa 1651, Book II Ch. LII, p. 321)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "f4d106c7bfaf944221f670838047bd9bf99e2b04da9eedf88c8a1e37e5855e3a",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        176.27,
+        67.434,
+        627.908,
+        169.78
+      ],
+      "glyph_count": 37
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        156.452,
+        617.171,
+        641.508,
+        730.756
+      ],
+      "glyph_count": 45
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_01.svg",
+  "svg_sha256": "10bf7a093c3dcdb048dcdcf713218bdac0b478a8c21604bcafdead85b9ba9116"
+}

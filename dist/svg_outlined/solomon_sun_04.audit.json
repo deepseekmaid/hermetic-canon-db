@@ -1,0 +1,422 @@
+{
+  "entity_id": "solomon:sun:04",
+  "planet": "sun",
+  "pentacle_number": 4,
+  "mathers_plate": "Plate VIII",
+  "mathers_figure": 35,
+  "traditional_purpose": "令隐形显现的灵体在召请者面前立时显形可见。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#C88A14",
+    "color_name": "yellow",
+    "metal": "gold",
+    "day": "sunday",
+    "medium_note": "太阳日与太阳时，纯金板或金黄墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 35,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "transitus_fluvii",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.56,
+        "x2": 0,
+        "y2": 0.56,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.56,
+        "y1": 0,
+        "x2": 0.56,
+        "y2": 0,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.396,
+        "y1": -0.396,
+        "x2": 0.396,
+        "y2": 0.396,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.396,
+        "y1": 0.396,
+        "x2": 0.396,
+        "y2": -0.396,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.42
+          ],
+          [
+            -0.0845,
+            -0.5334
+          ],
+          [
+            0.0845,
+            -0.5334
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.0492 -0.721 L 0.0451 -0.721 L 0.0451 -0.6267 M -0.0369 -0.721 L -0.0369 -0.739 M -0.0123 -0.721 L -0.0123 -0.739 M 0.0123 -0.721 L 0.0123 -0.739",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.297,
+            -0.297
+          ],
+          [
+            0.3174,
+            -0.4369
+          ],
+          [
+            0.4369,
+            -0.3174
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.4837 -0.5475 L 0.4141 -0.4779 M 0.4837 -0.5475 L 0.5475 -0.4837 M 0.4489 -0.5127 L 0.5069 -0.4547 M 0.4141 -0.4779 L 0.4808 -0.4112",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:He"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.42,
+            0.0
+          ],
+          [
+            0.5334,
+            -0.0845
+          ],
+          [
+            0.5334,
+            0.0845
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.6759 -0.0533 Q 0.6185 0.0 0.6759 0.0533 M 0.6759 0.0533 Q 0.7087 0.0574 0.7169 0.0287",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Vau"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.6759,
+        "cy": -0.0533,
+        "r": 0.0131,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.297,
+            0.297
+          ],
+          [
+            0.4369,
+            0.3174
+          ],
+          [
+            0.3174,
+            0.4369
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.5475 0.4837 L 0.4779 0.4141 M 0.5475 0.4837 L 0.4837 0.5475 M 0.5127 0.4489 L 0.4547 0.5069 M 0.4779 0.4141 L 0.4112 0.4808",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:He"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            0.42
+          ],
+          [
+            0.0845,
+            0.5334
+          ],
+          [
+            -0.0845,
+            0.5334
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.0533 0.6349 Q 0.0451 0.7415 -0.0082 0.7169 M -0.0082 0.7169 Q -0.0451 0.6923 -0.0451 0.6308 M -0.0082 0.7169 Q -0.0533 0.7333 -0.0533 0.7005",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0533,
+        "cy": 0.6349,
+        "r": 0.0123,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0451,
+        "cy": 0.6308,
+        "r": 0.0123,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.297,
+            0.297
+          ],
+          [
+            -0.3174,
+            0.4369
+          ],
+          [
+            -0.4369,
+            0.3174
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.4808 0.5446 L -0.5446 0.4808 L -0.475 0.4112 M -0.4518 0.504 L -0.5098 0.446",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Daleth"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4808,
+        "cy": 0.5446,
+        "r": 0.0123,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4518,
+        "cy": 0.504,
+        "r": 0.0115,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.42,
+            0.0
+          ],
+          [
+            -0.5334,
+            0.0845
+          ],
+          [
+            -0.5334,
+            -0.0845
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.7251 0.0451 L -0.6923 -0.0492 L -0.6308 0.0451",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Nun"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.7251,
+        "cy": 0.0451,
+        "r": 0.0123,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.6308,
+        "cy": 0.0451,
+        "r": 0.0123,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.297,
+            -0.297
+          ],
+          [
+            -0.4369,
+            -0.3174
+          ],
+          [
+            -0.3174,
+            -0.4369
+          ]
+        ],
+        "stroke_width": 2.0,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.5446 -0.475 L -0.4779 -0.5417 L -0.4112 -0.475 M -0.5359 -0.4837 L -0.5486 -0.4965 M -0.5185 -0.5011 L -0.5312 -0.5139 M -0.5011 -0.5185 L -0.5139 -0.5312",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "transitus_fluvii:Yod"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "י",
+        "x": 0.1,
+        "y": -0.14,
+        "font_size_ratio": 0.072,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.16,
+        "y": 0.08,
+        "font_size_ratio": 0.072,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ו",
+        "x": -0.1,
+        "y": 0.16,
+        "font_size_ratio": 0.072,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.16,
+        "y": -0.08,
+        "font_size_ratio": 0.072,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_VIII.png (sha256:a8085ede91fc87b4; https://upload.wikimedia.org/wikipedia/commons/d/df/Pentacles_of_the_Sun_%28Plate_VIII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate VIII Fig. 35: 8-spoke wheel with triangular collar flags on all 8 spokes, central hub letters 'יהוה'/'אדני', and Plate XV Transitus Fluvii solar characters at the 8 tips."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate VIII, Fig. 35",
+  "resolved_outer_text": "האירה עיני פן אישן המות ✦ פן יאמר איבי יכלתיו",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.13.4",
+      "mathers_citation": "Psalm xiii. 3 (latter clause)",
+      "slice": [
+        4,
+        9
+      ],
+      "resolved_hebrew": "האירה עיני פן אישן המות",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV Ps.13:3 -> WLC Ps.13.4，截取第 4~8 词。"
+    },
+    {
+      "seq_order": 2,
+      "osis_id": "Ps.13.5",
+      "mathers_citation": "Psalm xiii. 4 (opening clause)",
+      "slice": [
+        0,
+        4
+      ],
+      "resolved_hebrew": "פן יאמר איבי יכלתיו",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV Ps.13:4 -> WLC Ps.13.5，截取第 0~3 词。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.2804
+}

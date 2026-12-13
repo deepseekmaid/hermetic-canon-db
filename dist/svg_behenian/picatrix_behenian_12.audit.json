@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:12",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Alphecca (Elpheia / Gemma)",
+  "bayer_designation": "Alpha Coronae Borealis",
+  "hipparcos_id": 76267,
+  "planetary_nature": [
+    "venus",
+    "mercury"
+  ],
+  "gemstone": "Topaz",
+  "herb": "Rosemary, Trefoil, Ivy",
+  "woodcut_source": "op2_115.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "e05e85b0e751e8f499a932325aad473e56cc865e2969d6ce506cfb480ff233f7",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        102.095,
+        68.015,
+        700.558,
+        266.846
+      ],
+      "glyph_count": 53
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        187.431,
+        646.102,
+        611.963,
+        731.067
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_12.svg",
+  "svg_sha256": "0ea875e67301c0ee076073a7e09b3f6148d877097cec6188a11a81e362b4cf44"
+}

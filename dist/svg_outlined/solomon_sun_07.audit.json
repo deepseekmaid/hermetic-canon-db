@@ -1,0 +1,72 @@
+{
+  "entity_id": "solomon:sun:07",
+  "planet": "sun",
+  "pentacle_number": 7,
+  "mathers_plate": "Plate IX",
+  "mathers_figure": 38,
+  "traditional_purpose": "解救遭囚禁或铁链束缚者，宜于太阳日时镌刻于纯金板。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "十字四臂刻四元素天使 Chasan, Arel, Phorlakh, Taliahad，四象限刻元素主宰 Ariel, Seraph, Tharshis, Cherub；外环取《诗篇》116:16-17。",
+  "ritual_spec": {
+    "color_hex": "#C88A14",
+    "color_name": "yellow",
+    "metal": "gold",
+    "day": "sunday",
+    "medium_note": "太阳日与太阳时，纯金板或金黄墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "cardinal_cross",
+    "arm_length_ratio": 0.68,
+    "arm_width_ratio": 0.18,
+    "arm_labels": [
+      "חסן",
+      "אראל",
+      "פורלך",
+      "טליהד"
+    ],
+    "center_symbol": ""
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IX, Fig. 38",
+  "resolved_outer_text": "פתחת למוסרי ✦ לך אזבח זבח תודה ובשם יהוה אקרא",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.116.16",
+      "mathers_citation": "Psalm cxvi. 16 (latter clause)",
+      "slice": [
+        9,
+        11
+      ],
+      "resolved_hebrew": "פתחת למוסרי",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Ps.116.16 第 9~10 词。"
+    },
+    {
+      "seq_order": 2,
+      "osis_id": "Ps.116.17",
+      "mathers_citation": "Psalm cxvi. 17",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "לך אזבח זבח תודה ובשם יהוה אקרא",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC 与 KJV 一致。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.3049
+}

@@ -1,0 +1,809 @@
+[
+  {
+    "entity_id": "solomon:moon:01",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 1,
+    "mathers_plate": "Plate XI",
+    "mathers_figure": 49,
+    "traditional_purpose": "召请月亮灵体，并开启一切紧锁门户。",
+    "orthography_note": "门扉象形构图：中心为 יהוא (IHVA)，右侧为 יהו, יהוה, אל, יהה，左侧为天使 Schioel, Vaol, Yashiel, Vehiel；外环取《诗篇》107:16。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.107.16",
+          "mathers_citation": "Psalm cvii. 16",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "WLC 与 KJV 均为 107:16。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "cross_in_square",
+      "square_scale": 0.56,
+      "cross_arm_ratio": 0.9,
+      "cross_quadrant_labels": [
+        "יהו · יהוה",
+        "אל · יהה",
+        "שיאואל · ואול",
+        "ישיאל · והיאל"
+      ],
+      "square_corner_labels": [
+        "י",
+        "ה",
+        "ו",
+        "א"
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XI, Fig. 49",
+    "inner_geometry_fidelity": "exact_plate_transcription"
+  },
+  {
+    "entity_id": "solomon:moon:02",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 2,
+    "mathers_plate": "Plate XII",
+    "mathers_figure": 50,
+    "traditional_purpose": "护佑免遭一切水患险难，平息月亮灵体所兴暴雨风暴。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.56.12",
+          "mathers_citation": "Psalm lvi. 11",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "KJV Ps.56:11 -> WLC Ps.56.12（第 1 节为标题节）。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 50,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "path",
+          "d_norm": "M -0.74 -0.34 Q -0.64 -0.10 -0.52 -0.06 L -0.26 -0.04 L -0.26 0.12 Q -0.56 0.14 -0.76 0.04",
+          "stroke_width": 2.5,
+          "fill_mode": "bg",
+          "label_note": "fig50_sleeve"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.26 -0.10 Q -0.16 -0.08 -0.16 0.04 Q -0.16 0.18 -0.26 0.20 Q -0.32 0.08 -0.26 -0.10 Z",
+          "stroke_width": 2.4,
+          "fill_mode": "bg",
+          "label_note": "fig50_cuff"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.18 -0.04 L 0.08 -0.06 L 0.20 0.00 L 0.08 0.02 L -0.02 0.04 L 0.06 0.08 L -0.04 0.10 L -0.18 0.08",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig50_pointing_hand"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.62 -0.12 L -0.56 -0.04 M -0.46 0.02 L -0.40 0.09 M -0.34 0.04 L -0.30 0.10",
+          "stroke_width": 1.5,
+          "fill_mode": "none",
+          "label_note": "fig50_folds"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אל",
+          "x": 0.38,
+          "y": -0.04,
+          "font_size_ratio": 0.145,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אבריאל",
+          "x": 0.38,
+          "y": 0.16,
+          "font_size_ratio": 0.125,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XII, Fig. 50",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XII Fig. 50: distinct sleeved forearm & pointing hand emerging from left rim toward 'אל' (El) and 'אבריאל' (Abariel)."
+    }
+  },
+  {
+    "entity_id": "solomon:moon:03",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 3,
+    "mathers_plate": "Plate XII",
+    "mathers_figure": 51,
+    "traditional_purpose": "远行随身佩带，防卫夜间袭击与一切水域险难。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.40.14",
+          "mathers_citation": "Psalm xl. 13",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "KJV Ps.40:13 -> WLC Ps.40.14（第 1 节为标题节）。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 51,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "path",
+          "d_norm": "M -0.72 -0.38 Q -0.58 -0.18 -0.48 -0.08 L -0.20 -0.06 L -0.20 0.10 Q -0.36 0.16 -0.50 0.12 Q -0.64 0.16 -0.76 0.02",
+          "stroke_width": 2.5,
+          "fill_mode": "bg",
+          "label_note": "fig51_sleeve"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.22 -0.12 Q -0.10 -0.10 -0.12 0.04 Q -0.12 0.16 -0.22 0.16 Q -0.28 0.04 -0.22 -0.12 Z",
+          "stroke_width": 2.4,
+          "fill_mode": "bg",
+          "label_note": "fig51_cuff"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.12 -0.04 L 0.12 -0.06 L 0.24 -0.03 L 0.10 0.01 L -0.02 0.04 L 0.04 0.08 L -0.12 0.08",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig51_pointing_hand"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.58 -0.16 L -0.52 -0.06 M -0.42 -0.04 L -0.36 0.08 M -0.30 -0.02 L -0.26 0.08",
+          "stroke_width": 1.5,
+          "fill_mode": "none",
+          "label_note": "fig51_folds"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אוב",
+          "x": 0.42,
+          "y": -0.04,
+          "font_size_ratio": 0.145,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "וואפאל",
+          "x": 0.42,
+          "y": 0.16,
+          "font_size_ratio": 0.125,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XII, Fig. 51",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XII Fig. 51: distinct draped sleeve & horizontal pointing hand from left rim toward 'אוב' (Aub) and 'וואפאל' (Vevaphel)."
+    }
+  },
+  {
+    "entity_id": "solomon:moon:04",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 4,
+    "mathers_plate": "Plate XII",
+    "mathers_figure": 52,
+    "traditional_purpose": "护卫身心免受一切邪祟伤害；天使 Sophiel (Jophiel) 赐予草药与宝石德性之知识。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Jer.17.18",
+          "mathers_citation": "Jeremiah xvii. 18 (opening clauses)",
+          "word_start": 0,
+          "word_end": 10,
+          "numbering_note": "截取 WLC Jer.17.18 第 0~9 词。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 52,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "path",
+          "d_norm": "M -0.76 -0.28 Q -0.62 -0.08 -0.48 -0.02 L -0.30 -0.02 L -0.30 0.14 Q -0.54 0.18 -0.76 0.08",
+          "stroke_width": 2.5,
+          "fill_mode": "bg",
+          "label_note": "fig52_sleeve"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.32 -0.08 Q -0.22 -0.06 -0.22 0.06 Q -0.22 0.18 -0.32 0.20 Q -0.38 0.08 -0.32 -0.08 Z",
+          "stroke_width": 2.4,
+          "fill_mode": "bg",
+          "label_note": "fig52_cuff"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.22 -0.02 L 0.00 -0.06 L 0.14 0.02 L 0.00 0.04 L -0.10 0.08 L -0.22 0.10",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig52_pointing_hand"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.66 -0.10 L -0.58 0.02 M -0.50 0.04 L -0.44 0.12",
+          "stroke_width": 1.5,
+          "fill_mode": "none",
+          "label_note": "fig52_folds"
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "אהיה",
+          "x": 0.36,
+          "y": -0.24,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אשר",
+          "x": 0.36,
+          "y": -0.1,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אהיה",
+          "x": 0.36,
+          "y": 0.04,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יהאל",
+          "x": 0.36,
+          "y": 0.18,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "סופיאל",
+          "x": 0.36,
+          "y": 0.32,
+          "font_size_ratio": 0.115,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XII, Fig. 52",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XII Fig. 52: distinct left-emerging sleeved arm & hand pointing to the 5-line Hebrew stack 'אהיה', 'אשר', 'אהיה', 'יהאל' (Yahel), and 'סופיאל' (Sophiel) (fixing prior 'שחיה' error)."
+    }
+  },
+  {
+    "entity_id": "solomon:moon:05",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 5,
+    "mathers_plate": "Plate XII",
+    "mathers_figure": 53,
+    "traditional_purpose": "主睡梦中获启示应答，抵御夜间幻魅，天使 Iachadiel 与 Azarel 主司。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Ps.68.2",
+          "mathers_citation": "Psalm lxviii. 1",
+          "word_start": null,
+          "word_end": null,
+          "numbering_note": "KJV Ps.68:1 -> WLC Ps.68.2（第 1 节为标题节）。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 53,
+        "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+        "script_families": [
+          "hebrew_square",
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "path",
+          "d_norm": "M -0.74 -0.32 Q -0.60 -0.12 -0.46 -0.04 L -0.24 -0.04 L -0.24 0.14 Q -0.48 0.20 -0.74 0.08",
+          "stroke_width": 2.5,
+          "fill_mode": "bg",
+          "label_note": "fig53_sleeve"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.26 -0.12 Q -0.14 -0.10 -0.14 0.04 Q -0.14 0.18 -0.26 0.22 Q -0.32 0.06 -0.26 -0.12 Z",
+          "stroke_width": 2.4,
+          "fill_mode": "bg",
+          "label_note": "fig53_cuff"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.14 -0.04 L 0.08 -0.06 L 0.18 0.00 L 0.06 0.04 L -0.04 0.08 L -0.14 0.08",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig53_pointing_hand"
+        },
+        {
+          "kind": "line",
+          "x1": 0.18,
+          "y1": 0.06,
+          "x2": 0.56,
+          "y2": 0.06,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "circle",
+          "cx": 0.18,
+          "cy": 0.06,
+          "r": 0.024,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "circle",
+          "cx": 0.56,
+          "cy": 0.06,
+          "r": 0.024,
+          "stroke_width": 1.8,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": 0.42,
+          "y1": -0.02,
+          "x2": 0.42,
+          "y2": 0.14,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.42,
+          "y1": 0.06,
+          "x2": 0.5,
+          "y2": -0.01,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.42,
+          "y1": 0.06,
+          "x2": 0.5,
+          "y2": 0.13,
+          "stroke_width": 2.1
+        }
+      ],
+      "inscriptions": [
+        {
+          "text": "יהוה",
+          "x": 0.37,
+          "y": -0.24,
+          "font_size_ratio": 0.112,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "אלהים",
+          "x": 0.37,
+          "y": -0.1,
+          "font_size_ratio": 0.112,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "יחדיאל",
+          "x": 0.37,
+          "y": 0.24,
+          "font_size_ratio": 0.112,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        },
+        {
+          "text": "עזראל",
+          "x": 0.37,
+          "y": 0.38,
+          "font_size_ratio": 0.112,
+          "script": "hebrew_square",
+          "anchor": "middle",
+          "bold": true
+        }
+      ]
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XII, Fig. 53",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XII Fig. 53: distinct sleeved arm & hand pointing to 'יהוה', 'אלהים', the horizontal ringed lunar mystic sigil (●───K───●), and the angels 'יחדיאל' (Iachadiel) and 'עזראל' (Azarel)."
+    }
+  },
+  {
+    "entity_id": "solomon:moon:06",
+    "tradition_id": "solomon_clavicula_1889",
+    "planet": "moon",
+    "pentacle_number": 6,
+    "mathers_plate": "Plate XIII",
+    "mathers_figure": 54,
+    "traditional_purpose": "镌刻于纯银板置入水中以祈降大雨。",
+    "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XIII.png (sha256:017171d9e5019118; https://archive.org/download/b24884431/b24884431.pdf#page=123) 逐图核录）。",
+    "ritual_spec": {
+      "color_hex": "#4A6B82",
+      "color_name": "silver",
+      "metal": "silver",
+      "day": "monday",
+      "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+    },
+    "outer_ring": {
+      "ring_ratio_outer": 0.94,
+      "ring_ratio_inner": 0.78,
+      "start_angle_deg": -90.0,
+      "mode": "biblical_osis",
+      "verse_refs": [
+        {
+          "seq_order": 1,
+          "osis_id": "Gen.7.11",
+          "mathers_citation": "Genesis vii. 11 (latter clause)",
+          "word_start": 14,
+          "word_end": 22,
+          "numbering_note": "截取 WLC Gen.7.11 第 14~21 词。"
+        },
+        {
+          "seq_order": 2,
+          "osis_id": "Gen.7.12",
+          "mathers_citation": "Genesis vii. 12 (opening clause)",
+          "word_start": 0,
+          "word_end": 4,
+          "numbering_note": "截取 WLC Gen.7.12 第 0~3 词。"
+        }
+      ]
+    },
+    "geometry_spec": {
+      "archetype": "exact_vector_plate",
+      "coord_space": "normalized_unit_circle",
+      "plate_reference": {
+        "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+        "figure_number": 54,
+        "plate_url": "https://archive.org/download/b24884431/b24884431.pdf#page=123",
+        "script_families": [
+          "geometric_seal"
+        ]
+      },
+      "primitives": [
+        {
+          "kind": "line",
+          "x1": 0,
+          "y1": -0.72,
+          "x2": 0,
+          "y2": 0.72,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.72,
+          "y1": 0,
+          "x2": 0.72,
+          "y2": 0,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": -0.5091,
+          "x2": 0.5091,
+          "y2": 0.5091,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "line",
+          "x1": -0.5091,
+          "y1": 0.5091,
+          "x2": 0.5091,
+          "y2": -0.5091,
+          "stroke_width": 2.4
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": -0.68,
+          "r": 0.062,
+          "stroke_width": 2.2,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.1,
+          "y1": -0.58,
+          "x2": 0.1,
+          "y2": -0.58,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "circle",
+          "cx": 0.0,
+          "cy": 0.68,
+          "r": 0.062,
+          "stroke_width": 2.2,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "line",
+          "x1": -0.1,
+          "y1": 0.58,
+          "x2": 0.1,
+          "y2": 0.58,
+          "stroke_width": 2.2
+        },
+        {
+          "kind": "line",
+          "x1": 0.54,
+          "y1": -0.1,
+          "x2": 0.54,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.6,
+          "y1": -0.1,
+          "x2": 0.6,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": 0.66,
+          "y1": -0.1,
+          "x2": 0.66,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.76 -0.12 Q 0.68 0.0 0.76 0.12",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig54_e_fork"
+        },
+        {
+          "kind": "line",
+          "x1": -0.54,
+          "y1": -0.1,
+          "x2": -0.54,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.6,
+          "y1": -0.1,
+          "x2": -0.6,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "line",
+          "x1": -0.66,
+          "y1": -0.1,
+          "x2": -0.66,
+          "y2": 0.1,
+          "stroke_width": 2.1
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.76 -0.12 Q -0.68 0.0 -0.76 0.12",
+          "stroke_width": 2.2,
+          "fill_mode": "none",
+          "label_note": "fig54_w_fork"
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              0.56,
+              -0.66
+            ],
+            [
+              0.66,
+              -0.56
+            ],
+            [
+              0.56,
+              -0.46
+            ],
+            [
+              0.46,
+              -0.56
+            ]
+          ],
+          "stroke_width": 2.2,
+          "closed": true,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "polygon",
+          "points": [
+            [
+              -0.56,
+              0.66
+            ],
+            [
+              -0.66,
+              0.56
+            ],
+            [
+              -0.56,
+              0.46
+            ],
+            [
+              -0.46,
+              0.56
+            ]
+          ],
+          "stroke_width": 2.2,
+          "closed": true,
+          "fill_mode": "bg"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M -0.60 -0.42 Q -0.44 -0.46 -0.52 -0.56 Q -0.60 -0.66 -0.42 -0.60",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig54_nw_scurve"
+        },
+        {
+          "kind": "path",
+          "d_norm": "M 0.60 0.42 Q 0.44 0.46 0.52 0.56 Q 0.60 0.66 0.42 0.60",
+          "stroke_width": 2.3,
+          "fill_mode": "none",
+          "label_note": "fig54_se_scurve"
+        }
+      ],
+      "inscriptions": []
+    },
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Book I, Ch. XVIII, Plate XIII, Fig. 54",
+    "inner_geometry_fidelity": "exact_plate_transcription",
+    "plate_verification": {
+      "plate_image_source": "mathers_1889_plate_XIII.png (sha256:017171d9e5019118; https://archive.org/download/b24884431/b24884431.pdf#page=123)",
+      "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+      "verification_note": "Plate XIII Fig. 54 (b24884431.pdf p. 123): symmetric 8-spoke lunar rain wheel with opposite pairs: N/S ringed crossbar, E/W triple-bar crescent fork, NE/SW diamond lozenge, NW/SE S-curve across spoke."
+    }
+  }
+]

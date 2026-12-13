@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:sun:07 (Book I, Ch. XVIII, Plate IX, Fig. 38) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#C88A14" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#C88A14" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#C88A14" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">פתחת למוסרי ✦ לך אזבח זבח תודה ובשם יהוה אקרא</textPath></text>
+  <polygon points="467.71,256.02 532.29,256.02 532.29,467.71 743.98,467.71 743.98,532.29 532.29,532.29 532.29,743.98 467.71,743.98 467.71,532.29 256.02,532.29 256.02,467.71 467.71,467.71" fill="none" stroke="#C88A14" stroke-width="5" data-role="inner_primitive"/>
+  <text x="500.00" y="361.86" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.0" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="arm:חסן">חסן</text>
+  <text x="638.14" y="500.00" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.0" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="arm:אראל">אראל</text>
+  <text x="500.00" y="638.14" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.0" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="arm:פורלך">פורלך</text>
+  <text x="361.86" y="500.00" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.0" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="arm:טליהד">טליהד</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:sun:07 | Book I, Ch. XVIII, Plate IX, Fig. 38 [exact_plate_transcription]</text>
+</svg>

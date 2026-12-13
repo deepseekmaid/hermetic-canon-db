@@ -1,0 +1,236 @@
+{
+  "entity_id": "solomon:saturn:03",
+  "planet": "saturn",
+  "pentacle_number": 3,
+  "mathers_plate": "Plate II",
+  "mathers_figure": 13,
+  "traditional_purpose": "夜间于魔法圆内召请土星性质灵体时使用。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_II.png (sha256:3beaf2cfd99aab9f; https://upload.wikimedia.org/wikipedia/commons/f/f0/Pentacles_of_Saturn_%28Plate_II%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#1B1B1E",
+    "color_name": "black",
+    "metal": "lead",
+    "day": "saturday",
+    "medium_note": "土星日与土星时，纯铅板或处女羊皮纸黑墨绘制。"
+  },
+  "outer_ring_mode": "angelic_names",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "angelic_names",
+    "literal_entries": [
+      "עומליאל",
+      "ענכיאל",
+      "אראוכיה",
+      "אנזכיה"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 13,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pentacles_of_Saturn_%28Plate_II%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.74,
+        "x2": 0,
+        "y2": 0.74,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.74,
+        "y1": 0,
+        "x2": 0.74,
+        "y2": 0,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5233,
+        "y1": -0.5233,
+        "x2": 0.5233,
+        "y2": 0.5233,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5233,
+        "y1": 0.5233,
+        "x2": 0.5233,
+        "y2": -0.5233,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.08,
+        "y1": -0.74,
+        "x2": 0.1,
+        "y2": -0.74,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.08,
+        "y1": -0.6,
+        "x2": 0.08,
+        "y2": -0.6,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "circle",
+        "cx": -0.08,
+        "cy": -0.6,
+        "r": 0.022,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.1,
+        "cy": -0.74,
+        "r": 0.022,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.34 -0.58 L 0.56 -0.44 L 0.38 -0.34 L 0.52 -0.58",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig13_ne_seal"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.74 -0.10 Q 0.56 -0.10 0.56 0.0 Q 0.56 0.10 0.74 0.10",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig13_e_trident"
+      },
+      {
+        "kind": "line",
+        "x1": 0.56,
+        "y1": 0.0,
+        "x2": 0.76,
+        "y2": 0.0,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.36 0.52 L 0.44 0.34 L 0.54 0.50 L 0.62 0.34",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig13_se_zigzag"
+      },
+      {
+        "kind": "line",
+        "x1": -0.1,
+        "y1": 0.58,
+        "x2": 0.1,
+        "y2": 0.58,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.12,
+        "y1": 0.66,
+        "x2": 0.12,
+        "y2": 0.66,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.16 0.74 Q -0.08 0.80 0.0 0.72 Q 0.08 0.80 0.16 0.74",
+        "stroke_width": 2.2,
+        "fill_mode": "none",
+        "label_note": "fig13_s_scroll"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.5,
+        "cy": 0.5,
+        "r": 0.095,
+        "stroke_width": 2.2,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.56,
+        "y1": 0.44,
+        "x2": -0.44,
+        "y2": 0.56,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.76,
+            0.0
+          ],
+          [
+            -0.54,
+            -0.11
+          ],
+          [
+            -0.54,
+            0.11
+          ]
+        ],
+        "stroke_width": 2.3,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.76,
+        "y1": 0.0,
+        "x2": -0.54,
+        "y2": 0.0,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.6,
+        "y1": -0.44,
+        "x2": -0.44,
+        "y2": -0.6,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.54,
+        "y1": -0.38,
+        "x2": -0.38,
+        "y2": -0.54,
+        "stroke_width": 2.3
+      }
+    ],
+    "inscriptions": []
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_II.png (sha256:3beaf2cfd99aab9f; https://upload.wikimedia.org/wikipedia/commons/f/f0/Pentacles_of_Saturn_%28Plate_II%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate II Fig. 13 8-spoke wheel: N double-hook F-bar, NE crossed-K loop, E trident-arc, SE M-zigzag, S double-cross scroll, SW oval-T seal, W bisected triangle, NW double-bar T."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate II, Fig. 13",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.2077
+}

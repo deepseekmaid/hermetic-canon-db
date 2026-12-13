@@ -1,0 +1,40 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+_site/
+.env
+.DS_Store
+Thumbs.db
+
+# pip leftovers when TMP/TEMP is unusable (they land in the working directory)
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+pip-modern-metadata-*/
+
+# Build outputs & runtime artifacts (distributed via GitHub Releases / Pages)
+dist/canon.sqlite
+dist/inspector/
+dist/fabrication/
+dist/mcp_outputs/
+dist/*.tar.xz
+dist/*.zip
+dist/*.sqlite.xz
+release_artifacts/
+
+# Large upstream corpus mirrors (re-fetched deterministically via --fetch-upstream)
+traditions/solomon_clavicula_1889/hebrew_verses_wlc.jsonl
+traditions/old_norse_runic/zoega_lexicon.jsonl
+
+# Upstream download cache (preserve ONLY the 6 lightweight SHA-256 manifests)
+upstream_cache/*
+!upstream_cache/primary_editions/
+upstream_cache/primary_editions/*
+!upstream_cache/primary_editions/manifest.json
+!upstream_cache/primary_editions/*/
+upstream_cache/primary_editions/*/*
+!upstream_cache/primary_editions/*/manifest_sha256.json

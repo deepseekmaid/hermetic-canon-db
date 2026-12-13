@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:sun:01 (Book I, Ch. XVIII, Plate VII, Fig. 32) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#C88A14" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#C88A14" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#C88A14" data-role="outer_ring" data-script="latin" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">Ecce faciem eius facta sunt et cui omnes obediunt creaturae</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="-0.3637" y1="-0.2100" x2="-0.5543" y2="-0.3200" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.2970" y1="-0.2970" x2="-0.4525" y2="-0.4525" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.2100" y1="-0.3637" x2="-0.3200" y2="-0.5543" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.1087" y1="-0.4057" x2="-0.1656" y2="-0.6182" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.0000" y1="-0.4200" x2="0.0000" y2="-0.6400" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.1087" y1="-0.4057" x2="0.1656" y2="-0.6182" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.2100" y1="-0.3637" x2="0.3200" y2="-0.5543" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.2970" y1="-0.2970" x2="0.4525" y2="-0.4525" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.3637" y1="-0.2100" x2="0.5543" y2="-0.3200" stroke="#C88A14" stroke-width="0.004181" stroke-linecap="round" data-role="inner_primitive"/>
+    <path d="M -0.34 -0.12 Q -0.36 -0.58 0.0 -0.60 Q 0.36 -0.58 0.34 -0.12 Q 0.38 0.32 0.24 0.68 Q 0.0 0.78 -0.24 0.68 Q -0.38 0.32 -0.34 -0.12 Z" fill="#FAF6EE" stroke="#C88A14" stroke-width="0.006689" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_head_beard"/>
+    <path d="M -0.16 -0.44 Q -0.26 -0.58 -0.12 -0.66 Q -0.06 -0.54 -0.08 -0.44" fill="none" stroke="#C88A14" stroke-width="0.006132" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_left_ray"/>
+    <path d="M 0.16 -0.44 Q 0.26 -0.58 0.12 -0.66 Q 0.06 -0.54 0.08 -0.44" fill="none" stroke="#C88A14" stroke-width="0.006132" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_right_ray"/>
+    <circle cx="-0.1200" cy="-0.2200" r="0.0360" fill="#C88A14" stroke="#C88A14" stroke-width="0.005574" data-role="inner_primitive"/>
+    <circle cx="0.1200" cy="-0.2200" r="0.0360" fill="#C88A14" stroke="#C88A14" stroke-width="0.005574" data-role="inner_primitive"/>
+    <path d="M -0.20 -0.28 Q -0.12 -0.33 -0.04 -0.28 M 0.04 -0.28 Q 0.12 -0.33 0.20 -0.28" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_brows"/>
+    <path d="M 0.0 -0.22 L -0.03 -0.02 L 0.04 -0.02" fill="none" stroke="#C88A14" stroke-width="0.005574" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_nose"/>
+    <path d="M -0.18 0.12 Q -0.08 0.04 0.0 0.08 Q 0.08 0.04 0.18 0.12" fill="none" stroke="#C88A14" stroke-width="0.006132" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_mustache"/>
+    <path d="M -0.22 0.28 Q -0.18 0.56 -0.12 0.66 M 0.0 0.20 L 0.0 0.68 M 0.22 0.28 Q 0.18 0.56 0.12 0.66" fill="none" stroke="#C88A14" stroke-width="0.004738" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_beard_lines"/>
+    <path d="M -0.54 0.58 Q -0.36 0.44 -0.24 0.44 M 0.54 0.58 Q 0.36 0.44 0.24 0.44" fill="none" stroke="#C88A14" stroke-width="0.006132" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig32_shoulders"/>
+  </g>
+  <text x="700.93" y="521.53" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="59.2" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אל">אל</text>
+  <text x="299.07" y="521.53" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="59.2" font-weight="bold" fill="#C88A14" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:שדי">שדי</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:sun:01 | Book I, Ch. XVIII, Plate VII, Fig. 32 [exact_plate_transcription]</text>
+</svg>

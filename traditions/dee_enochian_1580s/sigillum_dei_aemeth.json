@@ -1,0 +1,932 @@
+{
+  "entity_id": "enochian:sigillum_dei_aemeth",
+  "tradition_id": "dee_enochian_1580s",
+  "data_status": "verified_canon",
+  "witness_id": "bl_sloane_ms_3188_dee",
+  "locator": "Mysteriorum Libri Quinque (BL Sloane MS 3188), fol. 19a-22b & fol. 30a (verified via Whitby 1982 Vol. 2 pp. 51-70, 101)",
+  "outer_ring_40": [
+    {
+      "slot_index": 0,
+      "char": "T",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 4,
+      "jump_direction": "above_cw",
+      "glyph_note": "Cruciform Tau / 1st capital start (ThAaoth -> Thaoth)"
+    },
+    {
+      "slot_index": 1,
+      "char": "G",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 9,
+      "jump_direction": "above_cw",
+      "glyph_note": "2nd capital start (Galaas -> Galas)"
+    },
+    {
+      "slot_index": 2,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 7,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 3,
+      "char": "t",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 9,
+      "jump_direction": "below_ccw"
+    },
+    {
+      "slot_index": 4,
+      "char": "h",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 22,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 21a: 4th place CW from T with 22 above"
+    },
+    {
+      "slot_index": 5,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Terminal letter of Horlwn"
+    },
+    {
+      "slot_index": 6,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 6,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 7,
+      "char": "o",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 22,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 8,
+      "char": "a",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 20,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 9,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 14,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 10,
+      "char": "a",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 6,
+      "jump_direction": "above_cw"
+    },
+    {
+      "slot_index": 11,
+      "char": "h",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Fol. 21a: terminal letter of ThAaoth and Aaoth"
+    },
+    {
+      "slot_index": 12,
+      "char": "o",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 18,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19a: little o with 18 over it"
+    },
+    {
+      "slot_index": 13,
+      "char": "l",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 26,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19a: l thrice placed on bloody cross with 26 over it"
+    },
+    {
+      "slot_index": 14,
+      "char": "l",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 30,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19a: little l with 30 under it"
+    },
+    {
+      "slot_index": 15,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Fol. 19a: terminal letter of Innon"
+    },
+    {
+      "slot_index": 16,
+      "char": "l",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 8,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19a: small l with 8 under it"
+    },
+    {
+      "slot_index": 17,
+      "char": "G",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 7,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19b: great G with 7 over it (Gethog)"
+    },
+    {
+      "slot_index": 18,
+      "char": "r",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 13,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19b: little r with 13 over it"
+    },
+    {
+      "slot_index": 19,
+      "char": "H",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 12,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19b & fol. 30a: great H with 12 under it (Horlwn)"
+    },
+    {
+      "slot_index": 20,
+      "char": "og",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Fol. 19b: impaled shield bearing o and g (terminal of Gethog & Galethog)"
+    },
+    {
+      "slot_index": 21,
+      "char": "y",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 14,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19b & fol. 30a: y with 14 under it"
+    },
+    {
+      "slot_index": 22,
+      "char": "t",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 11,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19b: little t with 11 under it"
+    },
+    {
+      "slot_index": 23,
+      "char": "o",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 8,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19b: o with 8 under it"
+    },
+    {
+      "slot_index": 24,
+      "char": "e",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 21,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 19b: little e with 21 under it"
+    },
+    {
+      "slot_index": 25,
+      "char": "b",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 10,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19b: b with 10 over it"
+    },
+    {
+      "slot_index": 26,
+      "char": "A",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 11,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 19b: great A with 11 over it (Aaoth)"
+    },
+    {
+      "slot_index": 27,
+      "char": "I",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 15,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 20a: great Roman I with 15 over it (Innon)"
+    },
+    {
+      "slot_index": 28,
+      "char": "a",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 8,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 20a: little a with 8 over it"
+    },
+    {
+      "slot_index": 29,
+      "char": "r",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 16,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20a: r with 16 corrected by Uriel to be under"
+    },
+    {
+      "slot_index": 30,
+      "char": "n",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Fol. 20a: little n without number (Non est numerus illius in Caelis)"
+    },
+    {
+      "slot_index": 31,
+      "char": "A",
+      "is_capital_start": false,
+      "is_unused_anchor": true,
+      "jump_number": 6,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 20a & 21a: unused anchor A (non quid est A, sed quid contradicit A) with 6 above"
+    },
+    {
+      "slot_index": 32,
+      "char": "o",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 10,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20a: o with 10 under it"
+    },
+    {
+      "slot_index": 33,
+      "char": "G",
+      "is_capital_start": true,
+      "is_unused_anchor": false,
+      "jump_number": 5,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 20a: great G with 5 over it (Galethog)"
+    },
+    {
+      "slot_index": 34,
+      "char": "h",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 14,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20a: h with 14 under it"
+    },
+    {
+      "slot_index": 35,
+      "char": "o",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 19,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20a & fol. 30a: little o with 19 under it"
+    },
+    {
+      "slot_index": 36,
+      "char": "s",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": null,
+      "jump_direction": null,
+      "glyph_note": "Fol. 20a: terminal s of Galaas (Est numerus in numero)"
+    },
+    {
+      "slot_index": 37,
+      "char": "a",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 5,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20b: little a with 5 under it"
+    },
+    {
+      "slot_index": 38,
+      "char": "a",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 24,
+      "jump_direction": "below_ccw",
+      "glyph_note": "Fol. 20b: little a with 24 under it"
+    },
+    {
+      "slot_index": 39,
+      "char": "w",
+      "is_capital_start": false,
+      "is_unused_anchor": false,
+      "jump_number": 6,
+      "jump_direction": "above_cw",
+      "glyph_note": "Fol. 21a & fol. 30a: Greek omega (ω / w) with 6 above",
+      "display_char": "ω"
+    }
+  ],
+  "derived_seven_god_names": [
+    {
+      "start_slot": 1,
+      "raw_derived": "Galaas",
+      "canonical_pronunciation": "Galas",
+      "planet_attribution": "sun"
+    },
+    {
+      "start_slot": 17,
+      "raw_derived": "Gethog",
+      "canonical_pronunciation": "Gethog",
+      "planet_attribution": "moon"
+    },
+    {
+      "start_slot": 0,
+      "raw_derived": "ThAaoth",
+      "canonical_pronunciation": "Thaoth",
+      "planet_attribution": "saturn"
+    },
+    {
+      "start_slot": 19,
+      "raw_derived": "Horlwn",
+      "canonical_pronunciation": "Horlwn",
+      "planet_attribution": "mars"
+    },
+    {
+      "start_slot": 27,
+      "raw_derived": "Innon",
+      "canonical_pronunciation": "Innon",
+      "planet_attribution": "mercury"
+    },
+    {
+      "start_slot": 26,
+      "raw_derived": "Aaoth",
+      "canonical_pronunciation": "Aaoth",
+      "planet_attribution": "jupiter"
+    },
+    {
+      "start_slot": 33,
+      "raw_derived": "Galethog",
+      "canonical_pronunciation": "Galethog",
+      "planet_attribution": "venus"
+    }
+  ],
+  "outer_heptagon_arcs": [
+    {
+      "arc_index": 0,
+      "base_letter": "G",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 5,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: crucified G with number 5 on the right (top-left lunette above IHRLAA 21)",
+      "manuscript_glyph_text": "G",
+      "sigil_style": "g_top_cross"
+    },
+    {
+      "arc_index": 1,
+      "base_letter": "A",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 24,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: great Roman A with cross and number 24 (upper-left lunette above ILAOI 21 VN)",
+      "manuscript_glyph_text": "A",
+      "sigil_style": "a_right_cross"
+    },
+    {
+      "arc_index": 2,
+      "base_letter": "L",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 30,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: crucified L with number 30 (lower-left lunette above I26 MEGCBE)",
+      "manuscript_glyph_text": "L",
+      "sigil_style": "l_cross"
+    },
+    {
+      "arc_index": 3,
+      "base_letter": "E",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 21,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: crossed X-E glyph with number 21 (bottom lunette below DEIMO30A)",
+      "manuscript_glyph_text": "XE",
+      "sigil_style": "xe_cross"
+    },
+    {
+      "arc_index": 4,
+      "base_letter": "T",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 9,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: crucified T with number 9 (lower-right lunette beside HEIDENE)",
+      "manuscript_glyph_text": "T",
+      "sigil_style": "t_cross"
+    },
+    {
+      "arc_index": 5,
+      "base_letter": "H",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": 14,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: crucified H with number 14 (upper-right lunette beside BTZKASE 30)",
+      "manuscript_glyph_text": "H",
+      "sigil_style": "h_double_cross"
+    },
+    {
+      "arc_index": 6,
+      "base_letter": "O",
+      "has_cross_appendage": true,
+      "direction": "counterclockwise",
+      "manuscript_number": null,
+      "glyph_note": "Sloane MS 3188 fol. 22b & 30a: compound circle-and-cross O without number (top-right lunette above SAAIEME)",
+      "manuscript_glyph_text": "OG",
+      "sigil_style": "og_shield_cross"
+    }
+  ],
+  "tabula_collecta_7x7": {
+    "rows": 7,
+    "cols": 7,
+    "grid": [
+      [
+        "S",
+        "A",
+        "A",
+        "I",
+        "E",
+        "M",
+        "E"
+      ],
+      [
+        "B",
+        "T",
+        "Z",
+        "K",
+        "A",
+        "S",
+        "E"
+      ],
+      [
+        "H",
+        "E",
+        "I",
+        "D",
+        "E",
+        "N",
+        "E"
+      ],
+      [
+        "D",
+        "E",
+        "I",
+        "M",
+        "O",
+        "L",
+        "A"
+      ],
+      [
+        "I",
+        "M",
+        "E",
+        "G",
+        "C",
+        "B",
+        "E"
+      ],
+      [
+        "I",
+        "L",
+        "A",
+        "O",
+        "I",
+        "V",
+        "N"
+      ],
+      [
+        "I",
+        "H",
+        "R",
+        "L",
+        "A",
+        "A",
+        "L"
+      ]
+    ],
+    "row_secret_names": [
+      "SAAIEME",
+      "BTZKASE",
+      "HEIDENE",
+      "DEIMOLA",
+      "IMEGCBE",
+      "ILAOIVN",
+      "IHRLAAL"
+    ]
+  },
+  "planetary_archangels": [
+    {
+      "planet": "saturn",
+      "dee_spelling": "Zabathiel",
+      "placement_zone": "innermost_heptagon",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 末尾 E 与 L 合写为复合字符 (EL ligature) 分布于最内七边形七边"
+    },
+    {
+      "planet": "jupiter",
+      "dee_spelling": "Zedekiel",
+      "placement_zone": "pentagram_perimeter",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 五芒星外周右上臂 (Z)"
+    },
+    {
+      "planet": "mars",
+      "dee_spelling": "Madimiel",
+      "placement_zone": "pentagram_perimeter",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 五芒星外周右下臂 (M)"
+    },
+    {
+      "planet": "sun",
+      "dee_spelling": "Semeliel",
+      "placement_zone": "pentagram_perimeter",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 五芒星外周底臂 (S)"
+    },
+    {
+      "planet": "venus",
+      "dee_spelling": "Nogahiel",
+      "placement_zone": "pentagram_perimeter",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 五芒星外周左下臂 (N)"
+    },
+    {
+      "planet": "mercury",
+      "dee_spelling": "Corabiel",
+      "placement_zone": "pentagram_perimeter",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 五芒星外周左上臂 (C)"
+    },
+    {
+      "planet": "moon",
+      "dee_spelling": "Levanael",
+      "placement_zone": "central_cross",
+      "special_ligature_note": "Sloane MS 3188 fol. 30a: 环绕最中心十字架四象限排列 (LA / VA / NA / EL)"
+    }
+  ],
+  "full_seal_layers": {
+    "outer_heptagon_49_cells": [
+      [
+        "Z",
+        "l",
+        "l",
+        "R",
+        "H",
+        "i",
+        "a"
+      ],
+      [
+        "a",
+        "Z",
+        "C",
+        "a",
+        "a",
+        "c",
+        "b"
+      ],
+      [
+        "p",
+        "a",
+        "u",
+        "p",
+        "n",
+        "h",
+        "r"
+      ],
+      [
+        "h",
+        "d",
+        "m",
+        "h",
+        "i",
+        "a",
+        "i"
+      ],
+      [
+        "k",
+        "k",
+        "a",
+        "a",
+        "a",
+        "e",
+        "e"
+      ],
+      [
+        "i",
+        "i",
+        "e",
+        "e",
+        "l",
+        "l",
+        "l"
+      ],
+      [
+        "e",
+        "e",
+        "l",
+        "l",
+        "M",
+        "G",
+        "+"
+      ]
+    ],
+    "secret_names_inscribed": [
+      {
+        "side_index": 0,
+        "canonical_name": "SAAIEME",
+        "segments": [
+          {
+            "type": "text",
+            "value": "SAAI"
+          },
+          {
+            "type": "stacked_fraction",
+            "top": "21",
+            "bottom": "8"
+          },
+          {
+            "type": "text",
+            "value": "EME"
+          },
+          {
+            "type": "subscript",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "side_index": 1,
+        "canonical_name": "BTZKASE",
+        "segments": [
+          {
+            "type": "text",
+            "value": "BTZKASE"
+          },
+          {
+            "type": "subscript",
+            "value": "30"
+          }
+        ]
+      },
+      {
+        "side_index": 2,
+        "canonical_name": "HEIDENE",
+        "segments": [
+          {
+            "type": "text",
+            "value": "HEIDENE"
+          }
+        ]
+      },
+      {
+        "side_index": 3,
+        "canonical_name": "DEIMOLA",
+        "segments": [
+          {
+            "type": "text",
+            "value": "DEIMO"
+          },
+          {
+            "type": "subscript",
+            "value": "30"
+          },
+          {
+            "type": "text",
+            "value": "A"
+          }
+        ]
+      },
+      {
+        "side_index": 4,
+        "canonical_name": "IMEGCBE",
+        "segments": [
+          {
+            "type": "text",
+            "value": "I"
+          },
+          {
+            "type": "subscript",
+            "value": "26"
+          },
+          {
+            "type": "text",
+            "value": "MEGCBE"
+          }
+        ]
+      },
+      {
+        "side_index": 5,
+        "canonical_name": "ILAOIVN",
+        "segments": [
+          {
+            "type": "text",
+            "value": "ILAOI"
+          },
+          {
+            "type": "stacked_fraction",
+            "top": "21",
+            "bottom": "8"
+          },
+          {
+            "type": "text",
+            "value": "VN"
+          }
+        ]
+      },
+      {
+        "side_index": 6,
+        "canonical_name": "IHRLAAL",
+        "segments": [
+          {
+            "type": "text",
+            "value": "IHRLAA"
+          },
+          {
+            "type": "stacked_fraction",
+            "top": "21",
+            "bottom": "8"
+          }
+        ]
+      }
+    ],
+    "four_orders_28_angels": {
+      "filiae_filiarum_lucis": [
+        "El",
+        "Me",
+        "Ese",
+        "Iana",
+        "Akele",
+        "Azdobn",
+        "Stimcul"
+      ],
+      "filiae_lucis": [
+        "I",
+        "Heeoa",
+        "Ih",
+        "Beigia",
+        "Ilr",
+        "Stimcul",
+        "Dmal"
+      ],
+      "filii_filiorum_lucis": [
+        "S",
+        "Ab",
+        "Ath",
+        "Ized",
+        "Ekiei",
+        "Madimi",
+        "Esemeli"
+      ],
+      "filii_lucis": {
+        "sloane_3188_text": [
+          "E",
+          "An",
+          "Ave",
+          "Liba",
+          "Rocle",
+          "Hagonel",
+          "Ilemese"
+        ],
+        "sloane_3188_fol30r": [
+          "El",
+          "An",
+          "Ave",
+          "Liba",
+          "Rocle",
+          "Hagonel",
+          "Ilemese"
+        ]
+      }
+    },
+    "innermost_heptagon_zabathiel": [
+      "Z",
+      "A",
+      "B",
+      "A",
+      "T",
+      "H",
+      "I_21_8"
+    ],
+    "pentagram_split_archangels": [
+      [
+        "Z",
+        "EDEKIEIL"
+      ],
+      [
+        "M",
+        "ADIMIEL"
+      ],
+      [
+        "S",
+        "EMELIEL"
+      ],
+      [
+        "N",
+        "OGAHEL"
+      ],
+      [
+        "C",
+        "ORABIEL"
+      ]
+    ],
+    "central_cross_levanael": {
+      "top": "VA",
+      "left": "LE",
+      "right": "NA",
+      "bottom": "el"
+    },
+    "edition_variants": {
+      "sloane_3188_text": {
+        "label": "Sloane MS 3188 Diary Text Tradition (Whitby 1982)",
+        "witness_note": "BL Sloane MS 3188 fol. 19a-22b dictated text: unvisited outer slots 6='n'(6), 21='y'(14), 35='o'(19); Filii Lucis top='E'.",
+        "slot_6": {
+          "char": "n",
+          "jump_number": 6
+        },
+        "slot_21": {
+          "char": "y",
+          "jump_number": 14
+        },
+        "slot_35": {
+          "char": "o",
+          "jump_number": 19
+        },
+        "filii_lucis_first": "E"
+      },
+      "sloane_3188_fol30r": {
+        "label": "Sloane MS 3188 fol. 30r Full-Page Diagram Tradition (Clay Holden 1996)",
+        "witness_note": "BL Sloane MS 3188 fol. 30r full diagram: unvisited outer slots 6='m'(6), 21='y'(15), 35='o'(17); Filii Lucis top='El'. All 7 derived God names invariant.",
+        "slot_6": {
+          "char": "m",
+          "jump_number": 6
+        },
+        "slot_21": {
+          "char": "y",
+          "jump_number": 15
+        },
+        "slot_35": {
+          "char": "o",
+          "jump_number": 17
+        },
+        "filii_lucis_first": "El"
+      }
+    },
+    "manuscript_header_fol30r": {
+      "title_left": "SIGILLVM DEI; ÆMÆTH:",
+      "title_emeth": "EMETH",
+      "subtitle_top": "nuncupatum:",
+      "subtitle_dei": "DEI",
+      "hebrew_lines": [
+        "אֱמֶת",
+        "אֵמֶת"
+      ],
+      "hebrew_gloss": "hebraicæ",
+      "locator": "BL Sloane MS 3188, fol. 30r"
+    },
+    "reverse_agla_seal": {
+      "cross_type": "cross_crosslet_five_crosses",
+      "quadrant_letters": {
+        "top_left": "A",
+        "top_right": "G",
+        "bottom_left": "L",
+        "bottom_right": "A"
+      },
+      "witness_id": "bl_sloane_ms_3188_dee",
+      "locator": "BL Sloane MS 3188, fol. 10a; corroborated by British Museum wax discs P&E 1838,1232.90a-c"
+    }
+  }
+}

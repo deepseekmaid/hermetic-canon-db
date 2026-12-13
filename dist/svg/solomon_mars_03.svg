@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:mars:03 (Book I, Ch. XVIII, Plate VI, Fig. 27) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#9E1B1B" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#9E1B1B" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#9E1B1B" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">מי אל גדול כאלהים</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <polygon points="0.0000,-0.8200 0.7101,0.4100 -0.7101,0.4100" fill="none" stroke="#9E1B1B" stroke-width="0.007804" stroke-linejoin="miter" data-role="inner_primitive"/>
+    <polygon points="0.3550,-0.2050 0.0000,0.4100 -0.3550,-0.2050" fill="none" stroke="#9E1B1B" stroke-width="0.006689" stroke-linejoin="miter" data-role="inner_primitive"/>
+  </g>
+  <text x="500.00" y="342.13" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="46.6" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ל">ל</text>
+  <text x="500.00" y="514.35" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="46.6" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ו">ו</text>
+  <text x="378.01" y="586.11" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="46.6" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="621.99" y="586.11" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="46.6" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:א">א</text>
+  <text x="657.87" y="449.77" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="35.9" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ש">ש</text>
+  <text x="342.13" y="449.77" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="35.9" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ד">ד</text>
+  <text x="500.00" y="679.40" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="32.3" font-weight="bold" fill="#9E1B1B" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:mars:03 | Book I, Ch. XVIII, Plate VI, Fig. 27 [exact_plate_transcription]</text>
+</svg>

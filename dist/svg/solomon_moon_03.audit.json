@@ -1,0 +1,112 @@
+{
+  "entity_id": "solomon:moon:03",
+  "planet": "moon",
+  "pentacle_number": 3,
+  "mathers_plate": "Plate XII",
+  "mathers_figure": 51,
+  "traditional_purpose": "远行随身佩带，防卫夜间袭击与一切水域险难。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#4A6B82",
+    "color_name": "silver",
+    "metal": "silver",
+    "day": "monday",
+    "medium_note": "月亮日与月亮时，纯银板或银墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 51,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "path",
+        "d_norm": "M -0.72 -0.38 Q -0.58 -0.18 -0.48 -0.08 L -0.20 -0.06 L -0.20 0.10 Q -0.36 0.16 -0.50 0.12 Q -0.64 0.16 -0.76 0.02",
+        "stroke_width": 2.5,
+        "fill_mode": "bg",
+        "label_note": "fig51_sleeve"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.22 -0.12 Q -0.10 -0.10 -0.12 0.04 Q -0.12 0.16 -0.22 0.16 Q -0.28 0.04 -0.22 -0.12 Z",
+        "stroke_width": 2.4,
+        "fill_mode": "bg",
+        "label_note": "fig51_cuff"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.12 -0.04 L 0.12 -0.06 L 0.24 -0.03 L 0.10 0.01 L -0.02 0.04 L 0.04 0.08 L -0.12 0.08",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig51_pointing_hand"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.58 -0.16 L -0.52 -0.06 M -0.42 -0.04 L -0.36 0.08 M -0.30 -0.02 L -0.26 0.08",
+        "stroke_width": 1.5,
+        "fill_mode": "none",
+        "label_note": "fig51_folds"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "אוב",
+        "x": 0.42,
+        "y": -0.04,
+        "font_size_ratio": 0.145,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "וואפאל",
+        "x": 0.42,
+        "y": 0.16,
+        "font_size_ratio": 0.125,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_XII.png (sha256:25501933a0d9d633; https://upload.wikimedia.org/wikipedia/commons/7/7f/Pentacles_of_the_Moon_%28Plate_XII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate XII Fig. 51: distinct draped sleeve & horizontal pointing hand from left rim toward 'אוב' (Aub) and 'וואפאל' (Vevaphel)."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate XII, Fig. 51",
+  "resolved_outer_text": "רצה יהוה להצילני יהוה לעזרתי חושה",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.40.14",
+      "mathers_citation": "Psalm xl. 13",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "רצה יהוה להצילני יהוה לעזרתי חושה",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV Ps.40:13 -> WLC Ps.40.14（第 1 节为标题节）。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

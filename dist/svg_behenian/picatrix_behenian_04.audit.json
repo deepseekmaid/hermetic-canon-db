@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:04",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Capella (Hircus / Goat-Star)",
+  "bayer_designation": "Alpha Aurigae",
+  "hipparcos_id": 24608,
+  "planetary_nature": [
+    "jupiter",
+    "saturn"
+  ],
+  "gemstone": "Sapphire",
+  "herb": "Horehound, Mint, Mugwort, Mandrake",
+  "woodcut_source": "op2_107.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "c3e6f43e2a4e8749302f7412227a24eac0ed31d883724bb5a0a2fdbe66e49506",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        129.463,
+        67.15,
+        671.36,
+        218.213
+      ],
+      "glyph_count": 47
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        121.436,
+        567.639,
+        678.987,
+        730.82
+      ],
+      "glyph_count": 55
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_04.svg",
+  "svg_sha256": "ee00a238827fafd7dad99c4d867ba62f8bf33e7285fe631eb07fb168d4c16404"
+}

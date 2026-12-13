@@ -1,0 +1,89 @@
+{
+  "entity_id": "solomon:jupiter:05",
+  "planet": "jupiter",
+  "pentacle_number": 5,
+  "mathers_plate": "Plate IV",
+  "mathers_figure": 22,
+  "traditional_purpose": "主确凿神圣异象；原典载雅各凭此符见通天梯。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "内圈希伯来字母取自外环《以西结书》1:1 末五词（每词五字母：נפתחו השמים ואראה מראות אלהים）重组。",
+  "ritual_spec": {
+    "color_hex": "#1F4E8C",
+    "color_name": "blue",
+    "metal": "tin",
+    "day": "thursday",
+    "medium_note": "木星日与木星时，锡板或蓝墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "letter_grid",
+    "grid_size": 5,
+    "box_scale": 0.54,
+    "reading_direction": "rtl",
+    "is_double_palindrome": false,
+    "cells": [
+      [
+        "נ",
+        "פ",
+        "ת",
+        "ח",
+        "ו"
+      ],
+      [
+        "ה",
+        "ש",
+        "מ",
+        "י",
+        "ם"
+      ],
+      [
+        "ו",
+        "א",
+        "ר",
+        "א",
+        "ה"
+      ],
+      [
+        "מ",
+        "ר",
+        "א",
+        "ו",
+        "ת"
+      ],
+      [
+        "א",
+        "ל",
+        "ה",
+        "י",
+        "ם"
+      ]
+    ]
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IV, Fig. 22",
+  "resolved_outer_text": "ואני בתוך הגולה על נהר כבר נפתחו השמים ואראה מראות אלהים",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ezek.1.1",
+      "mathers_citation": "Ezekiel i. 1 (clause)",
+      "slice": [
+        6,
+        17
+      ],
+      "resolved_hebrew": "ואני בתוך הגולה על נהר כבר נפתחו השמים ואראה מראות אלהים",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "截取 WLC Ezek.1.1 第 6~16 词。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

@@ -1,0 +1,800 @@
+[
+  {
+    "entity_id": "agrippa:kamea:saturn",
+    "tradition_id": "agrippa_1533",
+    "planet": "saturn",
+    "order": 3,
+    "magic_constant": 15,
+    "sum_total": 45,
+    "matrix": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Agiel",
+        "hebrew_consonants": "אגיאל",
+        "gematria_mode": "standard",
+        "gematria_value": 45,
+        "kamea_path_numbers": [
+          1,
+          3,
+          1,
+          1,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Zazel",
+        "hebrew_consonants": "זאזל",
+        "gematria_mode": "standard",
+        "gematria_value": 45,
+        "kamea_path_numbers": [
+          7,
+          1,
+          7,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "lead",
+      "day": "saturday",
+      "prefer_dignities": [
+        "domicile_capricorn",
+        "domicile_aquarius",
+        "exaltation_libra"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:jupiter",
+    "tradition_id": "agrippa_1533",
+    "planet": "jupiter",
+    "order": 4,
+    "magic_constant": 34,
+    "sum_total": 136,
+    "matrix": [
+      [
+        4,
+        14,
+        15,
+        1
+      ],
+      [
+        9,
+        7,
+        6,
+        12
+      ],
+      [
+        5,
+        11,
+        10,
+        8
+      ],
+      [
+        16,
+        2,
+        3,
+        13
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Iophiel",
+        "hebrew_consonants": "יהפיאל",
+        "gematria_mode": "standard",
+        "gematria_value": 136,
+        "kamea_path_numbers": [
+          10,
+          5,
+          8,
+          10,
+          1,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Hismael",
+        "hebrew_consonants": "הסמאל",
+        "gematria_mode": "standard",
+        "gematria_value": 136,
+        "kamea_path_numbers": [
+          5,
+          6,
+          4,
+          1,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "tin",
+      "day": "thursday",
+      "prefer_dignities": [
+        "domicile_sagittarius",
+        "domicile_pisces",
+        "exaltation_cancer"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:mars",
+    "tradition_id": "agrippa_1533",
+    "planet": "mars",
+    "order": 5,
+    "magic_constant": 65,
+    "sum_total": 325,
+    "matrix": [
+      [
+        11,
+        24,
+        7,
+        20,
+        3
+      ],
+      [
+        4,
+        12,
+        25,
+        8,
+        16
+      ],
+      [
+        17,
+        5,
+        13,
+        21,
+        9
+      ],
+      [
+        10,
+        18,
+        1,
+        14,
+        22
+      ],
+      [
+        23,
+        6,
+        19,
+        2,
+        15
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Graphiel",
+        "hebrew_consonants": "גראפיאל",
+        "gematria_mode": "standard",
+        "gematria_value": 325,
+        "kamea_path_numbers": [
+          3,
+          20,
+          1,
+          8,
+          10,
+          1,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Bartzabel",
+        "hebrew_consonants": "ברצבאל",
+        "gematria_mode": "standard",
+        "gematria_value": 325,
+        "kamea_path_numbers": [
+          2,
+          20,
+          9,
+          2,
+          1,
+          3
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "iron",
+      "day": "tuesday",
+      "prefer_dignities": [
+        "domicile_aries",
+        "domicile_scorpio",
+        "exaltation_capricorn"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:sun",
+    "tradition_id": "agrippa_1533",
+    "planet": "sun",
+    "order": 6,
+    "magic_constant": 111,
+    "sum_total": 666,
+    "matrix": [
+      [
+        6,
+        32,
+        3,
+        34,
+        35,
+        1
+      ],
+      [
+        7,
+        11,
+        27,
+        28,
+        8,
+        30
+      ],
+      [
+        19,
+        14,
+        16,
+        15,
+        23,
+        24
+      ],
+      [
+        18,
+        20,
+        22,
+        21,
+        17,
+        13
+      ],
+      [
+        25,
+        29,
+        10,
+        9,
+        26,
+        12
+      ],
+      [
+        36,
+        5,
+        33,
+        4,
+        2,
+        31
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Nakhiel",
+        "hebrew_consonants": "נכיאל",
+        "gematria_mode": "standard",
+        "gematria_value": 111,
+        "kamea_path_numbers": [
+          5,
+          20,
+          10,
+          1,
+          30
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Sorath",
+        "hebrew_consonants": "סורת",
+        "gematria_mode": "standard",
+        "gematria_value": 666,
+        "kamea_path_numbers": [
+          6,
+          6,
+          20,
+          4
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "gold",
+      "day": "sunday",
+      "prefer_dignities": [
+        "domicile_leo",
+        "exaltation_aries"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:venus",
+    "tradition_id": "agrippa_1533",
+    "planet": "venus",
+    "order": 7,
+    "magic_constant": 175,
+    "sum_total": 1225,
+    "matrix": [
+      [
+        22,
+        47,
+        16,
+        41,
+        10,
+        35,
+        4
+      ],
+      [
+        5,
+        23,
+        48,
+        17,
+        42,
+        11,
+        29
+      ],
+      [
+        30,
+        6,
+        24,
+        49,
+        18,
+        36,
+        12
+      ],
+      [
+        13,
+        31,
+        7,
+        25,
+        43,
+        19,
+        37
+      ],
+      [
+        38,
+        14,
+        32,
+        1,
+        26,
+        44,
+        20
+      ],
+      [
+        21,
+        39,
+        8,
+        33,
+        2,
+        27,
+        45
+      ],
+      [
+        46,
+        15,
+        40,
+        9,
+        34,
+        3,
+        28
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Hagiel",
+        "hebrew_consonants": "הגיאל",
+        "gematria_mode": "standard",
+        "gematria_value": 49,
+        "kamea_path_numbers": [
+          5,
+          3,
+          10,
+          1,
+          30
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Kedemel",
+        "hebrew_consonants": "קדמאל",
+        "gematria_mode": "standard",
+        "gematria_value": 175,
+        "kamea_path_numbers": [
+          10,
+          4,
+          40,
+          1,
+          30
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "copper",
+      "day": "friday",
+      "prefer_dignities": [
+        "domicile_taurus",
+        "domicile_libra",
+        "exaltation_pisces"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:mercury",
+    "tradition_id": "agrippa_1533",
+    "planet": "mercury",
+    "order": 8,
+    "magic_constant": 260,
+    "sum_total": 2080,
+    "matrix": [
+      [
+        8,
+        58,
+        59,
+        5,
+        4,
+        62,
+        63,
+        1
+      ],
+      [
+        49,
+        15,
+        14,
+        52,
+        53,
+        11,
+        10,
+        56
+      ],
+      [
+        41,
+        23,
+        22,
+        44,
+        45,
+        19,
+        18,
+        48
+      ],
+      [
+        32,
+        34,
+        35,
+        29,
+        28,
+        38,
+        39,
+        25
+      ],
+      [
+        40,
+        26,
+        27,
+        37,
+        36,
+        30,
+        31,
+        33
+      ],
+      [
+        17,
+        47,
+        46,
+        20,
+        21,
+        43,
+        42,
+        24
+      ],
+      [
+        9,
+        55,
+        54,
+        12,
+        13,
+        51,
+        50,
+        16
+      ],
+      [
+        64,
+        2,
+        3,
+        61,
+        60,
+        6,
+        7,
+        57
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "intelligence",
+        "transliteration": "Tiriel",
+        "hebrew_consonants": "טיריאל",
+        "gematria_mode": "standard",
+        "gematria_value": 260,
+        "kamea_path_numbers": [
+          9,
+          10,
+          20,
+          10,
+          1,
+          30
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Taphthartharath",
+        "hebrew_consonants": "תפתרתרת",
+        "gematria_mode": "standard",
+        "gematria_value": 2080,
+        "kamea_path_numbers": [
+          40,
+          8,
+          40,
+          20,
+          40,
+          20,
+          40
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "quicksilver",
+      "day": "wednesday",
+      "prefer_dignities": [
+        "domicile_gemini",
+        "domicile_virgo",
+        "exaltation_virgo"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  },
+  {
+    "entity_id": "agrippa:kamea:moon",
+    "tradition_id": "agrippa_1533",
+    "planet": "moon",
+    "order": 9,
+    "magic_constant": 369,
+    "sum_total": 3321,
+    "matrix": [
+      [
+        37,
+        78,
+        29,
+        70,
+        21,
+        62,
+        13,
+        54,
+        5
+      ],
+      [
+        6,
+        38,
+        79,
+        30,
+        71,
+        22,
+        63,
+        14,
+        46
+      ],
+      [
+        47,
+        7,
+        39,
+        80,
+        31,
+        72,
+        23,
+        55,
+        15
+      ],
+      [
+        16,
+        48,
+        8,
+        40,
+        81,
+        32,
+        64,
+        24,
+        56
+      ],
+      [
+        57,
+        17,
+        49,
+        9,
+        41,
+        73,
+        33,
+        65,
+        25
+      ],
+      [
+        26,
+        58,
+        18,
+        50,
+        1,
+        42,
+        74,
+        34,
+        66
+      ],
+      [
+        67,
+        27,
+        59,
+        10,
+        51,
+        2,
+        43,
+        75,
+        35
+      ],
+      [
+        36,
+        68,
+        19,
+        60,
+        11,
+        52,
+        3,
+        44,
+        76
+      ],
+      [
+        77,
+        28,
+        69,
+        20,
+        61,
+        12,
+        53,
+        4,
+        45
+      ]
+    ],
+    "canonical_names": [
+      {
+        "role": "spirit",
+        "transliteration": "Chasmodai",
+        "hebrew_consonants": "חשמודאי",
+        "gematria_mode": "standard",
+        "gematria_value": 369,
+        "kamea_path_numbers": [
+          8,
+          30,
+          40,
+          6,
+          4,
+          1,
+          10
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      },
+      {
+        "role": "spirit",
+        "transliteration": "Shedbarshemoth Shartathan",
+        "hebrew_consonants": "שדברשהמעת שרתתן",
+        "gematria_mode": "gadol",
+        "gematria_value": 3321,
+        "kamea_path_numbers": [
+          30,
+          4,
+          2,
+          20,
+          30,
+          5,
+          40,
+          70,
+          40,
+          30,
+          20,
+          40,
+          40,
+          70
+        ],
+        "witness_id": "eebo_agrippa_1651_a26565",
+        "locator": "Book II, Ch. XXII"
+      }
+    ],
+    "correspondences": {
+      "metal": "silver",
+      "day": "monday",
+      "prefer_dignities": [
+        "domicile_cancer",
+        "exaltation_taurus"
+      ],
+      "forbid_conditions": [
+        "retrograde",
+        "combust",
+        "moon_void_of_course"
+      ]
+    },
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Ch. XXII"
+  }
+]

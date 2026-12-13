@@ -1,0 +1,177 @@
+{
+  "entity_id": "solomon:mars:02",
+  "planet": "mars",
+  "pentacle_number": 2,
+  "mathers_plate": "Plate VI",
+  "mathers_figure": 26,
+  "traditional_purpose": "敷于患处以疗愈诸般疾病。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#9E1B1B",
+    "color_name": "red",
+    "metal": "iron",
+    "day": "tuesday",
+    "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "latin_formula",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "latin_formula",
+    "literal_entries": [
+      "In ipso vita erat, et vita erat lux hominum (John 1:4)"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 26,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            -0.8
+          ],
+          [
+            0.6928,
+            0.4
+          ],
+          [
+            -0.6928,
+            0.4
+          ]
+        ],
+        "stroke_width": 2.8,
+        "closed": true,
+        "fill_mode": "none"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            0.8
+          ],
+          [
+            -0.6928,
+            -0.4
+          ],
+          [
+            0.6928,
+            -0.4
+          ]
+        ],
+        "stroke_width": 2.8,
+        "closed": true,
+        "fill_mode": "none"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "ה",
+        "x": 0.0,
+        "y": -0.58,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.48,
+        "y": -0.28,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.48,
+        "y": 0.28,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.0,
+        "y": 0.58,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.48,
+        "y": 0.28,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.48,
+        "y": -0.28,
+        "font_size_ratio": 0.1,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יהוה",
+        "x": 0.0,
+        "y": -0.26,
+        "font_size_ratio": 0.105,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "יהשוה",
+        "x": 0.0,
+        "y": 0.0,
+        "font_size_ratio": 0.115,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "אלהים",
+        "x": 0.0,
+        "y": 0.26,
+        "font_size_ratio": 0.105,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_VI.png (sha256:510660d04d6d2948; https://upload.wikimedia.org/wikipedia/commons/d/d3/Pentacles_of_Mars_%28Plate_VI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate VI Fig. 26: hexagram ({6/2}) with 6 outer 'ה' in the six points and central 'יהוה', 'יהשוה' (Yeheshuah), and 'אלהים' (Elohim)."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate VI, Fig. 26",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

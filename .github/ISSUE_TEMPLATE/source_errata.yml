@@ -1,0 +1,72 @@
+name: Source errata / 古籍校勘
+description: A transcription disagrees with the primary edition (plate, folio, verse, inscription)
+title: "[errata] "
+labels: ["source-errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template when the **database disagrees with the primary witness** — a misread letter,
+        a wrong plate number, a missing verse, a rune that is not on the stone. Modern reinterpretations
+        do not belong here; they would violate the anti-contamination rule in `CONTRIBUTING.md`.
+  - type: input
+    id: witness
+    attributes:
+      label: Witness ID
+      description: From `sources/witnesses.json` (e.g. `mathers_1889_key_of_solomon`, `eebo_agrippa_1651_a26565`)
+      placeholder: "bl_sloane_ms_3188_dee"
+    validations:
+      required: true
+  - type: input
+    id: locator
+    attributes:
+      label: Locator in the edition
+      description: Plate / folio / page / book-chapter-verse, as printed in the witness
+      placeholder: "fol. 30r / Plate VII, figure 30 / Book II ch. 6"
+    validations:
+      required: true
+  - type: dropdown
+    id: tradition
+    attributes:
+      label: System
+      options:
+        - agrippa_1533
+        - dee_enochian_1580s
+        - solomon_clavicula_1889
+        - picatrix_latin_ms
+        - old_norse_runic
+        - hebrew substrate / gematria
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the database currently says
+      description: Table, column and value (a SQL snippet or a tool output is ideal)
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: corrected
+    attributes:
+      label: What the witness says
+      description: Exact transcription, plus how you read it (facsimile page, EEBO-TCP image, photograph)
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence link or citation
+      description: Public-domain facsimile URL, EEBO-TCP ID, or shelfmark + page
+    validations:
+      required: true
+  - type: checkboxes
+    id: attestation
+    attributes:
+      label: Attestation
+      options:
+        - label: I compared the printed witness myself (not a secondary or modern source)
+          required: true
+        - label: This correction does not require a Golden Dawn / Crowley reconstruction
+          required: true
+

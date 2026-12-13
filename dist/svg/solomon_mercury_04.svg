@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:mercury:04 (Book I, Ch. XVIII, Plate XI, Fig. 47) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#6B2D8C" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#6B2D8C" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#6B2D8C" data-role="outer_ring" data-script="latin" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">Sapientia et virtus in domo eius, et scientia omnium rerum apud eum in saecula saeculorum</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="0.0000" y1="-0.8000" x2="0.4000" y2="0.6928" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.4000" y1="-0.6928" x2="0.0000" y2="0.8000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.6928" y1="-0.4000" x2="-0.4000" y2="0.6928" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.8000" y1="0.0000" x2="-0.6928" y2="0.4000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.6928" y1="0.4000" x2="-0.8000" y2="0.0000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.4000" y1="0.6928" x2="-0.6928" y2="-0.4000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.0000" y1="0.8000" x2="-0.4000" y2="-0.6928" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.4000" y1="0.6928" x2="0.0000" y2="-0.8000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.6928" y1="0.4000" x2="0.4000" y2="-0.6928" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.8000" y1="0.0000" x2="0.6928" y2="-0.4000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.6928" y1="-0.4000" x2="0.8000" y2="0.0000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.4000" y1="-0.6928" x2="0.6928" y2="0.4000" stroke="#6B2D8C" stroke-width="0.005853" stroke-linecap="round" data-role="inner_primitive"/>
+    <circle cx="0.0000" cy="0.0000" r="0.2400" fill="#FAF6EE" stroke="#6B2D8C" stroke-width="0.006689" data-role="inner_primitive"/>
+  </g>
+  <text x="500.00" y="507.18" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="48.4" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אל">אל</text>
+  <text x="500.00" y="270.37" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="614.82" y="301.12" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="698.88" y="385.18" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ו">ו</text>
+  <text x="729.63" y="500.00" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="698.88" y="614.82" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:א">א</text>
+  <text x="614.82" y="698.88" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ד">ד</text>
+  <text x="500.00" y="729.63" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:נ">נ</text>
+  <text x="385.18" y="698.88" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="301.12" y="614.82" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:א">א</text>
+  <text x="270.37" y="500.00" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="301.12" y="385.18" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="385.18" y="301.12" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="30.5" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:mercury:04 | Book I, Ch. XVIII, Plate XI, Fig. 47 [exact_plate_transcription]</text>
+</svg>

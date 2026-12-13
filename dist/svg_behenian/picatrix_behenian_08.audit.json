@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:08",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Alkaid (Benetnasch / Tail of the Bear)",
+  "bayer_designation": "Eta Ursae Majoris",
+  "hipparcos_id": 67301,
+  "planetary_nature": [
+    "moon",
+    "venus"
+  ],
+  "gemstone": "Lodestone (Loadstone)",
+  "herb": "Succory, Mugwort, Periwinkle",
+  "woodcut_source": "op2_111.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "7dd96914e7cfa52c72b1e7df91cffd32a4da09ce81fc88b642263613ed03a05b",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        91.377,
+        68.083,
+        709.621,
+        290.153
+      ],
+      "glyph_count": 57
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        113.819,
+        558.803,
+        686.546,
+        730.906
+      ],
+      "glyph_count": 58
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_08.svg",
+  "svg_sha256": "320946bf6c62078e9bcba89c6f349b61c80efd0a13da7cfcc81028dbf5c89079"
+}

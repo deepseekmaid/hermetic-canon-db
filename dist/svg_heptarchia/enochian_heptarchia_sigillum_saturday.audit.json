@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_saturday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Saturday — King Bnapsen & Prince Brorges",
+  "planet": "saturn",
+  "weekday": "Saturday",
+  "king_name": "Bnapsen",
+  "prince_name": "Brorges",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r (Saturday)",
+  "plate_source": "hm20.jpg",
+  "plate_sha256": "9ecbe6b6edff39a79c4b309cbb75ade68570904b171cfe4f058bf72da4e39e2e",
+  "primitives_sha256": "b8e8f921bb644c3a1bccf0d0ac5c73a7edc28e60f833f52ba22575a1b67c5e6d",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4945,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        141.409,
+        68.535,
+        657.574,
+        201.019
+      ],
+      "glyph_count": 42
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        200.833,
+        652.399,
+        601.048,
+        730.336
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        174.082,
+        776.435,
+        625.823,
+        787.04
+      ],
+      "glyph_count": 68
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_saturday.svg",
+  "svg_sha256": "f1bd76ac0734ba661f3ec3a03cfac740f556630ff586d5f6d828d172fb8e9dbc"
+}

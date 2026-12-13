@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_friday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Friday — King Baligon & Prince Bagenol",
+  "planet": "venus",
+  "weekday": "Friday",
+  "king_name": "Baligon",
+  "prince_name": "Bagenol",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 49r (Friday)",
+  "plate_source": "hm23.jpg",
+  "plate_sha256": "13f03e9c4a803e94c8df776f3f7cb82809472e804c9a5e383fb4e9ffdfcab757",
+  "primitives_sha256": "5e74542fa62b788c180f286c2ba91eb2dd5783b686583f061168c07ae1edf697",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4313,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        151.601,
+        68.347,
+        645.546,
+        189.367
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        242.569,
+        678.083,
+        559.393,
+        730.075
+      ],
+      "glyph_count": 32
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        180.382,
+        776.435,
+        619.524,
+        787.04
+      ],
+      "glyph_count": 66
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_friday.svg",
+  "svg_sha256": "9275460fa2bc9d9d61092514d1cec55a8d24ad5c66db5e9d7e58b2f9009e2225"
+}

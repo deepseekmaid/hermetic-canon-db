@@ -1,0 +1,55 @@
+{
+  "entity_id": "enochian:heptarchia:sigillum_wednesday",
+  "tradition_id": "dee_enochian_1580s",
+  "artifact_type": "planetary_ensign",
+  "name": "Ensign of Wednesday — King Bnaspol & Prince Blisdon",
+  "planet": "mercury",
+  "weekday": "Wednesday",
+  "king_name": "Bnaspol",
+  "prince_name": "Blisdon",
+  "witness_id": "bl_sloane_ms_3191_dee",
+  "locator": "BL Sloane MS 3191, De Heptarchia Mystica, Cap. 7, fol. 48v (Wednesday)",
+  "plate_source": "hm17.jpg",
+  "plate_sha256": "a8a9e8c5bd2ba524b5f47235ce5fc2b1035e11c9abfd40462484e83887955124",
+  "primitives_sha256": "50b84d42d3e09c084d53fb73e7195dc84b1e35b5fb459088e8b33dfa9c462f39",
+  "theme": "wax_parchment",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.4853,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        137.199,
+        68.551,
+        662.926,
+        206.179
+      ],
+      "glyph_count": 43
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        214.12,
+        661.485,
+        587.847,
+        731.014
+      ],
+      "glyph_count": 37
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        170.932,
+        776.435,
+        628.974,
+        787.04
+      ],
+      "glyph_count": 69
+    }
+  ],
+  "svg_file": "enochian_heptarchia_sigillum_wednesday.svg",
+  "svg_sha256": "55fe117587558e57f768129643da0b6d97af2a29ac9f0c4ed26e3d4b62395419"
+}

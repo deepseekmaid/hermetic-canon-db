@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:10",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Spica (Azimech)",
+  "bayer_designation": "Alpha Virginis",
+  "hipparcos_id": 65474,
+  "planetary_nature": [
+    "venus",
+    "mercury"
+  ],
+  "gemstone": "Emerald",
+  "herb": "Sage, Trefoil, Periwinkle, Mugwort, Mandrake",
+  "woodcut_source": "op2_113.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "21ead2338141f30d86dac149349a83a737e69a28a123d0729560f1c69b6e5386",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        179.274,
+        68.091,
+        620.135,
+        164.176
+      ],
+      "glyph_count": 37
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        103.249,
+        540.378,
+        697.35,
+        730.862
+      ],
+      "glyph_count": 62
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_10.svg",
+  "svg_sha256": "385f456ee875ca00857ff3c5fb90c4e092436c3314906d65b7eed428e842c437"
+}

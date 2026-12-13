@@ -1,0 +1,409 @@
+{
+  "entity_id": "solomon:mars:06",
+  "planet": "mars",
+  "pentacle_number": 6,
+  "mathers_plate": "Plate VII",
+  "mathers_figure": 30,
+  "traditional_purpose": "佩带防身免遭刀兵所伤，并令敌方武器反制其身。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#9E1B1B",
+    "color_name": "red",
+    "metal": "iron",
+    "day": "tuesday",
+    "medium_note": "火星日与火星时，铁板或红墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "biblical_osis"
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 30,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "malachim",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.52,
+        "x2": 0,
+        "y2": 0.52,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.52,
+        "y1": 0,
+        "x2": 0.52,
+        "y2": 0,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.3677,
+        "y1": -0.3677,
+        "x2": 0.3677,
+        "y2": 0.3677,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "line",
+        "x1": -0.3677,
+        "y1": 0.3677,
+        "x2": 0.3677,
+        "y2": -0.3677,
+        "stroke_width": 2.3
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": -0.46,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.0523 -0.7117 L -0.0523 -0.5883 M 0.0 -0.7117 L 0.0 -0.5883 M 0.0523 -0.7117 L 0.0523 -0.5883 M -0.0665 -0.6671 L 0.0665 -0.6671 M -0.0665 -0.6329 L 0.0665 -0.6329",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Aleph"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0523,
+        "cy": -0.7117,
+        "r": 0.0133,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0523,
+        "cy": -0.7117,
+        "r": 0.0133,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0523,
+        "cy": -0.5883,
+        "r": 0.0133,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": -0.5883,
+        "r": 0.0133,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0523,
+        "cy": -0.5883,
+        "r": 0.0133,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.3253,
+        "cy": -0.3253,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.4462 -0.4932 L 0.4126 -0.4596 M 0.4126 -0.4596 Q 0.4059 -0.3924 0.473 -0.4059 M 0.473 -0.4059 L 0.5369 -0.4697",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Lamed"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4462,
+        "cy": -0.4932,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.5369,
+        "cy": -0.4697,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.46,
+        "cy": 0.0,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.5883 -0.0523 L 0.7117 -0.0523 L 0.5883 0.0523 L 0.7117 0.0523",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:He"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.7117,
+        "cy": -0.0523,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.5883,
+        "cy": 0.0523,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.3253,
+        "cy": 0.3253,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.4932 0.5133 Q 0.3991 0.4999 0.4462 0.3857",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Yod"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4932,
+        "cy": 0.5133,
+        "r": 0.0152,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.4462,
+        "cy": 0.3857,
+        "r": 0.0152,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.46,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.0523 0.7117 L 0.0522 0.5883 M -0.0522 0.7117 L -0.0523 0.5883 M 0.0523 0.65 L -0.0523 0.65",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Mem"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0523,
+        "cy": 0.7117,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0522,
+        "cy": 0.7117,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0522,
+        "cy": 0.5883,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.0523,
+        "cy": 0.5883,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3253,
+        "cy": 0.3253,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.4596 0.5402 L -0.4059 0.4865 M -0.4059 0.4865 Q -0.4025 0.4025 -0.4865 0.4059 M -0.4865 0.4059 L -0.5402 0.4596 M -0.4999 0.4999 L -0.4294 0.4294",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Qoph"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4596,
+        "cy": 0.5402,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4999,
+        "cy": 0.4999,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.5402,
+        "cy": 0.4596,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.46,
+        "cy": 0.0,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.707 0.0618 L -0.631 0.0618 M -0.631 0.0618 Q -0.5693 -0.0 -0.631 -0.0618 M -0.631 -0.0618 L -0.707 -0.0617 M -0.707 0.0 L -0.6025 -0.0",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Beth"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.707,
+        "cy": 0.0618,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.707,
+        "cy": 0.0,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.707,
+        "cy": -0.0617,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.3253,
+        "cy": -0.3253,
+        "r": 0.036,
+        "stroke_width": 2.0,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.5416 -0.4583 L -0.4159 -0.4159 L -0.4583 -0.5416",
+        "stroke_width": 2.0,
+        "fill_mode": "none",
+        "label_note": "malachim:Resh"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.5416,
+        "cy": -0.4583,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4159,
+        "cy": -0.4159,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4583,
+        "cy": -0.5416,
+        "r": 0.0142,
+        "stroke_width": 1.6,
+        "fill_mode": "bg"
+      }
+    ],
+    "inscriptions": []
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_VII.png (sha256:fe7505ef68093ac4; https://upload.wikimedia.org/wikipedia/commons/7/7b/Pentacles_of_Mars_and_the_Sun_%28Plate_VII%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate VII Fig. 30: 8-spoke wheel terminating in the 8 Plate XV Malachim letters of 'אלהים קבר' (Elohim Qabar), each spoke bearing an inner concentric ringlet."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate VII, Fig. 30",
+  "resolved_outer_text": "חרבם תבוא בלבם וקשתותם תשברנה",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.37.15",
+      "mathers_citation": "Psalm xxxvii. 15",
+      "slice": [
+        null,
+        null
+      ],
+      "resolved_hebrew": "חרבם תבוא בלבם וקשתותם תשברנה",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "WLC 与 KJV 均为 37:15。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

@@ -1,0 +1,280 @@
+{
+  "entity_id": "solomon:mercury:04",
+  "planet": "mercury",
+  "pentacle_number": 4,
+  "mathers_plate": "Plate XI",
+  "mathers_figure": 47,
+  "traditional_purpose": "获取万物之知解、洞察隐秘并差遣传讯灵体 Allatori 履行使命。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#6B2D8C",
+    "color_name": "purple",
+    "metal": "mercury_alloy",
+    "day": "wednesday",
+    "medium_note": "水星日与水星时，水银合金/银板或紫墨绘制。"
+  },
+  "outer_ring_mode": "latin_formula",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "latin_formula",
+    "literal_entries": [
+      "Sapientia et virtus in domo eius, et scientia omnium rerum apud eum in saecula saeculorum"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 47,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "hebrew_square",
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0.0,
+        "y1": -0.8,
+        "x2": 0.4,
+        "y2": 0.6928,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.4,
+        "y1": -0.6928,
+        "x2": 0.0,
+        "y2": 0.8,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.6928,
+        "y1": -0.4,
+        "x2": -0.4,
+        "y2": 0.6928,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.8,
+        "y1": 0.0,
+        "x2": -0.6928,
+        "y2": 0.4,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.6928,
+        "y1": 0.4,
+        "x2": -0.8,
+        "y2": 0.0,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.4,
+        "y1": 0.6928,
+        "x2": -0.6928,
+        "y2": -0.4,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": 0.0,
+        "y1": 0.8,
+        "x2": -0.4,
+        "y2": -0.6928,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": -0.4,
+        "y1": 0.6928,
+        "x2": 0.0,
+        "y2": -0.8,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": -0.6928,
+        "y1": 0.4,
+        "x2": 0.4,
+        "y2": -0.6928,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": -0.8,
+        "y1": 0.0,
+        "x2": 0.6928,
+        "y2": -0.4,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": -0.6928,
+        "y1": -0.4,
+        "x2": 0.8,
+        "y2": 0.0,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "line",
+        "x1": -0.4,
+        "y1": -0.6928,
+        "x2": 0.6928,
+        "y2": 0.4,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": 0.0,
+        "r": 0.24,
+        "stroke_width": 2.4,
+        "fill_mode": "bg"
+      }
+    ],
+    "inscriptions": [
+      {
+        "text": "אל",
+        "x": 0.0,
+        "y": 0.02,
+        "font_size_ratio": 0.135,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "י",
+        "x": 0.0,
+        "y": -0.64,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.32,
+        "y": -0.5543,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ו",
+        "x": 0.5543,
+        "y": -0.32,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": 0.64,
+        "y": 0.0,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "א",
+        "x": 0.5543,
+        "y": 0.32,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ד",
+        "x": 0.32,
+        "y": 0.5543,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "נ",
+        "x": 0.0,
+        "y": 0.64,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "י",
+        "x": -0.32,
+        "y": 0.5543,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "א",
+        "x": -0.5543,
+        "y": 0.32,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.64,
+        "y": 0.0,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "י",
+        "x": -0.5543,
+        "y": -0.32,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      },
+      {
+        "text": "ה",
+        "x": -0.32,
+        "y": -0.5543,
+        "font_size_ratio": 0.085,
+        "script": "hebrew_square",
+        "anchor": "middle",
+        "bold": true
+      }
+    ]
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_XI.png (sha256:ca83f0b9e45f5de8; https://upload.wikimedia.org/wikipedia/commons/1/10/Pentacles_of_Mercury_and_the_Moon_%28Plate_XI%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate XI Fig. 47: {12/5} dodecagram with central circle inscribed 'אל' (El) and 12 Hebrew letters in the twelve star bays."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate XI, Fig. 47",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.5029
+}

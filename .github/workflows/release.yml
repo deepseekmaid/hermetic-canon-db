@@ -1,0 +1,83 @@
+name: Publish canon release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate release tag
+        shell: bash
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^v[A-Za-z0-9._+-]+$ ]] || { echo "Expected a safe v-prefixed release tag" >&2; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip "setuptools>=77.0.3"
+          python -m pip install -e ".[dev,fabrication]"
+          python -m pip install resvg-py==0.5.0
+      - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
+      - run: python scripts/build_static_inspector.py
+      - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/
+      - name: Package source, database and inspector
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="$GITHUB_REF_NAME"
+          mkdir /tmp/release_out
+          prefix="/tmp/release_out/hermetic-canon-db-${TAG}"
+          git archive --prefix=hermetic-canon-db/ --format=tar HEAD | xz -9e > "${prefix}-source.tar.xz"
+          xz -9ec dist/canon.sqlite > "${prefix}-canon.sqlite.xz"
+          cp dist/inspector/index.html "${prefix}-inspector.html"
+          cd /tmp/release_out
+          sha256sum hermetic-canon-db-* > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-assets
+          path: /tmp/release_out/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: build
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-assets
+          path: /tmp/release_out/
+      - name: Create release or update existing assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          TAG="$GITHUB_REF_NAME"
+          cd /tmp/release_out
+          sha256sum -c SHA256SUMS.txt
+          if gh release view "$TAG" >/dev/null; then
+            gh release upload "$TAG" /tmp/release_out/* --clobber
+          else
+            gh release create "$TAG" /tmp/release_out/* --verify-tag --generate-notes
+          fi

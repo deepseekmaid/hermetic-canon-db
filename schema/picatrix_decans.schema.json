@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/picatrix_decans.schema.json",
+  "title": "PicatrixDecans36",
+  "type": "array",
+  "minItems": 36,
+  "maxItems": 36,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "entity_id",
+      "tradition_id",
+      "decan_index",
+      "zodiac_sign",
+      "decan_in_sign",
+      "start_deg",
+      "end_deg",
+      "chaldean_ruler",
+      "latin_excerpt",
+      "excerpt_language",
+      "excerpt_witness_id",
+      "iconography_summary",
+      "effects_summary",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "entity_id": { "type": "string", "pattern": "^picatrix:decan:(0[1-9]|[12][0-9]|3[0-6])$" },
+      "tradition_id": { "type": "string", "const": "picatrix_latin_ms" },
+      "decan_index": { "type": "integer", "minimum": 1, "maximum": 36 },
+      "zodiac_sign": {
+        "type": "string",
+        "enum": [
+          "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+          "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"
+        ]
+      },
+      "decan_in_sign": { "type": "integer", "minimum": 1, "maximum": 3 },
+      "start_deg": { "type": "number", "minimum": 0.0, "maximum": 350.0 },
+      "end_deg": { "type": "number", "minimum": 10.0, "maximum": 360.0 },
+      "chaldean_ruler": {
+        "type": "string",
+        "enum": ["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"]
+      },
+      "latin_excerpt": { "type": "string", "minLength": 20 },
+      "excerpt_language": { "type": "string", "const": "la" },
+      "excerpt_witness_id": { "type": "string", "const": "ms_krakow_bj793_picatrix" },
+      "iconography_summary": { "type": "string", "minLength": 5 },
+      "effects_summary": { "type": "string", "minLength": 5 },
+      "witness_id": { "type": "string", "const": "ms_krakow_bj793_picatrix" },
+      "locator": { "type": "string", "minLength": 5 }
+    }
+  }
+}

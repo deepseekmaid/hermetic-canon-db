@@ -1,0 +1,69 @@
+{
+  "entity_id": "solomon:jupiter:06",
+  "planet": "jupiter",
+  "pentacle_number": 6,
+  "mathers_plate": "Plate V",
+  "mathers_figure": 23,
+  "traditional_purpose": "每日虔敬观想并诵念外环经文，护佑免受一切尘世灾厄。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "十字四臂刻 Seraph, Kerub, Ariel, Tharsis；外环跨两节并存在 WLC +1 偏移。",
+  "ritual_spec": {
+    "color_hex": "#1F4E8C",
+    "color_name": "blue",
+    "metal": "tin",
+    "day": "thursday",
+    "medium_note": "木星日与木星时，锡板或蓝墨绘制。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "mode": "biblical_osis",
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0
+  },
+  "geometry_spec": {
+    "archetype": "cardinal_cross",
+    "arm_length_ratio": 0.68,
+    "arm_width_ratio": 0.18,
+    "arm_labels": [
+      "שרף",
+      "כרוב",
+      "אריאל",
+      "תרשיש"
+    ],
+    "center_symbol": "IHVH"
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate V, Fig. 23",
+  "resolved_outer_text": "כארי ידי ורגלי ✦ אספר כל עצמותי",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Ps.22.17",
+      "mathers_citation": "Psalm xxii. 16 (latter clause)",
+      "slice": [
+        6,
+        9
+      ],
+      "resolved_hebrew": "כארי ידי ורגלי",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV 22:16 -> WLC Ps.22.17"
+    },
+    {
+      "seq_order": 2,
+      "osis_id": "Ps.22.18",
+      "mathers_citation": "Psalm xxii. 17 (opening clause)",
+      "slice": [
+        0,
+        3
+      ],
+      "resolved_hebrew": "אספר כל עצמותי",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "KJV 22:17 -> WLC Ps.22.18"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "text"
+}

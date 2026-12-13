@@ -1,0 +1,327 @@
+{
+  "entity_id": "solomon:venus:01",
+  "planet": "venus",
+  "pentacle_number": 1,
+  "mathers_plate": "Plate IX",
+  "mathers_figure": 39,
+  "traditional_purpose": "统御金星灵体，尤以护符内所书四天使为首。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_IX.png (sha256:f04ec3c24f9bf68d; https://upload.wikimedia.org/wikipedia/commons/2/23/Pentacles_of_the_Sun_and_Venus_%28Plate_IX%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#1E6B43",
+    "color_name": "green",
+    "metal": "copper",
+    "day": "friday",
+    "medium_note": "金星日与金星时，红铜板或绿墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "angelic_names",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "angelic_names",
+    "literal_entries": [
+      "נוגהיאל",
+      "אכליה",
+      "סוכודיה",
+      "ננגריאל"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 39,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Pentacles_of_the_Sun_and_Venus_%28Plate_IX%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.72,
+        "x2": 0,
+        "y2": 0.72,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.72,
+        "y1": 0,
+        "x2": 0.72,
+        "y2": 0,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5091,
+        "y1": -0.5091,
+        "x2": 0.5091,
+        "y2": 0.5091,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5091,
+        "y1": 0.5091,
+        "x2": 0.5091,
+        "y2": -0.5091,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.08,
+            -0.7
+          ],
+          [
+            0.08,
+            -0.7
+          ],
+          [
+            -0.08,
+            -0.54
+          ],
+          [
+            0.08,
+            -0.54
+          ]
+        ],
+        "stroke_width": 2.1,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.0,
+        "cy": -0.74,
+        "r": 0.034,
+        "stroke_width": 1.9,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.58,
+            -0.58
+          ],
+          [
+            0.42,
+            -0.54
+          ],
+          [
+            0.54,
+            -0.42
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": 0.297,
+        "y1": -0.4384,
+        "x2": 0.4384,
+        "y2": -0.297,
+        "stroke_width": 2.0
+      },
+      {
+        "kind": "line",
+        "x1": 0.56,
+        "y1": -0.1,
+        "x2": 0.56,
+        "y2": 0.1,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": 0.62,
+        "y1": -0.1,
+        "x2": 0.62,
+        "y2": 0.1,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "circle",
+        "cx": 0.72,
+        "cy": 0.0,
+        "r": 0.068,
+        "stroke_width": 2.2,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": 0.72,
+        "cy": 0.0,
+        "r": 0.016,
+        "stroke_width": 1.8,
+        "fill_mode": "stroke"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.58,
+            0.58
+          ],
+          [
+            0.44,
+            0.56
+          ],
+          [
+            0.56,
+            0.44
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            0.78
+          ],
+          [
+            -0.1,
+            0.62
+          ],
+          [
+            0.1,
+            0.62
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.14,
+        "y1": 0.56,
+        "x2": 0.14,
+        "y2": 0.56,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.1,
+        "y1": 0.5,
+        "x2": 0.1,
+        "y2": 0.5,
+        "stroke_width": 2.1
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.56,
+            0.56
+          ],
+          [
+            -0.46,
+            0.6
+          ],
+          [
+            -0.42,
+            0.42
+          ],
+          [
+            -0.6,
+            0.46
+          ]
+        ],
+        "stroke_width": 2.1,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.2616,
+        "y1": 0.3889,
+        "x2": -0.3889,
+        "y2": 0.2616,
+        "stroke_width": 2.0
+      },
+      {
+        "kind": "line",
+        "x1": -0.297,
+        "y1": 0.4243,
+        "x2": -0.4243,
+        "y2": 0.297,
+        "stroke_width": 2.0
+      },
+      {
+        "kind": "line",
+        "x1": -0.56,
+        "y1": -0.12,
+        "x2": -0.56,
+        "y2": 0.12,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.64,
+        "y1": -0.12,
+        "x2": -0.64,
+        "y2": 0.12,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": -0.72,
+        "y1": -0.12,
+        "x2": -0.72,
+        "y2": 0.12,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "path",
+        "d_norm": "M -0.62 -0.44 Q -0.44 -0.46 -0.44 -0.62",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig39_nw_crescent"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.58,
+        "cy": -0.58,
+        "r": 0.065,
+        "stroke_width": 2.1,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.58,
+        "cy": -0.58,
+        "r": 0.016,
+        "stroke_width": 1.8,
+        "fill_mode": "stroke"
+      }
+    ],
+    "inscriptions": []
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_IX.png (sha256:f04ec3c24f9bf68d; https://upload.wikimedia.org/wikipedia/commons/2/23/Pentacles_of_the_Sun_and_Venus_%28Plate_IX%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate IX Fig. 39: 8-spoke wheel of Venus matching Plate IX Fig. 39 terminals: N ringed hourglass, NE bisected triangle, E double-bar + ringed dot, SE hooked triangle, S double-bar arrow, SW diamond-bar, W triple-bar cross, NW crescent-dot."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IX, Fig. 39",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.1997
+}

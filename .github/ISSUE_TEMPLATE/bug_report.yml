@@ -1,0 +1,63 @@
+name: Bug report
+description: A command, tool call or renderer produced a wrong or broken result
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please run the failing command again with `--self-test` or `-v`
+        and paste the **exact** output. Do not attach a real `canon.sqlite`, a credential, or a 34 MB file.
+  - type: input
+    id: version
+    attributes:
+      label: Release / package version
+      description: Output of `python -c "import importlib.metadata as m; print(m.version('hermetic-canon-db'))"`
+      placeholder: "0.10.2 (v3.8.2)"
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where does it happen?
+      options:
+        - MCP server tool call
+        - MCP server transport / handshake
+        - Deterministic build (build_all_canon.py)
+        - SVG renderer
+        - DXF / 1:1 PDF export
+        - Offline inspector (dist/inspector/index.html)
+        - Packaging / installation
+        - CI workflow
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Exact command or tool arguments, from a clean `git clone`.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: If the result is visual, describe the plate / page you compared against and link its witness ID.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Windows 11 / Python 3.11 / resvg-py 0.5.0"
+    validations:
+      required: true
+  - type: checkboxes
+    id: hygiene
+    attributes:
+      label: Hygiene
+      options:
+        - label: I have not attached credentials, personal paths, or the 34 MB database
+          required: true
+

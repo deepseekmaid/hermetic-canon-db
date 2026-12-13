@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:mercury:02 (Book I, Ch. XVIII, Plate X, Fig. 45) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#6B2D8C" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#6B2D8C" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#6B2D8C" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">בואל</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="-0.7600" y1="-0.1400" x2="0.7600" y2="-0.1400" stroke="#6B2D8C" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.7600" y1="0.1400" x2="0.7600" y2="0.1400" stroke="#6B2D8C" stroke-width="0.006689" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="0.0000" y1="-0.1400" x2="0.0000" y2="0.1400" stroke="#6B2D8C" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+  </g>
+  <text x="378.01" y="503.59" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="48.4" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:בואל">בואל</text>
+  <text x="621.99" y="503.59" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="48.4" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:יבב">יבב</text>
+  <text x="500.00" y="313.42" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="48.4" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:א">א</text>
+  <text x="722.46" y="378.01" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ו">ו</text>
+  <text x="500.00" y="686.58" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="48.4" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ל">ל</text>
+  <text x="277.54" y="621.99" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#6B2D8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ב">ב</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:mercury:02 | Book I, Ch. XVIII, Plate X, Fig. 45 [exact_plate_transcription]</text>
+</svg>

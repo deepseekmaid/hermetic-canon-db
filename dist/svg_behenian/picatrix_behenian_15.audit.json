@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:15",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Deneb Algedi (Tail of Capricorn)",
+  "bayer_designation": "Delta Capricorni",
+  "hipparcos_id": 107556,
+  "planetary_nature": [
+    "saturn",
+    "mercury"
+  ],
+  "gemstone": "Chalcedony",
+  "herb": "Marjoram, Mugwort, Catnip, Mandrake",
+  "woodcut_source": "op2_118.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "127523cc67dcd2a55763b0e677629e7ed63b5576a97e39f8da9699b336f001c4",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        99.789,
+        67.342,
+        699.718,
+        264.668
+      ],
+      "glyph_count": 54
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        106.615,
+        546.8,
+        692.584,
+        731.108
+      ],
+      "glyph_count": 58
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_15.svg",
+  "svg_sha256": "8c8059af084b41c083852c590e6f2504bb9b2ce8829c8c81b1f3ca98fc5b1709"
+}

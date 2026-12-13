@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "hermetic-canon": {
+      "command": "hermetic-canon-mcp",
+      "args": [],
+      "env": { "HERMETIC_CANON_DB": "./dist/canon.sqlite", "HERMETIC_SVG_OUT": "./dist/mcp_outputs", "SWISSEPH_PATH": "" }
+    },
+    "hermetic-canon-python": {
+      "command": "python",
+      "args": ["-m", "mcp_server.server"],
+      "env": { "HERMETIC_CANON_DB": "./dist/canon.sqlite", "HERMETIC_SVG_OUT": "./dist/mcp_outputs", "SWISSEPH_PATH": "" }
+    }
+  }
+}
+

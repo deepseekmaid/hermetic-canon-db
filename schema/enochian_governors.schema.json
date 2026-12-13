@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/enochian_governors.schema.json",
+  "title": "DeeEnochianAethyrsAndGovernors",
+  "type": "object",
+  "required": [
+    "entity_id",
+    "tradition_id",
+    "data_status",
+    "witness_id",
+    "locator",
+    "aethyrs",
+    "governors"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "entity_id": { "const": "enochian:aethyrs_governors:91" },
+    "tradition_id": { "const": "dee_enochian_1580s" },
+    "data_status": { "type": "string", "enum": ["verified_canon", "synthetic_smoke_fixture"] },
+    "witness_id": { "type": "string" },
+    "locator": { "type": "string" },
+    "aethyrs": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 30,
+      "items": {
+        "type": "object",
+        "required": ["aethyr_number", "name", "expected_governor_count"],
+        "additionalProperties": false,
+        "properties": {
+          "aethyr_number": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "name": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "expected_governor_count": { "type": "integer", "enum": [3, 4] }
+        }
+      }
+    },
+    "governors": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 91,
+      "items": {
+        "type": "object",
+        "required": [
+          "governor_number",
+          "name",
+          "aethyr_number",
+          "aethyr_name",
+          "home_domain",
+          "earth_region",
+          "ministers"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "governor_number": { "type": "integer", "minimum": 1, "maximum": 91 },
+          "name": { "type": "string", "pattern": "^[A-Z]{7}$" },
+          "table_spelling_variant": { "type": ["string", "null"], "pattern": "^[A-Z]{7}$" },
+          "aethyr_number": { "type": "integer", "minimum": 1, "maximum": 30 },
+          "aethyr_name": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "home_domain": {
+            "type": "string",
+            "enum": ["air", "water", "earth", "fire", "black_cross"]
+          },
+          "earth_region": { "type": "string" },
+          "ministers": { "type": "integer", "minimum": 1 },
+          "canonical_coords": {
+            "type": ["array", "null"],
+            "minItems": 7,
+            "maxItems": 7,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": { "type": "integer", "minimum": 0, "maximum": 12 }
+            }
+          },
+          "coords_provenance": {
+            "type": ["string", "null"],
+            "enum": ["sloane_ms_3191_attested", "mrv_solver_tiling_1584", null]
+          },
+          "discrepancy_note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

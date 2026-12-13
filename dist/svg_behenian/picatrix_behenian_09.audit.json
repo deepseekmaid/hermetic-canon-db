@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:09",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Algorab (Wing of the Crow)",
+  "bayer_designation": "Delta Corvi",
+  "hipparcos_id": 60965,
+  "planetary_nature": [
+    "saturn",
+    "mars"
+  ],
+  "gemstone": "Black Onyx",
+  "herb": "Bur, Henbane, Comfrey",
+  "woodcut_source": "op2_112.gif (Agrippa 1651, Book II Ch. LII, p. 322)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "97839b0d15faf9e6173d4ab67620d7e3913862783b8564a203189c78b5893159",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        139.287,
+        67.93,
+        663.262,
+        208.895
+      ],
+      "glyph_count": 42
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        171.115,
+        631.819,
+        626.521,
+        730.8
+      ],
+      "glyph_count": 41
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_09.svg",
+  "svg_sha256": "5c31e255436bd28cc450aa0f899bb2cd84974156a782418d905893caed1839ac"
+}

@@ -1,0 +1,67 @@
+{
+  "entity_id": "solomon:venus:02",
+  "planet": "venus",
+  "pentacle_number": 2,
+  "mathers_plate": "Plate IX",
+  "mathers_figure": 40,
+  "traditional_purpose": "获取恩宠、尊荣与一切属于金星范畴之和合美事。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "五芒星内外角刻金星灵体字母；外环取《雅歌》8:6。",
+  "ritual_spec": {
+    "color_hex": "#1E6B43",
+    "color_name": "green",
+    "metal": "copper",
+    "day": "friday",
+    "medium_note": "金星日与金星时，红铜板或绿墨绘制。"
+  },
+  "outer_ring_mode": "biblical_osis",
+  "outer_ring_config": {
+    "mode": "biblical_osis",
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0
+  },
+  "geometry_spec": {
+    "archetype": "pentagram",
+    "radius_ratio": 0.68,
+    "center_text": "יהוה",
+    "vertex_labels": [
+      "ה",
+      "ג",
+      "י",
+      "א",
+      "ל"
+    ],
+    "reentrant_labels": [
+      "א",
+      "ה",
+      "ב",
+      "ה",
+      "ח"
+    ]
+  },
+  "plate_verification": {},
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IX, Fig. 40",
+  "resolved_outer_text": "שימני כחותם על לבך כחותם על זרועך כי עזה כמות אהבה",
+  "provenance_verses": [
+    {
+      "seq_order": 1,
+      "osis_id": "Song.8.6",
+      "mathers_citation": "Canticles viii. 6 (opening clauses)",
+      "slice": [
+        0,
+        11
+      ],
+      "resolved_hebrew": "שימני כחותם על לבך כחותם על זרועך כי עזה כמות אהבה",
+      "verse_witness_id": "openscriptures_morphhb_wlc",
+      "numbering_note": "《雅歌》在 morphhb 中缩写为 Song。"
+    }
+  ],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.3293
+}

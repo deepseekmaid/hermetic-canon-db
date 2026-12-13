@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:11",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Arcturus (Alchameth)",
+  "bayer_designation": "Alpha Bootis",
+  "hipparcos_id": 69673,
+  "planetary_nature": [
+    "jupiter",
+    "mars"
+  ],
+  "gemstone": "Jasper",
+  "herb": "Plantain",
+  "woodcut_source": "op2_114.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "ae00656803e84a41d7979580a843951cc319ae30e10b00556ed483c717c4cd67",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        154.316,
+        67.228,
+        647.587,
+        191.447
+      ],
+      "glyph_count": 40
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        249.525,
+        680.1,
+        550.185,
+        731.304
+      ],
+      "glyph_count": 28
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_11.svg",
+  "svg_sha256": "cfa5dccd9f555482e1b29e73207ebc142cbdb2123876dc36a20ab56617c39e33"
+}

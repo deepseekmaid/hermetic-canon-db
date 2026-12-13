@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agrippa 1533/1651 Book II Divine Scales (Scala 1-12) Schema",
+  "type": "array",
+  "minItems": 13,
+  "maxItems": 13,
+  "items": {
+    "type": "object",
+    "required": [
+      "entity_id",
+      "tradition_id",
+      "scale_number",
+      "scale_variant",
+      "title",
+      "archetypal_world",
+      "intellectual_world",
+      "celestial_world",
+      "elemental_world",
+      "microcosm",
+      "infernal_world",
+      "editorial_note",
+      "witness_id",
+      "locator"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "entity_id": {
+        "type": "string",
+        "pattern": "^agrippa:scale:[0-9]{2}_(standard|cabalistic|orphic)$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "agrippa_1533"
+      },
+      "scale_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "scale_variant": {
+        "type": "string",
+        "enum": ["standard", "cabalistic", "orphic"]
+      },
+      "title": { "type": "string", "minLength": 4 },
+      "archetypal_world": { "type": "array", "items": { "type": "string" } },
+      "intellectual_world": { "type": "array", "items": { "type": "string" } },
+      "celestial_world": { "type": "array", "items": { "type": "string" } },
+      "elemental_world": { "type": "array", "items": { "type": "string" } },
+      "microcosm": { "type": "array", "items": { "type": "string" } },
+      "infernal_world": { "type": "array", "items": { "type": "string" } },
+      "editorial_note": { "type": "string" },
+      "witness_id": {
+        "type": "string",
+        "const": "eebo_agrippa_1651_a26565"
+      },
+      "locator": { "type": "string", "minLength": 6 }
+    }
+  }
+}

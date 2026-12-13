@@ -1,0 +1,624 @@
+[
+  {
+    "entity_id": "agrippa:scale:01_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 1,
+    "scale_variant": "standard",
+    "title": "The Scale of Unity (Scala Unitatis)",
+    "archetypal_world": [
+      "י (Iod): One Divine essence, the fountain of all virtues and power, whose name is expressed with one most simple letter"
+    ],
+    "intellectual_world": [
+      "The Soul of the World: One supreme Intelligence, the first Creature, the fountain of lives"
+    ],
+    "celestial_world": [
+      "The Sun: One King of Stars, fountain of life"
+    ],
+    "elemental_world": [
+      "The Philosophers' Stone: One subject and instrument of all virtues, natural and supernatural"
+    ],
+    "microcosm": [
+      "The Heart: One first living, and last dying"
+    ],
+    "infernal_world": [
+      "Lucifer: One Prince of Rebellion, of Angels, and darkness"
+    ],
+    "editorial_note": "Extracted verbatim from Agrippa, Three Books of Occult Philosophy (1651 English translation of 1533 Latin), Book II, Chapter IV.",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter IV (Scale of Unity)"
+  },
+  {
+    "entity_id": "agrippa:scale:02_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 2,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Two (Scala Binarii)",
+    "archetypal_world": [
+      "יה (Iah)",
+      "אל (El) — Two names of God expressed with two letters"
+    ],
+    "intellectual_world": [
+      "An Angel",
+      "The Soul — Two intelligible substances"
+    ],
+    "celestial_world": [
+      "The Sun",
+      "The Moon — Two great lights"
+    ],
+    "elemental_world": [
+      "The Earth",
+      "The Water — Two elements producing a living soul"
+    ],
+    "microcosm": [
+      "The Heart",
+      "The Brain — Two principal seats of the soul"
+    ],
+    "infernal_world": [
+      "Behemoth (Weeping)",
+      "Leviathan (Gnashing of teeth) — Two chiefs of the devils"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter V (Scale of the Number of Two).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter V (Scale of Two)"
+  },
+  {
+    "entity_id": "agrippa:scale:03_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 3,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Three (Scala Ternarii)",
+    "archetypal_world": [
+      "שדי (Shaddai) — Name of God with three letters",
+      "The Father",
+      "The Son",
+      "The Holy Ghost"
+    ],
+    "intellectual_world": [
+      "Supreme Hierarchy (Innocents)",
+      "Middle Hierarchy (Martyrs)",
+      "Lowest Hierarchy (Confessors)"
+    ],
+    "celestial_world": [
+      "Moveable signs / Angular houses / Diurnal lords",
+      "Fixed signs / Succedent houses / Nocturnal lords",
+      "Common signs / Cadent houses / Participating lords"
+    ],
+    "elemental_world": [
+      "Simple elements",
+      "Compounded elements",
+      "Thrice compounded elements"
+    ],
+    "microcosm": [
+      "The Head (seat of Intellect, answering to the Intellectual world)",
+      "The Breast (seat of the Heart and life, answering to the Celestial world)",
+      "The Belly (seat of generative/nutritive faculty, answering to the Elemental world)"
+    ],
+    "infernal_world": [
+      "Alecto / Minos / Wicked",
+      "Megaera / Aeacus / Apostates",
+      "Tisiphone / Rhadamanthus / Infidels"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter VI (Scale of the Number of Three).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter VI (Scale of Three)"
+  },
+  {
+    "entity_id": "agrippa:scale:04_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 4,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Four (Scala Quaternarii)",
+    "archetypal_world": [
+      "יהוה (Tetragrammaton) — The Name of God with four letters, whence the Law of Providence"
+    ],
+    "intellectual_world": [
+      "Four Triplicities of Hierarchies: Seraphim-Cherubim-Thrones; Dominations-Powers-Virtues; Principalities-Archangels-Angels; Innocents-Martyrs-Confessors",
+      "Four Angels ruling the corners of the world: מיכאל (Michael), רפאל (Raphael), גבריאל (Gabriel), אוריאל (Uriel)",
+      "Four Rulers of the Elements: שרף (Seraph), כרוב (Cherub), תרשיש (Tharsis), אריאל (Ariel)",
+      "Four Consecrated Animals: Lion, Eagle, Man, Calf; Four Evangelists: Mark, John, Matthew, Luke"
+    ],
+    "celestial_world": [
+      "Four Triplicities of Signs: Fire (Aries, Leo, Sagittarius); Air (Gemini, Libra, Aquarius); Water (Cancer, Scorpio, Pisces); Earth (Taurus, Virgo, Capricorn)",
+      "Planets related to Elements: Mars & Sun (Fire); Jupiter & Venus (Air); Saturn & Mercury (Water); Fixed Stars & Moon (Earth)",
+      "Four Celestial Qualities: Light, Diaphanousness, Agility, Solidity"
+    ],
+    "elemental_world": [
+      "Four Elements: אש (Fire), רוח (Air), מים (Water), עפר (Earth)",
+      "Four Qualities: Heat, Moisture, Cold, Dryness",
+      "Four Seasons: Summer, Spring, Winter, Autumn; Four Quarters: East, West, North, South",
+      "Four Mixed Bodies: Animals, Plants, Metals, Stones"
+    ],
+    "microcosm": [
+      "Four Faculties & Humours: Intellect/Choler (Fire), Reason/Blood (Air), Phantasy/Phlegm (Water), Sense/Melancholy (Earth)",
+      "Four Moral Virtues: Justice, Temperance, Prudence, Fortitude"
+    ],
+    "infernal_world": [
+      "Four Princes of Devils ruling the Elements: Samael, Azazel, Azael, Mahazael",
+      "Four Infernal Rivers: Phlegethon, Cocytus, Styx, Acheron"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter VII (Scale of the Number Four, answering the four Elements).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter VII (Scale of Four)"
+  },
+  {
+    "entity_id": "agrippa:scale:05_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 5,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Five (Scala Quinarii)",
+    "archetypal_world": [
+      "אליון (Elion)",
+      "אלהים (Elohim)",
+      "יהשוה (Jhesu / Pentagrammaton) — Five-letter Divine Names"
+    ],
+    "intellectual_world": [
+      "Spirits of the First Hierarchy (Gods / Sons of God)",
+      "Spirits of the Second Hierarchy (Intelligences)",
+      "Spirits of the Third Hierarchy (Angels which are sent)",
+      "Souls of Celestial Bodies",
+      "Heroes / Blessed Souls"
+    ],
+    "celestial_world": [
+      "Saturn",
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Mercury — Five wandering Stars, Lords of the Terms"
+    ],
+    "elemental_world": [
+      "Five corruptible kinds: Water, Air, Fire, Earth, Mixed Body",
+      "Five mixed bodies: Animal, Plant, Metal, Stone, Zoophyte (Plant-animal)"
+    ],
+    "microcosm": [
+      "Taste",
+      "Hearing",
+      "Seeing",
+      "Touching",
+      "Smelling — Five exterior senses"
+    ],
+    "infernal_world": [
+      "Deadly Bitterness",
+      "Horrible Howling",
+      "Terrible Darkness",
+      "Unquenchable Heat",
+      "A Piercing Stink — Five corporeal torments"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter VIII (Scale of the Number of Five).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter VIII (Scale of Five)"
+  },
+  {
+    "entity_id": "agrippa:scale:06_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 6,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Six (Scala Senarii)",
+    "archetypal_world": [
+      "אל גבור (El Gibor)",
+      "אלוהים (Elohim) — Names of God with six letters"
+    ],
+    "intellectual_world": [
+      "Seraphim",
+      "Cherubim",
+      "Thrones",
+      "Dominations",
+      "Powers",
+      "Virtues — Six orders of Angels not sent to inferiors"
+    ],
+    "celestial_world": [
+      "Saturn",
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Mercury",
+      "The Moon — Six planets wandering in latitude from the Ecliptic"
+    ],
+    "elemental_world": [
+      "Rest",
+      "Thinness",
+      "Sharpness",
+      "Dullness",
+      "Thickness",
+      "Motion — Six substantifical qualities of Elements"
+    ],
+    "microcosm": [
+      "Intellect",
+      "Memory",
+      "Sense",
+      "Motion",
+      "Life",
+      "Essence — Six degrees of man"
+    ],
+    "infernal_world": [
+      "Acteus",
+      "Megalesius",
+      "Ormenus",
+      "Lycus",
+      "Nicon",
+      "Mimon — Six devils, authors of calamities"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter IX (Scale of the Number Six).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter IX (Scale of Six)"
+  },
+  {
+    "entity_id": "agrippa:scale:07_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 7,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Seven (Scala Septenarii)",
+    "archetypal_world": [
+      "אראריתא (Ararita)",
+      "אשר אהיה (Asher Eheieh) — Names of God with seven letters"
+    ],
+    "intellectual_world": [
+      "צפקיאל (Zaphkiel)",
+      "צדקיאל (Zadkiel)",
+      "כמאל (Camael)",
+      "רפאל (Raphael)",
+      "האניאל (Haniel)",
+      "מיכאל (Michael)",
+      "גבריאל (Gabriel) — Seven Angels standing in the presence of God"
+    ],
+    "celestial_world": [
+      "שבתאי (Saturn)",
+      "צדק (Jupiter)",
+      "מאדים (Mars)",
+      "שמש (The Sun)",
+      "נוגה (Venus)",
+      "כוכב (Mercury)",
+      "לבנה (The Moon) — Seven Planets"
+    ],
+    "elemental_world": [
+      "Saturn: Lapwing, Cuttlefish, Mole, Lead, Onyx",
+      "Jupiter: Eagle, Dolphin, Hart, Tin, Sapphire",
+      "Mars: Vulture, Pike, Wolf, Iron, Diamond",
+      "Sun: Swan, Sea-calf, Lion, Gold, Carbuncle",
+      "Venus: Dove, Thymallus, Goat, Copper, Emerald",
+      "Mercury: Stork, Mullet, Ape, Quicksilver, Agate",
+      "Moon: Owl, Sea-cat, Cat, Silver, Crystal"
+    ],
+    "microcosm": [
+      "Right foot & Right ear (Saturn)",
+      "Head & Left ear (Jupiter)",
+      "Right hand & Right nostril (Mars)",
+      "Heart & Right eye (Sun)",
+      "Privy members & Left nostril (Venus)",
+      "Left hand & Mouth (Mercury)",
+      "Left foot & Left eye (Moon)"
+    ],
+    "infernal_world": [
+      "גיהנם (Gehenna / Hell)",
+      "צלמות (Gates/Shadow of Death)",
+      "שערי מות (Shadow/Gates of Death)",
+      "באר שחת (Pit of Destruction)",
+      "טיט היון (Clay of Death)",
+      "אבדון (Abaddon / Perdition)",
+      "שאול (Sheol / Depth of the Earth)"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter X (Scale of the Number Seven).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter X (Scale of Seven)"
+  },
+  {
+    "entity_id": "agrippa:scale:08_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 8,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Eight (Scala Octonarii)",
+    "archetypal_world": [
+      "אלוה ודעת (Eloha Vadaath)",
+      "יהוה ודעת (Jehovah Vedaath) — Eight-letter Names of God"
+    ],
+    "intellectual_world": [
+      "Inheritance",
+      "Incorruption",
+      "Power",
+      "Victory",
+      "Vision of God",
+      "Grace",
+      "A Kingdom",
+      "Joy — Eight rewards of the blessed"
+    ],
+    "celestial_world": [
+      "The Starry Heaven (Firmament)",
+      "Heaven of Saturn",
+      "Heaven of Jupiter",
+      "Heaven of Mars",
+      "Heaven of the Sun",
+      "Heaven of Venus",
+      "Heaven of Mercury",
+      "Heaven of the Moon — Eight visible Heavens"
+    ],
+    "elemental_world": [
+      "Dryness of Earth",
+      "Coldness of Water",
+      "Moisture of Air",
+      "Heat of Fire",
+      "Heat of Air",
+      "Moisture of Water",
+      "Dryness of Fire",
+      "Coldness of Earth — Eight particular qualities"
+    ],
+    "microcosm": [
+      "Peacemakers",
+      "Hunger and thirst after righteousness",
+      "The Meek",
+      "Persecuted for righteousness' sake",
+      "Pure in heart",
+      "Merciful",
+      "Poor in spirit",
+      "Mourners — Eight Beatitudes / kinds of blessed men"
+    ],
+    "infernal_world": [
+      "Prison",
+      "Death",
+      "Judgement",
+      "Wrath of God",
+      "Darkness",
+      "Indignation",
+      "Tribulation",
+      "Anguish — Eight rewards of the damned"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter XI (Scale of the Number Eight).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XI (Scale of Eight)"
+  },
+  {
+    "entity_id": "agrippa:scale:09_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 9,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Nine (Scala Novenarii)",
+    "archetypal_world": [
+      "יהוה צבאות (Jehovah Sabaoth)",
+      "יהוה צדקנו (Jehovah Zidkenu)",
+      "אלהים גיבר (Elohim Gibor) — Nine-letter Names of God"
+    ],
+    "intellectual_world": [
+      "Seraphim / Metatron",
+      "Cherubim / Ophaniel",
+      "Thrones / Zaphkiel",
+      "Dominations / Zadkiel",
+      "Powers / Camael",
+      "Virtues / Raphael",
+      "Principalities / Haniel",
+      "Archangels / Michael",
+      "Angels / Gabriel — Nine Choirs & Nine Angels ruling the Heavens"
+    ],
+    "celestial_world": [
+      "Primum Mobile",
+      "Starry Heaven",
+      "Sphere of Saturn",
+      "Sphere of Jupiter",
+      "Sphere of Mars",
+      "Sphere of the Sun",
+      "Sphere of Venus",
+      "Sphere of Mercury",
+      "Sphere of the Moon — Nine moveable spheres"
+    ],
+    "elemental_world": [
+      "Sapphire",
+      "Emerald",
+      "Carbuncle",
+      "Beryl",
+      "Onyx",
+      "Chrysolite",
+      "Jasper",
+      "Topaz",
+      "Sardius — Nine stones representing the nine Choirs of Angels"
+    ],
+    "microcosm": [
+      "Memory",
+      "Cogitative",
+      "Imaginative",
+      "Common sense",
+      "Hearing",
+      "Seeing",
+      "Smelling",
+      "Tasting",
+      "Touching — Nine inward and outward senses together"
+    ],
+    "infernal_world": [
+      "False spirits",
+      "Spirits of lying",
+      "Vessels of iniquity",
+      "Avengers of wickedness",
+      "Jugglers",
+      "Airy powers",
+      "Furies sowing mischief",
+      "Sifters or tryers",
+      "Tempters or ensnarers — Nine orders of devils"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter XII (Scale of the Number Nine).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XII (Scale of Nine)"
+  },
+  {
+    "entity_id": "agrippa:scale:10_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 10,
+    "scale_variant": "standard",
+    "title": "The Scale of the Number Ten (Scala Denarii / Sephiroth)",
+    "archetypal_world": [
+      "יהוהיחויהו (Tetragrammaton collected of 10 letters), יוד הא ואו הא (Jehovah extended of 10 letters), אלהים צבאות (Elohim Sabaoth)",
+      "Ten Sephiroth & Divine Names: 1. אהיה / כתר (Eheieh / Kether); 2. יה / חכמה (Iod Jehovah / Chochmah); 3. יהוה אלהים / בינה (Jehovah Elohim / Binah); 4. אל / חסד (El / Chesed); 5. אלהים גיבר / גבורה (Elohim Gibor / Geburah); 6. אלוה / תפארת (Eloha / Tiphereth); 7. יהוה צבאות / נצח (Jehovah Sabaoth / Netzach); 8. אלהים צבאות / הוד (Elohim Sabaoth / Hod); 9. שדי / יסוד (Shaddai / Yesod); 10. אדני מלך / מלכות (Adonai Melech / Malkuth)"
+    ],
+    "intellectual_world": [
+      "Seraphim / Haioth Ha-Kadosh / Metatron",
+      "Cherubim / Ophanim / Jophiel",
+      "Thrones / Aralim / Zaphkiel",
+      "Dominations / Chashmalim / Zadkiel",
+      "Powers / Seraphim / Camael",
+      "Virtues / Malachim / Raphael",
+      "Principalities / Elohim / Haniel",
+      "Archangels / Bene Elohim / Michael",
+      "Angels / Cherubim / Gabriel",
+      "Blessed Souls / Ishim / Soul of Messiah"
+    ],
+    "celestial_world": [
+      "Reshith Ha-Galgalim (Primum Mobile)",
+      "Mazloth (Sphere of the Zodiac)",
+      "Shabbathai (Sphere of Saturn)",
+      "Tzedeq (Sphere of Jupiter)",
+      "Madim (Sphere of Mars)",
+      "Shemesh (Sphere of the Sun)",
+      "Nogah (Sphere of Venus)",
+      "Kokab (Sphere of Mercury)",
+      "Levanah (Sphere of the Moon)",
+      "Olam Ha-Yesodoth (Sphere of the Elements)"
+    ],
+    "elemental_world": [
+      "Dove",
+      "Lizard",
+      "Dragon",
+      "Eagle",
+      "Horse",
+      "Lion",
+      "Man",
+      "Serpent",
+      "Bull",
+      "Lamb — Ten Animals consecrated to the Gods"
+    ],
+    "microcosm": [
+      "Spirit",
+      "Brain",
+      "Spleen",
+      "Liver",
+      "Gall",
+      "Heart",
+      "Kidneys",
+      "Lungs",
+      "Genitals",
+      "Matrix — Ten intrinsic parts of man"
+    ],
+    "infernal_world": [
+      "False Gods",
+      "Lying Spirits",
+      "Vessels of Iniquity",
+      "Revengers of Wickedness",
+      "Jugglers",
+      "Airy Powers",
+      "Furies, seminaries of evil",
+      "Sifters or Tryers",
+      "Tempters or Ensnarers",
+      "Wicked Souls — Ten orders of the damned"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter XIII (Scale of the Number Ten).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XIII (Scale of Ten)"
+  },
+  {
+    "entity_id": "agrippa:scale:11_standard",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 11,
+    "scale_variant": "standard",
+    "title": "Of the Number Eleven (No Tabular Scale in Agrippa Book II Ch. XIV)",
+    "archetypal_world": [],
+    "intellectual_world": [],
+    "celestial_world": [],
+    "elemental_world": [
+      "Eleven curtains of haircloth in the Tabernacle (signifying penitence and mourning for sin)"
+    ],
+    "microcosm": [
+      "The number of sins and of the penitent (exceeding the Ten Commandments yet falling short of the Twelve of grace and perfection)"
+    ],
+    "infernal_world": [],
+    "editorial_note": "Agrippa explicitly states in Book II, Chapter XIV that the number eleven has no communion with Divine or Celestial things and therefore prints no tabular Scale of Eleven; empty arrays faithfully reflect the primary edition without fabrication.",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XIV (Of the Number Eleven)"
+  },
+  {
+    "entity_id": "agrippa:scale:12_cabalistic",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 12,
+    "scale_variant": "cabalistic",
+    "title": "The Cabalistical Scale of the Number Twelve (Scala Duodenarii Cabalistica)",
+    "archetypal_world": [
+      "Twelve-letter Divine Names: הוא ברוך הקדש (He, Blessed, Holy); אב בן ורוח הקדש (Father, Son, Holy Ghost)",
+      "Twelve Banners (Permutations of YHVH): יהוה, יההו, יוהה, הוהי, הויה, ההיו, והיה, ויהה, וההי, היהו, היוה, ההוי"
+    ],
+    "intellectual_world": [
+      "Twelve Orders of Blessed Spirits: Seraphim, Cherubim, Thrones, Dominations, Powers, Virtues, Principalities, Archangels, Angels, Innocents, Martyrs, Confessors",
+      "Twelve Angels ruling the Signs: Malchidiel, Asmodel, Ambriel, Muriel, Verchiel, Hamaliel, Zuriel, Barbiel, Adnachiel, Hanael, Gabriel, Barchiel",
+      "Twelve Tribes of Israel; Twelve Minor Prophets; Twelve Apostles"
+    ],
+    "celestial_world": [
+      "Aries",
+      "Taurus",
+      "Gemini",
+      "Cancer",
+      "Leo",
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Sagittarius",
+      "Capricorn",
+      "Aquarius",
+      "Pisces — Twelve Signs of the Zodiac"
+    ],
+    "elemental_world": [
+      "Twelve Months: March through February",
+      "Twelve Plants: Sage, Upright Vervain, Bending Vervain, Comfrey, Lady's Seal, Calamint, Scorpion-grass, Mugwort, Pimpernel, Dock, Dragon-wort, Aristolochy",
+      "Twelve Stones: Sardonyx, Carnelian, Topaz, Chalcedony, Jasper, Emerald, Beryl, Amethyst, Hyacinth, Chrysoprase, Crystal, Sapphire"
+    ],
+    "microcosm": [
+      "Head, Neck, Arms, Breast, Heart, Belly, Kidneys, Genitals, Hams, Knees, Legs, Feet — Twelve principal members"
+    ],
+    "infernal_world": [
+      "Twelve degrees of the damned and devils: False gods, Lying spirits, Vessels of iniquity, Revengers of wickedness, Jugglers, Airy powers, Furies, Sifters/Tryers, Tempters/Ensnarers, Witches, Apostates, Infidels"
+    ],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter XIV (Cabalistical Scale of the Number Twelve).",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XIV (Cabalistical Scale of Twelve)"
+  },
+  {
+    "entity_id": "agrippa:scale:12_orphic",
+    "tradition_id": "agrippa_1533",
+    "scale_number": 12,
+    "scale_variant": "orphic",
+    "title": "The Orphical Scale of the Number Twelve (Scala Duodenarii Orphica)",
+    "archetypal_world": [],
+    "intellectual_world": [
+      "Pallas (Aries)",
+      "Venus (Taurus)",
+      "Phoebus (Gemini)",
+      "Mercury (Cancer)",
+      "Jupiter (Leo)",
+      "Ceres (Virgo)",
+      "Vulcan (Libra)",
+      "Mars (Scorpio)",
+      "Diana (Sagittarius)",
+      "Vesta (Capricorn)",
+      "Juno (Aquarius)",
+      "Neptune (Pisces) — Twelve Olympian Deities"
+    ],
+    "celestial_world": [
+      "Aries",
+      "Taurus",
+      "Gemini",
+      "Cancer",
+      "Leo",
+      "Virgo",
+      "Libra",
+      "Scorpio",
+      "Sagittarius",
+      "Capricorn",
+      "Aquarius",
+      "Pisces — Twelve Signs of the Zodiac"
+    ],
+    "elemental_world": [
+      "Twelve Months: March through February",
+      "Twelve Consecrated Birds: Owl, Dove, Cock, Ibis, Eagle, Sparrow, Goose, Pie, Daw, Heron, Peacock, Swan",
+      "Twelve Consecrated Beasts: She-Goat, He-Goat, Bull, Dog, Hart, Sow, Ass, Wolf, Hind, Lion, Sheep, Horse",
+      "Twelve Consecrated Trees: Olive, Myrtle, Laurel, Hazel, Aesculus, Apple, Box, Dog-tree, Palm, Pine, Ram-thorn, Elm"
+    ],
+    "microcosm": [
+      "Head, Neck, Arms, Breast, Heart, Belly, Kidneys, Genitals, Hams, Knees, Legs, Feet — Twelve members of man distributed to the signs"
+    ],
+    "infernal_world": [],
+    "editorial_note": "Extracted from Agrippa 1651, Book II, Chapter XIV (The Orphical Scale of the Number Twelve); the primary Orphical table omits Archetypal and Infernal rows, so those arrays remain empty.",
+    "witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "Book II, Chapter XIV (Orphical Scale of Twelve)"
+  }
+]

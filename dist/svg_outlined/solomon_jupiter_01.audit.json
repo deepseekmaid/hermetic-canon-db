@@ -1,0 +1,327 @@
+{
+  "entity_id": "solomon:jupiter:01",
+  "planet": "jupiter",
+  "pentacle_number": 1,
+  "mathers_plate": "Plate IV",
+  "mathers_figure": 18,
+  "traditional_purpose": "召请木星灵体，尤以掌管宝藏之 Parasiel 为首，助发现并占有隐秘财宝。",
+  "inner_geometry_fidelity": "exact_plate_transcription",
+  "orthography_note": "外环原典经文与内圈精确原版矢量复刻（对照 Mathers 1889 原版图版 mathers_1889_plate_IV.png (sha256:dab22dfc61b7ebe4; https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png) 逐图核录）。",
+  "ritual_spec": {
+    "color_hex": "#1F4E8C",
+    "color_name": "blue",
+    "metal": "tin",
+    "day": "thursday",
+    "medium_note": "木星日与木星时，锡板或蓝墨绘制于处女羊皮纸。"
+  },
+  "outer_ring_mode": "angelic_names",
+  "outer_ring_config": {
+    "ring_ratio_outer": 0.94,
+    "ring_ratio_inner": 0.78,
+    "start_angle_deg": -90.0,
+    "mode": "angelic_names",
+    "literal_entries": [
+      "נתוניאל",
+      "דבכיה",
+      "צדקיה",
+      "פרשיאל"
+    ]
+  },
+  "geometry_spec": {
+    "archetype": "exact_vector_plate",
+    "coord_space": "normalized_unit_circle",
+    "plate_reference": {
+      "edition": "Mathers 1889 (George Redway, Plates II-XIII & XV; Wellcome b24884431)",
+      "figure_number": 18,
+      "plate_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png",
+      "script_families": [
+        "geometric_seal"
+      ]
+    },
+    "primitives": [
+      {
+        "kind": "line",
+        "x1": 0,
+        "y1": -0.72,
+        "x2": 0,
+        "y2": 0.72,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.72,
+        "y1": 0,
+        "x2": 0.72,
+        "y2": 0,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5091,
+        "y1": -0.5091,
+        "x2": 0.5091,
+        "y2": 0.5091,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "line",
+        "x1": -0.5091,
+        "y1": 0.5091,
+        "x2": 0.5091,
+        "y2": -0.5091,
+        "stroke_width": 2.4
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.1,
+            -0.76
+          ],
+          [
+            0.1,
+            -0.76
+          ],
+          [
+            -0.1,
+            -0.58
+          ],
+          [
+            0.1,
+            -0.58
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": 0.3394,
+        "y1": -0.4808,
+        "x2": 0.4808,
+        "y2": -0.3394,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": 0.3677,
+        "y1": -0.5374,
+        "x2": 0.5374,
+        "y2": -0.3677,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": 0.396,
+        "y1": -0.594,
+        "x2": 0.594,
+        "y2": -0.396,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "path",
+        "d_norm": "M 0.60 -0.12 L 0.76 -0.12 L 0.60 0.12 L 0.76 0.12",
+        "stroke_width": 2.3,
+        "fill_mode": "none",
+        "label_note": "fig18_e_zigzag"
+      },
+      {
+        "kind": "line",
+        "x1": 0.4808,
+        "y1": 0.3394,
+        "x2": 0.3394,
+        "y2": 0.4808,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": 0.5374,
+        "y1": 0.3677,
+        "x2": 0.3677,
+        "y2": 0.5374,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "line",
+        "x1": 0.594,
+        "y1": 0.396,
+        "x2": 0.396,
+        "y2": 0.594,
+        "stroke_width": 2.2
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            0.0,
+            0.78
+          ],
+          [
+            -0.11,
+            0.58
+          ],
+          [
+            0.11,
+            0.58
+          ]
+        ],
+        "stroke_width": 2.3,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.42,
+            0.42
+          ],
+          [
+            -0.56,
+            0.42
+          ],
+          [
+            -0.42,
+            0.56
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.54,
+            0.54
+          ],
+          [
+            -0.68,
+            0.54
+          ],
+          [
+            -0.54,
+            0.68
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.76,
+            -0.14
+          ],
+          [
+            -0.66,
+            -0.14
+          ],
+          [
+            -0.66,
+            0.14
+          ],
+          [
+            -0.76,
+            0.14
+          ]
+        ],
+        "stroke_width": 2.2,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "line",
+        "x1": -0.76,
+        "y1": -0.14,
+        "x2": -0.66,
+        "y2": 0.14,
+        "stroke_width": 1.8
+      },
+      {
+        "kind": "line",
+        "x1": -0.66,
+        "y1": -0.14,
+        "x2": -0.76,
+        "y2": 0.14,
+        "stroke_width": 1.8
+      },
+      {
+        "kind": "polygon",
+        "points": [
+          [
+            -0.48,
+            -0.48
+          ],
+          [
+            -0.4,
+            -0.56
+          ],
+          [
+            -0.48,
+            -0.64
+          ],
+          [
+            -0.56,
+            -0.56
+          ]
+        ],
+        "stroke_width": 2.1,
+        "closed": true,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.56,
+        "cy": -0.64,
+        "r": 0.026,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.62,
+        "cy": -0.56,
+        "r": 0.026,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.52,
+        "cy": -0.4,
+        "r": 0.026,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      },
+      {
+        "kind": "circle",
+        "cx": -0.4,
+        "cy": -0.52,
+        "r": 0.026,
+        "stroke_width": 1.8,
+        "fill_mode": "bg"
+      }
+    ],
+    "inscriptions": []
+  },
+  "plate_verification": {
+    "plate_image_source": "mathers_1889_plate_IV.png (sha256:dab22dfc61b7ebe4; https://upload.wikimedia.org/wikipedia/commons/b/b5/Pentacles_of_Jupiter_%28Plate_IV%2C_The_Key_of_Solomon_the_King%2C_1888%29.png)",
+    "verified_by": "Visual plate collation against genuine Mathers 1889 edition Plates II-XIII & XV (v3.4.2)",
+    "verification_note": "Plate IV Fig. 18: 8-spoke wheel of Jupiter matching exact Plate IV terminals: N hourglass, NE triple-bar fork, E N-zigzag, SE triple-bar fork, S triangle, SW double-triangle, W hourglass-box, NW crossed-diamond with 4 ringlets."
+  },
+  "witness_id": "mathers_1889_key_of_solomon",
+  "locator": "Book I, Ch. XVIII, Plate IV, Fig. 18",
+  "resolved_outer_text": "",
+  "provenance_verses": [],
+  "theme": "ritual_color",
+  "seal_only": false,
+  "text_mode": "outlined",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "text_element_count": 0,
+  "arc_coverage_ratio": 0.1905
+}

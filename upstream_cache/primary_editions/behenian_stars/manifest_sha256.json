@@ -1,0 +1,89 @@
+{
+  "agrippa_1651_book1.html": {
+    "bytes": 142999,
+    "sha256": "961e56f4d243dd83780c39087c298f515f9e6b6d7bb2c2be6fc56ef3af9ba2a1"
+  },
+  "agrippa_1651_book1_part2.html": {
+    "bytes": 119100,
+    "sha256": "e0e5d82a9582e2a9e3ba83e20351effc2805c47a9fff491562d84ffe9635b0c9"
+  },
+  "agrippa_1651_book2_part4.html": {
+    "bytes": 78818,
+    "sha256": "18ad5698966d786b1b730b5e41bd6b83affd760328007bed82fe64b78831e952"
+  },
+  "op2_104.gif": {
+    "bytes": 488,
+    "sha256": "ecc3f481e8b0a94f6e782e2580bc6553e7107dcfbe813c11dba3cbf8c50ba257",
+    "url": "https://www.esotericarchives.com/agrippa/op2_104.gif"
+  },
+  "op2_105.gif": {
+    "bytes": 319,
+    "sha256": "5fee88589cffa9707f40cdfbb9fde9ad8440674d6e4583db206c9008e6bb8f3f",
+    "url": "https://www.esotericarchives.com/agrippa/op2_105.gif"
+  },
+  "op2_106.gif": {
+    "bytes": 257,
+    "sha256": "dc8620541f8a1a533dcf9ec3382831ab1607ea1d2dccce5d8d5721c0b6b26556",
+    "url": "https://www.esotericarchives.com/agrippa/op2_106.gif"
+  },
+  "op2_107.gif": {
+    "bytes": 345,
+    "sha256": "406d17fd772ac9d203f5b60a881174d67f6f30b9eb451b17303949729f2dc7b0",
+    "url": "https://www.esotericarchives.com/agrippa/op2_107.gif"
+  },
+  "op2_108.gif": {
+    "bytes": 483,
+    "sha256": "e63606dd0a2d6afa6ddd4ec3f16c1ccf0779db0b03a40da2f75877f9f8967a35",
+    "url": "https://www.esotericarchives.com/agrippa/op2_108.gif"
+  },
+  "op2_109.gif": {
+    "bytes": 399,
+    "sha256": "a3879be482a9bd509bbf4428505a053297ce4929eb83f038e5a89e8f10ceb3bc",
+    "url": "https://www.esotericarchives.com/agrippa/op2_109.gif"
+  },
+  "op2_110.gif": {
+    "bytes": 354,
+    "sha256": "044ec1a38e7da3fb6ca4d9b15f877ed1dea9778a7c988e6c2fe7e973ae9b842a",
+    "url": "https://www.esotericarchives.com/agrippa/op2_110.gif"
+  },
+  "op2_111.gif": {
+    "bytes": 571,
+    "sha256": "781c8e60db204f660cdb6a7fa0c1e2339b831582bca353012de99c7a9b7dd16f",
+    "url": "https://www.esotericarchives.com/agrippa/op2_111.gif"
+  },
+  "op2_112.gif": {
+    "bytes": 482,
+    "sha256": "75bf088c714ad23537c8f8248605b49b8bc68709eba9b558470fbeb715a8e004",
+    "url": "https://www.esotericarchives.com/agrippa/op2_112.gif"
+  },
+  "op2_113.gif": {
+    "bytes": 434,
+    "sha256": "6260fc898f15a3a739f2ae63c3998f37d5fc6286543369e58751786eb8d7f33e",
+    "url": "https://www.esotericarchives.com/agrippa/op2_113.gif"
+  },
+  "op2_114.gif": {
+    "bytes": 305,
+    "sha256": "d4e9dcf043b750ca91bb62bd84c87470c9e709e792a342be620097e98a3f775d",
+    "url": "https://www.esotericarchives.com/agrippa/op2_114.gif"
+  },
+  "op2_115.gif": {
+    "bytes": 470,
+    "sha256": "cf3f006552c90ff00e0cf30b4aa388b46268b678d111f68d9e893006c4e0ebbf",
+    "url": "https://www.esotericarchives.com/agrippa/op2_115.gif"
+  },
+  "op2_116.gif": {
+    "bytes": 399,
+    "sha256": "62763f0b5003c2f75cf90c75fdcfabcecd250504ffd6978e994e7d23b9f19919",
+    "url": "https://www.esotericarchives.com/agrippa/op2_116.gif"
+  },
+  "op2_117.gif": {
+    "bytes": 347,
+    "sha256": "27e776b8dd057fd313ec7b31edf5f7a5acc5bfdc946f84e3e433121d75e83809",
+    "url": "https://www.esotericarchives.com/agrippa/op2_117.gif"
+  },
+  "op2_118.gif": {
+    "bytes": 549,
+    "sha256": "44fa031d72580f9ae804bde458bf097d8e096884598822f133ce80b02ea99c1f",
+    "url": "https://www.esotericarchives.com/agrippa/op2_118.gif"
+  }
+}

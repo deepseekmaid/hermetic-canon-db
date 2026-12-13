@@ -1,0 +1,170 @@
+[
+  {
+    "mansion_index": 1,
+    "manuscript_folio": "MS BJ 793 (Liber I Cap. IV & Liber IV Cap. IX) / Agrippa II.46",
+    "talismanic_image": {
+      "latin_excerpt": "Forma hominis nigri involuti in cilicio, tenentis in manu dextra lanceam quasi ad proiciendum.",
+      "iconography_summary": "身披粗毛黑衣、束腰、右手持短矛作投掷状之黑衣武士像",
+      "material_medium": "iron ring sealed in black wax",
+      "wax_or_ink_color": "black",
+      "excerpt_witness_id": "ms_krakow_bj793_picatrix",
+      "excerpt_language": "la"
+    },
+    "suffumigation": {
+      "ingredients": [
+        "liquid_storax"
+      ],
+      "latin_terms": [
+        "storax liquida"
+      ],
+      "ritual_note": "月亮入白羊座 0°00'-12°51' 时以液态苏合香熏制，主远行与离间"
+    },
+    "correspondences": {
+      "incense_aromatics": [
+        "storax"
+      ],
+      "ring_or_seal_metal": "iron",
+      "associated_entities": [
+        "Geriz",
+        "Geniel"
+      ]
+    }
+  },
+  {
+    "mansion_index": 2,
+    "manuscript_folio": "MS BJ 793 (Liber I Cap. IV & Liber IV Cap. IX) / Agrippa II.46",
+    "talismanic_image": {
+      "latin_excerpt": "Forma regis coronati in cera alba et mastice.",
+      "iconography_summary": "头戴王冠之君主像",
+      "material_medium": "white wax and mastic",
+      "wax_or_ink_color": "white",
+      "excerpt_witness_id": "ms_krakow_bj793_picatrix",
+      "excerpt_language": "la"
+    },
+    "suffumigation": {
+      "ingredients": [
+        "lignum_aloes"
+      ],
+      "latin_terms": [
+        "lignum aloes"
+      ],
+      "ritual_note": "月亮入白羊座 12°51'-25°42' 时以沉香木熏制，主平息君王怒气与和解"
+    },
+    "correspondences": {
+      "incense_aromatics": [
+        "lignum_aloes",
+        "mastic"
+      ],
+      "ring_or_seal_metal": "wax_and_mastic",
+      "associated_entities": [
+        "Enedil",
+        "Enediel"
+      ]
+    }
+  },
+  {
+    "mansion_index": 3,
+    "manuscript_folio": "MS BJ 793 (Liber I Cap. IV & Liber IV Cap. IX) / Agrippa II.46",
+    "talismanic_image": {
+      "latin_excerpt": "Forma mulieris bene indutae sedentis in cathedra, manu dextra super caput elevata.",
+      "iconography_summary": "衣着端庄、端坐椅上、右手高举过顶之妇人像",
+      "material_medium": "square-tabled silver ring",
+      "wax_or_ink_color": "silver",
+      "excerpt_witness_id": "ms_krakow_bj793_picatrix",
+      "excerpt_language": "la"
+    },
+    "suffumigation": {
+      "ingredients": [
+        "musk",
+        "camphor",
+        "mastic",
+        "calamus"
+      ],
+      "latin_terms": [
+        "muscus",
+        "camphora",
+        "mastix",
+        "calamus"
+      ],
+      "ritual_note": "月亮入第 3 宿区间时以麝香、樟脑、乳香脂与菖蒲熏制，主诸般吉庆与航海平安"
+    },
+    "correspondences": {
+      "incense_aromatics": [
+        "musk",
+        "camphor",
+        "mastic",
+        "calamus"
+      ],
+      "ring_or_seal_metal": "silver",
+      "associated_entities": [
+        "Annuncia",
+        "Amixiel"
+      ]
+    }
+  },
+  {
+    "mansion_index": 4,
+    "manuscript_folio": "MS BJ 793 (Liber I Cap. IV & Liber IV Cap. IX) / Agrippa II.46",
+    "talismanic_image": {
+      "latin_excerpt": "Forma militis equitantis equum et tenentis in manu dextra serpentem.",
+      "iconography_summary": "骑马武士右手持蛇之像",
+      "material_medium": "red wax seal",
+      "wax_or_ink_color": "red",
+      "excerpt_witness_id": "ms_krakow_bj793_picatrix",
+      "excerpt_language": "la"
+    },
+    "suffumigation": {
+      "ingredients": [
+        "red_myrrh",
+        "storax"
+      ],
+      "latin_terms": [
+        "myrrha rubea",
+        "storax"
+      ],
+      "ritual_note": "以红没药与苏合香熏制，古典原典主复仇、离间与破毁"
+    },
+    "correspondences": {
+      "incense_aromatics": [
+        "red_myrrh",
+        "storax"
+      ],
+      "ring_or_seal_metal": "red_wax",
+      "associated_entities": [
+        "Assarez",
+        "Azariel"
+      ]
+    }
+  },
+  {
+    "mansion_index": 5,
+    "manuscript_folio": "MS BJ 793 (Liber I Cap. IV & Liber IV Cap. IX) / Agrippa II.46",
+    "talismanic_image": {
+      "latin_excerpt": "Forma capitis hominis in argento.",
+      "iconography_summary": "镌刻于白银上之男子头像",
+      "material_medium": "silver seal",
+      "wax_or_ink_color": "silver",
+      "excerpt_witness_id": "ms_krakow_bj793_picatrix",
+      "excerpt_language": "la"
+    },
+    "suffumigation": {
+      "ingredients": [
+        "red_sandalwood"
+      ],
+      "latin_terms": [
+        "sandali rubei"
+      ],
+      "ritual_note": "以红檀香熏制，主博取君王贵人青睐、学业精进与善意款待"
+    },
+    "correspondences": {
+      "incense_aromatics": [
+        "red_sandalwood"
+      ],
+      "ring_or_seal_metal": "silver",
+      "associated_entities": [
+        "Cabil",
+        "Gabiel"
+      ]
+    }
+  }
+]

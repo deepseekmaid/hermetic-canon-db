@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/enochian_watchtowers.schema.json",
+  "title": "DeeEnochianGreatTable",
+  "type": "object",
+  "required": [
+    "entity_id",
+    "tradition_id",
+    "data_status",
+    "alphabet_policy",
+    "base_recension",
+    "tablet_of_union",
+    "watchtowers_1584",
+    "recension_1587_raphael",
+    "transcription_variants"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "entity_id": {
+      "const": "enochian:great_table:earth"
+    },
+    "tradition_id": {
+      "const": "dee_enochian_1580s"
+    },
+    "data_status": {
+      "type": "string",
+      "enum": [
+        "verified_canon",
+        "synthetic_smoke_fixture"
+      ]
+    },
+    "alphabet_policy": {
+      "type": "string",
+      "enum": [
+        "strict_21_canonical",
+        "allow_latin_aliases_with_folding"
+      ]
+    },
+    "base_recension": {
+      "type": "object",
+      "required": [
+        "recension_id",
+        "date_received",
+        "place",
+        "witness_id",
+        "locator"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "recension_id": {
+          "const": "1584_original"
+        },
+        "date_received": {
+          "const": "1584-06-25"
+        },
+        "place": {
+          "type": "string"
+        },
+        "witness_id": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        }
+      }
+    },
+    "tablet_of_union": {
+      "type": "object",
+      "required": [
+        "rows",
+        "cols",
+        "grid",
+        "witness_id",
+        "locator"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "rows": {
+          "const": 4
+        },
+        "cols": {
+          "const": 5
+        },
+        "grid": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "array",
+            "minItems": 5,
+            "maxItems": 5,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]$"
+            }
+          }
+        },
+        "witness_id": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        }
+      }
+    },
+    "watchtowers_1584": {
+      "type": "object",
+      "required": [
+        "air",
+        "water",
+        "earth",
+        "fire"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "air": {
+          "$ref": "#/$defs/watchtower_grid"
+        },
+        "water": {
+          "$ref": "#/$defs/watchtower_grid"
+        },
+        "earth": {
+          "$ref": "#/$defs/watchtower_grid"
+        },
+        "fire": {
+          "$ref": "#/$defs/watchtower_grid"
+        }
+      }
+    },
+    "recension_1587_raphael": {
+      "type": "object",
+      "required": [
+        "recension_id",
+        "date_received",
+        "place",
+        "witness_id",
+        "locator",
+        "tower_compass_assignment",
+        "subquadrant_rearrangement",
+        "cell_patches"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "recension_id": {
+          "const": "1587_raphael_recensed"
+        },
+        "date_received": {
+          "const": "1587-04-20"
+        },
+        "place": {
+          "type": "string"
+        },
+        "witness_id": {
+          "type": "string"
+        },
+        "locator": {
+          "type": "string"
+        },
+        "tower_compass_assignment": {
+          "type": "object",
+          "required": [
+            "air",
+            "water",
+            "earth",
+            "fire"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "air": {
+              "type": "string",
+              "enum": [
+                "east",
+                "west",
+                "north",
+                "south"
+              ]
+            },
+            "water": {
+              "type": "string",
+              "enum": [
+                "east",
+                "west",
+                "north",
+                "south"
+              ]
+            },
+            "earth": {
+              "type": "string",
+              "enum": [
+                "east",
+                "west",
+                "north",
+                "south"
+              ]
+            },
+            "fire": {
+              "type": "string",
+              "enum": [
+                "east",
+                "west",
+                "north",
+                "south"
+              ]
+            }
+          }
+        },
+        "subquadrant_rearrangement": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tower",
+              "from_quadrant",
+              "to_quadrant",
+              "note"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tower": {
+                "type": "string",
+                "enum": [
+                  "air",
+                  "water",
+                  "earth",
+                  "fire"
+                ]
+              },
+              "from_quadrant": {
+                "type": "string",
+                "enum": [
+                  "TL",
+                  "TR",
+                  "BL",
+                  "BR"
+                ]
+              },
+              "to_quadrant": {
+                "type": "string",
+                "enum": [
+                  "TL",
+                  "TR",
+                  "BL",
+                  "BR"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "cell_patches": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tower",
+              "row",
+              "col",
+              "from_letter",
+              "to_letter",
+              "witness_id",
+              "locator",
+              "rationale"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tower": {
+                "type": "string",
+                "enum": [
+                  "air",
+                  "water",
+                  "earth",
+                  "fire"
+                ]
+              },
+              "row": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 12
+              },
+              "col": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 11
+              },
+              "from_letter": {
+                "type": "string",
+                "pattern": "^[A-Z]$"
+              },
+              "to_letter": {
+                "type": "string",
+                "pattern": "^[A-Z]$"
+              },
+              "witness_id": {
+                "type": "string"
+              },
+              "locator": {
+                "type": "string"
+              },
+              "rationale": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "tower_quadrant_rearrangement": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "tower",
+              "from_great_table_quadrant",
+              "to_great_table_quadrant",
+              "note"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "tower": {
+                "type": "string",
+                "enum": [
+                  "air",
+                  "water",
+                  "earth",
+                  "fire"
+                ]
+              },
+              "from_great_table_quadrant": {
+                "type": "string",
+                "enum": [
+                  "TL",
+                  "TR",
+                  "BL",
+                  "BR"
+                ]
+              },
+              "to_great_table_quadrant": {
+                "type": "string",
+                "enum": [
+                  "TL",
+                  "TR",
+                  "BL",
+                  "BR"
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "transcription_variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "recension_id",
+          "tower",
+          "row",
+          "col",
+          "reading",
+          "witness_id",
+          "locator",
+          "note"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "recension_id": {
+            "type": "string",
+            "enum": [
+              "1584_original",
+              "1587_raphael_recensed"
+            ]
+          },
+          "tower": {
+            "type": "string",
+            "enum": [
+              "air",
+              "water",
+              "earth",
+              "fire"
+            ]
+          },
+          "row": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 12
+          },
+          "col": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 11
+          },
+          "reading": {
+            "type": "string",
+            "pattern": "^[A-Z]$"
+          },
+          "witness_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "watchtower_grid": {
+      "type": "object",
+      "required": [
+        "element",
+        "compass_1584",
+        "three_holy_names",
+        "rows",
+        "cols",
+        "grid"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "element": {
+          "type": "string",
+          "enum": [
+            "air",
+            "water",
+            "earth",
+            "fire"
+          ]
+        },
+        "compass_1584": {
+          "type": "string",
+          "enum": [
+            "east",
+            "west",
+            "north",
+            "south"
+          ]
+        },
+        "three_holy_names": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{3,5}$"
+          }
+        },
+        "rows": {
+          "const": 13
+        },
+        "cols": {
+          "const": 12
+        },
+        "grid": {
+          "type": "array",
+          "minItems": 13,
+          "maxItems": 13,
+          "items": {
+            "type": "array",
+            "minItems": 12,
+            "maxItems": 12,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

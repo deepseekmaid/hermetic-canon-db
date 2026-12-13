@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:moon:04 (Book I, Ch. XVIII, Plate XII, Fig. 52) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#4A6B82" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#4A6B82" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#4A6B82" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">יבשו רדפי ואל אבשה אני יחתו המה ואל אחתה אני</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <path d="M -0.76 -0.28 Q -0.62 -0.08 -0.48 -0.02 L -0.30 -0.02 L -0.30 0.14 Q -0.54 0.18 -0.76 0.08" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006968" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig52_sleeve"/>
+    <path d="M -0.32 -0.08 Q -0.22 -0.06 -0.22 0.06 Q -0.22 0.18 -0.32 0.20 Q -0.38 0.08 -0.32 -0.08 Z" fill="#FAF6EE" stroke="#4A6B82" stroke-width="0.006689" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig52_cuff"/>
+    <path d="M -0.22 -0.02 L 0.00 -0.06 L 0.14 0.02 L 0.00 0.04 L -0.10 0.08 L -0.22 0.10" fill="none" stroke="#4A6B82" stroke-width="0.006410" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig52_pointing_hand"/>
+    <path d="M -0.66 -0.10 L -0.58 0.02 M -0.50 0.04 L -0.44 0.12" fill="none" stroke="#4A6B82" stroke-width="0.004181" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig52_folds"/>
+  </g>
+  <text x="629.17" y="413.89" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אהיה">אהיה</text>
+  <text x="629.17" y="464.12" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אשר">אשר</text>
+  <text x="629.17" y="514.35" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אהיה">אהיה</text>
+  <text x="629.17" y="564.58" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:יהאל">יהאל</text>
+  <text x="629.17" y="614.82" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="41.3" font-weight="bold" fill="#4A6B82" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:סופיאל">סופיאל</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:moon:04 | Book I, Ch. XVIII, Plate XII, Fig. 52 [exact_plate_transcription]</text>
+</svg>

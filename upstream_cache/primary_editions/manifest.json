@@ -1,0 +1,76 @@
+{
+  "mathers_1889_ksol.html": {
+    "url": "https://www.esotericarchives.com/solomon/ksol.htm",
+    "bytes": 327815,
+    "sha256": "bd66d0359e3e415e74ee311e924c93496f1bfb664c3f8bdfc0d3ea58b94eefd3"
+  },
+  "agrippa_1651_book2_mansions.html": {
+    "url": "https://www.esotericarchives.com/agrippa/agripp2d.htm",
+    "bytes": 78818,
+    "sha256": "18ad5698966d786b1b730b5e41bd6b83affd760328007bed82fe64b78831e952"
+  },
+  "enochian_91_governors.html": {
+    "url": "http://www.kondor.de/enoch/regenten_e.html",
+    "bytes": 38249,
+    "sha256": "00e5413491ab9f069ed8c447a775601c176135f31f121a8d58cfa1b23402ae23"
+  },
+  "kondor_tables.html": {
+    "url": "http://www.kondor.de/enoch/tables.html",
+    "bytes": 98761,
+    "sha256": "e060535d5209c51d108b1c9203c726750d244f2fa1771316b3c1fdb0e774e105"
+  },
+  "picatrix_pingree_1986_warburg.pdf": {
+    "url": "https://resources.warburg.sas.ac.uk/pdf/fbh295b2205454.pdf",
+    "error": "IncompleteRead(21095076 bytes read, 325135 more expected)"
+  },
+  "picatrix_pingree_djvu.txt": {
+    "url": "https://archive.org/download/74248442SepherRezialHemelachTheBookOfTheAngelRezial/Grimoires/Picatrix/picatrix_pingree_djvu.txt",
+    "bytes": 1327136,
+    "sha256": "e33efd5b2463e1967acc5fbf4b3b2718d6c59a09730826bf22a37181c53f4fc2"
+  },
+  "agrippa_1651_book2_part1.html": {
+    "url": "https://www.esotericarchives.com/agrippa/agrippa2.htm",
+    "bytes": 94864,
+    "sha256": "b1e0b1cbb33b987e44c7cb42bb0c5d87544c35b1a0c82aec4859702fcb02f404"
+  },
+  "agrippa_1651_book2_part2.html": {
+    "url": "https://www.esotericarchives.com/agrippa/agripp2b.htm",
+    "bytes": 80123,
+    "sha256": "6ea46658e01c44f3106aea4bdd25ea4d0b942973abe196d02b206413046b3250"
+  },
+  "agrippa_1651_book3_part3.html": {
+    "url": "https://www.esotericarchives.com/agrippa/agripp3c.htm",
+    "bytes": 117778,
+    "sha256": "af4f8c348ec11cedc8058c6c4b2f92c20d5722b5607d57aa66866f8898fd2b7e"
+  },
+  "agrippa_1651_book1_html": {
+    "file": "behenian_stars/agrippa_1651_book1.html",
+    "bytes": 142999,
+    "sha256": "961e56f4d243dd83780c39087c298f515f9e6b6d7bb2c2be6fc56ef3af9ba2a1",
+    "url": "https://www.esotericarchives.com/agrippa/agrippa1.htm"
+  },
+  "agrippa_1651_book1_part2_html": {
+    "file": "behenian_stars/agrippa_1651_book1_part2.html",
+    "bytes": 119100,
+    "sha256": "e0e5d82a9582e2a9e3ba83e20351effc2805c47a9fff491562d84ffe9635b0c9",
+    "url": "https://www.esotericarchives.com/agrippa/agripp1b.htm"
+  },
+  "agrippa_1651_book2_part4_html": {
+    "file": "behenian_stars/agrippa_1651_book2_part4.html",
+    "bytes": 78818,
+    "sha256": "18ad5698966d786b1b730b5e41bd6b83affd760328007bed82fe64b78831e952",
+    "url": "https://www.esotericarchives.com/agrippa/agripp2d.htm"
+  },
+  "dickins_1915_rune_poems_txt": {
+    "file": "dickins_1915_rune_poems.txt",
+    "bytes": 235180,
+    "sha256": "bba41058e85009d7f2b426761a8955037e7020558f26f2849b13769b58e62feb",
+    "url": "https://archive.org/download/runicheroicpoems00dick/runicheroicpoems00dick_djvu.txt"
+  },
+  "rundata_srd2014_zip": {
+    "file": "rundata/srd2014.zip",
+    "bytes": 2333205,
+    "sha256": "7ca23e9ef9355581bacb7dcffe00bf19bbfd67c1f4d4225291b1f0c1f5c3ed2b",
+    "url": "http://www.runforum.nordiska.uu.se/filer/srd2014.zip"
+  }
+}

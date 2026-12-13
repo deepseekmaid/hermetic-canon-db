@@ -1,0 +1,56 @@
+{
+  "entity_id": "picatrix:behenian:13",
+  "tradition_id": "picatrix_latin_ms",
+  "traditional_name": "Antares (Cor Scorpionis)",
+  "bayer_designation": "Alpha Scorpii",
+  "hipparcos_id": 80763,
+  "planetary_nature": [
+    "mars",
+    "jupiter"
+  ],
+  "gemstone": "Sardonyx, Amethyst",
+  "herb": "Long Birthwort (Aristolochy), Saffron",
+  "woodcut_source": "op2_116.gif (Agrippa 1651, Book II Ch. LII, p. 323)",
+  "witness_id": "eebo_agrippa_1651_a26565",
+  "locator": "Book I Ch. XXXII; Book II Ch. XLVII & LII",
+  "character_sha256": "3a220c134935f91cb68501501e3b6866d84a5b2fbee5e7867953d56d9a2854a5",
+  "outlined_text": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "arc_coverage_ratio": 0.0,
+  "text_bboxes": [
+    {
+      "role": "top_arc",
+      "bbox": [
+        143.748,
+        67.058,
+        658.015,
+        203.456
+      ],
+      "glyph_count": 44
+    },
+    {
+      "role": "bottom_arc",
+      "bbox": [
+        97.083,
+        527.911,
+        702.751,
+        730.914
+      ],
+      "glyph_count": 65
+    },
+    {
+      "role": "footer",
+      "bbox": [
+        82.816,
+        776.33,
+        716.208,
+        787.04
+      ],
+      "glyph_count": 89
+    }
+  ],
+  "svg_file": "picatrix_behenian_13.svg",
+  "svg_sha256": "2cf1ce39e74e1afd8833b165630186abffe90aaaf7a0487f779814a503981c87"
+}

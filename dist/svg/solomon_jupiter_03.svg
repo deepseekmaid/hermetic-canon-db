@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <title>solomon:jupiter:03 (Book I, Ch. XVIII, Plate IV, Fig. 20) [exact_plate_transcription]</title>
+  <defs><path id="outerVerseArc" d="M 500.00,104.40 A 395.60,395.60 0 1,1 499.99,104.40"/></defs>
+  <rect width="100%" height="100%" fill="#FAF6EE"/>
+  <circle cx="500.00" cy="500.00" r="432.40" fill="none" stroke="#1F4E8C" stroke-width="6" data-role="outer_ring" data-label-note="outer_border_circle"/>
+  <circle cx="500.00" cy="500.00" r="358.80" fill="none" stroke="#1F4E8C" stroke-width="5" data-role="outer_ring" data-label-note="inner_border_circle"/>
+  <text font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="36.0" fill="#1F4E8C" direction="rtl" unicode-bidi="embed" data-role="outer_ring" data-script="hebrew_square" data-label-note="outer_ring_text"><textPath href="#outerVerseArc" startOffset="50%" text-anchor="middle">שיר המעלות הבטחים ביהוה כהר ציון לא ימוט לעולם ישב</textPath></text>
+  <g transform="translate(500.00,500.00) scale(358.8000)">
+    <line x1="0.0000" y1="-0.8600" x2="0.0000" y2="0.8600" stroke="#1F4E8C" stroke-width="0.008361" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.8600" y1="0.0000" x2="0.8600" y2="0.0000" stroke="#1F4E8C" stroke-width="0.008361" stroke-linecap="round" data-role="inner_primitive"/>
+    <circle cx="-0.3800" cy="-0.3800" r="0.2100" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.006689" data-role="inner_primitive"/>
+    <line x1="-0.5600" y1="-0.5600" x2="-0.2000" y2="-0.2000" stroke="#1F4E8C" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <line x1="-0.5600" y1="-0.2000" x2="-0.2000" y2="-0.5600" stroke="#1F4E8C" stroke-width="0.006132" stroke-linecap="round" data-role="inner_primitive"/>
+    <circle cx="-0.5600" cy="-0.5600" r="0.0280" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.005017" data-role="inner_primitive"/>
+    <circle cx="-0.2000" cy="-0.2000" r="0.0280" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.005017" data-role="inner_primitive"/>
+    <circle cx="-0.5600" cy="-0.2000" r="0.0280" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.005017" data-role="inner_primitive"/>
+    <circle cx="-0.2000" cy="-0.5600" r="0.0280" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.005017" data-role="inner_primitive"/>
+    <path d="M -0.18 0.22 L -0.56 0.22 Q -0.62 0.28 -0.56 0.34 L -0.24 0.36 Q -0.18 0.42 -0.28 0.46 L -0.52 0.46 L -0.24 0.62" fill="none" stroke="#1F4E8C" stroke-width="0.007246" stroke-linecap="round" stroke-linejoin="round" data-role="inner_primitive" data-label-note="fig20_serpentine"/>
+    <circle cx="-0.2400" cy="0.6200" r="0.0320" fill="#FAF6EE" stroke="#1F4E8C" stroke-width="0.005574" data-role="inner_primitive"/>
+  </g>
+  <text x="636.34" y="370.83" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="52.0" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:אדני">אדני</text>
+  <text x="636.34" y="636.34" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="52.0" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:יהוה">יהוה</text>
+  <text x="363.66" y="324.19" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="24.4" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="399.54" y="363.66" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="24.4" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:י">י</text>
+  <text x="363.66" y="406.71" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="24.4" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ה">ה</text>
+  <text x="327.78" y="363.66" text-anchor="middle" dominant-baseline="central" font-family="'SBL Hebrew', 'Ezra SIL', 'Frank Ruhl Libre', 'David', serif" font-size="24.4" font-weight="bold" fill="#1F4E8C" data-role="inner_inscription" data-script="hebrew_square" data-label-note="inscription:ו">ו</text>
+  <text x="500.00" y="984.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#6B6155" data-role="footer_label">solomon:jupiter:03 | Book I, Ch. XVIII, Plate IV, Fig. 20 [exact_plate_transcription]</text>
+</svg>
