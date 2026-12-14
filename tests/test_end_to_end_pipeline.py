@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v4.0.2 (1.0.2) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v4.0.2-fix (1.0.2.post1) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -184,7 +184,7 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
             data = json.loads(line)
             if data.get("id") == expected_id: return data
     try:
-        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2"}}}); assert "result" in recv(1)
+        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2.post1"}}}); assert "result" in recv(1)
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 25
         send({"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}}); assert {"canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"}.issubset({r["uri"] for r in recv(3)["result"]["resources"]})
@@ -195,11 +195,53 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
         except subprocess.TimeoutExpired: proc.kill()
 
 
+def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
+    import asyncio
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    async def exercise():
+        spec = StdioServerParameters(
+            command=sys.executable, args=["-m", "mcp_server.server"],
+            env={**os.environ, "HERMETIC_CANON_DB": str(isolated_smoke_canon_db),
+                 "HERMETIC_SVG_OUT": str(tmp_path)},
+        )
+        async with stdio_client(spec) as (reader, writer), ClientSession(reader, writer) as client:
+            await client.initialize()
+            async def call(**flags):
+                args = dict(planet="mars", canonical_name_or_hebrew="Graphiel", write_ir_json=False)
+                result = await client.call_tool("compile_ritual_stroke_program", args | flags)
+                return result.model_dump(by_alias=True)
+
+            minimal = await call(include_full_program=False)
+            assert not minimal["isError"] and "program" not in json.loads(minimal["content"][0]["text"])
+            for flag in ("include_full_program", "write_ir_json"):
+                for value in ("yes", "true", "false", "1", 1, 0, 1.0, None, []):
+                    assert (await call(**{flag: value}))["isError"], (flag, value)
+                    assert not list(tmp_path.rglob("*.strokes.json"))
+            full = await call(include_full_program=True, write_ir_json=True)
+            assert not full["isError"]
+            data = json.loads(full["content"][0]["text"])
+            assert data["program"] and Path(data["stroke_ir_path"]).is_file()
+
+            # An unrelated integer parameter keeps accepting integral JSON numbers.
+            mansions = await client.call_tool("search_lunar_mansions", {"mansion_index": 1.0})
+            assert not mansions.model_dump(by_alias=True)["isError"], mansions
+
+            listed = {t.name: t.model_dump(by_alias=True)["inputSchema"] for t in (await client.list_tools()).tools}
+            assert len(listed) == 25
+            props = listed["compile_ritual_stroke_program"]["properties"]
+            assert props["write_ir_json"]["type"] == "boolean" and props["write_ir_json"]["default"] is True
+            assert props["include_full_program"]["type"] == "boolean" and props["include_full_program"]["default"] is False
+
+    asyncio.run(asyncio.wait_for(exercise(), timeout=45))
+
+
 def test_verified_canon_workspace_integrity(tmp_path):
     """直接核验工作区 5/5 verified_canon 生产库、v3.4.2 终审不变量及 dist/svg/ 90 个成对产物（空白仓库 CI 自动跳过，设置 REQUIRE_VERIFIED_CANON=1 强制执行）。"""
     import mcp_server
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
-    assert mcp_server.__version__ == "1.0.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
+    assert mcp_server.__version__ == "1.0.2.post1"
     ws_db = ROOT / "dist" / "canon.sqlite"
     require_full = os.getenv("REQUIRE_VERIFIED_CANON", "0") == "1"
     if not ws_db.exists():
@@ -798,8 +840,8 @@ def test_v3_8_1_p1_p2_final_polish_regressions():
         pytest.skip("canon.sqlite not built")
 
     # P2-1: Package & module version aligned to 0.10.1
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
-    assert mcp_server.__version__ == "1.0.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
+    assert mcp_server.__version__ == "1.0.2.post1"
 
     conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     try:

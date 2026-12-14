@@ -1,7 +1,9 @@
-"""Hermetic Canon Unified Anti-Hallucination MCP Server (v4.0.2 / 1.0.2): 25 Tools + 4 Resources + 1 Prompt."""
+"""Hermetic Canon Unified Anti-Hallucination MCP Server (v4.0.2-fix / 1.0.2.post1): 25 Tools + 4 Resources + 1 Prompt."""
 import datetime as dt, hashlib, json, os, re, sqlite3, sys
 from pathlib import Path
 from typing import Any, Literal, Optional
+
+from pydantic import StrictBool
 
 ROOT, SCRIPTS_DIR = Path(__file__).resolve().parent.parent, Path(__file__).resolve().parent.parent / "scripts"
 for p in (str(ROOT), str(SCRIPTS_DIR)):
@@ -19,7 +21,7 @@ INTENT_PLANET_HINTS = {
     "mercury": ["wisdom", "learning", "study", "code", "travel", "journey", "智慧", "学习", "思考", "旅行", "沟通"],
     "moon": ["dream", "intuition", "sleep", "healing", "calm", "voyage", "梦", "直觉", "疗愈", "平静", "航海"],
 }
-SERVER_INSTRUCTIONS = "Hermetic Canon MCP v4.0.2 (1.0.2)：严守单体系隔离、零心算、只读数据库、跨体系原典语义编译、全链路文献溯源、逐笔仪轨动画与制造级矢量导出。"
+SERVER_INSTRUCTIONS = "Hermetic Canon MCP v4.0.2-fix (1.0.2.post1)：严守单体系隔离、零心算、只读数据库、跨体系原典语义编译、全链路文献溯源、逐笔仪轨动画与制造级矢量导出。"
 
 from mcp_server.electional_engine import evaluate_election, normalize_purpose_keywords, search_next_windows
 from mcp_server.agrippa_kamea_renderer import render_agrippa_kamea
@@ -1146,8 +1148,8 @@ def compile_ritual_stroke_program(
     edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
     ornament_crosses: bool = True,
     include_reverse_agla: bool = True,
-    write_ir_json: bool = True,
-    include_full_program: bool = False,
+    write_ir_json: StrictBool = True,
+    include_full_program: StrictBool = False,
 ) -> dict[str, Any]:
     """Unified Ritual Stroke Program IR compiler across all 5 canonical traditions (Tool #24)."""
     from scripts.ritual_stroke_ir import iter_all_strokes

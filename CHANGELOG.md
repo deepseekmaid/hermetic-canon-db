@@ -4,6 +4,14 @@
 
 This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each heading pairs the canon version with the Python package version in parentheses. Historical notes retain their original Chinese wording and describe the release at that time. The previous README supplied no release dates or separate v3.7.x entry.
 
+## [v4.0.2-fix] (1.0.2.post1) — 2026-12-15
+
+### Fixed
+
+- **严格校验两个笔画编译开关**：`compile_ritual_stroke_program` 在 MCP 入口使用 `StrictBool` 校验 `write_ir_json` 和 `include_full_program`，不再将字符串或数字当作布尔值。原默认值、工具声明及其他参数行为不变。
+- **真实 MCP 协议回归**：验证非法类型被拒且不写文件，合法布尔值仍正常生效；同时验证无关整数参数继续接受 `1.0`。
+- **门面引用对齐**：修正 `README.md`、`README_zh.md` 中残留的 BibTeX `4.0.0-alpha.1` 版本号，并同步 `CITATION.cff` 至 `4.0.2-fix`（2026-12-15）。
+
 ## [v4.0.2] (1.0.2) — 2026-12-14
 
 ### Fixed
