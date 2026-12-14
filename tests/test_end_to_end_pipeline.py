@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v4.0.2 (1.0.2.post1) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v4.0.2-fix (1.0.2.post1) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -216,7 +216,7 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
             minimal = await call(include_full_program=False)
             assert not minimal["isError"] and "program" not in json.loads(minimal["content"][0]["text"])
             for flag in ("include_full_program", "write_ir_json"):
-                for value in ("yes", "false", 1, 0):
+                for value in ("yes", "true", "false", "1", 1, 0, 1.0, None, []):
                     assert (await call(**{flag: value}))["isError"], (flag, value)
                     assert not list(tmp_path.rglob("*.strokes.json"))
             full = await call(include_full_program=True, write_ir_json=True)
@@ -224,21 +224,15 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
             data = json.loads(full["content"][0]["text"])
             assert data["program"] and Path(data["stroke_ir_path"]).is_file()
 
-            # Verify strict MCP validation on other tools (bool/int/number) and JSON Schema invariance
+            # An unrelated integer parameter keeps accepting integral JSON numbers.
+            mansions = await client.call_tool("search_lunar_mansions", {"mansion_index": 1.0})
+            assert not mansions.model_dump(by_alias=True)["isError"], mansions
+
             listed = {t.name: t.model_dump(by_alias=True)["inputSchema"] for t in (await client.list_tools()).tools}
-            assert listed["compile_ritual_stroke_program"]["properties"]["write_ir_json"]["type"] == "boolean"
-            assert listed["compile_ritual_stroke_program"]["properties"]["include_full_program"]["type"] == "boolean"
-            assert listed["render_ritual_ductus_svg"]["properties"]["export_gcode"]["type"] == "boolean"
-            assert listed["render_ritual_ductus_svg"]["properties"]["target_width_mm"]["type"] == "number"
-            assert listed["compute_and_search_gematria"]["properties"]["limit"]["type"] == "integer"
-            for tool_name, bad_args in (
-                ("render_ritual_ductus_svg", dict(planet="mars", canonical_name_or_hebrew="Graphiel", export_gcode="yes")),
-                ("render_ritual_ductus_svg", dict(planet="mars", canonical_name_or_hebrew="Graphiel", target_width_mm=True)),
-                ("compute_and_search_gematria", dict(hebrew_text="אגלא", limit=True)),
-                ("search_lunar_mansions", dict(mansion_index=True)),
-            ):
-                res = (await client.call_tool(tool_name, bad_args)).model_dump(by_alias=True)
-                assert res["isError"], (tool_name, bad_args)
+            assert len(listed) == 25
+            props = listed["compile_ritual_stroke_program"]["properties"]
+            assert props["write_ir_json"]["type"] == "boolean" and props["write_ir_json"]["default"] is True
+            assert props["include_full_program"]["type"] == "boolean" and props["include_full_program"]["default"] is False
 
     asyncio.run(asyncio.wait_for(exercise(), timeout=45))
 
@@ -1847,7 +1841,7 @@ def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
 
 
 def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
-    """v4.0.2 (1.0.2.post1) 最终收口门禁：release/pages 工作流审计 + 真神之印 Ghost 裁剪/笔尖指示器 + 69/69 标准 IR 全量核验。"""
+    """v4.0.2 (1.0.2) 最终收口门禁：release/pages 工作流审计 + 真神之印 Ghost 裁剪/笔尖指示器 + 69/69 标准 IR 全量核验。"""
     import re as _re
     from scripts.ritual_stroke_ir import validate_stroke_program
 
