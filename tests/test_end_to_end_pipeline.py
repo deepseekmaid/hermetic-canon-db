@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v4.0.2 (1.0.2) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v4.0.2 (1.0.2.post1) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -184,7 +184,7 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
             data = json.loads(line)
             if data.get("id") == expected_id: return data
     try:
-        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2"}}}); assert "result" in recv(1)
+        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2.post1"}}}); assert "result" in recv(1)
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 25
         send({"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}}); assert {"canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"}.issubset({r["uri"] for r in recv(3)["result"]["resources"]})
@@ -195,11 +195,59 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
         except subprocess.TimeoutExpired: proc.kill()
 
 
+def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
+    import asyncio
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    async def exercise():
+        spec = StdioServerParameters(
+            command=sys.executable, args=["-m", "mcp_server.server"],
+            env={**os.environ, "HERMETIC_CANON_DB": str(isolated_smoke_canon_db),
+                 "HERMETIC_SVG_OUT": str(tmp_path)},
+        )
+        async with stdio_client(spec) as (reader, writer), ClientSession(reader, writer) as client:
+            await client.initialize()
+            async def call(**flags):
+                args = dict(planet="mars", canonical_name_or_hebrew="Graphiel", write_ir_json=False)
+                result = await client.call_tool("compile_ritual_stroke_program", args | flags)
+                return result.model_dump(by_alias=True)
+
+            minimal = await call(include_full_program=False)
+            assert not minimal["isError"] and "program" not in json.loads(minimal["content"][0]["text"])
+            for flag in ("include_full_program", "write_ir_json"):
+                for value in ("yes", "false", 1, 0):
+                    assert (await call(**{flag: value}))["isError"], (flag, value)
+                    assert not list(tmp_path.rglob("*.strokes.json"))
+            full = await call(include_full_program=True, write_ir_json=True)
+            assert not full["isError"]
+            data = json.loads(full["content"][0]["text"])
+            assert data["program"] and Path(data["stroke_ir_path"]).is_file()
+
+            # Verify strict MCP validation on other tools (bool/int/number) and JSON Schema invariance
+            listed = {t.name: t.model_dump(by_alias=True)["inputSchema"] for t in (await client.list_tools()).tools}
+            assert listed["compile_ritual_stroke_program"]["properties"]["write_ir_json"]["type"] == "boolean"
+            assert listed["compile_ritual_stroke_program"]["properties"]["include_full_program"]["type"] == "boolean"
+            assert listed["render_ritual_ductus_svg"]["properties"]["export_gcode"]["type"] == "boolean"
+            assert listed["render_ritual_ductus_svg"]["properties"]["target_width_mm"]["type"] == "number"
+            assert listed["compute_and_search_gematria"]["properties"]["limit"]["type"] == "integer"
+            for tool_name, bad_args in (
+                ("render_ritual_ductus_svg", dict(planet="mars", canonical_name_or_hebrew="Graphiel", export_gcode="yes")),
+                ("render_ritual_ductus_svg", dict(planet="mars", canonical_name_or_hebrew="Graphiel", target_width_mm=True)),
+                ("compute_and_search_gematria", dict(hebrew_text="אגלא", limit=True)),
+                ("search_lunar_mansions", dict(mansion_index=True)),
+            ):
+                res = (await client.call_tool(tool_name, bad_args)).model_dump(by_alias=True)
+                assert res["isError"], (tool_name, bad_args)
+
+    asyncio.run(asyncio.wait_for(exercise(), timeout=45))
+
+
 def test_verified_canon_workspace_integrity(tmp_path):
     """直接核验工作区 5/5 verified_canon 生产库、v3.4.2 终审不变量及 dist/svg/ 90 个成对产物（空白仓库 CI 自动跳过，设置 REQUIRE_VERIFIED_CANON=1 强制执行）。"""
     import mcp_server
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
-    assert mcp_server.__version__ == "1.0.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
+    assert mcp_server.__version__ == "1.0.2.post1"
     ws_db = ROOT / "dist" / "canon.sqlite"
     require_full = os.getenv("REQUIRE_VERIFIED_CANON", "0") == "1"
     if not ws_db.exists():
@@ -798,8 +846,8 @@ def test_v3_8_1_p1_p2_final_polish_regressions():
         pytest.skip("canon.sqlite not built")
 
     # P2-1: Package & module version aligned to 0.10.1
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
-    assert mcp_server.__version__ == "1.0.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
+    assert mcp_server.__version__ == "1.0.2.post1"
 
     conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     try:
@@ -1799,7 +1847,7 @@ def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
 
 
 def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
-    """v4.0.2 (1.0.2) 最终收口门禁：release/pages 工作流审计 + 真神之印 Ghost 裁剪/笔尖指示器 + 69/69 标准 IR 全量核验。"""
+    """v4.0.2 (1.0.2.post1) 最终收口门禁：release/pages 工作流审计 + 真神之印 Ghost 裁剪/笔尖指示器 + 69/69 标准 IR 全量核验。"""
     import re as _re
     from scripts.ritual_stroke_ir import validate_stroke_program
 

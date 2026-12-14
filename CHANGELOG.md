@@ -4,6 +4,14 @@
 
 This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each heading pairs the canon version with the Python package version in parentheses. Historical notes retain their original Chinese wording and describe the release at that time. The previous README supplied no release dates or separate v3.7.x entry.
 
+## [v4.0.2-fix] (1.0.2.post1) — 2026-12-15
+
+### Fixed
+
+- **MCP 协议层严格类型守卫全面加固（`mcp_server/server.py`）**：将全部 25 个 MCP 工具的布尔、整数与数值参数签名升级为 `StrictBool`、`StrictInt` 与禁止布尔/字符串的 `StrictNum`（同时保持全部 `tools/list` JSON Schema 为标准 `boolean` / `integer` / `number`），修复 MCP SDK / Pydantic v2 在进入工具函数前将 `"yes"`、`1` 等宽松转换为 `True`、或将 `True` 转换为 `1` 从而绕过函数内 `isinstance` 守卫的缺口；在 `pyproject.toml` 显式声明 `pydantic>=2`。
+- **新增真实 MCP `stdio` 协议回归测试（`tests/test_end_to_end_pipeline.py`）**：新增 `test_mcp_strict_stroke_flags()`，通过真实 MCP 客户端核验非法字符串/整数/布尔参数在协议层即被拒绝且零文件写出，合法布尔与数值参数正常执行，并断言 `tools/list` JSON Schema 保持兼容（全量回归扩展至 31/31 PASSED）。
+- **门面引用对齐**：修正 `README.md`、`README_zh.md` 中残留的 BibTeX `4.0.0-alpha.1` 版本号，并同步 `CITATION.cff` 至 `4.0.2-fix`（2026-12-15）。
+
 ## [v4.0.2] (1.0.2) — 2026-12-14
 
 ### Fixed

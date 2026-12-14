@@ -1,7 +1,16 @@
-"""Hermetic Canon Unified Anti-Hallucination MCP Server (v4.0.2 / 1.0.2): 25 Tools + 4 Resources + 1 Prompt."""
+"""Hermetic Canon Unified Anti-Hallucination MCP Server (v4.0.2-fix / 1.0.2.post1): 25 Tools + 4 Resources + 1 Prompt."""
 import datetime as dt, hashlib, json, os, re, sqlite3, sys
 from pathlib import Path
-from typing import Any, Literal, Optional
+from typing import Annotated, Any, Literal, Optional
+
+from pydantic import BeforeValidator, StrictBool, StrictInt
+
+def _reject_bool_or_non_number(v: Any) -> float:
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        raise ValueError("expected JSON number (bool and str are forbidden)")
+    return float(v)
+
+StrictNum = Annotated[float, BeforeValidator(_reject_bool_or_non_number)]
 
 ROOT, SCRIPTS_DIR = Path(__file__).resolve().parent.parent, Path(__file__).resolve().parent.parent / "scripts"
 for p in (str(ROOT), str(SCRIPTS_DIR)):
@@ -19,7 +28,7 @@ INTENT_PLANET_HINTS = {
     "mercury": ["wisdom", "learning", "study", "code", "travel", "journey", "智慧", "学习", "思考", "旅行", "沟通"],
     "moon": ["dream", "intuition", "sleep", "healing", "calm", "voyage", "梦", "直觉", "疗愈", "平静", "航海"],
 }
-SERVER_INSTRUCTIONS = "Hermetic Canon MCP v4.0.2 (1.0.2)：严守单体系隔离、零心算、只读数据库、跨体系原典语义编译、全链路文献溯源、逐笔仪轨动画与制造级矢量导出。"
+SERVER_INSTRUCTIONS = "Hermetic Canon MCP v4.0.2-fix (1.0.2.post1)：严守单体系隔离、零心算、只读数据库、跨体系原典语义编译、全链路文献溯源、逐笔仪轨动画与制造级矢量导出。"
 
 from mcp_server.electional_engine import evaluate_election, normalize_purpose_keywords, search_next_windows
 from mcp_server.agrippa_kamea_renderer import render_agrippa_kamea
@@ -68,14 +77,14 @@ def get_canon_inventory() -> dict[str, Any]:
     finally:
         conn.close()
 
-def evaluate_classical_election(target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], latitude: float, longitude: float, utc_iso: str | None = None, purpose_keyword: str | None = None, purpose_keywords: list[str] | None = None, forbid_malefic_houses: bool = False) -> dict[str, Any]:
+def evaluate_classical_election(target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], latitude: StrictNum, longitude: StrictNum, utc_iso: str | None = None, purpose_keyword: str | None = None, purpose_keywords: list[str] | None = None, forbid_malefic_houses: StrictBool = False) -> dict[str, Any]:
     return evaluate_election(CANON_DB_PATH, target_planet, latitude, longitude, _parse_utc(utc_iso), purpose_keyword=purpose_keyword, purpose_keywords=purpose_keywords, forbid_malefic_houses=forbid_malefic_houses)
 
-def find_next_electional_windows(target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], latitude: float, longitude: float, start_utc_iso: str | None = None, horizon_days: int = 14, require_planetary_day: bool = False, max_results: int = 5, purpose_keyword: str | None = None, purpose_keywords: list[str] | None = None, forbid_malefic_houses: bool = False) -> dict[str, Any]:
+def find_next_electional_windows(target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], latitude: StrictNum, longitude: StrictNum, start_utc_iso: str | None = None, horizon_days: StrictInt = 14, require_planetary_day: StrictBool = False, max_results: StrictInt = 5, purpose_keyword: str | None = None, purpose_keywords: list[str] | None = None, forbid_malefic_houses: StrictBool = False) -> dict[str, Any]:
     windows = search_next_windows(CANON_DB_PATH, target_planet, latitude, longitude, _parse_utc(start_utc_iso), horizon_days, require_planetary_day, max_results, purpose_keyword=purpose_keyword, purpose_keywords=purpose_keywords, forbid_malefic_houses=forbid_malefic_houses)
     return {"target_planet": target_planet, "require_planetary_day": require_planetary_day, "forbid_malefic_houses": forbid_malefic_houses, "horizon_days": horizon_days, "matched_windows_count": len(windows), "windows": windows}
 
-def search_lunar_mansions(mansion_index: int | None = None, purpose_keyword: str | None = None) -> dict[str, Any]:
+def search_lunar_mansions(mansion_index: StrictInt | None = None, purpose_keyword: str | None = None) -> dict[str, Any]:
     if mansion_index is not None and not (1 <= mansion_index <= 28): raise ValueError(f"月宿编号越界（必须在 1..28 内）: {mansion_index}")
     conn = _ro_conn()
     try:
@@ -101,7 +110,7 @@ def lookup_agrippa_kamea(planet: Literal["saturn", "jupiter", "mars", "sun", "ve
     finally:
         conn.close()
 
-def render_agrippa_kamea_svg(planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], canonical_name_or_hebrew: str, allow_custom_hebrew: bool = False, gematria_mode: Literal["standard", "gadol"] = "standard", latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False, sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path", emit_stroke_ir: bool = False) -> dict[str, Any]:
+def render_agrippa_kamea_svg(planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], canonical_name_or_hebrew: str, allow_custom_hebrew: StrictBool = False, gematria_mode: Literal["standard", "gadol"] = "standard", latitude: StrictNum | None = None, longitude: StrictNum | None = None, utc_iso: str | None = None, outline_text: StrictBool = False, sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path", emit_stroke_ir: StrictBool = False) -> dict[str, Any]:
     if not isinstance(emit_stroke_ir, bool):
         raise ValueError("emit_stroke_ir 必须为布尔值")
     ev = evaluate_election(CANON_DB_PATH, planet, latitude, longitude, _parse_utc(utc_iso)) if (latitude is not None and longitude is not None) else None
@@ -120,7 +129,7 @@ def search_solomon_pentacles(planet: Literal["saturn", "jupiter", "mars", "sun",
     finally:
         conn.close()
 
-def render_solomon_pentacle_svg(entity_id: str, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False, emit_stroke_ir: bool = False) -> dict[str, Any]:
+def render_solomon_pentacle_svg(entity_id: str, latitude: StrictNum | None = None, longitude: StrictNum | None = None, utc_iso: str | None = None, outline_text: StrictBool = False, emit_stroke_ir: StrictBool = False) -> dict[str, Any]:
     if not isinstance(outline_text, bool) or not isinstance(emit_stroke_ir, bool):
         raise ValueError("outline_text / emit_stroke_ir 必须为布尔值")
     conn = _ro_conn()
@@ -133,7 +142,7 @@ def render_solomon_pentacle_svg(entity_id: str, latitude: float | None = None, l
         res["strokes_ir_path"] = str(svg_path.with_suffix(".strokes.json"))
     return res
 
-def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "great_table_governors", "sigillum_dei_aemeth"], recension: Literal["1584_original", "1587_raphael_recensed"] = "1587_raphael_recensed", tower: Literal["air", "water", "earth", "fire"] = "air", trace_mode: str = "king_and_seniors", use_canonical_21: bool = False, aethyr: str | None = None, governor: str | None = None, all_tiling: bool = False, allow_empty_traces: bool = False, trace_god_names: bool = False, seal_only: bool = False, theme: Literal["wax_parchment", "monochrome_engraving"] = "wax_parchment", upright_bottom: bool = False, outline_text: bool = False, ornament_crosses: bool = True, edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text", with_manuscript_header: bool = False, render_reverse_agla: bool = False, emit_stroke_ir: bool = False, order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order") -> dict[str, Any]:
+def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "great_table_governors", "sigillum_dei_aemeth"], recension: Literal["1584_original", "1587_raphael_recensed"] = "1587_raphael_recensed", tower: Literal["air", "water", "earth", "fire"] = "air", trace_mode: str = "king_and_seniors", use_canonical_21: StrictBool = False, aethyr: str | None = None, governor: str | None = None, all_tiling: StrictBool = False, allow_empty_traces: StrictBool = False, trace_god_names: StrictBool = False, seal_only: StrictBool = False, theme: Literal["wax_parchment", "monochrome_engraving"] = "wax_parchment", upright_bottom: StrictBool = False, outline_text: StrictBool = False, ornament_crosses: StrictBool = True, edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text", with_manuscript_header: StrictBool = False, render_reverse_agla: StrictBool = False, emit_stroke_ir: StrictBool = False, order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order") -> dict[str, Any]:
     if not isinstance(emit_stroke_ir, bool):
         raise ValueError("emit_stroke_ir 必须为布尔值")
     if order_mode not in ("physical_fabrication_order", "manuscript_dictation_order"):
@@ -237,7 +246,7 @@ def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "gr
         res_obv["stroke_count"] = sum(len(u["strokes"]) for p in prog["phases"] for u in p["units"])
     return res_obv
 
-def verify_old_norse_lexicon(query: str, search_by: Literal["exact_lemma", "english_meaning_fts"] = "english_meaning_fts", limit: int = 10) -> dict[str, Any]:
+def verify_old_norse_lexicon(query: str, search_by: Literal["exact_lemma", "english_meaning_fts"] = "english_meaning_fts", limit: StrictInt = 10) -> dict[str, Any]:
     if not (1 <= limit <= 200): raise ValueError(f"limit 越界（必须在 1..200 内）: {limit}")
     conn = _ro_conn()
     try:
@@ -251,13 +260,13 @@ def verify_old_norse_lexicon(query: str, search_by: Literal["exact_lemma", "engl
     finally:
         conn.close()
 
-def render_old_norse_runic_svg(verified_lemmas: list[str], futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch", outline_text: bool = False, writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr", twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut", preserve_repeats: bool = False, emit_stroke_ir: bool = False) -> dict[str, Any]:
+def render_old_norse_runic_svg(verified_lemmas: list[str], futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch", outline_text: StrictBool = False, writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr", twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut", preserve_repeats: StrictBool = False, emit_stroke_ir: StrictBool = False) -> dict[str, Any]:
     if not isinstance(preserve_repeats, bool) or not isinstance(emit_stroke_ir, bool):
         raise ValueError("preserve_repeats / emit_stroke_ir 必须为布尔值")
     res = verify_and_render_runes(CANON_DB_PATH, verified_lemmas, OUTPUT_SVG_DIR, futhark_variant, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "", writing_direction=writing_direction, twig_ductus_mode=twig_ductus_mode, preserve_repeats=preserve_repeats, emit_stroke_ir=emit_stroke_ir)
     res["svg_sha256_prefix"] = _svg_fingerprint(Path(res["svg_path"])); return res
 
-def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto", target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, forbid_malefic_houses: bool = False, entity_role_preference: Literal["auto", "intelligence", "spirit"] = "auto") -> dict[str, Any]:
+def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto", target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None, latitude: StrictNum | None = None, longitude: StrictNum | None = None, utc_iso: str | None = None, forbid_malefic_houses: StrictBool = False, entity_role_preference: Literal["auto", "intelligence", "spirit"] = "auto") -> dict[str, Any]:
     if not intent_keywords: raise ValueError("intent_keywords 不能为空")
     norm_keywords = normalize_purpose_keywords(purpose_keywords=intent_keywords)
     planet = target_planet or _infer_planet_from_keywords(intent_keywords + norm_keywords)
@@ -302,15 +311,15 @@ def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Lit
 
 def export_fabrication_bundle(
     entity_id: str,
-    diameter_mm: float = 80.0,
-    bleed_mm: float = 3.0,
-    bail_hole_mm: float = 0.0,
+    diameter_mm: StrictNum = 80.0,
+    bleed_mm: StrictNum = 3.0,
+    bail_hole_mm: StrictNum = 0.0,
     duplex_back_entity_id: str | None = None,
-    mirror_back: bool = True,
+    mirror_back: StrictBool = True,
     color_mode: Literal["monochrome_etch", "ritual_color"] = "monochrome_etch",
     page_size: Literal["A4", "LETTER", "AUTO"] = "A4",
-    chord_tol_mm: float = 0.05,
-    ornament_crosses: bool = True,
+    chord_tol_mm: StrictNum = 0.05,
+    ornament_crosses: StrictBool = True,
     edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
 ) -> dict[str, Any]:
     """Export CNC/Laser DXF (R2010 mm, 0 TEXT) + 1:1 Print-Ready pure-vector PDF + .fab.audit.json."""
@@ -334,10 +343,10 @@ def export_fabrication_bundle(
 
 def compute_and_search_gematria(
     hebrew_text: str | None = None,
-    target_value: int | None = None,
+    target_value: StrictInt | None = None,
     mode: Literal["standard", "gadol", "katan"] = "standard",
     search_scope: Literal["words", "verses", "both"] = "words",
-    limit: int = 20,
+    limit: StrictInt = 20,
 ) -> dict[str, Any]:
     """Zero-mental-math Hebrew Gematria calculator (standard/gadol/katan + Atbash/Albam) & WLC reverse index lookup."""
     if isinstance(limit, bool) or not isinstance(limit, int) or not (1 <= limit <= 200):
@@ -430,7 +439,7 @@ def lookup_solomon_book2_rituals(
 
 def lookup_agrippa_scales_and_alphabets(
     mode: Literal["scale", "alphabet_concordance"],
-    scale_number: int | None = None,
+    scale_number: StrictInt | None = None,
     hebrew_letter: str | None = None,
 ) -> dict[str, Any]:
     """Query Agrippa Book II Divine Scales (1-12, 13 tables) or Book III vs Mathers Plate XV dual-witness mystic alphabet concordance."""
@@ -477,9 +486,9 @@ def lookup_agrippa_scales_and_alphabets(
 def search_picatrix_decans_and_stars(
     mode: str = "decan",
     zodiac_sign: Optional[str] = None,
-    longitude_deg: Optional[float] = None,
+    longitude_deg: Optional[StrictNum] = None,
     star_query: Optional[str] = None,
-    limit: int = 36,
+    limit: StrictInt = 36,
 ) -> dict[str, Any]:
     """查询 Picatrix 36 旬一手拉丁原典（Liber II Cap. XI）或 15 颗贝赫尼恒星（Agrippa Book I/II）。"""
     if mode not in ("decan", "behenian_star"):
@@ -548,13 +557,13 @@ def search_picatrix_decans_and_stars(
 
 def evaluate_behenian_star_election(
     star_query: str,
-    latitude: float,
-    longitude: float,
+    latitude: StrictNum,
+    longitude: StrictNum,
     utc_time_iso: Optional[str] = None,
-    orb_deg: float = 1.0,
-    search_windows: bool = False,
-    horizon_days: int = 2,
-    max_results: int = 5,
+    orb_deg: StrictNum = 1.0,
+    search_windows: StrictBool = False,
+    horizon_days: StrictInt = 2,
+    max_results: StrictInt = 5,
 ) -> dict[str, Any]:
     """评估 15 颗贝赫尼恒星实时合轴择时（ASC/MC 容许度 + 月亮相位/空亡 + 36 旬归属），支持双通道星历与窗口搜索。"""
     from mcp_server.electional_engine import evaluate_fixed_star_election, search_fixed_star_windows
@@ -570,7 +579,7 @@ def evaluate_behenian_star_election(
     return ev
 
 
-def render_behenian_star_sigil_svg(entity_id: str, outline_text: bool = True, emit_stroke_ir: bool = False) -> dict[str, Any]:
+def render_behenian_star_sigil_svg(entity_id: str, outline_text: StrictBool = True, emit_stroke_ir: StrictBool = False) -> dict[str, Any]:
     """渲染指定贝赫尼恒星（picatrix:behenian:01..15）的原版木刻矢量符印 SVG（可选输出仪轨笔画序 IR）。"""
     if not isinstance(outline_text, bool) or not isinstance(emit_stroke_ir, bool):
         raise ValueError("outline_text / emit_stroke_ir 必须为布尔值")
@@ -584,7 +593,7 @@ def search_runic_canon_corpus(
     query: Optional[str] = None,
     poem_tradition: Optional[str] = None,
     region: Optional[str] = None,
-    limit: int = 20,
+    limit: StrictInt = 20,
 ) -> dict[str, Any]:
     """检索三篇历史《卢恩诗》（61 节，Dickins 1915）或维京历史卢恩铭文实证库（Rundata ODbL-1.0 + FTS5）。"""
     if mode not in ("rune_poem", "inscription"):
@@ -667,12 +676,12 @@ def search_runic_canon_corpus(
 def render_bindrune_svg(
     lemmas: list[str],
     futhark_variant: str = "younger_long_branch",
-    outline_text: bool = False,
+    outline_text: StrictBool = False,
     ligature_mode: Literal["coaxial_stave", "historical_ligature"] = "coaxial_stave",
     twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
     writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
-    preserve_repeats: bool = False,
-    emit_stroke_ir: bool = False,
+    preserve_repeats: StrictBool = False,
+    emit_stroke_ir: StrictBool = False,
 ) -> dict[str, Any]:
     """渲染确定性同轴/历史连写合体卢恩（Coaxial / Historical Bindrune）纯几何 SVG（强制 Zoëga 1910 闭集词典门禁，支持输出仪轨笔画序 IR）。"""
     if not isinstance(outline_text, bool) or not isinstance(preserve_repeats, bool) or not isinstance(emit_stroke_ir, bool):
@@ -690,10 +699,10 @@ def render_bindrune_svg(
 
 
 def query_enochian_keys_and_lexicon(
-    call_number: Optional[int] = None,
+    call_number: Optional[StrictInt] = None,
     aethyr_name: Optional[str] = None,
     word_query: Optional[str] = None,
-    limit: int = 20,
+    limit: StrictInt = 20,
 ) -> dict[str, Any]:
     """查询迪伊 1584《48 天使之钥》（19 基础召唤文 + 第 19 钥 30 以太天动态展开）与确定性以诺语词典（Sloane MS 3191）。"""
     conn = _ro_conn()
@@ -845,11 +854,11 @@ def query_and_render_heptarchia(
     weekday: Optional[str] = None,
     planet: Optional[str] = None,
     entity_id: Optional[str] = None,
-    render_svg: bool = False,
-    outline_text: bool = True,
+    render_svg: StrictBool = False,
+    outline_text: StrictBool = True,
     theme: str = "wax_parchment",
-    include_bonorum_49: bool = False,
-    emit_stroke_ir: bool = False,
+    include_bonorum_49: StrictBool = False,
+    emit_stroke_ir: StrictBool = False,
 ) -> dict[str, Any]:
     """查询迪伊《神秘七王论》（De Heptarchia Mystica, Sloane MS 3191）49 善天使/七王七王子/42 执事与 9 枚圣器，并支持按需确定性渲染 SVG 与仪轨笔画序 IR。"""
     if not isinstance(render_svg, bool) or not isinstance(outline_text, bool) or not isinstance(include_bonorum_49, bool) or not isinstance(emit_stroke_ir, bool):
@@ -1132,22 +1141,22 @@ def compile_ritual_stroke_program(
     tradition_mode: Literal["auto", "solomon", "sigillum_dei", "behenian", "heptarchia", "agrippa_kamea", "old_norse_runic"] = "auto",
     planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None,
     canonical_name_or_hebrew: str | None = None,
-    allow_custom_hebrew: bool = False,
+    allow_custom_hebrew: StrictBool = False,
     gematria_mode: Literal["standard", "gadol"] = "standard",
     sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path",
-    include_hebrew_header_strokes: bool = True,
+    include_hebrew_header_strokes: StrictBool = True,
     verified_lemmas: list[str] | None = None,
     futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch",
     render_mode: Literal["inscription", "historical_ligature", "coaxial_stave"] = "historical_ligature",
     writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
     twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
-    preserve_repeats: bool = True,
+    preserve_repeats: StrictBool = True,
     order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order",
     edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
-    ornament_crosses: bool = True,
-    include_reverse_agla: bool = True,
-    write_ir_json: bool = True,
-    include_full_program: bool = False,
+    ornament_crosses: StrictBool = True,
+    include_reverse_agla: StrictBool = True,
+    write_ir_json: StrictBool = True,
+    include_full_program: StrictBool = False,
 ) -> dict[str, Any]:
     """Unified Ritual Stroke Program IR compiler across all 5 canonical traditions (Tool #24)."""
     from scripts.ritual_stroke_ir import iter_all_strokes
@@ -1225,28 +1234,28 @@ def render_ritual_ductus_svg(
     tradition_mode: Literal["auto", "solomon", "sigillum_dei", "behenian", "heptarchia", "agrippa_kamea", "old_norse_runic"] = "auto",
     planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None,
     canonical_name_or_hebrew: str | None = None,
-    allow_custom_hebrew: bool = False,
+    allow_custom_hebrew: StrictBool = False,
     gematria_mode: Literal["standard", "gadol"] = "standard",
     sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path",
-    include_hebrew_header_strokes: bool = True,
+    include_hebrew_header_strokes: StrictBool = True,
     verified_lemmas: list[str] | None = None,
     futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch",
     render_mode: Literal["inscription", "historical_ligature", "coaxial_stave"] = "historical_ligature",
     writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
     twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
-    preserve_repeats: bool = True,
+    preserve_repeats: StrictBool = True,
     order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order",
     edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
-    ornament_crosses: bool = True,
-    include_reverse_agla: bool = True,
-    animated: bool = True,
+    ornament_crosses: StrictBool = True,
+    include_reverse_agla: StrictBool = True,
+    animated: StrictBool = True,
     theme: Literal["parchment", "monochrome"] = "parchment",
-    speed_px_per_sec: float = 260.0,
-    stroke_gap_sec: float = 0.06,
-    show_stroke_numbers: bool = True,
-    show_direction_arrows: bool = True,
-    export_gcode: bool = False,
-    target_width_mm: float = 80.0,
+    speed_px_per_sec: StrictNum = 260.0,
+    stroke_gap_sec: StrictNum = 0.06,
+    show_stroke_numbers: StrictBool = True,
+    show_direction_arrows: StrictBool = True,
+    export_gcode: StrictBool = False,
+    target_width_mm: StrictNum = 80.0,
     machine_profile: Literal["plotter_pen", "laser_single_line", "cnc_vcarve"] = "plotter_pen",
     back_orientation: Literal["flip_direct_engrave", "mirror_through_substrate"] = "flip_direct_engrave",
 ) -> dict[str, Any]:

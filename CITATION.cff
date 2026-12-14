@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this database, its renderers or the MCP server in academic work, please cite it as below."
 type: software
 title: "Hermetic Canon DB"
-version: "4.0.2"
+version: "4.0.2-fix"
 license: Apache-2.0
 repository-code: "https://github.com/deepseekmaid/hermetic-canon-db"
-repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v4.0.2"
+repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v4.0.2-fix"
 url: "https://github.com/deepseekmaid/hermetic-canon-db"
 abstract: >-
   A verifiable, licence-audited rule database of classical Western esoteric traditions
@@ -31,5 +31,5 @@ keywords:
   - reproducible build
   - provenance
   - license audit
-date-released: "2026-12-14"
+date-released: "2026-12-15"
 
