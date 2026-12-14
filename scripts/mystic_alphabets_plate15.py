@@ -246,9 +246,8 @@ MALACHIM_22: dict[str, GlyphSpec] = {
         [(0.15, -0.65, 0.16), (-0.45, 0.65, 0.16)],
     ),
     "כ": _g(
-        [("Q", (-0.45, -0.65), (0.85, -0.65), (0.65, 0.0)),
-         ("Q", (0.65, 0.0), (0.85, 0.65), (-0.45, 0.65))],
-        [(-0.45, -0.65, 0.16), (-0.45, 0.65, 0.16)],
+        [("L", [(-0.42, -0.65), (0.60, -0.25), (0.60, 0.25), (-0.42, 0.65)])],
+        [(-0.42, -0.65, 0.16), (-0.42, 0.65, 0.16)],
     ),
     "ל": _g(
         [("L", [(-0.35, -0.15), (-0.35, 0.35)]),
@@ -530,6 +529,146 @@ def render_mystic_word(
     return prims
 
 
+
+def _ringlet_bezier_stroke(
+    cx: float,
+    cy: float,
+    r: float,
+    *,
+    note: str,
+    recitation_ref: str | None = None,
+) -> dict[str, Any]:
+    k = 0.5522847498 * r
+    x0, y0 = round(cx + r, 3), round(cy, 3)
+    d = (
+        f"M {x0:.3f} {y0:.3f} "
+        f"C {cx + r:.3f} {cy + k:.3f} {cx + k:.3f} {cy + r:.3f} {cx:.3f} {cy + r:.3f} "
+        f"C {cx - k:.3f} {cy + r:.3f} {cx - r:.3f} {cy + k:.3f} {cx - r:.3f} {cy:.3f} "
+        f"C {cx - r:.3f} {cy - k:.3f} {cx - k:.3f} {cy - r:.3f} {cx:.3f} {cy - r:.3f} "
+        f"C {cx + k:.3f} {cy - r:.3f} {cx + r:.3f} {cy - k:.3f} {x0:.3f} {y0:.3f} Z"
+    )
+    return {
+        "d": d,
+        "start_pt": [x0, y0],
+        "end_pt": [x0, y0],
+        "stroke_role": "ringlet",
+        "ductus_provenance": "traditional_algorithmic",
+        "note": note,
+        "recitation_ref": recitation_ref,
+    }
+
+
+def get_mystic_glyph_ductus(alphabet: str, hebrew_char: str) -> dict[str, Any]:
+    """Return ordered skeleton_strokes (mystic_stroke) and terminal_ringlets (ringlet) for a Plate XV letter."""
+    if alphabet not in ALPHABETS:
+        raise ValueError(f"Unknown Plate XV alphabet: {alphabet}")
+    base = FINAL_TO_BASE.get(hebrew_char, hebrew_char)
+    if base not in ALPHABETS[alphabet]:
+        raise ValueError(f"Unsupported Hebrew consonant {hebrew_char!r} for {alphabet}")
+    spec = ALPHABETS[alphabet][base]
+    return {
+        "alphabet": alphabet,
+        "hebrew_char": hebrew_char,
+        "base_char": base,
+        "letter_name": LETTER_NAMES[base],
+        "strokes": spec["strokes"],
+        "ringlets": spec["ringlets"],
+        "ductus_provenance": "traditional_algorithmic",
+        "provenance_note": "Mathers 1889 Plate XV (Wellcome Library b24884431, p. 155)",
+    }
+
+
+def layout_mystic_word_ductus(
+    alphabet: str,
+    hebrew_word: str,
+    cx: float,
+    cy: float,
+    step: float,
+    scale: float,
+    angle_deg: float = 0.0,
+    rtl: bool = True,
+    recitation_ref: str | None = None,
+) -> dict[str, Any]:
+    """Lay out a Hebrew word in Plate XV mystic script, emitting skeleton strokes before terminal ringlets."""
+    if alphabet not in ALPHABETS:
+        raise ValueError(f"Unknown Plate XV alphabet: {alphabet}")
+    chars = [ch for ch in hebrew_word if FINAL_TO_BASE.get(ch, ch) in HEBREW_22]
+    if not chars:
+        return {
+            "strokes": [],
+            "glyph_centers": [],
+            "writing_direction": "rtl" if rtl else "ltr",
+            "unit_tangent_vec": [1.0, 0.0],
+        }
+    n = len(chars)
+    rad = math.radians(angle_deg)
+    ux, uy = math.cos(rad), math.sin(rad)
+    direction = -1.0 if rtl else 1.0
+    strokes: list[dict[str, Any]] = []
+    glyph_centers: list[list[float]] = []
+
+    for idx, ch in enumerate(chars):
+        offset = (idx - (n - 1) / 2.0) * step * direction
+        gx = cx + offset * ux
+        gy = cy + offset * uy
+        glyph_centers.append([round(gx, 3), round(gy, 3)])
+        duct = get_mystic_glyph_ductus(alphabet, ch)
+        lname = duct["letter_name"]
+
+        # 1. Skeleton strokes (mystic_stroke) first
+        for s_idx, st in enumerate(duct["strokes"], start=1):
+            kind = st[0]
+            if kind == "L":
+                pts = [_xform(px, py, gx, gy, scale, ux, uy) for px, py in st[1]]
+                d_str = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {p[0]:.3f} {p[1]:.3f}" for p in pts[1:])
+                sp, ep = [round(pts[0][0], 3), round(pts[0][1], 3)], [round(pts[-1][0], 3), round(pts[-1][1], 3)]
+            elif kind == "Z":
+                pts = [_xform(px, py, gx, gy, scale, ux, uy) for px, py in st[1]]
+                d_str = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {p[0]:.3f} {p[1]:.3f}" for p in pts[1:]) + " Z"
+                sp = [round(pts[0][0], 3), round(pts[0][1], 3)]
+                ep = sp
+            elif kind == "Q":
+                p0 = _xform(st[1][0], st[1][1], gx, gy, scale, ux, uy)
+                pc = _xform(st[2][0], st[2][1], gx, gy, scale, ux, uy)
+                p1 = _xform(st[3][0], st[3][1], gx, gy, scale, ux, uy)
+                d_str = f"M {p0[0]:.3f} {p0[1]:.3f} Q {pc[0]:.3f} {pc[1]:.3f} {p1[0]:.3f} {p1[1]:.3f}"
+                sp, ep = [round(p0[0], 3), round(p0[1], 3)], [round(p1[0], 3), round(p1[1], 3)]
+            else:
+                raise ValueError(f"Unknown stroke op: {kind}")
+            strokes.append(
+                {
+                    "d": d_str,
+                    "start_pt": sp,
+                    "end_pt": ep,
+                    "stroke_role": "mystic_stroke",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": f"{alphabet}:{lname} ({ch}) skeleton stroke {s_idx}",
+                    "recitation_ref": recitation_ref,
+                }
+            )
+
+        # 2. Terminal ringlets (ringlet) after skeleton strokes
+        for r_idx, (rx, ry, rr) in enumerate(duct["ringlets"], start=1):
+            px, py = _xform(rx, ry, gx, gy, scale, ux, uy)
+            rad_scaled = max(1.0, rr * scale)
+            strokes.append(
+                _ringlet_bezier_stroke(
+                    px,
+                    py,
+                    rad_scaled,
+                    note=f"{alphabet}:{lname} ({ch}) terminal ringlet {r_idx}",
+                    recitation_ref=recitation_ref,
+                )
+            )
+
+    return {
+        "strokes": strokes,
+        "glyph_centers": glyph_centers,
+        "writing_direction": "rtl" if rtl else "ltr",
+        "unit_tangent_vec": [round(ux, 6), round(uy, 6)],
+    }
+
+
 def self_check() -> dict[str, int]:
     """Verify all 3 alphabets cover all 22 Hebrew consonants with valid primitives."""
     counts = {}
@@ -541,6 +680,15 @@ def self_check() -> dict[str, int]:
             prims = render_mystic_glyph(name, ch, 0.0, 0.0, scale=0.05)
             assert prims and prims[0]["label_note"] == f"{name}:{LETTER_NAMES[ch]}"
         counts[name] = len(table)
+    # Verify 66/66 geometric uniqueness across all 3 alphabets
+    seen_geom = set()
+    for name in ALPHABETS:
+        for ch in HEBREW_22:
+            d = get_mystic_glyph_ductus(name, ch)
+            sig = repr((d["strokes"], d["ringlets"]))
+            assert sig not in seen_geom, f"Duplicate Plate XV geometry at {name}:{ch}"
+            seen_geom.add(sig)
+    assert len(seen_geom) == 66
     return counts
 
 

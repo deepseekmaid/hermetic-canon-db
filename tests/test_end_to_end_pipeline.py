@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v3.8.2 (0.10.2) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v4.0.2 (1.0.2) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -184,9 +184,9 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
             data = json.loads(line)
             if data.get("id") == expected_id: return data
     try:
-        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v382", "version": "0.10.2"}}}); assert "result" in recv(1)
+        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2"}}}); assert "result" in recv(1)
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
-        send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 23
+        send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 25
         send({"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}}); assert {"canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"}.issubset({r["uri"] for r in recv(3)["result"]["resources"]})
         send({"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "get_canon_inventory", "arguments": {}}}); assert not recv(4)["result"].get("isError", False)
     finally:
@@ -198,8 +198,8 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
 def test_verified_canon_workspace_integrity(tmp_path):
     """直接核验工作区 5/5 verified_canon 生产库、v3.4.2 终审不变量及 dist/svg/ 90 个成对产物（空白仓库 CI 自动跳过，设置 REQUIRE_VERIFIED_CANON=1 强制执行）。"""
     import mcp_server
-    assert importlib.metadata.version("hermetic-canon-db") == "0.10.2"
-    assert mcp_server.__version__ == "0.10.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
+    assert mcp_server.__version__ == "1.0.2"
     ws_db = ROOT / "dist" / "canon.sqlite"
     require_full = os.getenv("REQUIRE_VERIFIED_CANON", "0") == "1"
     if not ws_db.exists():
@@ -525,7 +525,7 @@ def test_v3_5_mcp_export_fabrication_tool(tmp_path, monkeypatch):
         pytest.skip("工作区无 dist/canon.sqlite")
     monkeypatch.setattr(server, "CANON_DB_PATH", ws_db)
     monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
-    assert len(server.ALL_TOOLS) == 23
+    assert len(server.ALL_TOOLS) == 25
     res = server.export_fabrication_bundle("solomon:mars:06", diameter_mm=65.0, bleed_mm=2.0)
     assert Path(res["dxf_path"]).exists() and Path(res["pdf_path"]).exists() and Path(res["audit_path"]).exists()
     assert res["audit"]["dxf_front"]["text_entity_count"] == 0 and res["audit"]["pdf"]["pure_vector_verified"] is True
@@ -707,8 +707,8 @@ def test_v3_8_wave3_enochian_keys_heptarchia_and_bibtex_fixes(tmp_path):
     if not db.exists():
         pytest.skip("canon.sqlite not built")
 
-    # 0. MCP Server has 23 read-only tools
-    assert len(ALL_TOOLS) == 23
+    # 0. MCP Server has 25 read-only tools
+    assert len(ALL_TOOLS) == 25
 
     # 1. P1-2: Verify lazy svg_text_outliner import (no top-level eager import)
     for rel in ("scripts/render_behenian_star_svg.py", "scripts/render_heptarchia_svg.py"):
@@ -798,8 +798,8 @@ def test_v3_8_1_p1_p2_final_polish_regressions():
         pytest.skip("canon.sqlite not built")
 
     # P2-1: Package & module version aligned to 0.10.1
-    assert importlib.metadata.version("hermetic-canon-db") == "0.10.2"
-    assert mcp_server.__version__ == "0.10.2"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2"
+    assert mcp_server.__version__ == "1.0.2"
 
     conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     try:
@@ -983,3 +983,875 @@ def test_apache2_license_and_pep639_metadata():
     assert (ROOT / "assets" / "fonts" / "OFL-1.1.txt").is_file()
     assert "license: Apache-2.0" in (ROOT / "CITATION.cff").read_text(encoding="utf-8").splitlines()
     assert importlib.metadata.metadata("hermetic-canon-db").get("License-Expression") == "Apache-2.0"
+
+
+
+
+def test_v4_0_alpha1_ductus_glyphs_and_ir_invariants(tmp_path):
+    """v4.0.0-alpha.1 (0.11.0) 零 SQLite 空白克隆门禁：三套单线 Ductus 字库 + Ritual Stroke Program IR 不变量。"""
+    import copy
+    from scripts import ductus_glyphs as dg
+    from scripts import ritual_stroke_ir as ir_mod
+
+    # 1. 50 Runes (49 unique runes + separator ᛬), top-to-bottom main staves, twig ductus & mirror_x
+    assert len(dg.RUNIC_DUCTUS) >= 50
+    for ch in dg.REQUIRED_RUNIC_50:
+        assert ch in dg.RUNIC_DUCTUS, f"Missing rune: {ch!r}"
+        g = dg.RUNIC_DUCTUS[ch]
+        for (x1, y1), (x2, y2) in g.get("main_staves", []):
+            assert y2 > y1, f"Rune {ch!r} main stave not top-to-bottom: {(x1, y1)} -> {(x2, y2)}"
+
+    g_conv = dg.get_rune_ductus("ᚠ", twig_ductus_mode="converging_downcut")
+    g_out = dg.get_rune_ductus("ᚠ", twig_ductus_mode="outward_branch")
+    assert len(g_conv["twigs"]) == len(g_out["twigs"]) >= 2
+    assert g_conv["twigs"][0] != g_out["twigs"][0], "converging_downcut vs outward_branch must differ"
+
+    g_mir = dg.get_rune_ductus("ᚠ", twig_ductus_mode="converging_downcut", mirror_x=True)
+    assert g_mir["twigs"][0] != g_conv["twigs"][0], "mirror_x must flip branch X coordinates"
+
+    # 2. 27 Hebrew STAM consonants (22 base + 5 sofit), horizontal L->R, vertical T->B, RTL layout & Mukaf Gvil guard
+    assert len(dg.HEBREW_STAM_DUCTUS) == 27
+    for ch in dg.REQUIRED_HEBREW_27:
+        segs = dg.HEBREW_STAM_DUCTUS[ch]
+        assert len(segs) >= 1
+        for seg in segs:
+            role, p0, p1 = seg[0], seg[1], seg[2]
+            if role == "hebrew_horizontal":
+                assert p1[0] > p0[0], f"Hebrew STAM {ch!r} horizontal stroke not L->R: {seg}"
+            elif role == "hebrew_vertical":
+                assert p1[1] > p0[1], f"Hebrew STAM {ch!r} vertical stroke not T->B: {seg}"
+
+    stam_word = dg.layout_hebrew_stam_word("אגלא", cx=500.0, cy=100.0, font_size=40.0)
+    assert stam_word["writing_direction"] == "rtl"
+    assert len(stam_word["strokes"]) >= 4
+    assert stam_word["min_clearance"] > 0.0
+    assert stam_word["glyph_centers"][0][0] > stam_word["glyph_centers"][-1][0]
+
+    # 3. Hershey 1967 Public Domain centerline coverage (ASCII + Greek omega + Old Norse AE)
+    for ch in ("A", "Z", "a", "z", "0", "9", "ω", "Ω", "Æ", "æ", "-", ":"):
+        assert ch in dg.HERSHEY_SINGLE_LINE, f"Missing Hershey glyph: {ch!r}"
+    lat_strokes = dg.layout_single_stroke_latin("AGLA Ω 1533", x=10.0, y=50.0, font_size=18.0)
+    assert len(lat_strokes["strokes"]) >= 8
+
+    # 4. IR validator hard gates: valid program passes, gap seq_id / forged provenance / blóta-sóa rejected
+    valid_prog = {
+        "ir_version": "1.0",
+        "tradition_id": "agrippa_1533",
+        "entity_id": "agrippa:kamea:saturn:agiel",
+        "order_mode": "physical_fabrication_order",
+        "canvas": {"width": 1000.0, "height": 1000.0, "units": "px"},
+        "semantic_plan": {
+            "intent_or_tokens": ["Agiel"],
+            "canonical_tables": ["agrippa_kameas", "agrippa_canonical_names"],
+            "foreign_keys": ["eebo_agrippa_1651_a26565"],
+            "historical_notes": ["Agrippa Book II Ch. XXII"],
+            "recitation_refs": ["Agiel"],
+        },
+        "phases": [
+            {
+                "phase_id": "sigil_path",
+                "phase_order": 1,
+                "label": "Sigil Path",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": ["Agrippa Book II Ch. XXII"],
+                "units": [
+                    {
+                        "unit_id": "unit_sigil",
+                        "label": "Agiel Sigil",
+                        "script": "geometric",
+                        "writing_direction": "ltr",
+                        "unit_tangent_vec": [1.0, 0.0],
+                        "strokes": [
+                            {
+                                "seq_id": 1,
+                                "d": "M 100.0 100.0 L 200.0 200.0",
+                                "start_pt": [100.0, 100.0],
+                                "end_pt": [200.0, 200.0],
+                                "stroke_role": "sigil_segment",
+                                "ductus_provenance": "traditional_algorithmic",
+                                "note": "Agiel segment 1",
+                                "recitation_ref": "Agiel",
+                            },
+                            {
+                                "seq_id": 2,
+                                "d": "M 190.0 210.0 L 210.0 190.0",
+                                "start_pt": [190.0, 210.0],
+                                "end_pt": [210.0, 190.0],
+                                "stroke_role": "terminal_bar",
+                                "ductus_provenance": "traditional_algorithmic",
+                                "note": "Terminal bar",
+                                "recitation_ref": "Agiel",
+                            },
+                        ],
+                    }
+                ],
+            }
+        ],
+    }
+    res_ok = ir_mod.validate_stroke_program(valid_prog)
+    assert res_ok["valid"] is True and res_ok["stroke_count"] == 2
+
+    # 4a. Non-contiguous seq_id rejected
+    bad_gap = copy.deepcopy(valid_prog)
+    bad_gap["phases"][0]["units"][0]["strokes"][1]["seq_id"] = 3
+    with pytest.raises(ValueError):
+        ir_mod.validate_stroke_program(bad_gap)
+
+    # 4b. Forged primary_manuscript_explicit on modern terminal_bar rejected
+    bad_prov = copy.deepcopy(valid_prog)
+    bad_prov["phases"][0]["units"][0]["strokes"][1]["ductus_provenance"] = "primary_manuscript_explicit"
+    with pytest.raises(ValueError):
+        ir_mod.validate_stroke_program(bad_prov)
+
+    # 4c. Prohibited blóta / sóa in Old Norse carving phase rejected
+    bad_norse = copy.deepcopy(valid_prog)
+    bad_norse["tradition_id"] = "old_norse_runic"
+    bad_norse["entity_id"] = "old_norse:test"
+    bad_norse["phases"][0]["label"] = "blóta carving step"
+    with pytest.raises(ValueError):
+        ir_mod.validate_stroke_program(bad_norse)
+
+    # 5. Preview SVG renders cleanly with numbered stroke badges and no <script>
+    prev_path = tmp_path / "preview.svg"
+    ir_mod.render_stroke_program_preview_svg(valid_prog, prev_path)
+    svg_prev = prev_path.read_text(encoding="utf-8")
+    assert "<svg" in svg_prev and "<script" not in svg_prev
+    assert 'data-stroke-seq="1"' in svg_prev and 'data-stroke-seq="2"' in svg_prev
+
+
+def test_v4_0_alpha1_semantic_runes_agrippa_and_gcode(tmp_path, monkeypatch):
+    """v4.0.0-alpha.1 (0.11.0) 全库闭环门禁：古诺尔斯三表语义笔序、阿格里帕多阶避让弧/自环与三机种单线 G-code/DXF/HPGL 反向审计。"""
+    import ezdxf
+    from mcp_server import server
+    from scripts import export_fabrication as fab
+    from scripts import ritual_stroke_ir as ir_mod
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.exists():
+        if os.getenv("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail(f"REQUIRE_VERIFIED_CANON=1 但工作区数据库不存在: {ws_db}")
+        pytest.skip("工作区无已灌库 dist/canon.sqlite（空白克隆模式）")
+
+    monkeypatch.setattr(server, "CANON_DB_PATH", ws_db)
+    monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path / "mcp_w4a")
+
+    # 1. Old Norse semantic bindrune (coaxial_stave + historical_ligature) & Elder Futhark RTL/boustrophedon
+    res_coax = server.render_bindrune_svg(
+        lemmas=["sigr", "vernd"],
+        futhark_variant="younger_long_branch",
+        ligature_mode="coaxial_stave",
+        emit_stroke_ir=True,
+    )
+    assert res_coax["strokes_ir_path"] and Path(res_coax["strokes_ir_path"]).is_file()
+    ir_coax = json.loads(Path(res_coax["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_coax)["valid"] is True
+    coax_strokes = [s for _, _, s in ir_mod.iter_all_strokes(ir_coax)]
+    assert coax_strokes[0]["seq_id"] == 1 and coax_strokes[0]["stroke_role"] == "main_stave"
+    sem_ctx = res_coax.get("semantic_context", {})
+    assert len(sem_ctx.get("rune_poems", [])) > 0
+    assert len(sem_ctx.get("epigraphic_parallels", [])) > 0
+    all_text_coax = json.dumps(ir_coax, ensure_ascii=False).lower()
+    assert "blóta" not in all_text_coax and "sóa" not in all_text_coax
+
+    res_hist = server.render_bindrune_svg(
+        lemmas=["sigr", "vernd"],
+        futhark_variant="younger_long_branch",
+        ligature_mode="historical_ligature",
+        emit_stroke_ir=True,
+    )
+    ir_hist = json.loads(Path(res_hist["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_hist)["valid"] is True
+
+    res_boust = server.render_old_norse_runic_svg(
+        verified_lemmas=["sigr", "vernd", "friðr"],
+        futhark_variant="elder_futhark",
+        writing_direction="boustrophedon",
+        preserve_repeats=True,
+        emit_stroke_ir=True,
+    )
+    ir_boust = json.loads(Path(res_boust["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_boust)["valid"] is True
+
+    # 2. Agrippa Kamea: Taphthartharath (avoidance Q-curves), Agiel (avoidance + self-loop), Sorath (self-loop)
+    res_taph = server.render_agrippa_kamea_svg(
+        planet="mercury",
+        canonical_name_or_hebrew="Taphthartharath",
+        sigil_style="hermetic_kamea_path",
+        emit_stroke_ir=True,
+    )
+    assert res_taph["strokes_ir_path"] and Path(res_taph["strokes_ir_path"]).is_file()
+    ir_taph = json.loads(Path(res_taph["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_taph)["valid"] is True
+    taph_strokes = [s for _, _, s in ir_mod.iter_all_strokes(ir_taph)]
+    q_curves = [s for s in taph_strokes if " Q " in s["d"] and s["stroke_role"] == "sigil_segment"]
+    assert len(q_curves) >= 4, f"Taphthartharath should have >=4 avoidance Q-curves, got {len(q_curves)}"
+    for s in taph_strokes:
+        assert s["ductus_provenance"] != "primary_manuscript_explicit"
+    assert ir_taph["semantic_plan"].get("divine_scale") is not None
+
+    res_agiel = server.render_agrippa_kamea_svg(
+        planet="saturn",
+        canonical_name_or_hebrew="Agiel",
+        sigil_style="agrippa_ringlet",
+        emit_stroke_ir=True,
+    )
+    ir_agiel = json.loads(Path(res_agiel["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_agiel)["valid"] is True
+    agiel_strokes = [s for _, _, s in ir_mod.iter_all_strokes(ir_agiel)]
+    assert any(" C " in s["d"] for s in agiel_strokes), "Agiel (1->1) must emit teardrop cubic self-loop"
+    assert any(" Q " in s["d"] for s in agiel_strokes), "Agiel (1<->3) must emit avoidance Q-curves"
+
+    res_sorath = server.render_agrippa_kamea_svg(
+        planet="sun",
+        canonical_name_or_hebrew="Sorath",
+        sigil_style="hermetic_kamea_path",
+        emit_stroke_ir=True,
+    )
+    ir_sorath = json.loads(Path(res_sorath["strokes_ir_path"]).read_text(encoding="utf-8"))
+    assert ir_mod.validate_stroke_program(ir_sorath)["valid"] is True
+    sorath_strokes = [s for _, _, s in ir_mod.iter_all_strokes(ir_sorath)]
+    assert any(" C " in s["d"] for s in sorath_strokes), "Sorath (6->6) must emit teardrop cubic self-loop"
+
+    # 3. Single-stroke order-preserving fabrication (DXF + 3-profile G-code + HPGL + reverse verification)
+    fab_out = tmp_path / "fab_single_stroke"
+    for prof in ("plotter_pen", "laser_single_line", "cnc_vcarve"):
+        exp = fab.export_single_stroke_fabrication(
+            ir_taph,
+            target_width_mm=80.0,
+            machine_profile=prof,
+            out_dir=fab_out,
+            slug=f"taph_{prof}",
+        )
+        aud = exp["audit"]
+        assert aud["dxf"]["dxf_version"] == "AC1024" and aud["dxf"]["insunits"] == 4
+        assert aud["dxf"]["text_entity_count"] == 0
+        assert aud["dxf"]["stroke_order_entity_count"] == aud["stroke_count"]
+        assert aud["gcode"]["verification"]["verified"] is True
+        assert aud["gcode"]["verification"]["unsafe_rapid_moves"] == 0
+        assert aud["gcode"]["verification"]["stroke_count"] == aud["stroke_count"]
+        doc = ezdxf.readfile(exp["dxf_path"])
+        layers = {e.dxf.layer for e in doc.modelspace()}
+        assert "STROKE_ORDER" in layers and "REGISTRATION" in layers
+        hpgl_txt = Path(exp["hpgl_path"]).read_text(encoding="utf-8")
+        assert hpgl_txt.startswith("IN;SP1;")
+        ver = fab.verify_gcode_against_ir(Path(exp["gcode_path"]), ir_taph, machine_profile=prof)
+        assert ver["verified"] is True
+
+    # Also verify Old Norse bindrune single-stroke export
+    exp_runes = fab.export_single_stroke_fabrication(
+        ir_coax,
+        target_width_mm=60.0,
+        machine_profile="plotter_pen",
+        out_dir=fab_out,
+        slug="norse_coax",
+    )
+    assert exp_runes["audit"]["gcode"]["verification"]["verified"] is True
+
+
+def test_v4_0_beta1_plate15_enochian_and_circular_ductus(tmp_path):
+    """v4.0.0-beta.1 (0.12.0) 零 SQLite 空白克隆门禁：Pre-1 护栏 + Plate XV 66 字 + 以诺 21 字母 RTL + 圆弧单线笔序。"""
+    import scripts.ductus_glyphs as dg
+    import scripts.mystic_alphabets_plate15 as p15
+    import scripts.ritual_stroke_ir as ir_mod
+    import scripts.svg_text_outliner as outliner
+
+    # Pre-1: positive finite guard & Mukaf Gvil guard & Hebrew separators
+    for bad in (True, False, 0, -5.0, float("nan"), float("inf")):
+        with pytest.raises(ValueError):
+            dg.layout_hebrew_stam_word("יהוה", cx=100.0, cy=100.0, font_size=bad)
+        with pytest.raises(ValueError):
+            dg.layout_single_stroke_latin("AGLA", x=100.0, y=100.0, font_size=bad)
+    with pytest.raises(ValueError):
+        dg.layout_hebrew_stam_word("יהוה", cx=100.0, cy=100.0, font_size=30.0, letter_spacing_factor=0.60)
+    sep_unit = dg.layout_hebrew_stam_word("יהוה · אדני ✦", cx=200.0, cy=200.0, font_size=24.0)
+    assert len(sep_unit["strokes"]) > 0
+
+    # Plate XV 3 x 22 = 66 unique glyphs; skeleton mystic_stroke precedes ringlet
+    p15_sigs = set()
+    for alpha_name in ("celestial", "malachim", "transitus_fluvii"):
+        for ch in p15.CELESTIAL_22:
+            g = dg.get_mystic_glyph_ductus(alpha_name, ch)
+            assert g["ductus_provenance"] == "traditional_algorithmic"
+            sig = json.dumps({"s": g["strokes"], "r": g["ringlets"]}, sort_keys=True)
+            p15_sigs.add(sig)
+    assert len(p15_sigs) == 66, f"Plate XV expected 66 unique glyphs, got {len(p15_sigs)}"
+
+    mword = dg.layout_mystic_word_ductus("malachim", "א", cx=300.0, cy=300.0, step=22.0, scale=0.8, rtl=True)
+    assert mword["writing_direction"] == "rtl"
+    mroles = [s["stroke_role"] for s in mword["strokes"]]
+    assert "mystic_stroke" in mroles and "ringlet" in mroles
+    assert max(i for i, r in enumerate(mroles) if r == "mystic_stroke") < min(
+        i for i, r in enumerate(mroles) if r == "ringlet"
+    )
+
+    # Enochian 21/21 unique glyphs, default RTL, primary_manuscript_explicit, no Golden Dawn phonetics
+    assert len(dg.ENOCHIAN_21_DUCTUS) == 21
+    en_sigs = set()
+    for letter in dg.ENOCHIAN_21_DUCTUS:
+        eg = dg.get_enochian_ductus(letter)
+        assert eg["ductus_provenance"] == "primary_manuscript_explicit"
+        en_sigs.add(json.dumps(eg["strokes"], sort_keys=True))
+    assert len(en_sigs) == 21
+    eword = dg.layout_enochian_word("OL SONF VORSG", cx=250.0, cy=250.0, font_size=20.0)
+    assert eword["writing_direction"] == "rtl"
+    assert "golden dawn" not in json.dumps(eword, ensure_ascii=False).lower()
+
+    # Hershey 88/88 unique glyphs (including &, |, ·, —)
+    assert len(dg.HERSHEY_SINGLE_LINE) == 88
+    for sym in ("&", "|", "·", "—"):
+        assert sym in dg.HERSHEY_SINGLE_LINE
+
+    # Circular arc layouts: Hebrew CCW logical RTL & Latin CW + CW/CCW validator guard
+    heb_arc = dg.layout_hebrew_stam_arc("יהוה אלהים צבאות", cx=500.0, cy=500.0, radius=320.0, font_size=26.0)
+    lat_arc = dg.layout_single_stroke_latin_arc("ECCE DOMINUS", cx=500.0, cy=500.0, radius=360.0, font_size=22.0)
+    assert heb_arc["writing_direction"] == "counterclockwise"
+    assert lat_arc["writing_direction"] == "clockwise"
+    assert heb_arc.get("arc_center") == [500.0, 500.0]
+    assert lat_arc.get("arc_center") == [500.0, 500.0]
+
+    seq = 1
+    units_clean = []
+    for uid, lbl, scr, raw_u in (
+        ("u_heb_arc", "Hebrew CCW Arc", "hebrew_stam", heb_arc),
+        ("u_lat_arc", "Latin CW Arc", "latin_single_line", lat_arc),
+    ):
+        sts = []
+        for st in raw_u["strokes"]:
+            st_copy = {k: v for k, v in st.items() if k != "char"}
+            st_copy["seq_id"] = seq
+            seq += 1
+            sts.append(st_copy)
+        units_clean.append({
+            "unit_id": uid,
+            "label": lbl,
+            "script": scr,
+            "writing_direction": raw_u["writing_direction"],
+            "unit_tangent_vec": raw_u.get("unit_tangent_vec", [1.0, 0.0]),
+            "arc_center": raw_u["arc_center"],
+            "glyph_centers": raw_u["glyph_centers"],
+            "strokes": sts,
+        })
+
+    prog = {
+        "ir_version": "1.0",
+        "tradition_id": "solomon_clavicula_1889",
+        "entity_id": "test:circular_arc",
+        "order_mode": "physical_fabrication_order",
+        "canvas": {"width": 1000.0, "height": 1000.0, "units": "px"},
+        "semantic_plan": {"intent_or_tokens": ["יהוה", "ECCE DOMINUS"], "canonical_tables": ["solomon_pentacles"], "foreign_keys": ["solomon:mars:06"], "historical_notes": ["Wave 4B circular arc self-test"], "recitation_refs": []},
+        "phases": [
+            {
+                "phase_id": "p1_circular_arcs",
+                "phase_order": 1,
+                "label": "Circular Arcs",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": [],
+                "units": units_clean,
+            }
+        ],
+    }
+    assert ir_mod.validate_stroke_program(prog)["valid"] is True
+
+    # Tamper CW/CCW direction and confirm validator rejects it
+    bad_prog = json.loads(json.dumps(prog))
+    bad_prog["phases"][0]["units"][0]["writing_direction"] = "clockwise"
+    with pytest.raises(ValueError):
+        ir_mod.validate_stroke_program(bad_prog)
+
+    # Backward-compatible logical_emission_order flag on shape_and_outline_arc
+    arc_default = outliner.shape_and_outline_arc("יהוה", script="hebrew", font_size=24.0, cx=500.0, cy=500.0, radius=300.0, rtl=True, logical_emission_order=False)
+    arc_logical = outliner.shape_and_outline_arc("יהוה", script="hebrew", font_size=24.0, cx=500.0, cy=500.0, radius=300.0, rtl=True, logical_emission_order=True)
+    assert arc_default["glyph_count"] == arc_logical["glyph_count"] and arc_logical["glyph_count"] > 0 and arc_logical["d"] != arc_default["d"]
+
+
+def test_v4_0_beta1_solomon_sigillum_behenian_heptarchia_ir_and_gcode(tmp_path):
+    """v4.0.0-beta.1 (0.12.0) 全库闭环门禁：Pre-2/Pre-3 + 所罗门 44/44 + 真神之印双序 + 贝赫尼 15/15 + 七王论 9/9 + G-code 保序审计。"""
+    import sqlite3
+    import mcp_server.server as server
+    from mcp_server.old_norse_runic_renderer import compile_runic_stroke_program
+    import scripts.export_fabrication as fab
+    import scripts.ritual_stroke_ir as ir_mod
+    from scripts.render_solomon_pentacle import compile_solomon_stroke_program
+    from scripts.render_sigillum_dei_svg import compile_sigillum_stroke_program
+    from scripts.render_behenian_star_svg import compile_behenian_stroke_program
+    from scripts.render_heptarchia_svg import compile_heptarchia_stroke_program
+
+    canon_db = ROOT / "dist" / "canon.sqlite"
+    if not canon_db.is_file():
+        pytest.skip("requires verified dist/canon.sqlite")
+
+    # Tool count updated to 25 in v4.0.0
+    assert len(server.ALL_TOOLS) == 25
+
+    # Pre-2: historical_ligature preserve_repeats parity
+    ir_dedup = compile_runic_stroke_program(canon_db, ["sigr", "sigr"], render_mode="historical_ligature", preserve_repeats=False)
+    ir_keep = compile_runic_stroke_program(canon_db, ["sigr", "sigr"], render_mode="historical_ligature", preserve_repeats=True)
+    assert ir_mod.validate_stroke_program(ir_dedup)["valid"] is True
+    assert ir_mod.validate_stroke_program(ir_keep)["valid"] is True
+    assert ir_mod.validate_stroke_program(ir_keep)["stroke_count"] > ir_mod.validate_stroke_program(ir_dedup)["stroke_count"]
+
+    # 1. All 44 Solomon pentacles IR
+    conn = sqlite3.connect(f"file:{canon_db}?mode=ro", uri=True)
+    try:
+        sol_ids = [r[0] for r in conn.execute("SELECT entity_id FROM solomon_pentacles ORDER BY mathers_figure ASC").fetchall()]
+        beh_ids = [r[0] for r in conn.execute("SELECT entity_id FROM behenian_fixed_stars ORDER BY entity_id ASC").fetchall()]
+        hep_ids = [r[0] for r in conn.execute("SELECT entity_id FROM enochian_heptarchia_artifacts ORDER BY entity_id ASC").fetchall()]
+    finally:
+        conn.close()
+    assert len(sol_ids) == 44 and len(beh_ids) == 15 and len(hep_ids) == 9
+
+    for eid in sol_ids:
+        prog = compile_solomon_stroke_program(canon_db, eid)
+        assert ir_mod.validate_stroke_program(prog)["valid"] is True
+
+    # 2. Sigillum Dei dual-order IR & Filiae Lucis +2 step sequence
+    sda_phys = compile_sigillum_stroke_program(canon_db, order_mode="physical_fabrication_order")
+    sda_dict = compile_sigillum_stroke_program(canon_db, order_mode="manuscript_dictation_order")
+    sda_fol30 = compile_sigillum_stroke_program(canon_db, order_mode="physical_fabrication_order", edition_variant="sloane_3188_fol30r", ornament_crosses=False)
+    assert ir_mod.validate_stroke_program(sda_phys)["valid"] is True
+    assert ir_mod.validate_stroke_program(sda_dict)["valid"] is True
+    assert ir_mod.validate_stroke_program(sda_fol30)["valid"] is True
+    assert sda_phys["phases"][-1]["phase_id"] == "reverse_agla_cross_crosslet"
+    assert sda_dict["phases"][0]["phase_id"] == "reverse_agla_cross_crosslet"
+    assert "1582-03-10" in json.dumps(sda_dict["phases"][0], ensure_ascii=False)
+    assert ir_mod.validate_stroke_program(sda_fol30)["stroke_count"] < ir_mod.validate_stroke_program(sda_phys)["stroke_count"]
+
+    # Verify Filiae Lucis exact +2 order
+    fl_phase = next(p for p in sda_phys["phases"] if p["phase_id"] == "obverse_5_heptagram_7_2_and_filiae")
+    fl_unit = next(u for u in fl_phase["units"] if u["unit_id"] == "unit_filiae_lucis_7_2_order")
+    fl_seq = []
+    for st in fl_unit["strokes"]:
+        ref = st.get("recitation_ref", "")
+        if ref and (not fl_seq or fl_seq[-1] != ref):
+            fl_seq.append(ref)
+    assert [r.split(": ", 1)[1] for r in fl_seq] == ["I", "Ih", "Ilr", "Dmal", "Heeoa", "Beigia", "Stimcul"]
+
+    # 3. All 15 Behenian stars IR (no Picatrix prayer ritual)
+    for eid in beh_ids:
+        prog = compile_behenian_stroke_program(canon_db, eid)
+        assert ir_mod.validate_stroke_program(prog)["valid"] is True
+        blob = json.dumps(prog, ensure_ascii=False).lower()
+        assert "picatrix prayer" not in blob
+
+    # 4. All 9 Heptarchia artifacts IR
+    for eid in hep_ids:
+        prog = compile_heptarchia_stroke_program(canon_db, eid)
+        assert ir_mod.validate_stroke_program(prog)["valid"] is True
+
+    # 5. MCP tool wiring (with isolated OUTPUT_SVG_DIR & verified CANON_DB_PATH)
+    orig_out = server.OUTPUT_SVG_DIR
+    orig_db = server.CANON_DB_PATH
+    server.OUTPUT_SVG_DIR = tmp_path / "mcp_svg"
+    server.CANON_DB_PATH = canon_db
+    try:
+        r_sol = server.render_solomon_pentacle_svg("solomon:mars:06", emit_stroke_ir=True)
+        assert Path(r_sol["strokes_ir_path"]).is_file()
+        r_sda = server.query_and_render_enochian(mode="sigillum_dei_aemeth", emit_stroke_ir=True, order_mode="manuscript_dictation_order")
+        assert Path(r_sda["strokes_ir_path"]).is_file() and r_sda["order_mode"] == "manuscript_dictation_order"
+        with pytest.raises(ValueError):
+            server.query_and_render_enochian(mode="watchtower", emit_stroke_ir=True)
+        r_beh = server.render_behenian_star_sigil_svg("picatrix:behenian:01", emit_stroke_ir=True)
+        assert Path(r_beh["strokes_ir_path"]).is_file()
+        r_hep = server.query_and_render_heptarchia(entity_id="enochian:heptarchia:tabula_sancta", render_svg=True, emit_stroke_ir=True)
+        assert Path(r_hep["rendered"]["strokes_ir_path"]).is_file()
+    finally:
+        server.OUTPUT_SVG_DIR = orig_out
+        server.CANON_DB_PATH = orig_db
+
+    # 6. Single-stroke G-code / DXF / HPGL round-trip + Pre-3 tamper verification (3 tamper cases)
+    fab_out = tmp_path / "fab_w4b"
+    sol_ir = compile_solomon_stroke_program(canon_db, "solomon:mars:06")
+    beh_ir = compile_behenian_stroke_program(canon_db, "picatrix:behenian:01")
+    hep_ir = compile_heptarchia_stroke_program(canon_db, "enochian:heptarchia:tabula_sancta")
+    beh_gcode_path = None
+    sda_laser_gcode_path = None
+    for slug, prog, prof in (
+        ("sol_mars6", sol_ir, "plotter_pen"),
+        ("sda_phys", sda_phys, "laser_single_line"),
+        ("beh_01", beh_ir, "plotter_pen"),
+        ("hep_tabula", hep_ir, "cnc_vcarve"),
+    ):
+        exp = fab.export_single_stroke_fabrication(prog, target_width_mm=80.0, machine_profile=prof, out_dir=fab_out, slug=slug)
+        assert exp["audit"]["dxf"]["text_entity_count"] == 0
+        assert exp["audit"]["gcode"]["verification"]["verified"] is True
+        assert Path(exp["hpgl_path"]).read_text(encoding="utf-8").startswith("IN;SP1;")
+        if slug == "beh_01":
+            beh_gcode_path = Path(exp["gcode_path"])
+        elif slug == "sda_phys":
+            sda_laser_gcode_path = Path(exp["gcode_path"])
+
+    # Pre-3 tamper tests (3 cases): swap strokes, drop stroke, reverse stroke blocks
+    gcode_orig = beh_gcode_path.read_text(encoding="utf-8")
+    delim = "; STEP "
+    assert delim in gcode_orig
+    blocks = gcode_orig.split(delim)
+    assert len(blocks) > 4
+    # 1) Swap first two strokes
+    p_swap = fab_out / "tamper_swap.gcode"
+    p_swap.write_text(blocks[0] + delim + delim.join([blocks[2], blocks[1]] + blocks[3:]), encoding="utf-8")
+    with pytest.raises(ValueError):
+        fab.verify_gcode_against_ir(p_swap, beh_ir, target_width_mm=80.0, machine_profile="plotter_pen")
+    # 2) Drop a stroke
+    p_drop = fab_out / "tamper_drop.gcode"
+    p_drop.write_text(blocks[0] + delim + delim.join(blocks[1:-1]), encoding="utf-8")
+    with pytest.raises(ValueError):
+        fab.verify_gcode_against_ir(p_drop, beh_ir, target_width_mm=80.0, machine_profile="plotter_pen")
+    # 3) Reverse stroke order
+    p_rev = fab_out / "tamper_reverse.gcode"
+    p_rev.write_text(blocks[0] + delim + delim.join(list(reversed(blocks[1:]))), encoding="utf-8")
+    with pytest.raises(ValueError):
+        fab.verify_gcode_against_ir(p_rev, beh_ir, target_width_mm=80.0, machine_profile="plotter_pen")
+    # P1-1 unsafe rapid-travel tamper tests (2 cases):
+    # 4) Delete G0 Z5.000 pen-up on plotter_pen -> must raise ValueError
+    assert "G0 Z5.000" in gcode_orig
+    p_nopenup = fab_out / "tamper_no_penup.gcode"
+    p_nopenup.write_text(gcode_orig.replace("G0 Z5.000\n", "", 2), encoding="utf-8")
+    with pytest.raises(ValueError):
+        fab.verify_gcode_against_ir(p_nopenup, beh_ir, target_width_mm=80.0, machine_profile="plotter_pen")
+    # 5) Delete M5 laser-off on laser_single_line -> must raise ValueError
+    laser_orig = sda_laser_gcode_path.read_text(encoding="utf-8")
+    assert "M5" in laser_orig
+    p_nom5 = fab_out / "tamper_no_m5.gcode"
+    p_nom5.write_text(laser_orig.replace("M5\n", "", 2), encoding="utf-8")
+    with pytest.raises(ValueError):
+        fab.verify_gcode_against_ir(p_nom5, sda_phys, target_width_mm=80.0, machine_profile="laser_single_line")
+
+
+def test_v4_0_0_ductus_animation_svg_invariants(tmp_path: Path):
+    """v4.0.0 (1.0.0) 零 SQLite 空白克隆门禁：逐笔书写动画 SVG 恒速弧长、零外链、智能徽章抽稀与参数护栏。"""
+    import re as _re
+    import xml.etree.ElementTree as ET
+    from scripts.render_ductus_animation import render_ductus_animation_svg
+
+    # 1) Small synthetic IR (3 strokes) -> all badges rendered, pathLength="100", @keyframes hermeticStrokeDraw
+    small_ir = {
+        "ir_version": "1.0",
+        "tradition_id": "old_norse_runic",
+        "entity_id": "test:synthetic_ductus:small",
+        "order_mode": "physical_fabrication_order",
+        "canvas": {"width": 400.0, "height": 200.0, "units": "px", "physical_width_mm": 80.0},
+        "semantic_plan": {"intent_or_tokens": ["sigr"], "canonical_tables": ["old_norse_lexicon"], "foreign_keys": ["sigr"], "historical_notes": ["Synthetic ductus test"], "recitation_refs": ["Havamal 144"]},
+        "phases": [{
+            "phase_id": "p1",
+            "phase_order": 1,
+            "label": "Test Phase",
+            "ductus_provenance": "attested_scribal_epigraphic",
+            "recitation_refs": ["Havamal 144"],
+            "units": [{
+                "unit_id": "u1",
+                "label": "Test Unit",
+                "script": "runic",
+                "writing_direction": "ltr",
+                "unit_tangent_vec": [1.0, 0.0],
+                "strokes": [
+                    {"seq_id": 1, "d": "M 40.00 40.00 L 40.00 160.00", "start_pt": [40.0, 40.0], "end_pt": [40.0, 160.0], "stroke_role": "main_stave", "ductus_provenance": "attested_scribal_epigraphic", "note": "stave", "recitation_ref": ""},
+                    {"seq_id": 2, "d": "M 40.00 70.00 L 110.00 40.00", "start_pt": [40.0, 70.0], "end_pt": [110.0, 40.0], "stroke_role": "twig", "ductus_provenance": "attested_scribal_epigraphic", "note": "twig1", "recitation_ref": ""},
+                    {"seq_id": 3, "d": "M 140.00 40.00 Q 190.00 100.00 240.00 40.00", "start_pt": [140.0, 40.0], "end_pt": [240.0, 40.0], "stroke_role": "sigil_segment", "ductus_provenance": "attested_scribal_epigraphic", "note": "curve", "recitation_ref": ""},
+                ],
+            }],
+        }],
+    }
+    out_small = tmp_path / "small.ductus.svg"
+    svg_txt, audit = render_ductus_animation_svg(small_ir, out_path=out_small, theme="parchment")
+    assert out_small.exists()
+    root = ET.fromstring(svg_txt)
+    assert root.tag.endswith("svg")
+    assert "@keyframes hermeticStrokeDraw" in svg_txt
+    assert 'pathLength="100"' in svg_txt
+    assert 'data-stroke-seq="1"' in svg_txt and 'data-stroke-seq="3"' in svg_txt
+    assert audit["stroke_count"] == 3
+    assert audit["badge_count"] == 3
+    assert audit["badges_auto_thinned"] is False
+    assert audit["external_url_count"] == 0
+    assert not _re.search(r"https?://(?!www\.w3\.org/2000/svg\b)", svg_txt)
+
+    # 2) High-stroke synthetic IR (>120 strokes) -> automatic badge thinning
+    many_strokes = [
+        {
+            "seq_id": i,
+            "d": f"M {10 + (i % 20) * 15:.2f} {10 + (i // 20) * 15:.2f} L {20 + (i % 20) * 15:.2f} {20 + (i // 20) * 15:.2f}",
+            "start_pt": [float(10 + (i % 20) * 15), float(10 + (i // 20) * 15)],
+            "end_pt": [float(20 + (i % 20) * 15), float(20 + (i // 20) * 15)],
+            "stroke_role": "geometry_stroke",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": f"synthetic_stroke_{i}",
+            "recitation_ref": "",
+        }
+        for i in range(1, 136)
+    ]
+    big_ir = dict(small_ir)
+    big_ir["entity_id"] = "test:synthetic_ductus:big"
+    big_ir["phases"] = [{
+        "phase_id": "p1", "phase_order": 1, "label": "Many", "ductus_provenance": "traditional_algorithmic", "recitation_refs": [],
+        "units": [{"unit_id": "u1", "label": "Many", "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0], "strokes": many_strokes}],
+    }]
+    _big_svg, big_audit = render_ductus_animation_svg(big_ir, theme="monochrome")
+    assert big_audit["stroke_count"] == 135
+    assert big_audit["badges_auto_thinned"] is True
+    assert big_audit["badge_count"] < 135
+
+    # 3) Parameter guards (bool / NaN / <=0 / invalid theme)
+    for bad_kw in (
+        {"speed_px_per_sec": True},
+        {"speed_px_per_sec": float("nan")},
+        {"speed_px_per_sec": 0.0},
+        {"stroke_gap_sec": -0.1},
+        {"theme": "neon_cyberpunk"},
+    ):
+        with pytest.raises(ValueError):
+            render_ductus_animation_svg(small_ir, **bad_kw)
+
+
+def test_v4_0_0_semantic_compiler_inspector_player_and_25_mcp_tools(tmp_path: Path, monkeypatch):
+    """v4.0.0 (1.0.0) 全库闭环门禁：跨体系语义编译器、69 分片离线笔顺回放器与 25 MCP Tools。"""
+    import hashlib as _hashlib
+    import re as _re
+    from mcp_server import server
+    from mcp_server.semantic_compiler import compile_canonical_semantic_plan
+
+    canon_db = ROOT / "dist" / "canon.sqlite"
+    if not canon_db.exists():
+        if os.getenv("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail(f"REQUIRE_VERIFIED_CANON=1 但未找到 {canon_db}")
+        pytest.skip("工作区未构建 dist/canon.sqlite，跳过 Wave 4C 全库闭环验收")
+
+    # 1) Semantic compiler: hard Picatrix veto + Agrippa intelligence/spirit separation + Old Norse Hávamál 4 stages only
+    sem_marriage = compile_canonical_semantic_plan(
+        canon_db,
+        intent_keywords=["marriage", "love"],
+        preferred_tradition="auto",
+        entity_role_preference="intelligence",
+    )
+    pic = sem_marriage["tradition_plans"]["picatrix_latin_ms"]
+    vetoed_ids = {m["mansion_index"] for m in pic["vetoed_mansions"]}
+    assert 1 in vetoed_ids and 3 in vetoed_ids, f"Expected Mansions #1 & #3 vetoed for marriage, got {vetoed_ids}"
+    agr = sem_marriage["tradition_plans"]["agrippa_1533"]
+    assert agr["entity_role_preference"] == "intelligence"
+    assert len(agr["intelligences"]) >= 1 and len(agr["spirits"]) >= 1
+    assert all(n["role"] == "intelligence" for n in agr["recommended_entities"])
+    norse = sem_marriage["tradition_plans"]["old_norse_runic"]
+    norse_txt = json.dumps(norse, ensure_ascii=False).lower()
+    assert "blóta" not in norse_txt and "sóa" not in norse_txt
+    assert len(sem_marriage["recommended_stroke_ir_calls"]) >= 1
+
+    # 2) Inspector 69 shards + manifest_sha256.json + dual-protocol zero-CDN player
+    inspector_html = ROOT / "dist" / "inspector" / "index.html"
+    strokes_dir = ROOT / "dist" / "inspector" / "strokes"
+    manifest_p = strokes_dir / "manifest_sha256.json"
+    assert inspector_html.exists() and manifest_p.exists()
+    stroke_files = sorted(f.name for f in strokes_dir.iterdir() if f.is_file())
+    assert len(stroke_files) == 139, f"Expected 139 files in dist/inspector/strokes, got {len(stroke_files)}"
+    manifest = json.loads(manifest_p.read_text(encoding="utf-8"))
+    assert manifest["entity_count"] == 69 and manifest["shard_file_count"] == 138
+    for fname, expected_sha in manifest["files"].items():
+        fpath = strokes_dir / fname
+        assert fpath.exists()
+        actual_sha = _hashlib.sha256(fpath.read_bytes()).hexdigest()
+        assert actual_sha == expected_sha, f"Shard hash mismatch: {fname}"
+    html_txt = inspector_html.read_text(encoding="utf-8")
+    assert "window.__HERMETIC_STROKE_CALLBACK__" in html_txt
+    assert "Ritual Ductus Player" in html_txt
+    assert not _re.search(r"https?://(?!www\.w3\.org/2000/svg\b)", html_txt)
+
+    # 3) MCP Server 25 Tools: plan_ritual_from_intent upgrade + Tool #24 + Tool #25
+    monkeypatch.setattr(server, "CANON_DB_PATH", canon_db)
+    monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
+    assert len(server.ALL_TOOLS) == 25
+
+    plan = server.plan_ritual_from_intent(["wealth", "prosperity"], entity_role_preference="intelligence")
+    assert "semantic_compiler_audit" in plan
+    assert "candidates_by_tradition" in plan
+
+    c_sol = server.compile_ritual_stroke_program(entity_id="solomon:saturn:01")
+    assert c_sol["resolved_mode"] == "solomon" and c_sol["total_strokes"] > 0
+    assert Path(c_sol["stroke_ir_path"]).exists()
+
+    r_sda = server.render_ritual_ductus_svg(
+        entity_id="enochian:sigillum_dei_aemeth",
+        order_mode="manuscript_dictation_order",
+        theme="parchment",
+    )
+    assert r_sda["resolved_mode"] == "sigillum_dei"
+    assert r_sda["order_mode"] == "manuscript_dictation_order"
+    assert Path(r_sda["svg_path"]).exists()
+    assert r_sda["zero_external_urls_verified"] is True
+
+    r_runic = server.render_ritual_ductus_svg(verified_lemmas=["sigr", "friðr"], theme="monochrome")
+    assert r_runic["resolved_mode"] == "old_norse_runic"
+    assert Path(r_runic["svg_path"]).exists()
+
+    # Cross-tradition combo guard in Tool #24
+    with pytest.raises(ValueError):
+        server.compile_ritual_stroke_program(entity_id="solomon:saturn:01", verified_lemmas=["sigr"])
+
+
+def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
+    """v4.0.1 (1.0.1) 4 项 P1 跨模块联调反回归门禁：语义编译器→Tool #24/#25、古诺尔斯 render_mode、export_gcode 与图鉴标准 IR CLI 闭环。"""
+    from mcp_server import server
+    from mcp_server.semantic_compiler import compile_canonical_semantic_plan
+    from scripts.ritual_stroke_ir import validate_stroke_program
+
+    canon_db = ROOT / "dist" / "canon.sqlite"
+    if not canon_db.exists():
+        if os.getenv("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail(f"REQUIRE_VERIFIED_CANON=1 但未找到 {canon_db}")
+        pytest.skip("工作区未构建 dist/canon.sqlite，跳过 v4.0.1 P1 跨模块联调验收")
+
+    monkeypatch.setattr(server, "CANON_DB_PATH", canon_db)
+    monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
+    assert len(server.ALL_TOOLS) == 25
+
+    # P1-1: semantic_compiler recommended_stroke_ir_calls -> Tool #24 100% zero-breakage execution
+    plan = compile_canonical_semantic_plan(canon_db, ["wisdom", "protection"])
+    assert plan["compiler_version"] == "v4.0.2"
+    rec_calls = plan["recommended_stroke_ir_calls"]
+    assert len(rec_calls) >= 5
+    for call in rec_calls:
+        res = server.compile_ritual_stroke_program(**call["arguments"])
+        ir_path = Path(res["stroke_ir_path"])
+        assert ir_path.is_file() and ir_path.name.endswith(".strokes.json")
+        validate_stroke_program(json.loads(ir_path.read_text(encoding="utf-8")))
+
+    # Conflicting tradition vs tradition_mode must raise ValueError
+    with pytest.raises(ValueError):
+        server.compile_ritual_stroke_program(
+            tradition="solomon_clavicula_1889",
+            tradition_mode="agrippa_kamea",
+            entity_id="solomon:mars:01",
+        )
+
+    # P1-2: Old Norse render_mode enum parity across all 3 modes
+    runic_paths = set()
+    for rm in ("inscription", "historical_ligature", "coaxial_stave"):
+        r_out = server.compile_ritual_stroke_program(
+            tradition="old_norse_runic",
+            verified_lemmas=["sigr", "friðr"],
+            render_mode=rm,
+        )
+        p_ir = Path(r_out["stroke_ir_path"])
+        assert p_ir.is_file() and p_ir.name.endswith(".strokes.json")
+        validate_stroke_program(json.loads(p_ir.read_text(encoding="utf-8")))
+        runic_paths.add(str(p_ir))
+    assert len(runic_paths) == 3, f"Expected 3 distinct IR paths for 3 render_modes, got {runic_paths}"
+
+    # P1-3: Tool #25 render_ritual_ductus_svg with export_gcode=True + bool guard on target_width_mm
+    taph_res = server.render_ritual_ductus_svg(
+        tradition="agrippa_1533",
+        planet="mercury",
+        canonical_name_or_hebrew="Taphthartharath",
+        animated=True,
+        export_gcode=True,
+        machine_profile="plotter_pen",
+    )
+    assert Path(taph_res["svg_path"]).is_file()
+    fab = taph_res["fabrication"]
+    assert Path(fab["dxf_path"]).is_file()
+    assert Path(fab["gcode_path"]).is_file()
+    assert Path(fab["hpgl_path"]).is_file()
+    assert Path(fab["audit_path"]).is_file()
+    assert fab["audit"]["gcode"]["verification"]["verified"] is True
+
+    with pytest.raises(ValueError):
+        server.render_ritual_ductus_svg(
+            tradition="agrippa_1533",
+            planet="mercury",
+            canonical_name_or_hebrew="Taphthartharath",
+            export_gcode=True,
+            target_width_mm=True,  # type: ignore[arg-type]
+        )
+
+    # P1-4: Inspector shards are standard Ritual Stroke Program IR & directly consumable by animation + fabrication CLIs
+    strokes_dir = ROOT / "dist" / "inspector" / "strokes"
+    for sample_name in (
+        "solomon_mars_06.strokes.json",
+        "enochian_sigillum_dei_aemeth.strokes.json",
+        "picatrix_behenian_01.strokes.json",
+        "enochian_heptarchia_pele_ring.strokes.json",
+    ):
+        sp = strokes_dir / sample_name
+        assert sp.is_file(), f"Missing inspector shard: {sp}"
+        obj = json.loads(sp.read_text(encoding="utf-8"))
+        assert obj["ir_version"] == "1.0"
+        validate_stroke_program(obj)
+
+    mars6_shard = strokes_dir / "solomon_mars_06.strokes.json"
+    cli_svg = tmp_path / "cli_mars6_ductus.svg"
+    r_anim = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "render_ductus_animation.py"), "--strokes-json", str(mars6_shard), "--out-svg", str(cli_svg)],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert r_anim.returncode == 0, r_anim.stderr
+    assert cli_svg.is_file()
+
+    cli_fab1 = tmp_path / "cli_fab_from_shard"
+    r_fab1 = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "export_fabrication.py"), "--fabrication-mode", "single_stroke_ritual", "--strokes-json", str(mars6_shard), "--machine-profile", "plotter_pen", "--out-dir", str(cli_fab1)],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert r_fab1.returncode == 0, r_fab1.stderr
+
+    cli_fab2 = tmp_path / "cli_fab_from_eid"
+    r_fab2 = subprocess.run(
+        [sys.executable, str(ROOT / "scripts" / "export_fabrication.py"), "--fabrication-mode", "single_stroke_ritual", "--entity-id", "solomon:mars:06", "--machine-profile", "plotter_pen", "--out-dir", str(cli_fab2)],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert r_fab2.returncode == 0, r_fab2.stderr
+
+
+def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
+    """v4.0.2 (1.0.2) 最终收口门禁：release/pages 工作流审计 + 真神之印 Ghost 裁剪/笔尖指示器 + 69/69 标准 IR 全量核验。"""
+    import re as _re
+    from scripts.ritual_stroke_ir import validate_stroke_program
+
+    from mcp_server.server import compile_ritual_stroke_program
+
+    solomon = dict(tradition="solomon_clavicula_1889", entity_id="solomon:mars:06")
+    for invalid in (
+        dict(**solomon, verified_lemmas=["sigr"]),
+        dict(tradition="auto", entity_id="solomon:mars:06", planet="mars"),
+        dict(tradition="auto", entity_id="solomon:mars:06", verified_lemmas=[]),
+        dict(tradition="auto", planet="mars"),
+        dict(tradition="agrippa_1533", planet="mars", canonical_name_or_hebrew="Graphiel", verified_lemmas=["sigr"]),
+        dict(tradition="old_norse_runic", verified_lemmas=["sigr"], entity_id="solomon:mars:06"),
+        dict(**solomon, include_full_program="yes"),
+        dict(**solomon, write_ir_json=1),
+        dict(tradition_mode="solomon", entity_id="solomon:mars:06", verified_lemmas=[]),
+    ):
+        with pytest.raises(ValueError):
+            compile_ritual_stroke_program(**invalid)
+    for filename in ("README.md", "README_zh.md"):
+        page = (ROOT / filename).read_text(encoding="utf-8")
+        assert "MCP-25%20tools" in page and "MCP-23%20tools" not in page
+
+    # 1) Static GitHub workflow audit (runs in both blank-clone and full workspace)
+    release_yml = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
+    pages_yml = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+    assert "${prefix}-inspector.zip" in release_yml
+    assert "${prefix}-inspector.html" not in release_yml, "release.yml must not copy standalone index.html without strokes/ shards"
+    assert "assert len(names) == 140" in release_yml
+    assert "render_ductus_animation.py --self-test" in release_yml
+    assert "semantic_compiler.py --self-test" in release_yml
+    assert "build_static_inspector.py --out-html _site/index.html" in pages_yml
+
+    # 2) Inspector HTML Ghost crop + nib dot/arrow + 69/69 standard IR validation
+    inspector_html = ROOT / "dist" / "inspector" / "index.html"
+    strokes_dir = ROOT / "dist" / "inspector" / "strokes"
+    if not inspector_html.exists():
+        if os.getenv("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail(f"REQUIRE_VERIFIED_CANON=1 但未找到 {inspector_html}")
+        return
+
+    html_txt = inspector_html.read_text(encoding="utf-8")
+    assert "vw > cw" in html_txt and "Math.abs(vh - ch) < 1e-3" in html_txt
+    assert "__dp_nib_dot__" in html_txt and "__dp_nib_arrow__" in html_txt
+    assert not _re.search(r"https?://(?!www\.w3\.org/2000/svg\b)", html_txt)
+
+    json_shards = sorted(strokes_dir.glob("*.strokes.json"))
+    assert len(json_shards) == 69, f"Expected 69 standard IR shards, got {len(json_shards)}"
+    for sp in json_shards:
+        prog = json.loads(sp.read_text(encoding="utf-8"))
+        assert prog["ir_version"] == "1.0"
+        validate_stroke_program(prog)
+
+    sda_ir = json.loads((strokes_dir / "enochian_sigillum_dei_aemeth.strokes.json").read_text(encoding="utf-8"))
+    assert float(sda_ir["canvas"]["width"]) == 1160.0 and float(sda_ir["canvas"]["height"]) == 1160.0

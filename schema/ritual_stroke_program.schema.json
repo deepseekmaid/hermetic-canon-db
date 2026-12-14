@@ -1,0 +1,301 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon-db.local/schema/ritual_stroke_program.schema.json",
+  "title": "Ritual Stroke Program Intermediate Representation (IR v1.0)",
+  "description": "Cross-tradition deterministic single-stroke ductus and ritual stroke order IR for classical Western esoteric inscriptions, bindrunes, and planetary sigils.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ir_version",
+    "tradition_id",
+    "entity_id",
+    "order_mode",
+    "canvas",
+    "semantic_plan",
+    "phases"
+  ],
+  "properties": {
+    "ir_version": {
+      "const": "1.0"
+    },
+    "tradition_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "order_mode": {
+      "type": "string",
+      "enum": [
+        "physical_fabrication_order",
+        "manuscript_dictation_order"
+      ]
+    },
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "units"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "units": {
+          "const": "px"
+        },
+        "physical_width_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "semantic_plan": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "intent_or_tokens",
+        "canonical_tables",
+        "foreign_keys",
+        "historical_notes",
+        "recitation_refs"
+      ],
+      "properties": {
+        "intent_or_tokens": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "canonical_tables": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "foreign_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "historical_notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recitation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "phases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/phase"
+      }
+    }
+  },
+  "$defs": {
+    "point2d": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number"
+      }
+    },
+    "ductus_provenance": {
+      "type": "string",
+      "enum": [
+        "primary_manuscript_explicit",
+        "attested_scribal_epigraphic",
+        "traditional_algorithmic"
+      ]
+    },
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phase_id",
+        "phase_order",
+        "label",
+        "ductus_provenance",
+        "recitation_refs",
+        "units"
+      ],
+      "properties": {
+        "phase_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phase_order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ductus_provenance": {
+          "$ref": "#/$defs/ductus_provenance"
+        },
+        "recitation_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "units": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/writing_unit"
+          }
+        }
+      }
+    },
+    "writing_unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "unit_id",
+        "label",
+        "script",
+        "writing_direction",
+        "unit_tangent_vec",
+        "strokes"
+      ],
+      "properties": {
+        "unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "script": {
+          "type": "string",
+          "minLength": 1
+        },
+        "writing_direction": {
+          "type": "string",
+          "enum": [
+            "ltr",
+            "rtl",
+            "boustrophedon",
+            "clockwise",
+            "counterclockwise",
+            "heptagram_7_2",
+            "top_to_bottom"
+          ]
+        },
+        "unit_tangent_vec": {
+          "$ref": "#/$defs/point2d"
+        },
+        "glyph_centers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/point2d"
+          }
+        },
+        "strokes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stroke"
+          }
+        },
+        "arc_center": {
+          "$ref": "#/$defs/point2d"
+        }
+      }
+    },
+    "stroke": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "seq_id",
+        "d",
+        "start_pt",
+        "end_pt",
+        "stroke_role",
+        "ductus_provenance",
+        "note",
+        "recitation_ref"
+      ],
+      "properties": {
+        "seq_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "d": {
+          "type": "string",
+          "minLength": 3
+        },
+        "start_pt": {
+          "$ref": "#/$defs/point2d"
+        },
+        "end_pt": {
+          "$ref": "#/$defs/point2d"
+        },
+        "stroke_role": {
+          "type": "string",
+          "enum": [
+            "main_stave",
+            "twig",
+            "hebrew_horizontal",
+            "hebrew_vertical",
+            "hebrew_diagonal",
+            "latin_stroke",
+            "ringlet",
+            "start_circle",
+            "sigil_segment",
+            "sigil_self_loop",
+            "terminal_bar",
+            "frame_line",
+            "compass_circle",
+            "mystic_stroke",
+            "enochian_stroke",
+            "ribbon_segment",
+            "ornament_cross",
+            "agla_crosslet",
+            "geometry_stroke",
+            "star_character_stroke",
+            "heptarchia_stroke"
+          ]
+        },
+        "ductus_provenance": {
+          "$ref": "#/$defs/ductus_provenance"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recitation_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,4 +1,6 @@
-"""古诺尔斯语闭集词典防幻觉校验 + 新/古弗萨克音位转写与 SVG 石刻输出（v3.8.2 / 0.10.2，支持 outline_text）。"""
+"""古诺尔斯语闭集词典防幻觉校验 + 语义驱动卢恩/合体卢恩渲染与仪轨笔画序 IR（v4.0.2 / 1.0.2）。"""
+from __future__ import annotations
+
 import hashlib
 import json
 import re
@@ -11,6 +13,13 @@ from xml.sax.saxutils import escape
 SCRIPTS_DIR = Path(__file__).resolve().parent.parent / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
+
+from ductus_glyphs import (
+    RUNIC_DUCTUS,
+    get_rune_ductus,
+    rune_has_shared_vertical_stave,
+)
+from ritual_stroke_ir import validate_stroke_program
 
 try:
     from riimut import younger_futhark as _riimut_yf, elder_futhark as _riimut_ef
@@ -26,12 +35,20 @@ YOUNGER_SHORT_TWIG_MAP = {**YOUNGER_LONG_MAP, "a": "ᛆ", "á": "ᛆ", "æ": "�
 ELDER_MAP = {"f": "ᚠ", "u": "ᚢ", "ú": "ᚢ", "þ": "ᚦ", "ð": "ᚦ", "a": "ᚨ", "á": "ᚨ", "r": "ᚱ", "k": "ᚲ", "c": "ᚲ", "g": "ᚷ", "w": "ᚹ", "v": "ᚹ", "h": "ᚺ", "n": "ᚾ", "i": "ᛁ", "í": "ᛁ", "j": "ᛃ", "p": "ᛈ", "z": "ᛉ", "x": "ᚲᛋ", "s": "ᛋ", "t": "ᛏ", "b": "ᛒ", "e": "ᛖ", "é": "ᛖ", "m": "ᛗ", "l": "ᛚ", "ŋ": "ᛜ", "d": "ᛞ", "o": "ᛟ", "ó": "ᛟ", "œ": "ᛟ", "y": "ᚢ", "ý": "ᚢ", "æ": "ᚨ", "ø": "ᛟ", "ö": "ᛟ", "ǫ": "ᚨ"}
 
 VALID_FUTHARK_VARIANTS = {"younger_long_branch", "younger_short_twig", "elder_futhark"}
+VALID_LIGATURE_MODES = {"coaxial_stave", "historical_ligature"}
+VALID_RENDER_MODES = {"inscription", "historical_ligature", "coaxial_stave"}
+VALID_TWIG_DUCTUS_MODES = {"converging_downcut", "outward_branch"}
+VALID_WRITING_DIRECTIONS = {"ltr", "rtl", "boustrophedon"}
 
 
-def transliterate_old_norse(phrase: str, variant: str = "younger_long_branch") -> tuple[str, str]:
+def transliterate_old_norse(
+    phrase: str,
+    variant: str = "younger_long_branch",
+    preserve_repeats: bool = False,
+) -> tuple[str, str]:
     if variant not in VALID_FUTHARK_VARIANTS:
         raise ValueError(f"非法卢恩变体: {variant!r}（允许: {sorted(VALID_FUTHARK_VARIANTS)}）")
-    if HAS_RIIMUT and _riimut_yf is not None and _riimut_ef is not None:
+    if not preserve_repeats and HAS_RIIMUT and _riimut_yf is not None and _riimut_ef is not None:
         try:
             if variant == "younger_long_branch":
                 return _riimut_yf.letters_to_runes(phrase, _riimut_yf.Variant.LONG_BRANCH), "riimut (younger_long_branch)"
@@ -48,10 +65,140 @@ def transliterate_old_norse(phrase: str, variant: str = "younger_long_branch") -
         for idx, ch in enumerate(word):
             r_ch = final_yr if (final_yr and ch == "r" and idx == len(word) - 1 and len(word) > 1 and word[idx - 1] not in DENTAL_CONSONANTS) else mapping.get(ch, "")
             for glyph in r_ch:
-                if not runes or runes[-1] != glyph:
+                if preserve_repeats or not runes or runes[-1] != glyph:
                     runes.append(glyph)
         out_words.append("".join(runes))
-    return " ᛬ ".join(out_words), f"builtin_phonemic ({variant})"
+    mode_tag = "builtin_phonemic_preserve_repeats" if preserve_repeats else "builtin_phonemic"
+    return " ᛬ ".join(out_words), f"{mode_tag} ({variant})"
+
+
+def _lookup_verified_lemmas(sqlite_path: Path, lemmas: list[str]) -> list[dict[str, Any]]:
+    if not lemmas:
+        raise ValueError("必须提供至少一个古诺尔斯词元。")
+    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    verified, missing = [], []
+    try:
+        for w in lemmas:
+            row = conn.execute(
+                "SELECT lemma, pos, raw_definition_text, witness_id FROM old_norse_lexicon WHERE lemma_lower = ? LIMIT 1",
+                (w.strip().lower(),),
+            ).fetchone()
+            if not row:
+                missing.append(w)
+            else:
+                verified.append({"lemma": row[0], "pos": row[1], "definition": row[2], "witness_id": row[3]})
+    finally:
+        conn.close()
+    if missing:
+        raise ValueError(f"[闭集词典门禁拦截] 以下词汇未收录于 Zoëga 1910: {missing}")
+    return verified
+
+
+def collect_runic_semantic_context(
+    sqlite_path: Path,
+    verified_lemmas: list[dict[str, Any]],
+    rune_text: str,
+) -> dict[str, Any]:
+    """Query old_norse_rune_poems and old_norse_runic_inscriptions to ground semantic & epigraphic context."""
+    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    poem_matches: list[dict[str, Any]] = []
+    epigraphic_parallels: list[dict[str, Any]] = []
+    try:
+        tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+        unique_runes = list(dict.fromkeys(ch for ch in rune_text if ch in RUNIC_DUCTUS and ch != "᛬"))
+        if "old_norse_rune_poems" in tables and unique_runes:
+            placeholders = ",".join("?" for _ in unique_runes)
+            rows = conn.execute(
+                f"SELECT entity_id, poem_tradition, stanza_order, rune_char, rune_name, original_text, english_translation, witness_id, locator "
+                f"FROM old_norse_rune_poems WHERE rune_char IN ({placeholders}) ORDER BY poem_tradition, stanza_order",
+                unique_runes,
+            ).fetchall()
+            for r in rows:
+                poem_matches.append(
+                    {
+                        "entity_id": r[0],
+                        "poem_tradition": r[1],
+                        "stanza_order": r[2],
+                        "rune_char": r[3],
+                        "rune_name": r[4],
+                        "original_text": r[5],
+                        "english_translation": r[6],
+                        "witness_id": r[7],
+                        "locator": r[8],
+                    }
+                )
+
+        if "old_norse_runic_inscriptions" in tables:
+            seen_signa: set[str] = set()
+            # 1. FTS5 search by lemma tokens if available
+            if "old_norse_inscriptions_fts" in tables:
+                tokens = [re.sub(r"[^\w]+", "", v["lemma"], flags=re.UNICODE) for v in verified_lemmas]
+                tokens = [t for t in tokens if len(t) >= 2]
+                if tokens:
+                    q_fts = " OR ".join(f'"{t}"' for t in tokens[:6])
+                    try:
+                        fts_rows = conn.execute(
+                            "SELECT i.signum, i.region, i.period, i.transliteration, i.old_norse_normalized, "
+                            "i.english_translation, i.carving_category, i.witness_id "
+                            "FROM old_norse_inscriptions_fts f "
+                            "JOIN old_norse_runic_inscriptions i ON i.signum = f.signum "
+                            "WHERE old_norse_inscriptions_fts MATCH ? LIMIT 6",
+                            (q_fts,),
+                        ).fetchall()
+                        for r in fts_rows:
+                            if r[0] not in seen_signa:
+                                seen_signa.add(r[0])
+                                epigraphic_parallels.append(
+                                    {
+                                        "signum": r[0],
+                                        "region": r[1],
+                                        "period": r[2],
+                                        "transliteration": r[3],
+                                        "old_norse_normalized": r[4],
+                                        "english_translation": r[5],
+                                        "carving_category": r[6],
+                                        "witness_id": r[7],
+                                        "match_reason": "lemma_fts",
+                                    }
+                                )
+                    except sqlite3.OperationalError:
+                        pass
+
+            # 2. Historical ligature ('^') attested parallels
+            if len(epigraphic_parallels) < 5:
+                lig_rows = conn.execute(
+                    "SELECT signum, region, period, transliteration, old_norse_normalized, "
+                    "english_translation, carving_category, witness_id "
+                    "FROM old_norse_runic_inscriptions WHERE transliteration LIKE '%^%' LIMIT 5"
+                ).fetchall()
+                for r in lig_rows:
+                    if r[0] not in seen_signa:
+                        seen_signa.add(r[0])
+                        epigraphic_parallels.append(
+                            {
+                                "signum": r[0],
+                                "region": r[1],
+                                "period": r[2],
+                                "transliteration": r[3],
+                                "old_norse_normalized": r[4],
+                                "english_translation": r[5],
+                                "carving_category": r[6],
+                                "witness_id": r[7],
+                                "match_reason": "historical_bindrune_ligature_attested",
+                            }
+                        )
+    finally:
+        conn.close()
+
+    return {
+        "rune_poems": poem_matches,
+        "epigraphic_parallels": epigraphic_parallels,
+        "havamal_144_carving_verbs": ["ráða", "rísta", "fá", "freista"],
+        "excluded_sacrificial_verbs_note": (
+            "Per Hávamál 144, only the first four runic-carving verbs (ráða, rísta, fá, freista) "
+            "apply to inscription crafting; the latter sacrificial verbs belong to separate cultic rites and are excluded."
+        ),
+    }
 
 
 def _emit_runic_text(
@@ -89,33 +236,448 @@ def _emit_runic_text(
     return f'  <text x="{x:.1f}" y="{y:.1f}"{aa} font-family="{ff}" font-size="{font_size}"{wa}{ls} fill="{fill}">{escape(text)}</text>'
 
 
+def compile_runic_stroke_program(
+    sqlite_path: Path,
+    lemmas: list[str],
+    futhark_variant: str = "younger_long_branch",
+    render_mode: str = "historical_ligature",
+    writing_direction: str = "ltr",
+    twig_ductus_mode: str = "converging_downcut",
+    preserve_repeats: bool = True,
+) -> dict[str, Any]:
+    """Compile a validated Ritual Stroke Program IR for Old Norse runic inscriptions or bindrunes."""
+    if futhark_variant not in VALID_FUTHARK_VARIANTS:
+        raise ValueError(f"非法卢恩变体: {futhark_variant!r}")
+    if render_mode not in VALID_RENDER_MODES:
+        raise ValueError(f"非法卢恩构图模式: {render_mode!r}（允许: {sorted(VALID_RENDER_MODES)}）")
+    if writing_direction not in VALID_WRITING_DIRECTIONS:
+        raise ValueError(f"非法书写方向: {writing_direction!r}（允许: {sorted(VALID_WRITING_DIRECTIONS)}）")
+    if twig_ductus_mode not in VALID_TWIG_DUCTUS_MODES:
+        raise ValueError(f"非法支干刀向模式: {twig_ductus_mode!r}（允许: {sorted(VALID_TWIG_DUCTUS_MODES)}）")
+
+    verified = _lookup_verified_lemmas(sqlite_path, lemmas)
+    phrase = " ".join(v["lemma"] for v in verified)
+    rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant, preserve_repeats=preserve_repeats)
+    semantic_ctx = collect_runic_semantic_context(sqlite_path, verified, rune_text)
+
+    rune_seq = [ch for ch in rune_text if ch in RUNIC_DUCTUS]
+    if not rune_seq:
+        raise ValueError(f"转写结果未包含可单线刻写的卢恩符文: {rune_text!r}")
+
+    poem_by_rune: dict[str, str] = {}
+    for pm in semantic_ctx["rune_poems"]:
+        poem_by_rune.setdefault(pm["rune_char"], f"{pm['rune_name']} ({pm['entity_id']})")
+
+    strokes_seq_counter = 0
+
+    def _next_seq() -> int:
+        nonlocal strokes_seq_counter
+        strokes_seq_counter += 1
+        return strokes_seq_counter
+
+    units: list[dict[str, Any]] = []
+    canvas_w = 800.0
+    canvas_h = 400.0
+
+    if render_mode == "coaxial_stave":
+        canvas_w, canvas_h = 600.0, 720.0
+        constituent: list[str] = []
+        for ch in rune_seq:
+            if ch == "᛬":
+                continue
+            if preserve_repeats or ch not in constituent:
+                constituent.append(ch)
+        if not constituent:
+            raise ValueError(f"合体卢恩未命中有效符文: {rune_text!r}")
+
+        cx, cy_top, cy_bot = 300.0, 90.0, 630.0
+        stave_h = cy_bot - cy_top
+        stave_strokes: list[dict[str, Any]] = [
+            {
+                "seq_id": _next_seq(),
+                "d": f"M {cx:.3f} {cy_top:.3f} L {cx:.3f} {cy_bot:.3f}",
+                "start_pt": [cx, cy_top],
+                "end_pt": [cx, cy_bot],
+                "stroke_role": "main_stave",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "note": f"Shared coaxial master stave top-to-bottom ({len(constituent)} runes)",
+                "recitation_ref": "Hávamál 144: rísta",
+            }
+        ]
+        n = len(constituent)
+        slot_h = min(170.0, (stave_h - 40.0) / max(1, n))
+        slot_w = slot_h * 0.92
+        glyph_centers: list[list[float]] = []
+
+        for idx, rch in enumerate(constituent):
+            slot_cy = (cy_top + cy_bot) * 0.5 if n == 1 else (cy_top + 40.0 + slot_h * 0.5 + idx * ((stave_h - 80.0 - slot_h) / max(1, n - 1)))
+            glyph_centers.append([round(cx, 3), round(slot_cy, 3)])
+            duct = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=False)
+            # Align primary stave x to cx if single vertical stave
+            stave_x_norm = duct["main_staves"][0][0][0] if len(duct["main_staves"]) == 1 else 0.50
+            for t_idx, (p0, p1) in enumerate(duct["twigs"], start=1):
+                x0 = round(cx + (p0[0] - stave_x_norm) * slot_w, 3)
+                y0 = round(slot_cy + (p0[1] - 0.5) * slot_h, 3)
+                x1 = round(cx + (p1[0] - stave_x_norm) * slot_w, 3)
+                y1 = round(slot_cy + (p1[1] - 0.5) * slot_h, 3)
+                stave_strokes.append(
+                    {
+                        "seq_id": _next_seq(),
+                        "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                        "start_pt": [x0, y0],
+                        "end_pt": [x1, y1],
+                        "stroke_role": "twig",
+                        "ductus_provenance": "attested_scribal_epigraphic",
+                        "note": f"Coaxial slot #{idx+1} rune {rch} ({duct['name']}) twig {t_idx} [{twig_ductus_mode}]",
+                        "recitation_ref": poem_by_rune.get(rch),
+                    }
+                )
+            # For two-stave Elder runes (e.g. ᚺ, ᛖ, ᛗ, ᛞ), also carve secondary flanking staves top-to-bottom
+            if len(duct["main_staves"]) > 1:
+                for ms_idx, (p0, p1) in enumerate(duct["main_staves"], start=1):
+                    x0 = round(cx + (p0[0] - 0.50) * slot_w, 3)
+                    y0 = round(slot_cy + (p0[1] - 0.5) * slot_h, 3)
+                    x1 = round(cx + (p1[0] - 0.50) * slot_w, 3)
+                    y1 = round(slot_cy + (p1[1] - 0.5) * slot_h, 3)
+                    stave_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "main_stave",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Coaxial slot #{idx+1} rune {rch} secondary stave {ms_idx}",
+                            "recitation_ref": poem_by_rune.get(rch),
+                        }
+                    )
+
+        units.append(
+            {
+                "unit_id": "unit_coaxial_bindrune",
+                "label": f"Coaxial Bindrune ({futhark_variant}): {phrase}",
+                "script": "runic",
+                "writing_direction": "top_to_bottom",
+                "unit_tangent_vec": [0.0, 1.0],
+                "glyph_centers": glyph_centers,
+                "strokes": stave_strokes,
+            }
+        )
+
+    elif render_mode == "historical_ligature":
+        # MacLeod 2002 historical ligature model: pair adjacent single-stave runes on a shared vertical stave
+        lig_seq: list[str] = []
+        for ch in rune_seq:
+            if ch == "᛬":
+                continue
+            if preserve_repeats or ch not in lig_seq:
+                lig_seq.append(ch)
+        if not lig_seq:
+            raise ValueError(f"历史合体卢恩未命中有效符文: {rune_text!r}")
+        groups: list[tuple[str, ...]] = []
+        i = 0
+        while i < len(lig_seq):
+            ch = lig_seq[i]
+            if (
+                i + 1 < len(lig_seq)
+                and rune_has_shared_vertical_stave(ch)
+                and rune_has_shared_vertical_stave(lig_seq[i + 1])
+            ):
+                groups.append((ch, lig_seq[i + 1]))
+                i += 2
+            else:
+                groups.append((ch,))
+                i += 1
+
+        cell_w, cell_h = 88.0, 130.0
+        margin_x, top_y = 70.0, 135.0
+        canvas_w = max(540.0, margin_x * 2 + len(groups) * cell_w)
+        canvas_h = 400.0
+        mirror_line = writing_direction == "rtl"
+        unit_strokes: list[dict[str, Any]] = []
+        glyph_centers = []
+
+        for g_idx, grp in enumerate(groups):
+            if mirror_line:
+                gx = canvas_w - margin_x - (g_idx + 0.5) * cell_w
+            else:
+                gx = margin_x + (g_idx + 0.5) * cell_w
+            gy = top_y + cell_h * 0.5
+            glyph_centers.append([round(gx, 3), round(gy, 3)])
+
+            if len(grp) == 2:
+                r_a, r_b = grp
+                # 1. Shared vertical main stave top-to-bottom
+                st_y0 = round(top_y + 0.08 * cell_h, 3)
+                st_y1 = round(top_y + 0.92 * cell_h, 3)
+                unit_strokes.append(
+                    {
+                        "seq_id": _next_seq(),
+                        "d": f"M {gx:.3f} {st_y0:.3f} L {gx:.3f} {st_y1:.3f}",
+                        "start_pt": [round(gx, 3), st_y0],
+                        "end_pt": [round(gx, 3), st_y1],
+                        "stroke_role": "main_stave",
+                        "ductus_provenance": "attested_scribal_epigraphic",
+                        "note": f"Historical ligature {r_a}^{r_b} shared vertical stave (MacLeod 2002)",
+                        "recitation_ref": poem_by_rune.get(r_a),
+                    }
+                )
+                # 2. First rune twigs (mirrored left if needed so pair stays legible)
+                duct_a = get_rune_ductus(r_a, twig_ductus_mode=twig_ductus_mode, mirror_x=(not mirror_line))
+                stave_xa = duct_a["main_staves"][0][0][0]
+                for t_idx, (p0, p1) in enumerate(duct_a["twigs"], start=1):
+                    x0 = round(gx + (p0[0] - stave_xa) * cell_w * 0.85, 3)
+                    y0 = round(top_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - stave_xa) * cell_w * 0.85, 3)
+                    y1 = round(top_y + p1[1] * cell_h, 3)
+                    unit_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "twig",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Ligature {r_a}^{r_b} first rune {r_a} twig {t_idx} [{twig_ductus_mode}]",
+                            "recitation_ref": poem_by_rune.get(r_a),
+                        }
+                    )
+                # 3. Second rune twigs (standard right-side orientation)
+                duct_b = get_rune_ductus(r_b, twig_ductus_mode=twig_ductus_mode, mirror_x=mirror_line)
+                stave_xb = duct_b["main_staves"][0][0][0]
+                for t_idx, (p0, p1) in enumerate(duct_b["twigs"], start=1):
+                    x0 = round(gx + (p0[0] - stave_xb) * cell_w * 0.85, 3)
+                    y0 = round(top_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - stave_xb) * cell_w * 0.85, 3)
+                    y1 = round(top_y + p1[1] * cell_h, 3)
+                    unit_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "twig",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Ligature {r_a}^{r_b} second rune {r_b} twig {t_idx} [{twig_ductus_mode}]",
+                            "recitation_ref": poem_by_rune.get(r_b),
+                        }
+                    )
+            else:
+                rch = grp[0]
+                duct = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=mirror_line)
+                for s_idx, (p0, p1) in enumerate(duct["main_staves"], start=1):
+                    x0 = round(gx + (p0[0] - 0.5) * cell_w * 0.85, 3)
+                    y0 = round(top_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - 0.5) * cell_w * 0.85, 3)
+                    y1 = round(top_y + p1[1] * cell_h, 3)
+                    unit_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "main_stave",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Standalone rune {rch} ({duct['name']}) stave {s_idx}",
+                            "recitation_ref": poem_by_rune.get(rch),
+                        }
+                    )
+                for t_idx, (p0, p1) in enumerate(duct["twigs"], start=1):
+                    x0 = round(gx + (p0[0] - 0.5) * cell_w * 0.85, 3)
+                    y0 = round(top_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - 0.5) * cell_w * 0.85, 3)
+                    y1 = round(top_y + p1[1] * cell_h, 3)
+                    unit_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "twig",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Standalone rune {rch} ({duct['name']}) twig {t_idx} [{twig_ductus_mode}]",
+                            "recitation_ref": poem_by_rune.get(rch),
+                        }
+                    )
+
+        units.append(
+            {
+                "unit_id": "unit_historical_ligature",
+                "label": f"Historical Ligature ({futhark_variant}, {writing_direction}): {phrase}",
+                "script": "runic",
+                "writing_direction": writing_direction if writing_direction in ("ltr", "rtl") else "ltr",
+                "unit_tangent_vec": [1.0, 0.0],
+                "glyph_centers": glyph_centers,
+                "strokes": unit_strokes,
+            }
+        )
+
+    else:
+        # render_mode == "inscription": supports ltr, rtl, and boustrophedon (multi-line alternating)
+        cell_w, cell_h = 72.0, 118.0
+        margin_x, top_y = 60.0, 70.0
+        if writing_direction == "boustrophedon":
+            per_line = max(2, min(6, (len(rune_seq) + 1) // 2))
+            lines_runes = [rune_seq[k : k + per_line] for k in range(0, len(rune_seq), per_line)]
+        else:
+            lines_runes = [rune_seq]
+
+        max_cols = max(len(ln) for ln in lines_runes)
+        canvas_w = max(500.0, margin_x * 2 + max_cols * cell_w)
+        canvas_h = max(280.0, top_y * 2 + len(lines_runes) * (cell_h + 36.0))
+
+        for line_idx, line_chars in enumerate(lines_runes):
+            line_is_rtl = (writing_direction == "rtl") or (writing_direction == "boustrophedon" and line_idx % 2 == 1)
+            line_dir = "rtl" if line_is_rtl else "ltr"
+            line_y = top_y + line_idx * (cell_h + 36.0)
+            line_strokes: list[dict[str, Any]] = []
+            line_centers: list[list[float]] = []
+
+            for c_idx, rch in enumerate(line_chars):
+                if line_is_rtl:
+                    gx = canvas_w - margin_x - (c_idx + 0.5) * cell_w
+                else:
+                    gx = margin_x + (c_idx + 0.5) * cell_w
+                gy = line_y + cell_h * 0.5
+                line_centers.append([round(gx, 3), round(gy, 3)])
+                duct = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=line_is_rtl)
+                for s_idx, (p0, p1) in enumerate(duct["main_staves"], start=1):
+                    x0 = round(gx + (p0[0] - 0.5) * cell_w * 0.85, 3)
+                    y0 = round(line_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - 0.5) * cell_w * 0.85, 3)
+                    y1 = round(line_y + p1[1] * cell_h, 3)
+                    line_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "main_stave",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Line {line_idx+1} ({line_dir}) rune {rch} ({duct['name']}) stave {s_idx}",
+                            "recitation_ref": poem_by_rune.get(rch),
+                        }
+                    )
+                for t_idx, (p0, p1) in enumerate(duct["twigs"], start=1):
+                    x0 = round(gx + (p0[0] - 0.5) * cell_w * 0.85, 3)
+                    y0 = round(line_y + p0[1] * cell_h, 3)
+                    x1 = round(gx + (p1[0] - 0.5) * cell_w * 0.85, 3)
+                    y1 = round(line_y + p1[1] * cell_h, 3)
+                    line_strokes.append(
+                        {
+                            "seq_id": _next_seq(),
+                            "d": f"M {x0:.3f} {y0:.3f} L {x1:.3f} {y1:.3f}",
+                            "start_pt": [x0, y0],
+                            "end_pt": [x1, y1],
+                            "stroke_role": "twig",
+                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "note": f"Line {line_idx+1} ({line_dir}) rune {rch} ({duct['name']}) twig {t_idx} [{twig_ductus_mode}]",
+                            "recitation_ref": poem_by_rune.get(rch),
+                        }
+                    )
+
+            units.append(
+                {
+                    "unit_id": f"unit_inscription_line_{line_idx+1}",
+                    "label": f"Inscription line {line_idx+1} ({line_dir}, mirror_x={line_is_rtl})",
+                    "script": "runic",
+                    "writing_direction": line_dir,
+                    "unit_tangent_vec": [1.0, 0.0],
+                    "glyph_centers": line_centers,
+                    "strokes": line_strokes,
+                }
+            )
+
+    slug = re.sub(r"[^a-z0-9_]+", "_", phrase.lower()).strip("_")[:28] or "runes"
+    poem_fks = [pm["entity_id"] for pm in semantic_ctx["rune_poems"][:16]]
+    epig_fks = [ep["signum"] for ep in semantic_ctx["epigraphic_parallels"][:8]]
+
+    program: dict[str, Any] = {
+        "ir_version": "1.0",
+        "tradition_id": "old_norse_runic",
+        "entity_id": f"old_norse:{render_mode}:{futhark_variant}:{slug}",
+        "order_mode": "physical_fabrication_order",
+        "canvas": {
+            "width": round(canvas_w, 2),
+            "height": round(canvas_h, 2),
+            "units": "px",
+            "physical_width_mm": 80.0,
+        },
+        "semantic_plan": {
+            "intent_or_tokens": [v["lemma"] for v in verified],
+            "canonical_tables": ["old_norse_lexicon", "old_norse_rune_poems", "old_norse_runic_inscriptions"],
+            "foreign_keys": poem_fks + epig_fks,
+            "historical_notes": [
+                f"Transliteration ({engine_used}): {rune_text}",
+                f"Render mode={render_mode}, writing_direction={writing_direction}, twig_ductus_mode={twig_ductus_mode}, preserve_repeats={preserve_repeats}.",
+                semantic_ctx["excluded_sacrificial_verbs_note"],
+            ],
+            "recitation_refs": [
+                "Hávamál 144 (carving verbs only: ráða → rísta → fá → freista)",
+                *[f"{pm['poem_tradition']} {pm['rune_name']} ({pm['rune_char']})" for pm in semantic_ctx["rune_poems"][:6]],
+            ],
+            "verified_lemmas": verified,
+            "rune_text": rune_text,
+            "rune_poems": semantic_ctx["rune_poems"],
+            "epigraphic_parallels": semantic_ctx["epigraphic_parallels"],
+        },
+        "phases": [
+            {
+                "phase_id": "1_rada_semantic_selection",
+                "phase_order": 1,
+                "label": "Ráða — Semantic & Lexical Selection (Zoëga 1910 + Rune Poems)",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "recitation_refs": ["Hávamál 144: veiztu hvé ráða skal"],
+                "units": [],
+            },
+            {
+                "phase_id": "2_rista_carving",
+                "phase_order": 2,
+                "label": f"Rísta — Single-Line Runic Carving ({render_mode}, {twig_ductus_mode})",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "recitation_refs": ["Hávamál 144: veiztu hvé rísta skal"],
+                "units": units,
+            },
+            {
+                "phase_id": "3_fa_coloring_guide",
+                "phase_order": 3,
+                "label": "Fá — Pigment / Reddening Guide along Carved Grooves",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "recitation_refs": ["Hávamál 144: veiztu hvé fá skal"],
+                "units": [],
+            },
+            {
+                "phase_id": "4_freista_recitation_verification",
+                "phase_order": 4,
+                "label": "Freista — Vocal Naming & Verification",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "recitation_refs": ["Hávamál 144: veiztu hvé freista skal"],
+                "units": [],
+            },
+        ],
+    }
+
+    validate_stroke_program(program)
+    return program
+
+
 def verify_and_render_runes(
     sqlite_path: Path,
     lemmas: list[str],
     out_dir: Path,
-    futhark_variant="younger_long_branch",
+    futhark_variant: str = "younger_long_branch",
     outline_text: bool = False,
     filename_suffix: str = "",
+    writing_direction: str = "ltr",
+    twig_ductus_mode: str = "converging_downcut",
+    preserve_repeats: bool = False,
+    emit_stroke_ir: bool = False,
 ) -> dict[str, Any]:
     if futhark_variant not in VALID_FUTHARK_VARIANTS:
         raise ValueError(f"非法卢恩变体: {futhark_variant!r}")
-    if not lemmas:
-        raise ValueError("必须提供至少一个古诺尔斯词元。")
-    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
-    verified, missing = [], []
-    try:
-        for w in lemmas:
-            row = conn.execute("SELECT lemma, pos, raw_definition_text, witness_id FROM old_norse_lexicon WHERE lemma_lower = ? LIMIT 1", (w.strip().lower(),)).fetchone()
-            if not row:
-                missing.append(w)
-            else:
-                verified.append({"lemma": row[0], "pos": row[1], "definition": row[2], "witness_id": row[3]})
-    finally:
-        conn.close()
-    if missing:
-        raise ValueError(f"[闭集词典门禁拦截] 以下词汇未收录于 Zoëga 1910: {missing}")
+    verified = _lookup_verified_lemmas(sqlite_path, lemmas)
     phrase = " ".join(v["lemma"] for v in verified)
-    rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant)
+    rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant, preserve_repeats=preserve_repeats)
     svg_w, svg_h = max(860, 140 + len(rune_text) * 44), 340 + len(verified) * 20
     els = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{svg_w}" height="{svg_h}" viewBox="0 0 {svg_w} {svg_h}" data-text-mode="{"outlined" if outline_text else "text"}">',
@@ -136,14 +698,15 @@ def verify_and_render_runes(
     slug = re.sub(r"[^a-z0-9_]+", "_", phrase.lower()).strip("_")[:32] or "runes"
     h8 = hashlib.sha256(f"{futhark_variant}|{phrase}".encode("utf-8")).hexdigest()[:8]
     svg_text = "\n".join(els)
-    svg_path, audit_path = out_dir / f"runes_{futhark_variant}_{slug}_{h8}{filename_suffix}.svg", out_dir / f"runes_{futhark_variant}_{slug}_{h8}{filename_suffix}.audit.json"
+    stem = f"runes_{futhark_variant}_{slug}_{h8}{filename_suffix}"
+    svg_path, audit_path = out_dir / f"{stem}.svg", out_dir / f"{stem}.audit.json"
     svg_path.write_text(svg_text, encoding="utf-8", newline="\n")
     font_manifest_sha = None
     if outline_text:
         from svg_text_outliner import get_font_manifest_sha256
 
         font_manifest_sha = get_font_manifest_sha256()
-    audit = {
+    audit: dict[str, Any] = {
         "tradition_id": "old_norse_runic",
         "witness_id": verified[0]["witness_id"],
         "futhark_variant": futhark_variant,
@@ -156,60 +719,27 @@ def verify_and_render_runes(
         "text_element_count": svg_text.count("<text") + svg_text.count("<textPath"),
         "svg_path": str(svg_path),
     }
+    res: dict[str, Any] = {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    if emit_stroke_ir:
+        prog = compile_runic_stroke_program(
+            sqlite_path,
+            lemmas,
+            futhark_variant=futhark_variant,
+            render_mode="inscription",
+            writing_direction=writing_direction,
+            twig_ductus_mode=twig_ductus_mode,
+            preserve_repeats=preserve_repeats,
+        )
+        ir_path = out_dir / f"{stem}.strokes.json"
+        ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        audit["strokes_ir_path"] = str(ir_path)
+        res["strokes_ir_path"] = str(ir_path)
+        res["semantic_context"] = {
+            "rune_poems": prog["semantic_plan"]["rune_poems"],
+            "epigraphic_parallels": prog["semantic_plan"]["epigraphic_parallels"],
+        }
     audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
-    return {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
-
-
-# =============================================================================
-# Wave 2: Deterministic Coaxial Bindrune (Samstafir) Geometric Vector Renderer
-# =============================================================================
-# Normalized branch primitives relative to a local vertical slot centered at (0, cy)
-# with half-height h (on the shared master stave x = 0, y in [-0.78, +0.78]).
-# Each rune maps to a list of ("line", x1, y1_rel, x2, y2_rel) or ("path", d_template)
-# where y_rel in [-1, 1] is scaled by slot_half_h and shifted by slot_cy.
-
-RUNE_COAXIAL_TWIGS: dict[str, list[tuple]] = {
-    # --- Younger Futhark (16) + Elder Futhark (24) geometric branches ---
-    "ᚠ": [("line", 0.0, -0.30, 0.44, -0.85), ("line", 0.0, 0.25, 0.40, -0.28)],            # Fehu / Fé
-    "ᚢ": [("line", 0.0, -0.80, 0.36, -0.35), ("line", 0.36, -0.35, 0.36, 0.80)],          # Uruz / Úr
-    "ᚦ": [("line", 0.0, -0.45, 0.42, 0.0), ("line", 0.42, 0.0, 0.0, 0.45)],               # Thurisaz / Þurs
-    "ᚬ": [("line", 0.0, -0.55, 0.40, -0.10), ("line", 0.0, -0.05, 0.40, 0.40)],           # Óss (YF)
-    "ᚨ": [("line", 0.0, -0.65, 0.42, -0.25), ("line", 0.0, -0.15, 0.42, 0.25)],           # Ansuz (EF)
-    "ᚱ": [("line", 0.0, -0.75, 0.38, -0.35), ("line", 0.38, -0.35, 0.0, 0.02), ("line", 0.0, 0.02, 0.42, 0.78)],  # Raido / Reið
-    "ᚴ": [("line", 0.0, -0.05, 0.42, -0.68)],                                              # Kaun (YF)
-    "ᚲ": [("line", 0.38, -0.55, 0.0, 0.0), ("line", 0.0, 0.0, 0.38, 0.55)],               # Kenaz (EF)
-    "ᚷ": [("line", -0.36, -0.55, 0.36, 0.55), ("line", -0.36, 0.55, 0.36, -0.55)],        # Gebo (EF)
-    "ᚹ": [("line", 0.0, -0.75, 0.40, -0.32), ("line", 0.40, -0.32, 0.0, 0.08)],           # Wunjo (EF)
-    "ᚼ": [("line", -0.36, -0.50, 0.36, 0.50), ("line", -0.36, 0.50, 0.36, -0.50)],        # Hagall (YF)
-    "ᚺ": [("line", -0.34, -0.75, -0.34, 0.75), ("line", 0.34, -0.75, 0.34, 0.75), ("line", -0.34, -0.25, 0.34, 0.25)],  # Hagalaz (EF)
-    "ᚾ": [("line", -0.36, -0.28, 0.36, 0.28)],                                             # Nauthiz / Nauðr
-    "ᛁ": [("line", -0.12, 0.0, 0.12, 0.0)],                                                # Isa / Ís (master stave notch)
-    "ᛅ": [("line", -0.36, 0.28, 0.36, -0.28)],                                             # Ár (YF)
-    "ᛃ": [("line", -0.32, -0.45, 0.0, -0.78), ("line", 0.0, -0.78, 0.32, -0.45), ("line", -0.32, 0.45, 0.0, 0.78), ("line", 0.0, 0.78, 0.32, 0.45)],  # Jera (EF)
-    "ᛇ": [("line", 0.0, -0.75, 0.34, -0.40), ("line", 0.0, 0.75, -0.34, 0.40)],           # Eihwaz (EF)
-    "ᛈ": [("line", 0.0, -0.72, 0.38, -0.72), ("line", 0.38, -0.72, 0.18, -0.32), ("line", 0.0, 0.72, 0.38, 0.72), ("line", 0.38, 0.72, 0.18, 0.32)],  # Perthro (EF)
-    "ᛉ": [("line", 0.0, -0.10, -0.38, -0.75), ("line", 0.0, -0.10, 0.38, -0.75)],         # Algiz (EF)
-    "ᛋ": [("line", -0.34, -0.72, -0.34, -0.05), ("line", -0.34, -0.05, 0.34, 0.05), ("line", 0.34, 0.05, 0.34, 0.72)],  # Sowilo / Sól
-    "ᛏ": [("line", 0.0, -0.78, -0.38, -0.32), ("line", 0.0, -0.78, 0.38, -0.32)],         # Tiwaz / Týr
-    "ᛒ": [("line", 0.0, -0.72, 0.36, -0.36), ("line", 0.36, -0.36, 0.0, 0.0), ("line", 0.0, 0.0, 0.36, 0.36), ("line", 0.36, 0.36, 0.0, 0.72)],  # Berkano / Bjarkan
-    "ᛖ": [("line", -0.34, -0.75, -0.34, 0.75), ("line", 0.34, -0.75, 0.34, 0.75), ("line", -0.34, -0.45, 0.0, -0.10), ("line", 0.0, -0.10, 0.34, -0.45)],  # Ehwaz (EF)
-    "ᛘ": [("line", 0.0, -0.08, -0.38, -0.74), ("line", 0.0, -0.08, 0.38, -0.74)],         # Maðr (YF)
-    "ᛗ": [("line", -0.34, -0.75, -0.34, 0.75), ("line", 0.34, -0.75, 0.34, 0.75), ("line", -0.34, -0.75, 0.34, 0.0), ("line", 0.34, -0.75, -0.34, 0.0)],  # Mannaz (EF)
-    "ᛚ": [("line", 0.0, -0.76, 0.38, -0.26)],                                              # Laguz / Lǫgr
-    "ᛜ": [("line", 0.0, -0.46, 0.34, 0.0), ("line", 0.34, 0.0, 0.0, 0.46), ("line", 0.0, 0.46, -0.34, 0.0), ("line", -0.34, 0.0, 0.0, -0.46)],  # Ingwaz (EF)
-    "ᛞ": [("line", -0.34, -0.72, -0.34, 0.72), ("line", 0.34, -0.72, 0.34, 0.72), ("line", -0.34, -0.72, 0.34, 0.72), ("line", -0.34, 0.72, 0.34, -0.72)],  # Dagaz (EF)
-    "ᛟ": [("line", 0.0, -0.76, 0.34, -0.26), ("line", 0.34, -0.26, -0.34, 0.74), ("line", 0.0, -0.76, -0.34, -0.26), ("line", -0.34, -0.26, 0.34, 0.74)],  # Othala (EF)
-    "ᛦ": [("line", 0.0, 0.08, -0.38, 0.74), ("line", 0.0, 0.08, 0.38, 0.74)],             # Ýr (YF)
-    # Short-twig Younger Futhark aliases
-    "ᚽ": [("line", -0.28, -0.36, 0.28, 0.36), ("line", -0.28, 0.36, 0.28, -0.36)],
-    "ᚿ": [("line", 0.0, -0.20, 0.32, 0.16)],
-    "ᛆ": [("line", -0.32, 0.16, 0.0, -0.20)],
-    "ᛌ": [("line", 0.0, -0.74, 0.0, -0.05), ("line", -0.10, -0.05, 0.10, -0.05)],
-    "ᛐ": [("line", 0.0, -0.76, -0.34, -0.34)],
-    "ᛓ": [("line", 0.0, -0.58, 0.30, -0.22), ("line", 0.0, 0.08, 0.30, 0.44)],
-    "ᛙ": [("line", 0.0, -0.20, 0.0, -0.72), ("line", -0.14, -0.58, 0.14, -0.58)],
-    "ᛧ": [("line", 0.0, 0.20, 0.0, 0.72), ("line", -0.14, 0.58, 0.14, 0.58)],
-}
+    return res
 
 
 def render_coaxial_bindrune(
@@ -219,85 +749,122 @@ def render_coaxial_bindrune(
     futhark_variant: str = "younger_long_branch",
     outline_text: bool = False,
     filename_suffix: str = "",
-) -> dict:
-    """Render a deterministic coaxial bindrune (shared master stave x=0, y in [-0.78, +0.78]) with Zoega closed-set gate."""
+    ligature_mode: str = "coaxial_stave",
+    twig_ductus_mode: str = "converging_downcut",
+    writing_direction: str = "ltr",
+    preserve_repeats: bool = False,
+    emit_stroke_ir: bool = False,
+) -> dict[str, Any]:
+    """Render a deterministic coaxial or historical-ligature bindrune using ductus_glyphs.py with Zoega closed-set gate."""
     if futhark_variant not in VALID_FUTHARK_VARIANTS:
         raise ValueError(f"非法卢恩变体: {futhark_variant!r}")
-    if not lemmas:
-        raise ValueError("必须提供至少一个古诺尔斯词元。")
+    if ligature_mode not in VALID_LIGATURE_MODES:
+        raise ValueError(f"非法合体卢恩模式: {ligature_mode!r}（允许: {sorted(VALID_LIGATURE_MODES)}）")
+    if twig_ductus_mode not in VALID_TWIG_DUCTUS_MODES:
+        raise ValueError(f"非法支干刀向模式: {twig_ductus_mode!r}")
+    if writing_direction not in VALID_WRITING_DIRECTIONS:
+        raise ValueError(f"非法书写方向: {writing_direction!r}")
 
-    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
-    verified, missing = [], []
-    try:
-        for w in lemmas:
-            row = conn.execute(
-                "SELECT lemma, pos, raw_definition_text, witness_id FROM old_norse_lexicon WHERE lemma_lower = ? LIMIT 1",
-                (w.strip().lower(),),
-            ).fetchone()
-            if not row:
-                missing.append(w)
-            else:
-                verified.append({"lemma": row[0], "pos": row[1], "definition": row[2], "witness_id": row[3]})
-    finally:
-        conn.close()
-    if missing:
-        raise ValueError(f"[闭集词典门禁拦截] 以下词汇未收录于 Zoëga 1910: {missing}")
-
+    verified = _lookup_verified_lemmas(sqlite_path, lemmas)
     phrase = " ".join(v["lemma"] for v in verified)
-    rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant)
+    rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant, preserve_repeats=preserve_repeats)
 
-    # Deduplicate constituent runes in stable first-appearance order (preserving master stave clarity)
     constituent_runes: list[str] = []
     for ch in rune_text:
-        if ch in RUNE_COAXIAL_TWIGS and ch not in constituent_runes:
-            constituent_runes.append(ch)
+        if ch in RUNIC_DUCTUS and ch != "᛬":
+            if preserve_repeats or ch not in constituent_runes:
+                constituent_runes.append(ch)
     if not constituent_runes:
         raise ValueError(f"转写结果未包含可几何构图的卢恩符文: {rune_text!r}")
 
     svg_w, svg_h = 800, 900
     cx, cy, scale = 400.0, 340.0, 290.0
-
-    # Distribute constituent runes deterministically along the master stave [-0.72, +0.72]
     n = len(constituent_runes)
     slot_half_h = min(0.32, 0.68 / max(1, n))
     twig_elements: list[str] = []
-    slot_audit: list[dict] = []
-
-    for i, rch in enumerate(constituent_runes):
-        if n == 1:
-            slot_cy = 0.0
-        else:
-            slot_cy = -0.66 + (1.32 * i) / (n - 1)
-        # Alternate mirror side slightly only when needed? Keep authentic orientation so glyphs stay readable!
-        for seg in RUNE_COAXIAL_TWIGS[rch]:
-            if seg[0] == "line":
-                _, x1, y1r, x2, y2r = seg
-                gx1 = round(cx + x1 * scale, 3)
-                gy1 = round(cy + (slot_cy + y1r * slot_half_h) * scale, 3)
-                gx2 = round(cx + x2 * scale, 3)
-                gy2 = round(cy + (slot_cy + y2r * slot_half_h) * scale, 3)
-                twig_elements.append(
-                    f'    <line x1="{gx1}" y1="{gy1}" x2="{gx2}" y2="{gy2}" '
-                    f'stroke="#1A1714" stroke-width="11" stroke-linecap="round" '
-                    f'data-role="bindrune_twig" data-rune="{escape(rch)}" />'
-                )
-        slot_audit.append({"rune": rch, "slot_index": i, "slot_cy_norm": round(slot_cy, 4), "slot_half_h_norm": round(slot_half_h, 4)})
+    slot_audit: list[dict[str, Any]] = []
 
     stave_y1 = round(cy - 0.78 * scale, 3)
     stave_y2 = round(cy + 0.78 * scale, 3)
 
+    if ligature_mode == "coaxial_stave":
+        seq_no = 1
+        for i, rch in enumerate(constituent_runes):
+            slot_cy = 0.0 if n == 1 else (-0.66 + (1.32 * i) / (n - 1))
+            duct = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=False)
+            stave_x_norm = duct["main_staves"][0][0][0] if len(duct["main_staves"]) == 1 else 0.50
+            for p0, p1 in duct["twigs"]:
+                seq_no += 1
+                gx1 = round(cx + (p0[0] - stave_x_norm) * 0.92 * scale, 3)
+                gy1 = round(cy + (slot_cy + (p0[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
+                gx2 = round(cx + (p1[0] - stave_x_norm) * 0.92 * scale, 3)
+                gy2 = round(cy + (slot_cy + (p1[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
+                twig_elements.append(
+                    f'    <line x1="{gx1}" y1="{gy1}" x2="{gx2}" y2="{gy2}" '
+                    f'stroke="#1A1714" stroke-width="11" stroke-linecap="round" '
+                    f'data-role="bindrune_twig" data-rune="{escape(rch)}" data-stroke-seq="{seq_no}" />'
+                )
+            if len(duct["main_staves"]) > 1:
+                for p0, p1 in duct["main_staves"]:
+                    seq_no += 1
+                    gx1 = round(cx + (p0[0] - 0.50) * 0.92 * scale, 3)
+                    gy1 = round(cy + (slot_cy + (p0[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
+                    gx2 = round(cx + (p1[0] - 0.50) * 0.92 * scale, 3)
+                    gy2 = round(cy + (slot_cy + (p1[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
+                    twig_elements.append(
+                        f'    <line x1="{gx1}" y1="{gy1}" x2="{gx2}" y2="{gy2}" '
+                        f'stroke="#1A1714" stroke-width="11" stroke-linecap="round" '
+                        f'data-role="bindrune_twig" data-rune="{escape(rch)}" data-stroke-seq="{seq_no}" />'
+                    )
+            slot_audit.append({"rune": rch, "slot_index": i, "slot_cy_norm": round(slot_cy, 4), "slot_half_h_norm": round(slot_half_h, 4)})
+        geometry_group = [
+            f'  <g data-role="coaxial_bindrune_geometry" data-label-note="Shared master stave x=0, y in [-0.78, +0.78]; {n} constituent runes">',
+            f'    <line x1="{cx}" y1="{stave_y1}" x2="{cx}" y2="{stave_y2}" stroke="#1A1714" stroke-width="14" stroke-linecap="round" data-role="master_stave" data-stroke-seq="1"/>',
+            *twig_elements,
+            '  </g>',
+        ]
+    else:
+        prog_preview = compile_runic_stroke_program(
+            sqlite_path,
+            lemmas,
+            futhark_variant=futhark_variant,
+            render_mode="historical_ligature",
+            writing_direction=writing_direction,
+            twig_ductus_mode=twig_ductus_mode,
+            preserve_repeats=preserve_repeats,
+        )
+        p_w = float(prog_preview["canvas"]["width"])
+        p_h = float(prog_preview["canvas"]["height"])
+        sc = min(480.0 / p_w, 420.0 / p_h)
+        ox = cx - p_w * sc * 0.5
+        oy = cy - p_h * sc * 0.5
+        lig_paths: list[str] = []
+        for phase in prog_preview["phases"]:
+            for unit in phase["units"]:
+                for st in unit["strokes"]:
+                    sw = 12 if st["stroke_role"] == "main_stave" else 9
+                    lig_paths.append(
+                        f'    <path d="{escape(st["d"])}" fill="none" stroke="#1A1714" stroke-width="{sw / sc:.2f}" '
+                        f'stroke-linecap="round" data-role="bindrune_{escape(st["stroke_role"])}" data-stroke-seq="{st["seq_id"]}" '
+                        f'data-label-note="{escape(st["note"])}"/>'
+                    )
+        geometry_group = [
+            f'  <g transform="translate({ox:.2f},{oy:.2f}) scale({sc:.4f})" data-role="historical_ligature_geometry">',
+            *lig_paths,
+            '  </g>',
+        ]
+        for i, rch in enumerate(constituent_runes):
+            slot_audit.append({"rune": rch, "slot_index": i, "mode": "historical_ligature"})
+
     els = [
         '<?xml version="1.0" encoding="UTF-8"?>',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{svg_w}" height="{svg_h}" viewBox="0 0 {svg_w} {svg_h}" data-text-mode="{"outlined" if outline_text else "text"}" data-render-kind="coaxial_bindrune">',
-        f'  <title>Coaxial Bindrune: {escape(phrase)}</title>',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{svg_w}" height="{svg_h}" viewBox="0 0 {svg_w} {svg_h}" data-text-mode="{"outlined" if outline_text else "text"}" data-render-kind="{escape(ligature_mode)}">',
+        f'  <title>Bindrune ({escape(ligature_mode)}): {escape(phrase)}</title>',
         '  <rect width="100%" height="100%" fill="#F6F3EC" data-role="canvas_background"/>',
         f'  <circle cx="{cx}" cy="{cy}" r="268" fill="none" stroke="#8C7B65" stroke-width="2.5" stroke-dasharray="6 4" data-role="bindrune_enclosure"/>',
-        f'  <g data-role="coaxial_bindrune_geometry" data-label-note="Shared master stave x=0, y in [-0.78, +0.78]; {n} constituent runes">',
-        f'    <line x1="{cx}" y1="{stave_y1}" x2="{cx}" y2="{stave_y2}" stroke="#1A1714" stroke-width="14" stroke-linecap="round" data-role="master_stave"/>',
-        *twig_elements,
-        '  </g>',
+        *geometry_group,
         f'  <line x1="48" y1="642" x2="{svg_w - 48}" y2="642" stroke="#2C2824" stroke-width="2"/>',
-        _emit_runic_text(f"Coaxial Bindrune: {phrase} ({futhark_variant})", 48.0, 676.0, 18.0, "#1A1714", script="serif", anchor="start", bold=True, outline_text=outline_text),
+        _emit_runic_text(f"Bindrune ({ligature_mode}): {phrase} ({futhark_variant})", 48.0, 676.0, 18.0, "#1A1714", script="serif", anchor="start", bold=True, outline_text=outline_text),
         _emit_runic_text(f"Constituent Runes ({n}): " + " ".join(constituent_runes), 48.0, 712.0, 22.0, "#2C2824", script="runic", anchor="start", bold=False, outline_text=outline_text),
     ]
 
@@ -310,10 +877,12 @@ def render_coaxial_bindrune(
 
     out_dir.mkdir(parents=True, exist_ok=True)
     slug = re.sub(r"[^a-z0-9_]+", "_", phrase.lower()).strip("_")[:28] or "bindrune"
-    h8 = hashlib.sha256(f"bindrune|{futhark_variant}|{phrase}".encode("utf-8")).hexdigest()[:8]
+    mode_tag = "" if ligature_mode == "coaxial_stave" else f"_{ligature_mode}"
+    h8 = hashlib.sha256(f"bindrune|{ligature_mode}|{twig_ductus_mode}|{preserve_repeats}|{futhark_variant}|{phrase}".encode("utf-8")).hexdigest()[:8]
     svg_text = "\n".join(els) + "\n"
-    svg_path = out_dir / f"bindrune_{futhark_variant}_{slug}_{h8}{filename_suffix}.svg"
-    audit_path = out_dir / f"bindrune_{futhark_variant}_{slug}_{h8}{filename_suffix}.audit.json"
+    stem = f"bindrune_{futhark_variant}_{slug}_{h8}{mode_tag}{filename_suffix}"
+    svg_path = out_dir / f"{stem}.svg"
+    audit_path = out_dir / f"{stem}.audit.json"
     svg_path.write_text(svg_text, encoding="utf-8", newline="\n")
 
     font_manifest_sha = None
@@ -321,9 +890,13 @@ def render_coaxial_bindrune(
         from svg_text_outliner import get_font_manifest_sha256
         font_manifest_sha = get_font_manifest_sha256()
 
-    audit = {
+    audit: dict[str, Any] = {
         "tradition_id": "old_norse_runic",
-        "render_kind": "coaxial_bindrune",
+        "render_kind": "coaxial_bindrune" if ligature_mode == "coaxial_stave" else ligature_mode,
+        "ligature_mode": ligature_mode,
+        "twig_ductus_mode": twig_ductus_mode,
+        "writing_direction": writing_direction,
+        "preserve_repeats": preserve_repeats,
         "witness_id": verified[0]["witness_id"],
         "futhark_variant": futhark_variant,
         "transliteration_engine": engine_used,
@@ -337,5 +910,24 @@ def render_coaxial_bindrune(
         "text_element_count": svg_text.count("<text") + svg_text.count("<textPath"),
         "svg_path": str(svg_path),
     }
+    res: dict[str, Any] = {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    if emit_stroke_ir:
+        prog = compile_runic_stroke_program(
+            sqlite_path,
+            lemmas,
+            futhark_variant=futhark_variant,
+            render_mode=ligature_mode,
+            writing_direction=writing_direction,
+            twig_ductus_mode=twig_ductus_mode,
+            preserve_repeats=preserve_repeats,
+        )
+        ir_path = out_dir / f"{stem}.strokes.json"
+        ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        audit["strokes_ir_path"] = str(ir_path)
+        res["strokes_ir_path"] = str(ir_path)
+        res["semantic_context"] = {
+            "rune_poems": prog["semantic_plan"]["rune_poems"],
+            "epigraphic_parallels": prog["semantic_plan"]["epigraphic_parallels"],
+        }
     audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-    return {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    return res

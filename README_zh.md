@@ -4,16 +4,17 @@
 
 # Hermetic Canon DB（西方秘传经典规则库）
 
-[![CI](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/canon-ci.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/canon-ci.yml) [![Release](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/release.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/release.yml) [![Pages](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/pages.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/pages.yml) [![License: Apache-2.0 (Code) / Multi-License (Data)](https://img.shields.io/badge/license-Apache--2.0%20(code)%20%2F%20multi--license%20(data)-blue)](LICENSE-DATA.md) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB)](pyproject.toml) [![MCP](https://img.shields.io/badge/MCP-23%20tools-6E4AFF)](mcp_server/server.py) [![Canon](https://img.shields.io/badge/canon-5%2F5%20verified-brightgreen)](docs/ARCHITECTURE.md)
+[![CI](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/canon-ci.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/canon-ci.yml) [![Release](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/release.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/release.yml) [![Pages](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/pages.yml/badge.svg)](https://github.com/deepseekmaid/hermetic-canon-db/actions/workflows/pages.yml) [![License: Apache-2.0 (Code) / Multi-License (Data)](https://img.shields.io/badge/license-Apache--2.0%20(code)%20%2F%20multi--license%20(data)-blue)](LICENSE-DATA.md) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB)](pyproject.toml) [![MCP](https://img.shields.io/badge/MCP-25%20tools-6E4AFF)](mcp_server/server.py) [![Canon](https://img.shields.io/badge/canon-5%2F5%20verified-brightgreen)](docs/ARCHITECTURE.md)
 
 一套**可核验、许可已审计**的古典西方秘传规则库，以及把每一行数据变成实物的一整套制造管线：
 确定性 SVG、可直接进 CNC 的 DXF、1:1 印刷级 PDF。**没有任何内容由语言模型生成**：每一行都指到一位见证本，
 每一张图都能被哈希复核。
 
 - **35 张 SQLite 核心表**，横跨五大体系，全部达到 `verified_canon`（已核校经典）。
-- **23 个工具的 MCP 服务**（`stdio`）：先给证据再给结论，查不到就明确说查不到。
+- **25 个工具的 MCP 服务**（`stdio`）：先给证据再给结论，查不到就明确说查不到。
 - **69 枚离线交互图鉴**：[在线图鉴](https://deepseekmaid.github.io/hermetic-canon-db/)。
 - **真神之印双面制造**：正面 9 层，背面 `AGLA` 五重十字。
+- **v4.0.2 (Wave 4A/4B/4C)** — 五套单线 *Ductus* 字库覆盖 50 个卢恩、27 个希伯来 STAM 字母、88 个 Hershey 字形、Plate XV 的 66 个秘字和 21 个从右向左书写的以诺字母。跨五大体系语义编译器支持所罗门 44 枚护符的圆弧逻辑 RTL、真神之印双序、贝赫尼 15 星与七王论 9 器。可逐笔播放动画 SVG，或通过 HTTP 和本地 file 协议回放 69 枚分片图鉴。单线 DXF、三机种 G-code（绘图笔、激光、CNC V 刻）及 HPGL 均保留原笔顺，不做 TSP 重排。
 
 ## 预览 · 仓库内四枚图版
 
@@ -62,7 +63,7 @@ pip install -e ".[fabrication]"
 
 ```bash
 # 从 https://github.com/deepseekmaid/hermetic-canon-db/releases/latest 下载
-xz -dk hermetic-canon-db-v3.8.2-canon.sqlite.xz -c > dist/canon.sqlite
+xz -dk hermetic-canon-db-v4.0.2-canon.sqlite.xz -c > dist/canon.sqlite
 export HERMETIC_CANON_DB="$PWD/dist/canon.sqlite"
 hermetic-canon-mcp          # 或：python -m mcp_server.server
 ```
@@ -71,7 +72,7 @@ hermetic-canon-mcp          # 或：python -m mcp_server.server
 
 ```bash
 python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
-python scripts/build_static_inspector.py          # -> dist/inspector/index.html（69 页）
+python scripts/build_static_inspector.py          # -> dist/inspector/index.html + strokes/（69 枚印章共 140 文件；GitHub Release 下载 hermetic-canon-db-<tag>-inspector.zip 解压后双击 index.html 即可离线回放）
 ```
 
 `--fetch-upstream` 按需拉取两套体积较大的开放许可语料（不入 Git），并用 6 份固定 SHA-256 清册逐份核对。
@@ -96,14 +97,13 @@ python scripts/build_static_inspector.py          # -> dist/inspector/index.html
 
 ## 在线图鉴
 
-**https://deepseekmaid.github.io/hermetic-canon-db/** —— 69 枚图版（45 核心 + 15 贝赫尼 + 9 七王论），内联 CSS、零外链、零 JavaScript。
-每个 Release 也附带单文件 HTML。
+**https://deepseekmaid.github.io/hermetic-canon-db/** —— 69 枚图版（45 核心 + 15 贝赫尼 + 9 七王论），内置 JavaScript 回放器，无外部依赖。离线使用时请解压完整图鉴 ZIP，保留 `strokes/` 目录并打开 `index.html`。
 
 ## 许可
 
 | 资产 | 许可 |
 | --- | --- |
-| 代码、模式、文档（`mcp_server/`、`scripts/`、`schema/`、`tests/`、`docs/`） | **Apache-2.0**，含第 3 条显式专利授权与专利诉讼终止条款。见 [LICENSE](LICENSE) 与 9 行精简 [NOTICE](NOTICE)。 |
+| 代码、模式、文档（`mcp_server/`、`scripts/`、`schema/`、`tests/`、`docs/`） | **Apache-2.0**，含第 3 条显式专利授权与专利诉讼终止条款。见 [LICENSE](LICENSE) 与 8 行精简 [NOTICE](NOTICE)。 |
 | 历史语料数据 | 混合许可，见 [LICENSE-DATA.md](LICENSE-DATA.md) 与自动生成的 `dist/ATTRIBUTION.md`。`old_norse_runic_inscriptions` 的 ODbL-1.0 传染范围**仅限该衍生表**，不及于程序代码。 |
 | 随仓库字体（6 个 TTF、4 个家族） | **SIL OFL-1.1** —— [assets/fonts/OFL-1.1.txt](assets/fonts/OFL-1.1.txt) |
 
@@ -112,11 +112,11 @@ python scripts/build_static_inspector.py          # -> dist/inspector/index.html
 `CITATION.cff` 已激活 GitHub 的 *Cite this repository* 按钮：
 
 ```bibtex
-@software{hermetic_canon_db_382,
+@software{hermetic_canon_db_400a1,
   title  = {Hermetic Canon DB},
   author = {{Hermetic Canon DB contributors}},
   year   = {2026},
-  version= {3.8.2},
+  version= {4.0.0-alpha.1},
   license= {Apache-2.0},
   url    = {https://github.com/deepseekmaid/hermetic-canon-db}
 }

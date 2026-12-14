@@ -4,11 +4,73 @@
 
 This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each heading pairs the canon version with the Python package version in parentheses. Historical notes retain their original Chinese wording and describe the release at that time. The previous README supplied no release dates or separate v3.7.x entry.
 
-## [Unreleased]
+## [v4.0.2] (1.0.2) — 2026-12-14
+
+### Fixed
+
+- P2-1：自动识别和显式模式统一拒绝跨体系混传（含残缺的 Agrippa 参数和空卢恩列表），两个输出开关只接受布尔值。
+- P2-2：六个模块及语义编译器返回的版本统一至 v4.0.2，双语首页同步 25 个工具和 Wave 4A/4B/4C。
+
+### 修复与加固
+- **离线图鉴真神之印 Ghost 底图 1:1 对齐与动态笔尖指示器（`scripts/build_static_inspector.py`）**：在 `buildDuctusStageSvg()` 中检测原图 `viewBox` 宽度大于单线 IR 画布且高度一致（如真神之印 `1640×1160` 对齐 `1160×1160`）时，精确裁剪 Ghost 内嵌 `<svg>` 为 `0 0 ${cw} ${ch}`（`overflow="hidden"`），消除 70.7% 缩放错位；新增 `#__dp_nib_layer__`（朱砂红笔尖圆点 `#__dp_nib_dot__` + 切向微型方向箭头 `#__dp_nib_arrow__`），保持零外部 CDN 与双协议离线兼容。
+- **修复 GitHub Release 漏打包 `dist/inspector/strokes/` 分片（`.github/workflows/release.yml`）**：以 Python 标准库 `zipfile` 将完整 `dist/inspector/` 打包为 `${prefix}-inspector.zip`（唯一顶层目录 `hermetic-canon-db-inspector/`，含 `index.html` + 139 个分片 = 140 文件）并做 `zipfile -t` 与 140 文件断言；同步补齐 `render_ductus_animation.py --self-test` 与 `semantic_compiler.py --self-test`。
+- **全量反回归门禁扩展至 30/30 PASSED**：新增 `test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit()`（覆盖 `release.yml`/`pages.yml` 静态审计、Ghost 裁剪与笔尖元素校验、以及 `dist/inspector/strokes/` 全部 69/69 标准 IR 全量 Schema 校验）。
+
+## [v4.0.1] (1.0.1) 跨模块联调收口修复（4 项 P1 断链清零）
+
+### 修复与强化
+- **P1-1（语义编译器 → Tool #24/#25 零断链契约）**：`compile_ritual_stroke_program` 与 `render_ritual_ductus_svg` 正式支持标准规范 `tradition` 参数（兼容旧别名 `tradition_mode` 并拦截冲突），`dee_enochian_1580s` 同时兼容 `enochian:sigillum_dei` 与 `enochian:sigillum_dei_aemeth`，输出文件名统一为 `*.strokes.json`。
+- **P1-2（古诺尔斯 `render_mode` 枚举统一）**：Tool #24/#25 的 `render_mode` 枚举对齐 `old_norse_runic_renderer.py` 的 `Literal["inscription", "historical_ligature", "coaxial_stave"]`。
+- **P1-3（Tool #25 单线保序制造集成）**：`render_ritual_ductus_svg` 新增 `export_gcode`、`target_width_mm`（含 `bool` 拦截与 `[20, 300]` 范围守卫）、`machine_profile` 与 `back_orientation`，开启 `export_gcode=True` 时一键输出单线保序 DXF / G-code / HPGL 及反向审计 JSON。
+- **P1-4（图鉴 69 份标准 IR 分片与 CLI 一致性）**：`dist/inspector/strokes/<slug>.strokes.json` 全面回归未经篡改的标准 `Ritual Stroke Program IR`（69/69 全量通过 `validate_stroke_program()`），离线回放器于浏览器内存即时展平 `phases[].units[].strokes[]`；`export_fabrication.py --fabrication-mode single_stroke_ritual` 同时支持 `--strokes-json` 与 `--entity-id` 现场自动编译；同步修正 `使用说明_USAGE.md` 的 `--strokes-json` / `--out-svg` 参数。
+- **端到端测试扩展至 29/29 PASSED**，全部冻结视觉基线与 35 张核心表保持 100% 字节级零漂移。
+
+## [v4.0.0] (1.0.0) Wave 4C 终极收官：跨五大体系语义编译器、逐笔动画 SVG、69 分片双协议笔顺回放器与 25 工具 MCP Server
+
+### 新增与升级
+- **跨五大体系原典语义编译器（`mcp_server/semantic_compiler.py`）**：只读 SQLite 接入，`Picatrix` 二十八宿禁忌（`prohibited_purposes_json`）硬否决、`Agrippa` 行星智能体（`intelligence`）与灵体（`spirit`）显式分离、`Solomon` 44 护符与 WLC 辅音希伯来经文/Book II 仪轨联查、`Enochian` 七王论/48 钥/91 总督/真神之印双序、以及 `Old Norse` Zoëga + 卢恩诗/铭文联查（严格限定 *Hávamál* 144 四刻符阶段，零 `blóta`/`sóa` 混入），并无缝接入 `plan_ritual_from_intent(entity_role_preference=...)`。
+- **逐笔书写动画 SVG 渲染器（`scripts/render_ductus_animation.py`）**：纯 Python 标准库、零外链、按真实几何弧长恒速时间轴生成 CSS `@keyframes hermeticStrokeDraw` + `pathLength="100"` 动画 SVG，高笔画印章（>120 笔）自动徽章抽稀，含方向箭头与 NaN/Inf/bool 参数护栏。
+- **69 枚离线图鉴分片式“仪轨笔顺回放器”（`scripts/build_static_inspector.py`）**：生成 `dist/inspector/strokes/` 共 139 个确定性文件（69 对 `.strokes.json` / `.strokes.js` + `manifest_sha256.json`），零 CDN 外部依赖，双协议兼容 `file://`（JSONP `<script>`）与 `http://`（`fetch()` + 回退），支持 Play/Pause/Reset/Prev/Next/进度条/倍速/底图重影与实时抽屉同步。
+- **MCP Server 扩展至 25 Tools（`mcp_server/server.py`）**：新增 Tool #24 `compile_ritual_stroke_program` 与 Tool #25 `render_ritual_ductus_svg`，严格单体系隔离与哈希隔离输出文件名。
+- **Wave 4B 前置收口（Phase 0）**：新增 2 项 G-code 非法快速空移（`plotter_pen` 删 `G0 Z5.000`、`laser_single_line` 删 `M5`）防回归测试；收紧 `.tar.xz` 打包过滤清单；全量刷新 `docs/ARCHITECTURE.md` 与 `使用说明_USAGE.md`。
+- **冻结基线与原典数据零漂移**：35 张核心表、228 枚冻结 SVG、3 份视觉基线 JSON、Apache-2.0 + PEP 639 元数据 100% 字节级保持不变；端到端测试套件扩展至 **28/28 PASSED**。
+
+## [v4.0.0-beta.1] (0.12.0) Wave 4B：全体系单线仪轨笔序 IR 与保序制造闭环（所罗门 44 / 真神之印双序 / 贝赫尼 15 / 七王论 9）
 
 ### Added
 
-- **Apache-2.0 for code** (`LICENSE`, verbatim upstream text) with the explicit patent grant of §3 and a 9-line `NOTICE`.
+- **Wave 4A 前置收口（Pre-1..Pre-4）**：`scripts/ductus_glyphs.py` 新增 `_validate_positive_finite()` 参数护栏、*Mukaf Gvil* `letter_spacing_factor < 0.70` 硬拒与希伯来分隔符单线字形（`·`/`✦`）；`mcp_server/old_norse_runic_renderer.py` 统一 `historical_ligature` 模式下的 `preserve_repeats` 去重/保重语义；补齐三项单线 G-code 篡改反向审计门禁。
+- **单线 *Ductus* 字库扩充与圆弧笔序**：
+  - `scripts/mystic_alphabets_plate15.py` 与 `scripts/ductus_glyphs.py` 实现 66 枚几何唯一 Plate XV 秘字单线（骨架 `mystic_stroke` 严格先于四段贝塞尔 `ringlet`，RTL，`traditional_algorithmic`）；
+  - 新增 21 枚几何唯一以诺字母单线（核自 BL Sloane MS 3188 fol. 64 / 1583-03-26，默认严格 RTL，`primary_manuscript_explicit`，零黄金黎明拟音污染）；
+  - Hershey 单线字库扩充至 88 枚（补齐 `&`/`|`/`·`/`—`）；
+  - 新增 `layout_hebrew_stam_arc()`（逆时针逻辑 RTL + 自动适配 + *Mukaf Gvil* 守卫）与 `layout_single_stroke_latin_arc()`（顺时针），`scripts/ritual_stroke_ir.py` 新增 `arc_center` 与 2D 叉积 CW/CCW 方向校验，`scripts/svg_text_outliner.py` 新增向后兼容的 `logical_emission_order: bool = False`。
+- **四大体系全量单线仪轨笔画序 IR 与保序制造**：
+  - **所罗门 44 枚护符（`scripts/render_solomon_pentacle.py`）**：`compile_solomon_stroke_program()` 全覆盖 6 大几何原语与 33 经文/8 天使名（CCW RTL STAM）/3 拉丁环文（CW Hershey），串联 `solomon_book2_rituals` 仪式注记；
+  - **约翰·迪伊真神之印（`scripts/render_sigillum_dei_svg.py`）**：`compile_sigillum_stroke_program()` 覆盖正面完整 9 层（含 `{7/2}` *Filiae Lucis* 精确 `+2` 步序 `I→Ih→Ilr→Dmal→Heeoa→Beigia→Stimcul` 与外七边形 49 格 7 大天使列流）+ 背面 `AGLA` 五重十字，支持 `physical_fabrication_order` 与 `manuscript_dictation_order`（1582-03-10 背面 `AGLA` 置 Phase 1）双序模式；
+  - **15 颗贝赫尼恒星（`scripts/render_behenian_star_svg.py`）**：`compile_behenian_stroke_program()` 严格引用 *De Quindecim Stellis* / Agrippa Book I.32 & II.47, LII，零 Picatrix 祷文混入；
+  - **9 枚七王论圣器（`scripts/render_heptarchia_svg.py`）**：`compile_heptarchia_stroke_program()` 关联 `enochian_heptarchia_bonorum` 七王/七王子/42 执事层级。
+- **MCP 向后兼容参数与 26 项端到端门禁**：`render_solomon_pentacle_svg`、`query_and_render_enochian`（仅 `mode="sigillum_dei_aemeth"` 支持 `emit_stroke_ir`/`order_mode`）、`render_behenian_star_sigil_svg`、`query_and_render_heptarchia` 接入 `emit_stroke_ir: bool = False`，保持 `ALL_TOOLS == 23`；`scripts/export_fabrication.py --self-test` 扩展所罗门与真神之印单线制造自检；`tests/test_end_to_end_pipeline.py` 新增 2 项 Wave 4B 测试（总计 26 项端到端测试）。
+
+## [v4.0.0-alpha.1] (0.11.0) Wave 4A：统一仪轨笔画序 IR、三套单线中心线 Ductus 字库与保序制造管线
+
+### Added
+
+- **统一仪轨笔画序中间表示（Ritual Stroke Program IR）**：新增 `schema/ritual_stroke_program.schema.json`（Draft 2020-12）与 `scripts/ritual_stroke_ir.py`（`validate_stroke_program()` 硬门禁 + `render_stroke_program_preview_svg()` 静态笔序可视化预览 + `--self-test`），统一建模 `phases` / `strokes` / `seq_id` / `ductus_provenance` / `semantic_annotations` 与 `fabrication_hints`。
+- **三套纯 Python 开源单线中心线 *Ductus* 字库（`scripts/ductus_glyphs.py`，零 `uharfbuzz` 依赖）**：
+  - 50 枚卢恩单线字库（24 枚老弗萨克 + 16 枚长枝 + 16 枚短枝共 49 独特卢恩 + `᛬`，主干严格自上而下 `y2 > y1`，支持 `converging_downcut` / `outward_branch` 双笔顺与 `mirror_x` 镜像反转）；
+  - 27 枚希伯来 STAM（*Ktav Ashuri*）正统书写单线字库（水平自左向右 `x2 > x1`、垂直自上而下 `y2 > y1`、右向左 *Kesidran* 逐字序列与 *Mukaf Gvil* 净空守卫）；
+  - Hershey 1967 公有领域单线拉丁/希腊（含 `ω`/`Ω`/`Æ`/`æ`）/数字/标点字库（84 字形，用于刻槽标号、注记与外框字轨）。
+- **语义驱动古诺尔斯卢恩与合体卢恩引擎（`mcp_server/old_norse_runic_renderer.py`）**：串联 `old_norse_lexicon` + `old_norse_rune_poems` + `old_norse_runic_inscriptions` 三表语义闭环，支持 `historical_ligature`（历史邻接连写）与 `coaxial_stave`（同轴合体）双模式、*Hávamál* 144 前四刻符动作（严格限定 `ráða`/`rísta`/`fá`/`freista`，严禁 `blóta`/`sóa`）、`preserve_repeats` 与 `writing_direction`（`ltr`/`rtl`/`boustrophedon` 牛耕式反转）。
+- **阿格里帕幻方多阶避让弧笔序引擎（`mcp_server/agrippa_kamea_renderer.py`）**：新增 `compile_agrippa_stroke_program()`，对重边 `m_total >= 2` 生成对称法向偏移二次贝塞尔避让弧，对相邻同格 `a == b` 生成泪滴自环，结合 `agrippa_divine_scales` 填入语义注记，并严格诚实标注 `hermetic_kamea_path` 与 `agrippa_ringlet` 为 `traditional_algorithmic`（绝不伪造 `primary_manuscript_explicit`）；同步修正 `render_agrippa_kamea()` SVG DOM 顺序与可选希伯来 STAM RTL 题头单线。
+- **严格保序单线制造导出管线（`scripts/export_fabrication.py`）**：新增 `export_single_stroke_fabrication()` 与 `verify_gcode_against_ir()` 反向状态机审计器，支持 `--fabrication-mode single_stroke_ritual` 导出严格按 `seq_id` 保序（零 TSP 重排）的 `AC1024` 单线 DXF（`STROKE_ORDER` + `REGISTRATION`，0 `TEXT`）、三机种 G-code（`plotter_pen` / `laser_single_line` / `cnc_vcarve`）、HPGL（`40 units/mm`）与 `.fab.audit.json`。
+- **MCP 向后兼容参数与双新增防回归测试**：`render_agrippa_kamea_svg`、`render_old_norse_runic_svg`、`render_bindrune_svg` 新增可选参数并保持 `ALL_TOOLS == 23`；`tests/test_end_to_end_pipeline.py` 新增 `test_v4_0_alpha1_ductus_glyphs_and_ir_invariants` 与 `test_v4_0_alpha1_semantic_runes_agrippa_and_gcode`（总计 24 项端到端测试）。
+
+## [v3.8.2] (0.10.2) 真神之印全套见证参数化复刻与双面实体制造升级
+
+### Added
+
+- **Apache-2.0 for code** (`LICENSE`, verbatim upstream text) with the explicit patent grant of §3 and a 8-line `NOTICE`.
 - **`LICENSE-DATA.md`**: per-directory licence map for the corpora, the scoped ODbL-1.0 boundary on `old_norse_runic_inscriptions`, the SIL OFL-1.1 font bundle, and the external dependency notice (`pyswisseph` AGPL-3.0 / commercial, `uharfbuzz` Apache-2.0, nothing vendored).
 - **PEP 639 metadata**: `license = "Apache-2.0"`, `license-files`, `[project.scripts] hermetic-canon-mcp = "mcp_server.server:main"`, `[project.urls]`, authors/keywords, and no deprecated `License ::` classifiers.
 - `docs/ARCHITECTURE.md`, `CONTRIBUTING.md` (Apache §5 contribution terms, source-admission rules, anti-contamination policy), `SECURITY.md`, `CITATION.cff`, bug/errata issue templates and a PR checklist.
@@ -25,8 +87,6 @@ This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each 
 
 - Blank-clone smoke fixture deletes files that `--clean-smoke` created, instead of leaving a smoke `canon.sqlite` in the tree.
 - `test_v3_5_offline_static_inspector` skips on a blank clone and fails only under `REQUIRE_VERIFIED_CANON=1`.
-
-## [v3.8.2] (0.10.2) 真神之印全套见证参数化复刻与双面实体制造升级
 
 ### Added
 

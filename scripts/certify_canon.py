@@ -1,5 +1,6 @@
 """分体系认证门禁（v3.8.2 / 0.10.2）：支持 Picatrix 28/28、所罗门 44/44 与 Wave 1/2/3 全体系纵深门禁。"""
 import argparse, datetime as dt, json, sqlite3, sys
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -10,7 +11,7 @@ MIN_FULL_WLC_VERSES, MIN_FULL_SOLOMON_PENTACLES, MIN_FULL_ZOEGA_LEMMAS = 2000, 4
 
 def evaluate_tradition_certifications(conn: sqlite3.Connection) -> list[dict]:
     meta = dict(conn.execute("SELECT meta_key, meta_value FROM build_metadata").fetchall())
-    now_iso, certs = dt.datetime.now(dt.timezone.utc).isoformat(), []
+    now_iso, certs = os.environ.get("HERMETIC_CERTIFICATION_UTC") or dt.datetime.now(dt.timezone.utc).isoformat(), []
 
     k_cnt, n_cnt = conn.execute("SELECT COUNT(*) FROM agrippa_kameas").fetchone()[0], conn.execute("SELECT COUNT(*) FROM agrippa_canonical_names").fetchone()[0]
     certs.append({"tradition_id": "agrippa_1533", "certification_tier": "verified_canon" if (k_cnt == 7 and n_cnt >= 14) else "smoke_fixture", "record_summary": f"7/7 行星幻方 + {n_cnt} 原典希伯来名", "blocking_reasons": [] if (k_cnt == 7 and n_cnt >= 14) else ["不足 7 幻方"], "evaluated_at_utc": now_iso})

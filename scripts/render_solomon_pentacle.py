@@ -297,6 +297,551 @@ def render_geometry(
     return [e for e in els if e]
 
 
+
+
+def _circle_to_bezier_d(cx: float, cy: float, r: float) -> tuple[str, list[float], list[float]]:
+    k = 0.5522847498 * r
+    x0, y0 = round(cx + r, 3), round(cy, 3)
+    d = (
+        f"M {x0:.3f} {y0:.3f} "
+        f"C {cx + r:.3f} {cy + k:.3f} {cx + k:.3f} {cy + r:.3f} {cx:.3f} {cy + r:.3f} "
+        f"C {cx - k:.3f} {cy + r:.3f} {cx - r:.3f} {cy + k:.3f} {cx - r:.3f} {cy:.3f} "
+        f"C {cx - r:.3f} {cy - k:.3f} {cx - k:.3f} {cy - r:.3f} {cx:.3f} {cy - r:.3f} "
+        f"C {cx + k:.3f} {cy - r:.3f} {cx + r:.3f} {cy - k:.3f} {x0:.3f} {y0:.3f} Z"
+    )
+    return d, [x0, y0], [x0, y0]
+
+
+def _split_and_scale_path_d(d_norm: str, cx: float, cy: float, r_base: float) -> list[tuple[str, list[float], list[float]]]:
+    """Split affine-safe normalized path by M subpaths and transform to canvas px."""
+    tokens = re.findall(r"[MLQCZmlqcz]|[-+]?(?:\d+\.\d+|\d+|\.\d+)", d_norm)
+    subpaths: list[list[tuple[str, list[float]]]] = []
+    cur: list[tuple[str, list[float]]] = []
+    i = 0
+    while i < len(tokens):
+        cmd = tokens[i].upper()
+        i += 1
+        if cmd in ("M", "L"):
+            while i + 1 < len(tokens) and not tokens[i].isalpha():
+                x, y = float(tokens[i]), float(tokens[i + 1])
+                i += 2
+                if cmd == "M":
+                    if cur:
+                        subpaths.append(cur)
+                        cur = []
+                    cur.append(("M", [x, y]))
+                    cmd = "L"
+                else:
+                    cur.append(("L", [x, y]))
+        elif cmd == "Q":
+            while i + 3 < len(tokens) and not tokens[i].isalpha():
+                args = [float(tokens[i + k]) for k in range(4)]
+                i += 4
+                cur.append(("Q", args))
+        elif cmd == "C":
+            while i + 5 < len(tokens) and not tokens[i].isalpha():
+                args = [float(tokens[i + k]) for k in range(6)]
+                i += 6
+                cur.append(("C", args))
+        elif cmd == "Z":
+            cur.append(("Z", []))
+    if cur:
+        subpaths.append(cur)
+
+    out: list[tuple[str, list[float], list[float]]] = []
+    for sp in subpaths:
+        if not sp or sp[0][0] != "M":
+            continue
+        parts: list[str] = []
+        sx = round(cx + sp[0][1][0] * r_base, 3)
+        sy = round(cy + sp[0][1][1] * r_base, 3)
+        ex, ey = sx, sy
+        for op, args in sp:
+            if op in ("M", "L"):
+                wx = round(cx + args[0] * r_base, 3)
+                wy = round(cy + args[1] * r_base, 3)
+                parts.append(f"{op} {wx:.3f} {wy:.3f}")
+                ex, ey = wx, wy
+            elif op == "Q":
+                wx1, wy1 = round(cx + args[0] * r_base, 3), round(cy + args[1] * r_base, 3)
+                wx2, wy2 = round(cx + args[2] * r_base, 3), round(cy + args[3] * r_base, 3)
+                parts.append(f"Q {wx1:.3f} {wy1:.3f} {wx2:.3f} {wy2:.3f}")
+                ex, ey = wx2, wy2
+            elif op == "C":
+                wx1, wy1 = round(cx + args[0] * r_base, 3), round(cy + args[1] * r_base, 3)
+                wx2, wy2 = round(cx + args[2] * r_base, 3), round(cy + args[3] * r_base, 3)
+                wx3, wy3 = round(cx + args[4] * r_base, 3), round(cy + args[5] * r_base, 3)
+                parts.append(f"C {wx1:.3f} {wy1:.3f} {wx2:.3f} {wy2:.3f} {wx3:.3f} {wy3:.3f}")
+                ex, ey = wx3, wy3
+            elif op == "Z":
+                parts.append("Z")
+                ex, ey = sx, sy
+        out.append((" ".join(parts), [sx, sy], [ex, ey]))
+    return out
+
+
+def _compile_solomon_stroke_program_from_data(data: dict, book2_rituals: list[dict] | None = None) -> dict:
+    from ductus_glyphs import (
+        HEBREW_SEPARATOR_DUCTUS,
+        HEBREW_STAM_DUCTUS,
+        layout_hebrew_stam_arc,
+        layout_hebrew_stam_word,
+        layout_single_stroke_latin,
+        layout_single_stroke_latin_arc,
+    )
+    from ritual_stroke_ir import validate_stroke_program
+
+    cx = cy = CANVAS_SIZE / 2.0
+    r_max = CANVAS_SIZE * 0.46
+    ring = data["outer_ring_config"]
+    r_out, r_in = r_max * ring["ring_ratio_outer"], r_max * ring["ring_ratio_inner"]
+    r_text = (r_out + r_in) / 2.0
+
+    seq_counter = 0
+
+    def _nseq() -> int:
+        nonlocal seq_counter
+        seq_counter += 1
+        return seq_counter
+
+    def _finalize(raw_strokes: list[dict], default_ref: str | None = None) -> list[dict]:
+        out = []
+        for s in raw_strokes:
+            out.append(
+                {
+                    "seq_id": _nseq(),
+                    "d": s["d"],
+                    "start_pt": s["start_pt"],
+                    "end_pt": s["end_pt"],
+                    "stroke_role": s["stroke_role"],
+                    "ductus_provenance": s["ductus_provenance"],
+                    "note": s["note"],
+                    "recitation_ref": s.get("recitation_ref", default_ref),
+                }
+            )
+        return out
+
+    # Phase 1: Outer & inner boundary circles
+    c_out_d, c_out_sp, c_out_ep = _circle_to_bezier_d(cx, cy, r_out)
+    c_in_d, c_in_sp, c_in_ep = _circle_to_bezier_d(cx, cy, r_in)
+    p1_units = [
+        {
+            "unit_id": "unit_boundary_circles",
+            "label": "Concentric Outer & Inner Boundary Circles",
+            "script": "geometry",
+            "writing_direction": "clockwise",
+            "unit_tangent_vec": [1.0, 0.0],
+            "strokes": [
+                {
+                    "seq_id": _nseq(),
+                    "d": c_out_d,
+                    "start_pt": c_out_sp,
+                    "end_pt": c_out_ep,
+                    "stroke_role": "compass_circle",
+                    "ductus_provenance": "primary_manuscript_explicit",
+                    "note": "Outer pentacle boundary circle",
+                    "recitation_ref": data["locator"],
+                },
+                {
+                    "seq_id": _nseq(),
+                    "d": c_in_d,
+                    "start_pt": c_in_sp,
+                    "end_pt": c_in_ep,
+                    "stroke_role": "compass_circle",
+                    "ductus_provenance": "primary_manuscript_explicit",
+                    "note": "Inner pentacle boundary circle",
+                    "recitation_ref": data["locator"],
+                },
+            ],
+        }
+    ]
+
+    # Phase 2: Outer ring inscription
+    outer_text = data["resolved_outer_text"] or " · ".join(ring.get("literal_entries", []))
+    ring_font_sz = max(20.0, min(36.0, (2 * math.pi * r_text * 0.85) / max(18, len(outer_text) * 0.62)))
+    is_hebrew_ring = (data["outer_ring_mode"] == "biblical_osis") or any("\u05d0" <= ch <= "\u05ea" for ch in outer_text)
+    start_ang = float(ring.get("start_angle_deg", -90.0))
+    verse_refs = [f"{v['osis_id']} ({v['mathers_citation']})" for v in data.get("provenance_verses", [])]
+    outer_ref = "; ".join(verse_refs) if verse_refs else data["locator"]
+
+    if is_hebrew_ring:
+        arc_lay = layout_hebrew_stam_arc(
+            outer_text,
+            cx,
+            cy,
+            r_text,
+            ring_font_sz,
+            start_angle_deg=start_ang,
+            max_coverage=0.92,
+            auto_fit=True,
+            recitation_ref=outer_ref,
+        )
+        outer_script = "hebrew_stam"
+        outer_prov = "attested_scribal_epigraphic"
+    else:
+        arc_lay = layout_single_stroke_latin_arc(
+            outer_text,
+            cx,
+            cy,
+            r_text,
+            ring_font_sz,
+            start_angle_deg=start_ang,
+            max_coverage=0.92,
+            auto_fit=True,
+            recitation_ref=outer_ref,
+        )
+        outer_script = "latin_hershey"
+        outer_prov = "traditional_algorithmic"
+
+    p2_units = [
+        {
+            "unit_id": "unit_outer_ring_inscription",
+            "label": f"Outer Ring ({data['outer_ring_mode']}): {outer_text[:48]}",
+            "script": outer_script,
+            "writing_direction": arc_lay["writing_direction"],
+            "unit_tangent_vec": arc_lay["unit_tangent_vec"],
+            "arc_center": arc_lay["arc_center"],
+            "glyph_centers": arc_lay["glyph_centers"],
+            "strokes": _finalize(arc_lay["strokes"], outer_ref),
+        }
+    ]
+
+    # Phase 3: Sacred Geometry Frame (all 6 archetypes)
+    g = data["geometry_spec"]
+    arch = g["archetype"]
+    geom_strokes: list[dict] = []
+    mystic_strokes: list[dict] = []
+    ringlet_strokes: list[dict] = []
+    inner_text_specs: list[tuple[str, float, float, float, float, str]] = []  # (text, x, y, fs, rot, note)
+
+    if arch == "letter_grid":
+        n, side = g["grid_size"], 2.0 * r_in * g["box_scale"]
+        x0, y0, cell = cx - side / 2.0, cy - side / 2.0, side / n
+        geom_strokes.append({
+            "d": f"M {x0:.3f} {y0:.3f} L {x0+side:.3f} {y0:.3f} L {x0+side:.3f} {y0+side:.3f} L {x0:.3f} {y0+side:.3f} Z",
+            "start_pt": [round(x0, 3), round(y0, 3)],
+            "end_pt": [round(x0, 3), round(y0, 3)],
+            "stroke_role": "frame_line",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": f"Letter grid {n}x{n} outer square",
+        })
+        for i in range(1, n):
+            vx = round(x0 + i * cell, 3)
+            geom_strokes.append({
+                "d": f"M {vx:.3f} {y0:.3f} L {vx:.3f} {y0+side:.3f}",
+                "start_pt": [vx, round(y0, 3)],
+                "end_pt": [vx, round(y0 + side, 3)],
+                "stroke_role": "frame_line",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"Letter grid vertical divider {i}",
+            })
+            hy = round(y0 + i * cell, 3)
+            geom_strokes.append({
+                "d": f"M {x0:.3f} {hy:.3f} L {x0+side:.3f} {hy:.3f}",
+                "start_pt": [round(x0, 3), hy],
+                "end_pt": [round(x0 + side, 3), hy],
+                "stroke_role": "frame_line",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"Letter grid horizontal divider {i}",
+            })
+        for r in range(n):
+            for c in range(n):
+                col_pos = (n - 1 - c) if g["reading_direction"] == "rtl" else c
+                inner_text_specs.append((g["cells"][r][c], x0 + (col_pos + 0.5) * cell, y0 + (r + 0.52) * cell, cell * 0.52, 0.0, f"grid:{r},{c}"))
+
+    elif arch == "hexagram":
+        R = r_in * g["radius_ratio"]
+        for rot_idx, rot in enumerate((-90.0, 90.0), start=1):
+            pts = [(round(cx + R * math.cos(math.radians(rot + 120 * k)), 3), round(cy + R * math.sin(math.radians(rot + 120 * k)), 3)) for k in range(3)]
+            d_tri = f"M {pts[0][0]:.3f} {pts[0][1]:.3f} L {pts[1][0]:.3f} {pts[1][1]:.3f} L {pts[2][0]:.3f} {pts[2][1]:.3f} Z"
+            geom_strokes.append({
+                "d": d_tri,
+                "start_pt": list(pts[0]),
+                "end_pt": list(pts[0]),
+                "stroke_role": "geometry_stroke",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"Hexagram triangle {rot_idx}",
+            })
+        inner_text_specs.append((g["center_text"], cx, cy, 42.0, 0.0, "hexagram_center"))
+        for k, lbl in enumerate(g["outer_vertex_labels"]):
+            ang = math.radians(-90 + 60 * k)
+            inner_text_specs.append((lbl, cx + R * 0.78 * math.cos(ang), cy + R * 0.78 * math.sin(ang), 26.0, 0.0, f"hexagram_outer_{k}"))
+        for k, lbl in enumerate(g["inner_angle_labels"]):
+            ang = math.radians(-60 + 60 * k)
+            inner_text_specs.append((lbl, cx + R * 0.86 * math.cos(ang), cy + R * 0.86 * math.sin(ang), 24.0, 0.0, f"hexagram_inner_{k}"))
+
+    elif arch == "cross_in_square":
+        side = 2.0 * r_in * g["square_scale"]
+        half, arm = side / 2.0, (side / 2.0) * g["cross_arm_ratio"]
+        x0, y0 = round(cx - half, 3), round(cy - half, 3)
+        geom_strokes.append({
+            "d": f"M {x0:.3f} {y0:.3f} L {x0+side:.3f} {y0:.3f} L {x0+side:.3f} {y0+side:.3f} L {x0:.3f} {y0+side:.3f} Z",
+            "start_pt": [x0, y0],
+            "end_pt": [x0, y0],
+            "stroke_role": "frame_line",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": "Cross-in-square outer square",
+        })
+        geom_strokes.append({
+            "d": f"M {cx - arm:.3f} {cy:.3f} L {cx + arm:.3f} {cy:.3f}",
+            "start_pt": [round(cx - arm, 3), round(cy, 3)],
+            "end_pt": [round(cx + arm, 3), round(cy, 3)],
+            "stroke_role": "geometry_stroke",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": "Cross-in-square horizontal arm",
+        })
+        geom_strokes.append({
+            "d": f"M {cx:.3f} {cy - arm:.3f} L {cx:.3f} {cy + arm:.3f}",
+            "start_pt": [round(cx, 3), round(cy - arm, 3)],
+            "end_pt": [round(cx, 3), round(cy + arm, 3)],
+            "stroke_role": "geometry_stroke",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": "Cross-in-square vertical arm",
+        })
+        for (ox, oy), lbl in zip([(-0.50, -0.50), (0.50, -0.50), (0.50, 0.50), (-0.50, 0.50)], g["cross_quadrant_labels"]):
+            q_fs = min(36.0, max(18.0, (half * 0.80) / max(1.0, len(lbl) * 0.48)))
+            inner_text_specs.append((lbl, cx + ox * half, cy + oy * half, q_fs, 0.0, "quadrant"))
+        for (ox, oy), lbl in zip([(-1.12, -1.12), (1.12, -1.12), (1.12, 1.12), (-1.12, 1.12)], g["square_corner_labels"]):
+            inner_text_specs.append((lbl, cx + ox * half, cy + oy * half, 28.0, 0.0, "corner"))
+
+    elif arch == "cardinal_cross":
+        L, W = r_in * g["arm_length_ratio"], r_in * g["arm_width_ratio"] / 2.0
+        pts = [(round(cx - W, 3), round(cy - L, 3)), (round(cx + W, 3), round(cy - L, 3)), (round(cx + W, 3), round(cy - W, 3)),
+               (round(cx + L, 3), round(cy - W, 3)), (round(cx + L, 3), round(cy + W, 3)), (round(cx + W, 3), round(cy + W, 3)),
+               (round(cx + W, 3), round(cy + L, 3)), (round(cx - W, 3), round(cy + L, 3)), (round(cx - W, 3), round(cy + W, 3)),
+               (round(cx - L, 3), round(cy + W, 3)), (round(cx - L, 3), round(cy - W, 3)), (round(cx - W, 3), round(cy - W, 3))]
+        d_cross = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pts[1:]) + " Z"
+        geom_strokes.append({
+            "d": d_cross,
+            "start_pt": list(pts[0]),
+            "end_pt": list(pts[0]),
+            "stroke_role": "geometry_stroke",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": "Cardinal equal-armed cross outline",
+        })
+        for (tx, ty), lbl in zip([(cx, cy - (L + W) / 2), (cx + (L + W) / 2, cy), (cx, cy + (L + W) / 2), (cx - (L + W) / 2, cy)], g["arm_labels"]):
+            inner_text_specs.append((lbl, tx, ty, 28.0, 0.0, "arm"))
+        if g["center_symbol"]:
+            inner_text_specs.append((g["center_symbol"], cx, cy, 22.0, 0.0, "center"))
+
+    elif arch == "pentagram":
+        R = r_in * g["radius_ratio"]
+        pts = [(round(cx + R * math.cos(math.radians(-90 + 72 * idx)), 3), round(cy + R * math.sin(math.radians(-90 + 72 * idx)), 3)) for idx in (0, 2, 4, 1, 3)]
+        d_pent = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pts[1:]) + " Z"
+        geom_strokes.append({
+            "d": d_pent,
+            "start_pt": list(pts[0]),
+            "end_pt": list(pts[0]),
+            "stroke_role": "geometry_stroke",
+            "ductus_provenance": "traditional_algorithmic",
+            "note": "Unicursal {5/2} pentagram",
+        })
+        inner_text_specs.append((g["center_text"], cx, cy, 36.0, 0.0, "pentagram_center"))
+        for k, lbl in enumerate(g["vertex_labels"]):
+            ang = math.radians(-90 + 72 * k)
+            inner_text_specs.append((lbl, cx + R * 0.72 * math.cos(ang), cy + R * 0.72 * math.sin(ang), 26.0, 0.0, "pentagram_vertex"))
+        for k, lbl in enumerate(g["reentrant_labels"]):
+            ang = math.radians(-54 + 72 * k)
+            inner_text_specs.append((lbl, cx + R * 0.64 * math.cos(ang), cy + R * 0.64 * math.sin(ang), 24.0, 0.0, "pentagram_reentrant"))
+
+    elif arch == "exact_vector_plate":
+        for pr in g["primitives"]:
+            kind = pr["kind"]
+            ln = pr.get("label_note", "")
+            is_mystic = any(k in ln for k in ("celestial:", "malachim:", "transitus_fluvii:"))
+            if kind == "line":
+                x1, y1 = round(cx + pr["x1"] * r_in, 3), round(cy + pr["y1"] * r_in, 3)
+                x2, y2 = round(cx + pr["x2"] * r_in, 3), round(cy + pr["y2"] * r_in, 3)
+                target_list = mystic_strokes if is_mystic else geom_strokes
+                target_list.append({
+                    "d": f"M {x1:.3f} {y1:.3f} L {x2:.3f} {y2:.3f}",
+                    "start_pt": [x1, y1],
+                    "end_pt": [x2, y2],
+                    "stroke_role": "mystic_stroke" if is_mystic else "geometry_stroke",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": ln or "Plate vector line",
+                })
+            elif kind == "circle":
+                px, py, pr_r = cx + pr["cx"] * r_in, cy + pr["cy"] * r_in, pr["r"] * r_in
+                cd, csp, cep = _circle_to_bezier_d(px, py, pr_r)
+                is_ringlet = is_mystic or ("ringlet" in ln.lower()) or (pr["r"] <= 0.035)
+                target_list = ringlet_strokes if is_ringlet else geom_strokes
+                target_list.append({
+                    "d": cd,
+                    "start_pt": csp,
+                    "end_pt": cep,
+                    "stroke_role": "ringlet" if is_ringlet else "compass_circle",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": ln or ("Terminal ringlet" if is_ringlet else "Plate compass circle"),
+                })
+            elif kind == "polygon":
+                pts = [(round(cx + pt[0] * r_in, 3), round(cy + pt[1] * r_in, 3)) for pt in pr["points"]]
+                if pts:
+                    closed = pr.get("closed", True)
+                    d_poly = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pts[1:]) + (" Z" if closed else "")
+                    ep = list(pts[0]) if closed else list(pts[-1])
+                    geom_strokes.append({
+                        "d": d_poly,
+                        "start_pt": list(pts[0]),
+                        "end_pt": ep,
+                        "stroke_role": "geometry_stroke",
+                        "ductus_provenance": "traditional_algorithmic",
+                        "note": ln or "Plate polygon",
+                    })
+            elif kind == "path":
+                subs = _split_and_scale_path_d(pr["d_norm"], cx, cy, r_in)
+                target_list = mystic_strokes if is_mystic else geom_strokes
+                for sub_idx, (sd, ssp, sep) in enumerate(subs, start=1):
+                    target_list.append({
+                        "d": sd,
+                        "start_pt": ssp,
+                        "end_pt": sep,
+                        "stroke_role": "mystic_stroke" if is_mystic else "geometry_stroke",
+                        "ductus_provenance": "traditional_algorithmic",
+                        "note": f"{ln or 'Plate path'} (subpath {sub_idx})",
+                    })
+        for ins in g.get("inscriptions", []):
+            tx, ty = cx + ins["x"] * r_in, cy + ins["y"] * r_in
+            rot = float(ins.get("rotate_deg", 0.0))
+            fs = r_in * float(ins.get("font_size_ratio", 0.085))
+            inner_text_specs.append((ins["text"], tx, ty, fs, rot, "exact_plate_inscription"))
+
+    p3_strokes = _finalize(geom_strokes + mystic_strokes + ringlet_strokes, data["locator"])
+    p3_units = [
+        {
+            "unit_id": f"unit_geometry_{arch}",
+            "label": f"Sacred Geometry Frame ({arch})",
+            "script": "geometry",
+            "writing_direction": "ltr",
+            "unit_tangent_vec": [1.0, 0.0],
+            "strokes": p3_strokes,
+        }
+    ]
+
+    # Phase 4: Inner inscriptions (STAM RTL / Hershey LTR)
+    p4_units = []
+    for idx, (txt_val, tx, ty, fs, rot, tag) in enumerate(inner_text_specs, start=1):
+        if not txt_val:
+            continue
+        is_heb = any(ch in HEBREW_STAM_DUCTUS for ch in txt_val) and all(
+            (ch in HEBREW_STAM_DUCTUS or ch in HEBREW_SEPARATOR_DUCTUS or ch == " ") for ch in txt_val
+        )
+        if is_heb:
+            lay = layout_hebrew_stam_word(txt_val, tx, ty, fs, angle_deg=rot)
+            p4_units.append(
+                {
+                    "unit_id": f"unit_inner_{idx}_{tag}",
+                    "label": f"Inner Hebrew ({tag}): {txt_val}",
+                    "script": "hebrew_stam",
+                    "writing_direction": lay["writing_direction"],
+                    "unit_tangent_vec": lay["unit_tangent_vec"],
+                    "glyph_centers": lay["glyph_centers"],
+                    "strokes": _finalize(lay["strokes"], data["locator"]),
+                }
+            )
+        else:
+            lay = layout_single_stroke_latin(txt_val, tx, ty, fs, anchor="middle", angle_deg=rot)
+            if lay["strokes"]:
+                p4_units.append(
+                    {
+                        "unit_id": f"unit_inner_{idx}_{tag}",
+                        "label": f"Inner Inscription ({tag}): {txt_val}",
+                        "script": "latin_hershey",
+                        "writing_direction": lay["writing_direction"],
+                        "unit_tangent_vec": lay["unit_tangent_vec"],
+                        "glyph_centers": lay["glyph_centers"],
+                        "strokes": _finalize(lay["strokes"], data["locator"]),
+                    }
+                )
+
+    program = {
+        "ir_version": "1.0",
+        "tradition_id": "solomon_clavicula_1889",
+        "entity_id": data["entity_id"],
+        "order_mode": "physical_fabrication_order",
+        "canvas": {
+            "width": float(CANVAS_SIZE),
+            "height": float(CANVAS_SIZE),
+            "units": "px",
+            "physical_width_mm": 90.0,
+        },
+        "semantic_plan": {
+            "intent_or_tokens": [data["entity_id"], data["planet"], outer_text[:64]],
+            "canonical_tables": ["solomon_pentacles", "solomon_pentacle_verses", "hebrew_verses", "solomon_book2_rituals"],
+            "foreign_keys": [data["entity_id"]] + [v["osis_id"] for v in data.get("provenance_verses", [])] + [r["entity_id"] for r in (book2_rituals or [])],
+            "historical_notes": [
+                f"{data['witness_id']} ({data['locator']}): {data['traditional_purpose']}",
+                f"Geometry archetype={arch}, outer_ring_mode={data['outer_ring_mode']}.",
+                *[f"Book II Ch. {r['chapter_roman']} ({r['title']}): {r['planetary_correspondence']}" for r in (book2_rituals or [])],
+            ],
+            "recitation_refs": [outer_ref] + [f"Book II Ch. {r['chapter_roman']}: {r['title']}" for r in (book2_rituals or [])],
+        },
+        "phases": [
+            {
+                "phase_id": "1_concentric_boundary_circles",
+                "phase_order": 1,
+                "label": "Concentric Boundary Circles (Outer & Inner)",
+                "ductus_provenance": "primary_manuscript_explicit",
+                "recitation_refs": [data["locator"]],
+                "units": p1_units,
+            },
+            {
+                "phase_id": "2_outer_ring_inscription",
+                "phase_order": 2,
+                "label": f"Outer Ring Inscription ({data['outer_ring_mode']})",
+                "ductus_provenance": outer_prov,
+                "recitation_refs": [outer_ref],
+                "units": p2_units,
+            },
+            {
+                "phase_id": "3_sacred_geometry_frame",
+                "phase_order": 3,
+                "label": f"Sacred Geometry Frame ({arch})",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": [data["locator"]],
+                "units": p3_units,
+            },
+            {
+                "phase_id": "4_inner_inscriptions",
+                "phase_order": 4,
+                "label": "Inner Divine Names & Grid Inscriptions",
+                "ductus_provenance": "attested_scribal_epigraphic",
+                "recitation_refs": [data["locator"]],
+                "units": p4_units,
+            },
+        ],
+    }
+    validate_stroke_program(program)
+    return program
+
+
+def _fetch_book2_rituals(conn: sqlite3.Connection, planet: str) -> list[dict]:
+    tables = {r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()}
+    if "solomon_book2_rituals" not in tables:
+        return []
+    rows = conn.execute(
+        "SELECT entity_id, chapter_roman, title, planetary_correspondence FROM solomon_book2_rituals "
+        "WHERE chapter_roman IN ('VIII', 'XIV', 'XVII') OR lower(planetary_correspondence) LIKE ? "
+        "ORDER BY entity_id",
+        (f"%{planet.lower()}%",),
+    ).fetchall()
+    return [
+        {"entity_id": r[0], "chapter_roman": r[1], "title": r[2], "planetary_correspondence": r[3]}
+        for r in rows
+    ]
+
+
+def compile_solomon_stroke_program(sqlite_path: Path, entity_id: str) -> dict:
+    """Compile a validated Ritual Stroke Program IR for any of the 44 Solomon pentacles."""
+    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    try:
+        data = fetch_pentacle_with_verses(conn, entity_id)
+        b2 = _fetch_book2_rituals(conn, data["planet"])
+    finally:
+        conn.close()
+    return _compile_solomon_stroke_program_from_data(data, book2_rituals=b2)
+
+
 def render_pentacle_svg(
     data: dict,
     out_dir: Path,
@@ -305,6 +850,7 @@ def render_pentacle_svg(
     seal_only: bool = False,
     theme: str = "ritual_color",
     filename_suffix: str = "",
+    emit_stroke_ir: bool = False,
 ) -> tuple[Path, Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     cx = cy = CANVAS_SIZE / 2.0
@@ -414,6 +960,11 @@ def render_pentacle_svg(
         audit_payload["arc_coverage_ratio"] = arc_coverage_ratio
     else:
         audit_payload["text_mode"] = "text"
+    if emit_stroke_ir:
+        prog = _compile_solomon_stroke_program_from_data(data)
+        ir_path = out_dir / f"{safe_name}{filename_suffix}.strokes.json"
+        ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        audit_payload["strokes_ir_path"] = str(ir_path)
     audit_path.write_text(json.dumps(audit_payload, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     return svg_path, audit_path
 
@@ -426,6 +977,7 @@ def main():
     parser.add_argument("--outline-text", action="store_true")
     parser.add_argument("--seal-only", action="store_true")
     parser.add_argument("--theme", choices=["ritual_color", "monochrome_etch"], default="ritual_color")
+    parser.add_argument("--emit-stroke-ir", action="store_true")
     args = parser.parse_args()
     conn = sqlite3.connect(f"file:{args.sqlite}?mode=ro", uri=True)
     ids = (
@@ -440,6 +992,7 @@ def main():
             outline_text=args.outline_text,
             seal_only=args.seal_only,
             theme=args.theme,
+            emit_stroke_ir=args.emit_stroke_ir,
         )
         print(f"[OK] {eid} -> {svg_p}")
     conn.close()

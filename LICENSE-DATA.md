@@ -9,9 +9,9 @@ which artifact carries which licence, and how the share-alike term of ODbL-1.0 s
 
 | Path | Content | Licence |
 | --- | --- | --- |
-| `mcp_server/` | 23-tool MCP server (`stdio`) | Apache-2.0 |
+| `mcp_server/` | 25-tool MCP server (`stdio`) | Apache-2.0 |
 | `scripts/` | Deterministic build, render and audit pipelines | Apache-2.0 |
-| `schema/` | 17 JSON Schemas for every canonical entity | Apache-2.0 |
+| `schema/` | 18 JSON Schemas for every canonical entity & Ritual Stroke Program IR | Apache-2.0 |
 | `tests/` | End-to-end, gate and reproducibility suite | Apache-2.0 |
 | `docs/` | Architecture, agent test guide | Apache-2.0 |
 
@@ -30,6 +30,7 @@ terms (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 | Dee, Sloane MS 3188 (1581–1583) | `bl_sloane_ms_3188_dee` | `PD` |
 | Dee, Sloane MS 3191 | `bl_sloane_ms_3191_dee` | `PD` |
 | Casaubon, *A True & Faithful Relation* (1659) | `eebo_casaubon_1659_a37357` | EEBO-TCP `CC0-1.0` |
+| Hershey Vector Fonts (A. V. Hershey, US Naval Weapons Laboratory, 1967) | `hershey_1967_public_domain` (`scripts/ductus_glyphs.py`) | `PD` (US Government work) |
 
 ## 3. Open-Licence Upstream Corpora (fetched on demand, never vendored)
 

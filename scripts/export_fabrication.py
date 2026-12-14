@@ -1221,6 +1221,372 @@ def export_fabrication_bundle(
     }
 
 
+VALID_SINGLE_STROKE_PROFILES = {"plotter_pen", "laser_single_line", "cnc_vcarve"}
+VALID_BACK_ORIENTATIONS = {"flip_direct_engrave", "mirror_through_substrate"}
+_GCODE_COORD_RE = re.compile(r"([XYZFS])([-+]?(?:\d+\.?\d*|\.\d+))")
+
+
+def _ir_point_to_mm(
+    x: float,
+    y: float,
+    canvas_w: float,
+    canvas_h: float,
+    mm_per_px: float,
+    mirror_x: bool,
+) -> tuple[float, float]:
+    mx = (float(x) - canvas_w * 0.5) * mm_per_px
+    my = (canvas_h * 0.5 - float(y)) * mm_per_px
+    if mirror_x:
+        mx = -mx
+    return (mx, my)
+
+
+def _flatten_ir_stroke_mm(
+    d: str,
+    canvas_w: float,
+    canvas_h: float,
+    mm_per_px: float,
+    chord_tol_mm: float,
+    mirror_x: bool,
+) -> list[tuple[float, float]]:
+    from ritual_stroke_ir import parse_affine_safe_path
+
+    cmds = parse_affine_safe_path(d)
+    pts: list[tuple[float, float]] = []
+    cur = (0.0, 0.0)
+    start = (0.0, 0.0)
+    for cmd, args in cmds:
+        if cmd == "M":
+            pt = _ir_point_to_mm(args[0], args[1], canvas_w, canvas_h, mm_per_px, mirror_x)
+            pts.append(pt)
+            cur = pt
+            start = pt
+        elif cmd == "L":
+            pt = _ir_point_to_mm(args[0], args[1], canvas_w, canvas_h, mm_per_px, mirror_x)
+            pts.append(pt)
+            cur = pt
+        elif cmd == "Q":
+            p1 = _ir_point_to_mm(args[0], args[1], canvas_w, canvas_h, mm_per_px, mirror_x)
+            p2 = _ir_point_to_mm(args[2], args[3], canvas_w, canvas_h, mm_per_px, mirror_x)
+            _flatten_quad(cur, p1, p2, chord_tol_mm, pts)
+            cur = p2
+        elif cmd == "C":
+            p1 = _ir_point_to_mm(args[0], args[1], canvas_w, canvas_h, mm_per_px, mirror_x)
+            p2 = _ir_point_to_mm(args[2], args[3], canvas_w, canvas_h, mm_per_px, mirror_x)
+            p3 = _ir_point_to_mm(args[4], args[5], canvas_w, canvas_h, mm_per_px, mirror_x)
+            _flatten_cubic(cur, p1, p2, p3, chord_tol_mm, pts)
+            cur = p3
+        elif cmd == "Z":
+            if math.hypot(cur[0] - start[0], cur[1] - start[1]) > 1e-6:
+                pts.append(start)
+            cur = start
+    return pts
+
+
+def verify_gcode_against_ir(
+    gcode_path: Path,
+    stroke_program: dict[str, Any],
+    target_width_mm: float = 80.0,
+    machine_profile: str = "plotter_pen",
+    chord_tol_mm: float = 0.05,
+    back_orientation: str = "flip_direct_engrave",
+) -> dict[str, Any]:
+    """Reverse-parse a generated G-code file and verify strict pen-up/laser-off travel and exact 1..N IR stroke order."""
+    from ritual_stroke_ir import iter_all_strokes, validate_stroke_program
+
+    validate_stroke_program(stroke_program)
+    if machine_profile not in VALID_SINGLE_STROKE_PROFILES:
+        raise ValueError(f"Unsupported machine_profile: {machine_profile!r}")
+    if back_orientation not in VALID_BACK_ORIENTATIONS:
+        raise ValueError(f"Unsupported back_orientation: {back_orientation!r}")
+
+    canvas_w = float(stroke_program["canvas"]["width"])
+    canvas_h = float(stroke_program["canvas"]["height"])
+    mm_per_px = float(target_width_mm) / canvas_w
+    mirror_x = back_orientation == "mirror_through_substrate"
+    ir_items = iter_all_strokes(stroke_program)
+
+    cur_x, cur_y = 0.0, 0.0
+    cur_z = 5.0
+    laser_on = False
+    active_stroke: list[tuple[float, float]] | None = None
+    parsed_strokes: list[list[tuple[float, float]]] = []
+    rapid_count = 0
+
+    for raw_line in gcode_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.split(";", 1)[0].strip()
+        if not line:
+            continue
+        toks = line.split()
+        code = toks[0].upper()
+        coords = {m.group(1): float(m.group(2)) for m in _GCODE_COORD_RE.finditer(line)}
+
+        if code == "M4":
+            laser_on = True
+            active_stroke = [(cur_x, cur_y)]
+        elif code == "M5":
+            if active_stroke is not None:
+                parsed_strokes.append(active_stroke)
+                active_stroke = None
+            laser_on = False
+        elif code == "G0":
+            if "Z" in coords:
+                new_z = coords["Z"]
+                if active_stroke is not None and new_z >= 4.9:
+                    parsed_strokes.append(active_stroke)
+                    active_stroke = None
+                cur_z = new_z
+            if "X" in coords or "Y" in coords:
+                rapid_count += 1
+                if machine_profile == "laser_single_line":
+                    if laser_on:
+                        raise ValueError(f"Unsafe G0 rapid travel while laser is ON: {raw_line!r}")
+                else:
+                    if cur_z < 4.9:
+                        raise ValueError(f"Unsafe G0 rapid travel while pen/spindle is down (Z={cur_z}): {raw_line!r}")
+                cur_x = coords.get("X", cur_x)
+                cur_y = coords.get("Y", cur_y)
+        elif code == "G1":
+            if "Z" in coords:
+                new_z = coords["Z"]
+                if new_z <= 0.05 and cur_z >= 4.9:
+                    active_stroke = [(cur_x, cur_y)]
+                elif new_z >= 4.9 and active_stroke is not None:
+                    parsed_strokes.append(active_stroke)
+                    active_stroke = None
+                cur_z = new_z
+            if "X" in coords or "Y" in coords:
+                cur_x = coords.get("X", cur_x)
+                cur_y = coords.get("Y", cur_y)
+                if active_stroke is None:
+                    raise ValueError(f"G1 XY move occurred while tool disengaged: {raw_line!r}")
+                active_stroke.append((cur_x, cur_y))
+
+    if active_stroke is not None:
+        parsed_strokes.append(active_stroke)
+
+    if len(parsed_strokes) != len(ir_items):
+        raise ValueError(
+            f"G-code stroke count mismatch: parsed {len(parsed_strokes)} strokes vs IR {len(ir_items)} strokes"
+        )
+
+    tol = float(chord_tol_mm) + 0.02
+    max_start_err = 0.0
+    max_end_err = 0.0
+    for idx, ((_, _, st), g_pts) in enumerate(zip(ir_items, parsed_strokes), start=1):
+        exp_start = _ir_point_to_mm(st["start_pt"][0], st["start_pt"][1], canvas_w, canvas_h, mm_per_px, mirror_x)
+        exp_end = _ir_point_to_mm(st["end_pt"][0], st["end_pt"][1], canvas_w, canvas_h, mm_per_px, mirror_x)
+        s_err = math.hypot(g_pts[0][0] - exp_start[0], g_pts[0][1] - exp_start[1])
+        e_err = math.hypot(g_pts[-1][0] - exp_end[0], g_pts[-1][1] - exp_end[1])
+        max_start_err = max(max_start_err, s_err)
+        max_end_err = max(max_end_err, e_err)
+        if s_err > tol or e_err > tol:
+            raise ValueError(
+                f"Stroke #{idx} (seq_id={st['seq_id']}) coordinate/order mismatch: "
+                f"start_err={s_err:.4f}mm, end_err={e_err:.4f}mm > tol={tol:.4f}mm"
+            )
+
+    return {
+        "verified": True,
+        "machine_profile": machine_profile,
+        "stroke_count": len(parsed_strokes),
+        "rapid_moves_checked": rapid_count,
+        "unsafe_rapid_moves": 0,
+        "max_start_error_mm": round(max_start_err, 5),
+        "max_end_error_mm": round(max_end_err, 5),
+        "tolerance_mm": round(tol, 5),
+    }
+
+
+def export_single_stroke_fabrication(
+    stroke_program: dict[str, Any],
+    target_width_mm: float = 80.0,
+    machine_profile: str = "plotter_pen",
+    chord_tol_mm: float = 0.05,
+    back_orientation: str = "flip_direct_engrave",
+    out_dir: Path = DEFAULT_OUT_DIR,
+    slug: str | None = None,
+) -> dict[str, Any]:
+    """Export strictly order-preserving single-stroke DXF, G-code, HPGL, and audit JSON from a Ritual Stroke Program IR."""
+    from ritual_stroke_ir import iter_all_strokes, validate_stroke_program
+
+    validate_stroke_program(stroke_program)
+    target_width_mm = _validate_float(target_width_mm, "target_width_mm", 20.0, 300.0)
+    chord_tol_mm = _validate_float(chord_tol_mm, "chord_tol_mm", 0.005001, 1.0)
+    if machine_profile not in VALID_SINGLE_STROKE_PROFILES:
+        raise ValueError(f"Unsupported machine_profile: {machine_profile!r} (allowed: {sorted(VALID_SINGLE_STROKE_PROFILES)})")
+    if back_orientation not in VALID_BACK_ORIENTATIONS:
+        raise ValueError(f"Unsupported back_orientation: {back_orientation!r} (allowed: {sorted(VALID_BACK_ORIENTATIONS)})")
+
+    canvas_w = float(stroke_program["canvas"]["width"])
+    canvas_h = float(stroke_program["canvas"]["height"])
+    mm_per_px = target_width_mm / canvas_w
+    target_height_mm = canvas_h * mm_per_px
+    mirror_x = back_orientation == "mirror_through_substrate"
+    mirrored_axis = "x" if mirror_x else None
+
+    ir_items = iter_all_strokes(stroke_program)
+    if not ir_items:
+        raise ValueError("Stroke program contains zero strokes; cannot export fabrication files.")
+
+    safe_slug = slug or re.sub(r"[^a-zA-Z0-9_]+", "_", stroke_program["entity_id"].lower()).strip("_")[:48] or "ritual_strokes"
+    w_tag = f"{int(round(target_width_mm))}mm"
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    dxf_path = out_dir / f"{safe_slug}_{w_tag}_single_stroke.dxf"
+    gcode_path = out_dir / f"{safe_slug}_{w_tag}_{machine_profile}.gcode"
+    hpgl_path = out_dir / f"{safe_slug}_{w_tag}.hpgl"
+    audit_path = out_dir / f"{safe_slug}_{w_tag}_single_stroke.fab.audit.json"
+
+    # Flatten all strokes strictly in seq_id = 1..N order (NO TSP reordering)
+    flattened: list[tuple[dict[str, Any], dict[str, Any], dict[str, Any], list[tuple[float, float]]]] = []
+    for phase, unit, st in ir_items:
+        pts_mm = _flatten_ir_stroke_mm(st["d"], canvas_w, canvas_h, mm_per_px, chord_tol_mm, mirror_x)
+        flattened.append((phase, unit, st, pts_mm))
+
+    # 1. Single-Stroke DXF (R2010 AC1024, mm, 0 TEXT)
+    doc = ezdxf.new("R2010")
+    doc.header["$INSUNITS"] = 4
+    doc.header["$MEASUREMENT"] = 1
+    doc.layers.add("STROKE_ORDER", color=1)
+    doc.layers.add("REGISTRATION", color=8)
+    msp = doc.modelspace()
+
+    hw = target_width_mm * 0.5
+    hh = target_height_mm * 0.5
+    reg_pad = 4.0
+    reg_tick = 3.0
+    for rx, ry in [(-hw - reg_pad, hh + reg_pad), (hw + reg_pad, hh + reg_pad), (-hw - reg_pad, -hh - reg_pad), (hw + reg_pad, -hh - reg_pad)]:
+        msp.add_line((rx - reg_tick, ry), (rx + reg_tick, ry), dxfattribs={"layer": "REGISTRATION"})
+        msp.add_line((rx, ry - reg_tick), (rx, ry + reg_tick), dxfattribs={"layer": "REGISTRATION"})
+
+    for _, _, _, pts_mm in flattened:
+        if len(pts_mm) >= 2:
+            msp.add_lwpolyline(pts_mm, close=False, dxfattribs={"layer": "STROKE_ORDER"})
+    doc.saveas(dxf_path)
+
+    # Verify DXF read-back
+    vdoc = ezdxf.readfile(dxf_path)
+    vmsp = vdoc.modelspace()
+    dxf_text_cnt = sum(1 for e in vmsp if e.dxftype() in ("TEXT", "MTEXT"))
+    dxf_stroke_cnt = sum(1 for e in vmsp if e.dxf.layer == "STROKE_ORDER")
+    if dxf_text_cnt != 0:
+        raise RuntimeError(f"Single-stroke DXF contains forbidden TEXT/MTEXT entities: {dxf_text_cnt}")
+
+    # 2. Multi-Machine G-code (strictly order-preserving)
+    g_lines = [
+        f"; Hermetic Canon DB Single-Stroke Ritual G-code (v4.0.2)",
+        f"; entity_id={stroke_program['entity_id']} | profile={machine_profile} | width_mm={target_width_mm:.2f} | back_orientation={back_orientation}",
+        "G21 ; millimeters",
+        "G90 ; absolute coordinates",
+    ]
+    if machine_profile == "laser_single_line":
+        g_lines.append("M5 ; laser off")
+    else:
+        g_lines.append("G0 Z5.000 ; safe travel height")
+
+    rapid_mm = 0.0
+    draw_mm = 0.0
+    cur_pos = (0.0, 0.0)
+
+    for phase, _, st, pts_mm in flattened:
+        seq = st["seq_id"]
+        g_lines.append(
+            f"; STEP {seq:03d} | phase={phase['phase_id']} | role={st['stroke_role']} | provenance={st['ductus_provenance']}"
+        )
+        p0 = pts_mm[0]
+        rapid_mm += math.hypot(p0[0] - cur_pos[0], p0[1] - cur_pos[1])
+        g_lines.append(f"G0 X{p0[0]:.3f} Y{p0[1]:.3f}")
+        cur_pos = p0
+
+        if machine_profile == "plotter_pen":
+            g_lines.append("G1 Z0.000 F600")
+            feed = 1200
+        elif machine_profile == "laser_single_line":
+            g_lines.append("M4 S250")
+            feed = 1000
+        else:
+            g_lines.append("G1 Z-0.300 F200")
+            feed = 600
+
+        for pt in pts_mm[1:]:
+            draw_mm += math.hypot(pt[0] - cur_pos[0], pt[1] - cur_pos[1])
+            g_lines.append(f"G1 X{pt[0]:.3f} Y{pt[1]:.3f} F{feed}")
+            cur_pos = pt
+
+        if machine_profile == "laser_single_line":
+            g_lines.append("M5")
+        else:
+            g_lines.append("G0 Z5.000")
+
+    g_lines.append("G0 X0.000 Y0.000")
+    g_lines.append("M2 ; program end")
+    gcode_path.write_text("\n".join(g_lines) + "\n", encoding="utf-8", newline="\n")
+
+    # 3. HPGL Pen Plotter Output (40 plotter units / mm, strictly order-preserving)
+    hpgl_cmds = ["IN", "SP1"]
+    for _, _, _, pts_mm in flattened:
+        x0_u, y0_u = int(round(pts_mm[0][0] * 40.0)), int(round(pts_mm[0][1] * 40.0))
+        hpgl_cmds.append(f"PU{x0_u},{y0_u}")
+        if len(pts_mm) >= 2:
+            pd_coords = ",".join(f"{int(round(px * 40.0))},{int(round(py * 40.0))}" for px, py in pts_mm[1:])
+            hpgl_cmds.append(f"PD{pd_coords}")
+        hpgl_cmds.append("PU")
+    hpgl_cmds.append("SP0")
+    hpgl_path.write_text(";".join(hpgl_cmds) + ";\n", encoding="utf-8", newline="\n")
+
+    # 4. Reverse-parse G-code verification
+    gcode_ver = verify_gcode_against_ir(
+        gcode_path=gcode_path,
+        stroke_program=stroke_program,
+        target_width_mm=target_width_mm,
+        machine_profile=machine_profile,
+        chord_tol_mm=chord_tol_mm,
+        back_orientation=back_orientation,
+    )
+
+    audit = {
+        "fabrication_mode": "single_stroke_ritual",
+        "entity_id": stroke_program["entity_id"],
+        "tradition_id": stroke_program["tradition_id"],
+        "order_mode": stroke_program["order_mode"],
+        "machine_profile": machine_profile,
+        "back_orientation": back_orientation,
+        "mirrored_axis": mirrored_axis,
+        "target_width_mm": target_width_mm,
+        "target_height_mm": round(target_height_mm, 3),
+        "chord_tol_mm": chord_tol_mm,
+        "stroke_count": len(flattened),
+        "rapid_travel_mm": round(rapid_mm, 3),
+        "draw_length_mm": round(draw_mm, 3),
+        "dxf": {
+            "path": str(dxf_path),
+            "dxf_version": vdoc.dxfversion,
+            "insunits": vdoc.header.get("$INSUNITS"),
+            "text_entity_count": dxf_text_cnt,
+            "stroke_order_entity_count": dxf_stroke_cnt,
+            "sha256": hashlib.sha256(dxf_path.read_bytes()).hexdigest(),
+        },
+        "gcode": {
+            "path": str(gcode_path),
+            "sha256": hashlib.sha256(gcode_path.read_bytes()).hexdigest(),
+            "verification": gcode_ver,
+        },
+        "hpgl": {
+            "path": str(hpgl_path),
+            "sha256": hashlib.sha256(hpgl_path.read_bytes()).hexdigest(),
+        },
+    }
+    audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    return {
+        "dxf_path": str(dxf_path),
+        "gcode_path": str(gcode_path),
+        "hpgl_path": str(hpgl_path),
+        "audit_path": str(audit_path),
+        "audit": audit,
+    }
+
+
 def run_self_test(sqlite_path: Path) -> None:
     for bad_diam in (True, False, 10.0, 500.0):
         try:
@@ -1249,13 +1615,12 @@ def run_self_test(sqlite_path: Path) -> None:
         assert aud["dxf_front"]["insunits"] == 4
         assert aud["dxf_front"]["text_entity_count"] == 0
         assert aud["dxf_front"]["diameter_error_mm"] <= 0.05
-        # P1-1: verify scaled stroke widths preserved
         assert aud["engrave_line_width_mm_range"][1] >= 0.18
-        # P1-2: verify external top bail lug strictly outside outer rim & zero collision with ENGRAVE_TEXT
         assert aud["dxf_front"]["bail_hole_center_mm"][1] > 40.0 + 2.0
         assert aud["dxf_front"]["bail_hole_text_clearance_mm"] > 0.8
         assert aud["dxf_back"] is not None and aud["dxf_back"]["text_entity_count"] == 0
         assert aud["pdf"]["pages"] == 2 and aud["pdf"]["pure_vector_verified"] is True
+
         res_sda = export_fabrication_bundle(
             sqlite_path=sqlite_path,
             entity_id="enochian:sigillum_dei",
@@ -1274,16 +1639,53 @@ def run_self_test(sqlite_path: Path) -> None:
         assert sda_aud["dxf_back"]["layer_entity_counts"]["ENGRAVE_LINES"] > 0
         assert sda_aud["dxf_back"]["layer_entity_counts"]["ENGRAVE_TEXT"] > 0
         assert sda_aud["pdf"]["pages"] == 2 and sda_aud["pdf"]["pure_vector_verified"] is True
+
+        # Wave 4A single-stroke fabrication self-test (Agrippa Taphthartharath + Old Norse bindrune)
+        if str(ROOT) not in sys.path:
+            sys.path.insert(0, str(ROOT))
+        from mcp_server.agrippa_kamea_renderer import compile_agrippa_stroke_program
+        from mcp_server.old_norse_runic_renderer import compile_runic_stroke_program
+
+        taph_ir = compile_agrippa_stroke_program(sqlite_path, "mercury", "Taphthartharath")
+        for prof in ("plotter_pen", "laser_single_line", "cnc_vcarve"):
+            ss_res = export_single_stroke_fabrication(taph_ir, target_width_mm=80.0, machine_profile=prof, out_dir=out_p)
+            assert ss_res["audit"]["dxf"]["text_entity_count"] == 0
+            assert ss_res["audit"]["gcode"]["verification"]["verified"] is True
+            assert Path(ss_res["hpgl_path"]).read_text(encoding="utf-8").startswith("IN;SP1;")
+
+        runic_ir = compile_runic_stroke_program(sqlite_path, ["sigr", "friðr"], render_mode="historical_ligature", preserve_repeats=True)
+        runic_res = export_single_stroke_fabrication(runic_ir, target_width_mm=80.0, machine_profile="plotter_pen", out_dir=out_p)
+        assert runic_res["audit"]["gcode"]["verification"]["verified"] is True
+
+        # Wave 4B single-stroke fabrication self-test (Solomon Mars 6 + Sigillum Dei)
+        from scripts.render_solomon_pentacle import compile_solomon_stroke_program
+        from scripts.render_sigillum_dei_svg import compile_sigillum_stroke_program
+
+        sol_ir = compile_solomon_stroke_program(sqlite_path, "solomon:mars:06")
+        sol_res = export_single_stroke_fabrication(sol_ir, target_width_mm=80.0, machine_profile="plotter_pen", out_dir=out_p)
+        assert sol_res["audit"]["dxf"]["text_entity_count"] == 0
+        assert sol_res["audit"]["gcode"]["verification"]["verified"] is True
+        assert Path(sol_res["hpgl_path"]).read_text(encoding="utf-8").startswith("IN;SP1;")
+
+        sda_ir = compile_sigillum_stroke_program(sqlite_path, order_mode="physical_fabrication_order")
+        sda_ss_res = export_single_stroke_fabrication(sda_ir, target_width_mm=120.0, machine_profile="laser_single_line", out_dir=out_p)
+        assert sda_ss_res["audit"]["dxf"]["text_entity_count"] == 0
+        assert sda_ss_res["audit"]["gcode"]["verification"]["verified"] is True
+
         print(
-            f"[PASS] export_fabrication v3.8.2 自检通过: Solomon duplex + Sigillum Dei duplex (120mm front+AGLA back, "
-            f"AC1024/mm, 0 TEXT, 2-page pure-vector PDF)"
+            "[PASS] export_fabrication v4.0.2 自检通过: Solomon duplex + Sigillum Dei duplex + "
+            "Single-Stroke Ritual DXF/G-code(3 profiles)/HPGL (Taphthartharath, Old Norse bindrune, Solomon Mars 6, Sigillum Dei)"
         )
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export CNC/Laser DXF + 1:1 Print-Ready Vector PDF from canon.sqlite")
+    parser = argparse.ArgumentParser(description="Export CNC/Laser DXF + 1:1 Vector PDF + Single-Stroke G-code/HPGL from canon.sqlite")
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
+    parser.add_argument("--fabrication-mode", choices=["outline_engrave", "single_stroke_ritual"], default="outline_engrave")
+    parser.add_argument("--strokes-json", type=Path, default=None, help="Input *.strokes.json IR for single_stroke_ritual mode")
+    parser.add_argument("--machine-profile", choices=["plotter_pen", "laser_single_line", "cnc_vcarve"], default="plotter_pen")
+    parser.add_argument("--back-orientation", choices=["flip_direct_engrave", "mirror_through_substrate"], default="flip_direct_engrave")
     parser.add_argument("--entity-id", type=str, default="solomon:mars:06", help="Entity ID or 'all-solomon'")
     parser.add_argument("--diameter-mm", type=float, default=80.0)
     parser.add_argument("--bleed-mm", type=float, default=3.0)
@@ -1299,6 +1701,46 @@ def main() -> None:
     args = parser.parse_args()
     if args.self_test:
         run_self_test(args.sqlite)
+        return
+    if args.fabrication_mode == "single_stroke_ritual":
+        if args.strokes_json:
+            prog = json.loads(args.strokes_json.read_text(encoding="utf-8"))
+        elif args.entity_id and args.entity_id.strip():
+            eid = args.entity_id.strip()
+            if eid.startswith("solomon:"):
+                from render_solomon_pentacle import compile_solomon_stroke_program
+                prog = compile_solomon_stroke_program(args.sqlite, eid)
+            elif eid in {"enochian:sigillum_dei", "enochian:sigillum_dei_aemeth"}:
+                from render_sigillum_dei_svg import compile_sigillum_stroke_program
+                prog = compile_sigillum_stroke_program(
+                    args.sqlite,
+                    edition_variant=args.edition_variant,
+                    ornament_crosses=args.ornament_crosses,
+                )
+            elif eid.startswith("picatrix:behenian:"):
+                from render_behenian_star_svg import compile_behenian_stroke_program
+                prog = compile_behenian_stroke_program(args.sqlite, eid)
+            elif eid.startswith("enochian:heptarchia:"):
+                from render_heptarchia_svg import compile_heptarchia_stroke_program
+                prog = compile_heptarchia_stroke_program(args.sqlite, eid)
+            else:
+                raise SystemExit(
+                    f"--fabrication-mode single_stroke_ritual 不支持从 --entity-id={eid!r} 自动编译，请提供 --strokes-json <path>"
+                )
+        else:
+            raise SystemExit("--fabrication-mode single_stroke_ritual 需要提供 --strokes-json <path> 或受支持的 --entity-id")
+        res = export_single_stroke_fabrication(
+            stroke_program=prog,
+            target_width_mm=args.diameter_mm,
+            machine_profile=args.machine_profile,
+            chord_tol_mm=args.chord_tol_mm,
+            back_orientation=args.back_orientation,
+            out_dir=args.out_dir,
+        )
+        print(f"[OK] SINGLE-STROKE DXF: {res['dxf_path']}")
+        print(f"[OK] G-CODE ({args.machine_profile}): {res['gcode_path']}")
+        print(f"[OK] HPGL: {res['hpgl_path']}")
+        print(f"[OK] AUDIT: {res['audit_path']}")
         return
     if args.entity_id.strip() == "all-solomon":
         if args.duplex_back_entity_id:

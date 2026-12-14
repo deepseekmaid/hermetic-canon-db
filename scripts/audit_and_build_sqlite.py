@@ -1,5 +1,6 @@
 """CI 审计门禁：JSON Schema + 许可白名单 + 数学/天文不变量校验 + 编译只读 canon.sqlite（v3.8.2 / 0.10.2 含 Picatrix 图像志与熏香字段）。"""
 import datetime, hashlib, json, sqlite3, sys
+import os
 from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
 
@@ -118,7 +119,7 @@ def compile_sqlite(witnesses, kameas, mansions, verses, zoega):
     cur.execute("INSERT INTO old_norse_fts(old_norse_fts) VALUES('rebuild');")
     enriched_mansions = sum(1 for m in mansions if m.get("talismanic_image") and m.get("suffumigation") and m.get("correspondences"))
     digest = hashlib.sha256(json.dumps([len(witnesses), len(kameas), len(mansions), len(verses), len(zoega), enriched_mansions]).encode()).hexdigest()
-    cur.executemany("INSERT INTO build_metadata VALUES (?, ?)", [("built_at_utc", datetime.datetime.now(datetime.timezone.utc).isoformat()), ("counts_fingerprint_sha256", digest), ("hebrew_verses_count", str(len(verses))), ("old_norse_lemmas_count", str(len(zoega))), ("picatrix_enriched_mansions_count", str(enriched_mansions))])
+    cur.executemany("INSERT INTO build_metadata VALUES (?, ?)", [("built_at_utc", os.environ.get("HERMETIC_BUILD_UTC") or datetime.datetime.now(datetime.timezone.utc).isoformat()), ("counts_fingerprint_sha256", digest), ("hebrew_verses_count", str(len(verses))), ("old_norse_lemmas_count", str(len(zoega))), ("picatrix_enriched_mansions_count", str(enriched_mansions))])
     conn.commit()
     if cur.execute("PRAGMA integrity_check;").fetchone()[0] != "ok": raise RuntimeError("SQLite integrity_check 未通过")
     cur.execute("VACUUM;"); conn.close()

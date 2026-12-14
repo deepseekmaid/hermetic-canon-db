@@ -34,8 +34,10 @@ jobs:
           python -m pip install resvg-py==0.5.0
       - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
       - run: python scripts/build_static_inspector.py
+      - run: python scripts/render_ductus_animation.py --self-test
+      - run: python mcp_server/semantic_compiler.py --self-test
       - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/
-      - name: Package source, database and inspector
+      - name: Package source, database and inspector bundle
         shell: bash
         run: |
           set -euo pipefail
@@ -44,7 +46,28 @@ jobs:
           prefix="/tmp/release_out/hermetic-canon-db-${TAG}"
           git archive --prefix=hermetic-canon-db/ --format=tar HEAD | xz -9e > "${prefix}-source.tar.xz"
           xz -9ec dist/canon.sqlite > "${prefix}-canon.sqlite.xz"
-          cp dist/inspector/index.html "${prefix}-inspector.html"
+          python - "${prefix}-inspector.zip" <<'PY'
+          import sys, zipfile
+          from pathlib import Path
+
+          out_zip = Path(sys.argv[1])
+          src_dir = Path("dist/inspector")
+          with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6) as zf:
+              for f in sorted(src_dir.rglob("*")):
+                  if f.is_file():
+                      zf.write(f, arcname=f"hermetic-canon-db-inspector/{f.relative_to(src_dir).as_posix()}")
+
+          with zipfile.ZipFile(out_zip, "r") as zf:
+              names = zf.namelist()
+              assert len(names) == 140, f"Expected 140 inspector files, got {len(names)}"
+              assert "hermetic-canon-db-inspector/index.html" in names
+              assert "hermetic-canon-db-inspector/strokes/manifest_sha256.json" in names
+              json_shards = [n for n in names if n.startswith("hermetic-canon-db-inspector/strokes/") and n.endswith(".strokes.json")]
+              js_shards = [n for n in names if n.startswith("hermetic-canon-db-inspector/strokes/") and n.endswith(".strokes.js")]
+              assert len(json_shards) == 69 and len(js_shards) == 69, f"Expected 69/69 shards, got {len(json_shards)}/{len(js_shards)}"
+          print(f"[PASS] Packaged {out_zip.name} ({len(names)} files, 69/69 shard pairs verified)")
+          PY
+          python -m zipfile -t "${prefix}-inspector.zip"
           cd /tmp/release_out
           sha256sum hermetic-canon-db-* > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4

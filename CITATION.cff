@@ -2,17 +2,17 @@ cff-version: 1.2.0
 message: "If you use this database, its renderers or the MCP server in academic work, please cite it as below."
 type: software
 title: "Hermetic Canon DB"
-version: "3.8.2"
+version: "4.0.2"
 license: Apache-2.0
 repository-code: "https://github.com/deepseekmaid/hermetic-canon-db"
-repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v3.8.2"
+repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v4.0.2"
 url: "https://github.com/deepseekmaid/hermetic-canon-db"
 abstract: >-
   A verifiable, licence-audited rule database of classical Western esoteric traditions
   (35 SQLite core tables across five systems: Agrippa 1533, Dee Enochian 1580s,
   Clavicula Salomonis 1889, Picatrix Latin MS, Old Norse runic), a deterministic
   Text-to-Path SVG / DXF / 1:1 PDF fabrication suite, a Whole-Sign electional engine,
-  and a 23-tool anti-hallucination MCP server.
+  and a 25-tool anti-hallucination MCP server.
 authors:
   - name: "Hermetic Canon DB contributors"
 keywords:
@@ -31,5 +31,5 @@ keywords:
   - reproducible build
   - provenance
   - license audit
-date-released: "2026-12-13"
+date-released: "2026-12-14"
 

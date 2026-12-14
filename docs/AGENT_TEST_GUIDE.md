@@ -1,6 +1,6 @@
-# Agent 自动化验收与真值原典核校指引（v3.8.2 / 0.10.2）
+# Agent 自动化验收与真值原典核校指引（v4.0.2 / 1.0.2）
 
-1. **安装完整开发与制造依赖并运行隔离测试（同时校验干净冒烟门禁、工作区 5/5 `verified_canon` 完整性与 v3.8.2 轮廓化/制造/视觉/图鉴门禁）**：
+1. **安装完整开发与制造依赖并运行隔离测试（同时校验干净冒烟门禁、工作区 5/5 `verified_canon` 完整性与 v4.0.2 轮廓化/单线笔序 IR/制造/视觉/图鉴门禁）**：
    ```bash
    pip install -e ".[dev,fabrication]"
    REQUIRE_VERIFIED_CANON=1 pytest -v tests/test_end_to_end_pipeline.py
@@ -32,5 +32,13 @@
    python scripts/extract_watchtower_hierarchy.py --self-test
    python scripts/solve_and_audit_governors.py --self-test
    python scripts/render_sigillum_dei_svg.py --self-test --require-outline
+   python scripts/ritual_stroke_ir.py --self-test
+   python scripts/ductus_glyphs.py --self-test
    python scripts/export_fabrication.py --self-test
+   ```
+7. **Wave 4A 单线保序仪轨制造导出（DXF + 三机种 G-code + HPGL）**：
+   ```bash
+   python scripts/export_fabrication.py --fabrication-mode single_stroke_ritual --strokes-json dist/mcp_outputs/agrippa_mercury_taphthartharath.strokes.json --machine-profile plotter_pen --out-dir dist/fabrication
+   python scripts/export_fabrication.py --fabrication-mode single_stroke_ritual --strokes-json dist/mcp_outputs/agrippa_mercury_taphthartharath.strokes.json --machine-profile laser_single_line --out-dir dist/fabrication
+   python scripts/export_fabrication.py --fabrication-mode single_stroke_ritual --strokes-json dist/mcp_outputs/agrippa_mercury_taphthartharath.strokes.json --machine-profile cnc_vcarve --out-dir dist/fabrication
    ```

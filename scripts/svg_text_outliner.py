@@ -396,6 +396,7 @@ def shape_and_outline_arc(
     rtl: bool = False,
     max_coverage: float = 0.92,
     auto_fit: bool = True,
+    logical_emission_order: bool = False,
 ) -> dict[str, Any]:
     """Shape circular ring text glyph-by-glyph along radius, emitting pure affine-safe <path> with zero <textPath>."""
     eff_size = float(font_size)
@@ -410,9 +411,14 @@ def shape_and_outline_arc(
         total_arc_len = sum(g["x_advance"] for g in glyphs)
         coverage = total_arc_len / circumference if circumference > 0 else 0.0
 
-    # Center text symmetrically around start_angle_deg (clockwise)
+    # Center text symmetrically around start_angle_deg
     total_angle_rad = total_arc_len / radius if radius > 0 else 0.0
-    ang_cursor = math.radians(start_angle_deg) - total_angle_rad / 2.0
+    emit_ccw = bool(logical_emission_order and rtl)
+    if emit_ccw:
+        glyphs = list(reversed(glyphs))
+        ang_cursor = math.radians(start_angle_deg) + total_angle_rad / 2.0
+    else:
+        ang_cursor = math.radians(start_angle_deg) - total_angle_rad / 2.0
     baseline_offset = eff_size * 0.28
 
     d_parts: list[str] = []
@@ -423,7 +429,7 @@ def shape_and_outline_arc(
     for g in glyphs:
         adv = g["x_advance"]
         half_ang = (adv / 2.0) / radius if radius > 0 else 0.0
-        mid_ang = ang_cursor + half_ang
+        mid_ang = (ang_cursor - half_ang) if emit_ccw else (ang_cursor + half_ang)
         gx = cx + radius * math.cos(mid_ang)
         gy = cy + radius * math.sin(mid_ang)
         tangent_rad = mid_ang + math.pi / 2.0
@@ -447,7 +453,8 @@ def shape_and_outline_arc(
                     glyph_bboxes.append(gb)
                     union_bbox = _merge_bbox(union_bbox, gb)
                 glyph_count += 1
-        ang_cursor += adv / radius if radius > 0 else 0.0
+        step_ang = adv / radius if radius > 0 else 0.0
+        ang_cursor = (ang_cursor - step_ang) if emit_ccw else (ang_cursor + step_ang)
 
     if union_bbox is None:
         union_bbox = (round(cx, 3), round(cy, 3), round(cx, 3), round(cy, 3))

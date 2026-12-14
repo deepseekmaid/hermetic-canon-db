@@ -53,12 +53,314 @@ def _render_primitive(prim: dict, accent: str) -> str:
     raise ValueError(f"Unsupported primitive type: {ptype}")
 
 
+
+
+def _circle_bezier(cx: float, cy: float, r: float) -> tuple[str, list[float], list[float]]:
+    k = 0.5522847498 * r
+    x0, y0 = round(cx + r, 3), round(cy, 3)
+    d = (
+        f"M {x0:.3f} {y0:.3f} "
+        f"C {cx + r:.3f} {cy + k:.3f} {cx + k:.3f} {cy + r:.3f} {cx:.3f} {cy + r:.3f} "
+        f"C {cx - k:.3f} {cy + r:.3f} {cx - r:.3f} {cy + k:.3f} {cx - r:.3f} {cy:.3f} "
+        f"C {cx - r:.3f} {cy - k:.3f} {cx - k:.3f} {cy - r:.3f} {cx:.3f} {cy - r:.3f} "
+        f"C {cx + k:.3f} {cy - r:.3f} {cx + r:.3f} {cy - k:.3f} {x0:.3f} {y0:.3f} Z"
+    )
+    return d, [x0, y0], [x0, y0]
+
+
+def _scale_path_d_norm(d_norm: str, cx: float, cy: float, scale: float) -> list[tuple[str, list[float], list[float]]]:
+    import re
+    tokens = re.findall(r"[MLQCZmlqcz]|[-+]?(?:\d+\.\d+|\d+|\.\d+)", d_norm)
+    subpaths: list[list[tuple[str, list[float]]]] = []
+    cur: list[tuple[str, list[float]]] = []
+    i = 0
+    while i < len(tokens):
+        cmd = tokens[i].upper()
+        i += 1
+        if cmd in ("M", "L"):
+            while i + 1 < len(tokens) and not tokens[i].isalpha():
+                x, y = float(tokens[i]), float(tokens[i + 1])
+                i += 2
+                if cmd == "M":
+                    if cur:
+                        subpaths.append(cur)
+                        cur = []
+                    cur.append(("M", [x, y]))
+                    cmd = "L"
+                else:
+                    cur.append(("L", [x, y]))
+        elif cmd == "Q":
+            while i + 3 < len(tokens) and not tokens[i].isalpha():
+                cur.append(("Q", [float(tokens[i + k]) for k in range(4)]))
+                i += 4
+        elif cmd == "C":
+            while i + 5 < len(tokens) and not tokens[i].isalpha():
+                cur.append(("C", [float(tokens[i + k]) for k in range(6)]))
+                i += 6
+        elif cmd == "Z":
+            cur.append(("Z", []))
+    if cur:
+        subpaths.append(cur)
+
+    out = []
+    for sp_cmds in subpaths:
+        if not sp_cmds or sp_cmds[0][0] != "M":
+            continue
+        sx, sy = round(cx + sp_cmds[0][1][0] * scale, 3), round(cy + sp_cmds[0][1][1] * scale, 3)
+        ex, ey = sx, sy
+        parts = []
+        for op, args in sp_cmds:
+            if op in ("M", "L"):
+                wx, wy = round(cx + args[0] * scale, 3), round(cy + args[1] * scale, 3)
+                parts.append(f"{op} {wx:.3f} {wy:.3f}")
+                ex, ey = wx, wy
+            elif op == "Q":
+                wx1, wy1 = round(cx + args[0] * scale, 3), round(cy + args[1] * scale, 3)
+                wx2, wy2 = round(cx + args[2] * scale, 3), round(cy + args[3] * scale, 3)
+                parts.append(f"Q {wx1:.3f} {wy1:.3f} {wx2:.3f} {wy2:.3f}")
+                ex, ey = wx2, wy2
+            elif op == "C":
+                wx1, wy1 = round(cx + args[0] * scale, 3), round(cy + args[1] * scale, 3)
+                wx2, wy2 = round(cx + args[2] * scale, 3), round(cy + args[3] * scale, 3)
+                wx3, wy3 = round(cx + args[4] * scale, 3), round(cy + args[5] * scale, 3)
+                parts.append(f"C {wx1:.3f} {wy1:.3f} {wx2:.3f} {wy2:.3f} {wx3:.3f} {wy3:.3f}")
+                ex, ey = wx3, wy3
+            elif op == "Z":
+                parts.append("Z")
+                ex, ey = sx, sy
+        out.append((" ".join(parts), [sx, sy], [ex, ey]))
+    return out
+
+
+def compile_behenian_stroke_program(sqlite_path: Path, entity_id: str) -> dict:
+    """Compile a validated Ritual Stroke Program IR for any of the 15 Behenian fixed stars."""
+    from scripts.ductus_glyphs import layout_single_stroke_latin_arc
+    from scripts.ritual_stroke_ir import validate_stroke_program
+
+    conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
+    conn.row_factory = sqlite3.Row
+    row = conn.execute("SELECT * FROM behenian_fixed_stars WHERE entity_id = ?", (entity_id,)).fetchone()
+    conn.close()
+    if not row:
+        raise ValueError(f"Unknown Behenian star entity_id: {entity_id}")
+
+    planets = json.loads(row["planetary_nature_json"])
+    primitives = json.loads(row["character_primitives_json"])
+    cx, cy = 400.0, 400.0
+    r_outer, r_band_mid, r_inner, r_sigil_scale = 356.0, 324.0, 290.0, 178.0
+    ring_top = f"{row['traditional_name'].upper()} · {row['bayer_designation'].upper()} · HIP {row['hipparcos_id']}"
+
+    seq = 0
+
+    def _nseq() -> int:
+        nonlocal seq
+        seq += 1
+        return seq
+
+    # Phase 1: Outer talismanic medallion circles + clockwise Hershey star title arc
+    c1_d, c1_s, c1_e = _circle_bezier(cx, cy, r_outer)
+    c2_d, c2_s, c2_e = _circle_bezier(cx, cy, r_inner)
+    top_lay = layout_single_stroke_latin_arc(
+        ring_top, cx, cy, r_band_mid, font_size=20.0, start_angle_deg=-90.0, max_coverage=0.44, auto_fit=True,
+        recitation_ref=row["locator"],
+    )
+    p1_units = [
+        {
+            "unit_id": "unit_medallion_circles",
+            "label": "Concentric Talisman Medallion Circles",
+            "script": "geometry",
+            "writing_direction": "clockwise",
+            "unit_tangent_vec": [1.0, 0.0],
+            "strokes": [
+                {
+                    "seq_id": _nseq(),
+                    "d": c1_d,
+                    "start_pt": c1_s,
+                    "end_pt": c1_e,
+                    "stroke_role": "compass_circle",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": "Outer Behenian medallion circle",
+                    "recitation_ref": row["locator"],
+                },
+                {
+                    "seq_id": _nseq(),
+                    "d": c2_d,
+                    "start_pt": c2_s,
+                    "end_pt": c2_e,
+                    "stroke_role": "compass_circle",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": "Inner Behenian medallion circle",
+                    "recitation_ref": row["locator"],
+                },
+            ],
+        },
+        {
+            "unit_id": "unit_star_title_arc",
+            "label": f"Star Title Arc: {ring_top}",
+            "script": "latin_hershey",
+            "writing_direction": top_lay["writing_direction"],
+            "unit_tangent_vec": top_lay["unit_tangent_vec"],
+            "arc_center": top_lay["arc_center"],
+            "glyph_centers": top_lay["glyph_centers"],
+            "strokes": [
+                {
+                    "seq_id": _nseq(),
+                    "d": s["d"],
+                    "start_pt": s["start_pt"],
+                    "end_pt": s["end_pt"],
+                    "stroke_role": s["stroke_role"],
+                    "ductus_provenance": s["ductus_provenance"],
+                    "note": s["note"],
+                    "recitation_ref": row["locator"],
+                }
+                for s in top_lay["strokes"]
+            ],
+        },
+    ]
+
+    # Phase 2: Behenian character skeleton strokes (line / path / polygon)
+    skel_strokes = []
+    ring_strokes = []
+    for idx, prim in enumerate(primitives, start=1):
+        ptype = prim["type"]
+        if ptype == "line":
+            x1, y1 = round(cx + prim["x1"] * r_sigil_scale, 3), round(cy + prim["y1"] * r_sigil_scale, 3)
+            x2, y2 = round(cx + prim["x2"] * r_sigil_scale, 3), round(cy + prim["y2"] * r_sigil_scale, 3)
+            skel_strokes.append({
+                "seq_id": 0,
+                "d": f"M {x1:.3f} {y1:.3f} L {x2:.3f} {y2:.3f}",
+                "start_pt": [x1, y1],
+                "end_pt": [x2, y2],
+                "stroke_role": "star_character_stroke",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"{row['traditional_name']} character line {idx}",
+                "recitation_ref": row["woodcut_source"],
+            })
+        elif ptype == "path":
+            for s_idx, (sd, ssp, sep) in enumerate(_scale_path_d_norm(prim["d"], cx, cy, r_sigil_scale), start=1):
+                skel_strokes.append({
+                    "seq_id": 0,
+                    "d": sd,
+                    "start_pt": ssp,
+                    "end_pt": sep,
+                    "stroke_role": "star_character_stroke",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": f"{row['traditional_name']} character path {idx}.{s_idx}",
+                    "recitation_ref": row["woodcut_source"],
+                })
+        elif ptype == "polygon":
+            pts = [(round(cx + x * r_sigil_scale, 3), round(cy + y * r_sigil_scale, 3)) for x, y in prim["points"]]
+            if pts:
+                d_poly = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pts[1:]) + " Z"
+                skel_strokes.append({
+                    "seq_id": 0,
+                    "d": d_poly,
+                    "start_pt": list(pts[0]),
+                    "end_pt": list(pts[0]),
+                    "stroke_role": "star_character_stroke",
+                    "ductus_provenance": "traditional_algorithmic",
+                    "note": f"{row['traditional_name']} character polygon {idx}",
+                    "recitation_ref": row["woodcut_source"],
+                })
+        elif ptype == "circle":
+            rx, ry, rr = cx + prim["cx"] * r_sigil_scale, cy + prim["cy"] * r_sigil_scale, prim["r"] * r_sigil_scale
+            cd, csp, cep = _circle_bezier(rx, ry, rr)
+            ring_strokes.append({
+                "seq_id": 0,
+                "d": cd,
+                "start_pt": csp,
+                "end_pt": cep,
+                "stroke_role": "ringlet",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"{row['traditional_name']} terminal ringlet {idx}",
+                "recitation_ref": row["woodcut_source"],
+            })
+
+    for st in skel_strokes:
+        st["seq_id"] = _nseq()
+    for st in ring_strokes:
+        st["seq_id"] = _nseq()
+
+    p2_units = [
+        {
+            "unit_id": "unit_behenian_skeleton",
+            "label": f"{row['traditional_name']} Character Skeleton",
+            "script": "behenian_character",
+            "writing_direction": "ltr",
+            "unit_tangent_vec": [1.0, 0.0],
+            "strokes": skel_strokes,
+        }
+    ]
+    p3_units = (
+        [
+            {
+                "unit_id": "unit_behenian_ringlets",
+                "label": f"{row['traditional_name']} Terminal Ringlets",
+                "script": "behenian_character",
+                "writing_direction": "clockwise",
+                "unit_tangent_vec": [1.0, 0.0],
+                "strokes": ring_strokes,
+            }
+        ]
+        if ring_strokes
+        else []
+    )
+
+    program = {
+        "ir_version": "1.0",
+        "tradition_id": row["tradition_id"],
+        "entity_id": row["entity_id"],
+        "order_mode": "physical_fabrication_order",
+        "canvas": {"width": 800.0, "height": 800.0, "units": "px", "physical_width_mm": 60.0},
+        "semantic_plan": {
+            "intent_or_tokens": [row["traditional_name"], row["bayer_designation"], row["gemstone"], row["herb"]],
+            "canonical_tables": ["behenian_fixed_stars"],
+            "foreign_keys": [row["entity_id"]],
+            "historical_notes": [
+                "Natural astral-sympathy talismanic tradition of De Quindecim Stellis (transmitted via Agrippa, De Occulta Philosophia, Book I Ch. XXXII & Book II Ch. XLVII, LII).",
+                "No planetary suffrage or invocatory rite is attested in De Quindecim Stellis for engraving these fifteen star characters.",
+                f"Correspondences: planets={', '.join(planets)}, gemstone={row['gemstone']}, herb={row['herb']}.",
+            ],
+            "recitation_refs": [f"De Quindecim Stellis / {row['locator']}"],
+        },
+        "phases": [
+            {
+                "phase_id": "1_outer_talisman_ring",
+                "phase_order": 1,
+                "label": "Outer Talisman Medallion & Star Identification Arc",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": [row["locator"]],
+                "units": p1_units,
+            },
+            {
+                "phase_id": "2_behenian_character_skeleton",
+                "phase_order": 2,
+                "label": f"Behenian Character Skeleton ({row['traditional_name']})",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": [row["woodcut_source"]],
+                "units": p2_units,
+            },
+            {
+                "phase_id": "3_behenian_character_ringlets",
+                "phase_order": 3,
+                "label": f"Behenian Character Terminal Ringlets ({row['traditional_name']})",
+                "ductus_provenance": "traditional_algorithmic",
+                "recitation_refs": [row["woodcut_source"]],
+                "units": p3_units,
+            },
+        ],
+    }
+    validate_stroke_program(program)
+    return program
+
+
 def render_behenian_star(
     sqlite_path: Path,
     entity_id: str,
     out_dir: Path = DEFAULT_OUT_DIR,
     outline_text: bool = True,
     filename_suffix: str = "",
+    emit_stroke_ir: bool = False,
 ) -> dict:
     conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
@@ -193,8 +495,15 @@ def render_behenian_star(
         "svg_file": svg_path.name,
         "svg_sha256": hashlib.sha256(svg_content.encode("utf-8")).hexdigest(),
     }
+    res: dict = {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    if emit_stroke_ir:
+        prog = compile_behenian_stroke_program(sqlite_path, entity_id)
+        ir_path = out_dir / f"{slug}{filename_suffix}.strokes.json"
+        ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        audit["strokes_ir_path"] = str(ir_path)
+        res["strokes_ir_path"] = str(ir_path)
     audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
-    return {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    return res
 
 
 def main():
@@ -204,6 +513,7 @@ def main():
     parser.add_argument("--outline-text", action="store_true", help="Convert all text to affine-safe vector paths (0 <text>)")
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
     parser.add_argument("--filename-suffix", default="")
+    parser.add_argument("--emit-stroke-ir", action="store_true")
     args = parser.parse_args()
 
     if args.entity_id == "all":
@@ -211,10 +521,10 @@ def main():
         eids = [r[0] for r in conn.execute("SELECT entity_id FROM behenian_fixed_stars ORDER BY star_index").fetchall()]
         conn.close()
         for eid in eids:
-            res = render_behenian_star(args.sqlite, eid, args.out_dir, outline_text=args.outline_text, filename_suffix=args.filename_suffix)
+            res = render_behenian_star(args.sqlite, eid, args.out_dir, outline_text=args.outline_text, filename_suffix=args.filename_suffix, emit_stroke_ir=args.emit_stroke_ir)
             print(f"[OK] {eid} -> {res['svg_path']}")
     else:
-        res = render_behenian_star(args.sqlite, args.entity_id, args.out_dir, outline_text=args.outline_text, filename_suffix=args.filename_suffix)
+        res = render_behenian_star(args.sqlite, args.entity_id, args.out_dir, outline_text=args.outline_text, filename_suffix=args.filename_suffix, emit_stroke_ir=args.emit_stroke_ir)
         print(f"[OK] {args.entity_id} -> {res['svg_path']}")
 
 

@@ -28,6 +28,10 @@ jobs:
           test -z "$status" || { printf "%s\n" "$status"; exit 1; }
       - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
       - run: python scripts/build_static_inspector.py
+      - run: python scripts/ritual_stroke_ir.py --self-test
+      - run: python scripts/ductus_glyphs.py --self-test
       - run: python scripts/render_sigillum_dei_svg.py --self-test --require-outline
       - run: python scripts/export_fabrication.py --self-test
+      - run: python scripts/render_ductus_animation.py --self-test
+      - run: python mcp_server/semantic_compiler.py --self-test
       - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/test_end_to_end_pipeline.py

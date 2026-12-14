@@ -1,4 +1,4 @@
-"""基于 Swiss Ephemeris 的古典星体魔法择时引擎（v3.8.2 / 0.10.2）：整宫制角宫、太阳日缓存、两级月空亡与双语归一化。"""
+"""基于 Swiss Ephemeris 的古典星体魔法择时引擎（v4.0.2 / 1.0.2）：整宫制角宫、太阳日缓存、两级月空亡与双语归一化。"""
 import datetime as dt, json, math, os, sqlite3
 from pathlib import Path
 from typing import Any

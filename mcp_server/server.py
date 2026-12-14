@@ -1,4 +1,4 @@
-"""Hermetic Canon Unified Anti-Hallucination MCP Server (v3.8.2 / 0.10.2): 23 Tools + 4 Resources + 1 Prompt."""
+"""Hermetic Canon Unified Anti-Hallucination MCP Server (v4.0.2 / 1.0.2): 25 Tools + 4 Resources + 1 Prompt."""
 import datetime as dt, hashlib, json, os, re, sqlite3, sys
 from pathlib import Path
 from typing import Any, Literal, Optional
@@ -19,11 +19,13 @@ INTENT_PLANET_HINTS = {
     "mercury": ["wisdom", "learning", "study", "code", "travel", "journey", "智慧", "学习", "思考", "旅行", "沟通"],
     "moon": ["dream", "intuition", "sleep", "healing", "calm", "voyage", "梦", "直觉", "疗愈", "平静", "航海"],
 }
-SERVER_INSTRUCTIONS = "Hermetic Canon MCP v3.8.2 (0.10.2)：严守单体系隔离、零心算、只读数据库、全链路文献溯源与制造级矢量导出。"
+SERVER_INSTRUCTIONS = "Hermetic Canon MCP v4.0.2 (1.0.2)：严守单体系隔离、零心算、只读数据库、跨体系原典语义编译、全链路文献溯源、逐笔仪轨动画与制造级矢量导出。"
 
 from mcp_server.electional_engine import evaluate_election, normalize_purpose_keywords, search_next_windows
 from mcp_server.agrippa_kamea_renderer import render_agrippa_kamea
-from mcp_server.old_norse_runic_renderer import verify_and_render_runes
+from mcp_server.old_norse_runic_renderer import verify_and_render_runes, compile_runic_stroke_program
+from mcp_server.agrippa_kamea_renderer import compile_agrippa_stroke_program
+from mcp_server.semantic_compiler import compile_canonical_semantic_plan
 import render_solomon_pentacle as sol_render, extract_watchtower_hierarchy as enoch_extract, render_watchtower_svg as enoch_wt_render, solve_and_audit_governors as enoch_gov_solve, render_great_table_25x27_svg as enoch_gt_render, render_sigillum_dei_svg as enoch_sda_render, export_fabrication as fab_export, build_hebrew_gematria as heb_gem
 
 def _ro_conn() -> sqlite3.Connection:
@@ -99,9 +101,11 @@ def lookup_agrippa_kamea(planet: Literal["saturn", "jupiter", "mars", "sun", "ve
     finally:
         conn.close()
 
-def render_agrippa_kamea_svg(planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], canonical_name_or_hebrew: str, allow_custom_hebrew: bool = False, gematria_mode: Literal["standard", "gadol"] = "standard", latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False) -> dict[str, Any]:
+def render_agrippa_kamea_svg(planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"], canonical_name_or_hebrew: str, allow_custom_hebrew: bool = False, gematria_mode: Literal["standard", "gadol"] = "standard", latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False, sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path", emit_stroke_ir: bool = False) -> dict[str, Any]:
+    if not isinstance(emit_stroke_ir, bool):
+        raise ValueError("emit_stroke_ir 必须为布尔值")
     ev = evaluate_election(CANON_DB_PATH, planet, latitude, longitude, _parse_utc(utc_iso)) if (latitude is not None and longitude is not None) else None
-    res = render_agrippa_kamea(CANON_DB_PATH, planet, canonical_name_or_hebrew, OUTPUT_SVG_DIR, allow_custom_hebrew, gematria_mode=gematria_mode, election_audit=ev, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "")
+    res = render_agrippa_kamea(CANON_DB_PATH, planet, canonical_name_or_hebrew, OUTPUT_SVG_DIR, allow_custom_hebrew, gematria_mode=gematria_mode, election_audit=ev, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "", sigil_style=sigil_style, emit_stroke_ir=emit_stroke_ir)
     res["svg_sha256_prefix"] = _svg_fingerprint(Path(res["svg_path"])); return res
 
 def search_solomon_pentacles(planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None, keyword: str | None = None) -> dict[str, Any]:
@@ -116,16 +120,25 @@ def search_solomon_pentacles(planet: Literal["saturn", "jupiter", "mars", "sun",
     finally:
         conn.close()
 
-def render_solomon_pentacle_svg(entity_id: str, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False) -> dict[str, Any]:
+def render_solomon_pentacle_svg(entity_id: str, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, outline_text: bool = False, emit_stroke_ir: bool = False) -> dict[str, Any]:
+    if not isinstance(outline_text, bool) or not isinstance(emit_stroke_ir, bool):
+        raise ValueError("outline_text / emit_stroke_ir 必须为布尔值")
     conn = _ro_conn()
     try: data = sol_render.fetch_pentacle_with_verses(conn, entity_id)
     finally: conn.close()
     if latitude is not None and longitude is not None: data["election_audit"] = evaluate_election(CANON_DB_PATH, data["planet"], latitude, longitude, _parse_utc(utc_iso))
-    svg_path, audit_path = sol_render.render_pentacle_svg(data, OUTPUT_SVG_DIR, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "")
-    return {"entity_id": entity_id, "planet": data["planet"], "inner_geometry_fidelity": data.get("inner_geometry_fidelity"), "plate_verification": data.get("plate_verification", {}), "resolved_outer_hebrew": data["resolved_outer_text"], "text_mode": "outlined" if outline_text else "text", "svg_path": str(svg_path), "audit_path": str(audit_path), "svg_sha256_prefix": _svg_fingerprint(svg_path), "election_verdict": data.get("election_audit", {}).get("verdict")}
+    svg_path, audit_path = sol_render.render_pentacle_svg(data, OUTPUT_SVG_DIR, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "", emit_stroke_ir=emit_stroke_ir)
+    res: dict[str, Any] = {"entity_id": entity_id, "planet": data["planet"], "inner_geometry_fidelity": data.get("inner_geometry_fidelity"), "plate_verification": data.get("plate_verification", {}), "resolved_outer_hebrew": data["resolved_outer_text"], "text_mode": "outlined" if outline_text else "text", "svg_path": str(svg_path), "audit_path": str(audit_path), "svg_sha256_prefix": _svg_fingerprint(svg_path), "election_verdict": data.get("election_audit", {}).get("verdict")}
+    if emit_stroke_ir:
+        res["strokes_ir_path"] = str(svg_path.with_suffix(".strokes.json"))
+    return res
 
-def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "great_table_governors", "sigillum_dei_aemeth"], recension: Literal["1584_original", "1587_raphael_recensed"] = "1587_raphael_recensed", tower: Literal["air", "water", "earth", "fire"] = "air", trace_mode: str = "king_and_seniors", use_canonical_21: bool = False, aethyr: str | None = None, governor: str | None = None, all_tiling: bool = False, allow_empty_traces: bool = False, trace_god_names: bool = False, seal_only: bool = False, theme: Literal["wax_parchment", "monochrome_engraving"] = "wax_parchment", upright_bottom: bool = False, outline_text: bool = False, ornament_crosses: bool = True, edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text", with_manuscript_header: bool = False, render_reverse_agla: bool = False) -> dict[str, Any]:
-    if mode != "sigillum_dei_aemeth" and (outline_text or not ornament_crosses or edition_variant != "sloane_3188_text" or with_manuscript_header or render_reverse_agla):
+def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "great_table_governors", "sigillum_dei_aemeth"], recension: Literal["1584_original", "1587_raphael_recensed"] = "1587_raphael_recensed", tower: Literal["air", "water", "earth", "fire"] = "air", trace_mode: str = "king_and_seniors", use_canonical_21: bool = False, aethyr: str | None = None, governor: str | None = None, all_tiling: bool = False, allow_empty_traces: bool = False, trace_god_names: bool = False, seal_only: bool = False, theme: Literal["wax_parchment", "monochrome_engraving"] = "wax_parchment", upright_bottom: bool = False, outline_text: bool = False, ornament_crosses: bool = True, edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text", with_manuscript_header: bool = False, render_reverse_agla: bool = False, emit_stroke_ir: bool = False, order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order") -> dict[str, Any]:
+    if not isinstance(emit_stroke_ir, bool):
+        raise ValueError("emit_stroke_ir 必须为布尔值")
+    if order_mode not in ("physical_fabrication_order", "manuscript_dictation_order"):
+        raise ValueError(f"非法 order_mode={order_mode!r}")
+    if mode != "sigillum_dei_aemeth" and (outline_text or not ornament_crosses or edition_variant != "sloane_3188_text" or with_manuscript_header or render_reverse_agla or emit_stroke_ir or order_mode != "physical_fabrication_order"):
         raise ValueError(f"query_and_render_enochian 仅在 mode='sigillum_dei_aemeth' 时支持真神之印专属渲染参数，当前 mode={mode!r}")
     if render_reverse_agla and (trace_god_names or with_manuscript_header):
         raise ValueError("render_reverse_agla=True 与 trace_god_names=True / with_manuscript_header=True 互斥")
@@ -191,7 +204,15 @@ def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "gr
         stem = f"sigillum_dei_aemeth_{theme}_reverse_agla{'_outlined' if outline_text else ''}"
         svg_p, aud_p = OUTPUT_SVG_DIR / f"{stem}.svg", OUTPUT_SVG_DIR / f"{stem}.audit.json"
         svg_p.write_text(svg_text, encoding="utf-8", newline="\n"); aud_p.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
-        return {"mode": mode, "side": "reverse", "data_status": sda["data_status"], "theme": theme, "text_mode": report["text_mode"], "witness_id": report["witness_id"], "quadrant_letters": report["quadrant_letters"], "svg_path": str(svg_p), "audit_path": str(aud_p), "svg_sha256_prefix": _svg_fingerprint(svg_p)}
+        res_rev: dict[str, Any] = {"mode": mode, "side": "reverse", "data_status": sda["data_status"], "theme": theme, "text_mode": report["text_mode"], "witness_id": report["witness_id"], "quadrant_letters": report["quadrant_letters"], "svg_path": str(svg_p), "audit_path": str(aud_p), "svg_sha256_prefix": _svg_fingerprint(svg_p)}
+        if emit_stroke_ir:
+            prog = enoch_sda_render.compile_sigillum_stroke_program(CANON_DB_PATH, order_mode=order_mode, edition_variant=edition_variant, ornament_crosses=ornament_crosses, include_reverse_agla=True)
+            ir_p = OUTPUT_SVG_DIR / f"{stem}_{order_mode}.strokes.json"
+            ir_p.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+            res_rev["strokes_ir_path"] = str(ir_p)
+            res_rev["order_mode"] = order_mode
+            res_rev["stroke_count"] = sum(len(u["strokes"]) for p in prog["phases"] for u in p["units"])
+        return res_rev
     svg_text, report = enoch_sda_render.render_sigillum_svg(
         sda, theme, not seal_only, trace_god_names, upright_bottom, outline_text=outline_text,
         ornament_crosses=ornament_crosses, edition_variant=edition_variant, with_manuscript_header=with_manuscript_header,
@@ -206,7 +227,15 @@ def query_and_render_enochian(mode: Literal["watchtower", "diff_recensions", "gr
     )
     svg_p, aud_p = OUTPUT_SVG_DIR / f"{stem}.svg", OUTPUT_SVG_DIR / f"{stem}.audit.json"
     svg_p.write_text(svg_text, encoding="utf-8", newline="\n"); aud_p.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
-    return {"mode": mode, "side": "obverse", "edition_variant": edition_variant, "ornament_crosses": ornament_crosses, "with_manuscript_header": with_manuscript_header, "data_status": sda["data_status"], "theme": theme, "text_mode": report["text_mode"], "witness_id": report["witness_id"], "derived_god_names": [x["raw_derived"] for x in report["verified_automaton_traces"]], "svg_path": str(svg_p), "audit_path": str(aud_p), "svg_sha256_prefix": _svg_fingerprint(svg_p)}
+    res_obv: dict[str, Any] = {"mode": mode, "side": "obverse", "edition_variant": edition_variant, "ornament_crosses": ornament_crosses, "with_manuscript_header": with_manuscript_header, "data_status": sda["data_status"], "theme": theme, "text_mode": report["text_mode"], "witness_id": report["witness_id"], "derived_god_names": [x["raw_derived"] for x in report["verified_automaton_traces"]], "svg_path": str(svg_p), "audit_path": str(aud_p), "svg_sha256_prefix": _svg_fingerprint(svg_p)}
+    if emit_stroke_ir:
+        prog = enoch_sda_render.compile_sigillum_stroke_program(CANON_DB_PATH, order_mode=order_mode, edition_variant=edition_variant, ornament_crosses=ornament_crosses, include_reverse_agla=True)
+        ir_p = OUTPUT_SVG_DIR / f"{stem}_{order_mode}.strokes.json"
+        ir_p.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        res_obv["strokes_ir_path"] = str(ir_p)
+        res_obv["order_mode"] = order_mode
+        res_obv["stroke_count"] = sum(len(u["strokes"]) for p in prog["phases"] for u in p["units"])
+    return res_obv
 
 def verify_old_norse_lexicon(query: str, search_by: Literal["exact_lemma", "english_meaning_fts"] = "english_meaning_fts", limit: int = 10) -> dict[str, Any]:
     if not (1 <= limit <= 200): raise ValueError(f"limit 越界（必须在 1..200 内）: {limit}")
@@ -222,11 +251,13 @@ def verify_old_norse_lexicon(query: str, search_by: Literal["exact_lemma", "engl
     finally:
         conn.close()
 
-def render_old_norse_runic_svg(verified_lemmas: list[str], futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch", outline_text: bool = False) -> dict[str, Any]:
-    res = verify_and_render_runes(CANON_DB_PATH, verified_lemmas, OUTPUT_SVG_DIR, futhark_variant, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "")
+def render_old_norse_runic_svg(verified_lemmas: list[str], futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch", outline_text: bool = False, writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr", twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut", preserve_repeats: bool = False, emit_stroke_ir: bool = False) -> dict[str, Any]:
+    if not isinstance(preserve_repeats, bool) or not isinstance(emit_stroke_ir, bool):
+        raise ValueError("preserve_repeats / emit_stroke_ir 必须为布尔值")
+    res = verify_and_render_runes(CANON_DB_PATH, verified_lemmas, OUTPUT_SVG_DIR, futhark_variant, outline_text=outline_text, filename_suffix="_outlined" if outline_text else "", writing_direction=writing_direction, twig_ductus_mode=twig_ductus_mode, preserve_repeats=preserve_repeats, emit_stroke_ir=emit_stroke_ir)
     res["svg_sha256_prefix"] = _svg_fingerprint(Path(res["svg_path"])); return res
 
-def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto", target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, forbid_malefic_houses: bool = False) -> dict[str, Any]:
+def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto", target_planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None, latitude: float | None = None, longitude: float | None = None, utc_iso: str | None = None, forbid_malefic_houses: bool = False, entity_role_preference: Literal["auto", "intelligence", "spirit"] = "auto") -> dict[str, Any]:
     if not intent_keywords: raise ValueError("intent_keywords 不能为空")
     norm_keywords = normalize_purpose_keywords(purpose_keywords=intent_keywords)
     planet = target_planet or _infer_planet_from_keywords(intent_keywords + norm_keywords)
@@ -259,6 +290,13 @@ def plan_ritual_from_intent(intent_keywords: list[str], preferred_tradition: Lit
         ev = evaluate_classical_election(planet, latitude, longitude, utc_iso, purpose_keywords=norm_keywords, forbid_malefic_houses=forbid_malefic_houses)
         plan["live_election"] = ev
         if ev["verdict"] != "COMPLIANT": plan["next_compliant_windows"] = find_next_electional_windows(planet, latitude, longitude, utc_iso, 14, False, 3, purpose_keywords=norm_keywords, forbid_malefic_houses=forbid_malefic_houses)["windows"]
+    plan["semantic_compiler_audit"] = compile_canonical_semantic_plan(
+        CANON_DB_PATH,
+        intent_keywords=intent_keywords,
+        preferred_tradition=preferred_tradition,
+        target_planet=planet,
+        entity_role_preference=entity_role_preference,
+    )
     return plan
 
 
@@ -532,13 +570,13 @@ def evaluate_behenian_star_election(
     return ev
 
 
-def render_behenian_star_sigil_svg(entity_id: str, outline_text: bool = True) -> dict[str, Any]:
-    """渲染指定贝赫尼恒星（picatrix:behenian:01..15）的原版木刻矢量符印 SVG。"""
-    if not isinstance(outline_text, bool):
-        raise ValueError("outline_text 必须为布尔值")
+def render_behenian_star_sigil_svg(entity_id: str, outline_text: bool = True, emit_stroke_ir: bool = False) -> dict[str, Any]:
+    """渲染指定贝赫尼恒星（picatrix:behenian:01..15）的原版木刻矢量符印 SVG（可选输出仪轨笔画序 IR）。"""
+    if not isinstance(outline_text, bool) or not isinstance(emit_stroke_ir, bool):
+        raise ValueError("outline_text / emit_stroke_ir 必须为布尔值")
     from scripts.render_behenian_star_svg import render_behenian_star
     suffix = "_outlined" if outline_text else ""
-    return render_behenian_star(CANON_DB_PATH, entity_id.strip(), out_dir=OUTPUT_SVG_DIR, outline_text=outline_text, filename_suffix=suffix)
+    return render_behenian_star(CANON_DB_PATH, entity_id.strip(), out_dir=OUTPUT_SVG_DIR, outline_text=outline_text, filename_suffix=suffix, emit_stroke_ir=emit_stroke_ir)
 
 
 def search_runic_canon_corpus(
@@ -630,15 +668,23 @@ def render_bindrune_svg(
     lemmas: list[str],
     futhark_variant: str = "younger_long_branch",
     outline_text: bool = False,
+    ligature_mode: Literal["coaxial_stave", "historical_ligature"] = "coaxial_stave",
+    twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
+    writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
+    preserve_repeats: bool = False,
+    emit_stroke_ir: bool = False,
 ) -> dict[str, Any]:
-    """渲染确定性同轴合体卢恩（Coaxial Bindrune）纯几何 SVG（强制 Zoëga 1910 闭集词典门禁）。"""
-    if not isinstance(outline_text, bool):
-        raise ValueError("outline_text 必须为布尔值")
+    """渲染确定性同轴/历史连写合体卢恩（Coaxial / Historical Bindrune）纯几何 SVG（强制 Zoëga 1910 闭集词典门禁，支持输出仪轨笔画序 IR）。"""
+    if not isinstance(outline_text, bool) or not isinstance(preserve_repeats, bool) or not isinstance(emit_stroke_ir, bool):
+        raise ValueError("outline_text / preserve_repeats / emit_stroke_ir 必须为布尔值")
     from mcp_server.old_norse_runic_renderer import render_coaxial_bindrune
     suffix = "_outlined" if outline_text else ""
     return render_coaxial_bindrune(
         CANON_DB_PATH, lemmas=lemmas, out_dir=OUTPUT_SVG_DIR,
         futhark_variant=futhark_variant, outline_text=outline_text, filename_suffix=suffix,
+        ligature_mode=ligature_mode, twig_ductus_mode=twig_ductus_mode,
+        writing_direction=writing_direction, preserve_repeats=preserve_repeats,
+        emit_stroke_ir=emit_stroke_ir,
     )
 
 
@@ -803,10 +849,13 @@ def query_and_render_heptarchia(
     outline_text: bool = True,
     theme: str = "wax_parchment",
     include_bonorum_49: bool = False,
+    emit_stroke_ir: bool = False,
 ) -> dict[str, Any]:
-    """查询迪伊《神秘七王论》（De Heptarchia Mystica, Sloane MS 3191）49 善天使/七王七王子/42 执事与 9 枚圣器，并支持按需确定性渲染 SVG。"""
-    if not isinstance(render_svg, bool) or not isinstance(outline_text, bool) or not isinstance(include_bonorum_49, bool):
-        raise ValueError("render_svg / outline_text / include_bonorum_49 必须为布尔值")
+    """查询迪伊《神秘七王论》（De Heptarchia Mystica, Sloane MS 3191）49 善天使/七王七王子/42 执事与 9 枚圣器，并支持按需确定性渲染 SVG 与仪轨笔画序 IR。"""
+    if not isinstance(render_svg, bool) or not isinstance(outline_text, bool) or not isinstance(include_bonorum_49, bool) or not isinstance(emit_stroke_ir, bool):
+        raise ValueError("render_svg / outline_text / include_bonorum_49 / emit_stroke_ir 必须为布尔值")
+    if emit_stroke_ir and not render_svg:
+        raise ValueError("emit_stroke_ir=True 必须与 render_svg=True 同时使用")
     conn = _ro_conn()
     try:
         # Filter artifacts
@@ -886,8 +935,424 @@ def query_and_render_heptarchia(
         res["rendered"] = render_heptarchia_artifact(
             CANON_DB_PATH, target_eid, out_dir=OUTPUT_SVG_DIR,
             outline_text=outline_text, theme=theme, filename_suffix=suffix,
+            emit_stroke_ir=emit_stroke_ir,
         )
     return res
+
+
+
+_TRADITION_MODE_TO_CANONICAL: dict[str, str] = {
+    "solomon": "solomon_clavicula_1889",
+    "sigillum_dei": "dee_enochian_1580s",
+    "behenian": "picatrix_latin_ms",
+    "heptarchia": "dee_enochian_1580s",
+    "agrippa_kamea": "agrippa_1533",
+    "old_norse_runic": "old_norse_runic",
+}
+
+
+def _resolve_stroke_program_internal(
+    *,
+    tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto",
+    entity_id: str | None = None,
+    tradition_mode: Literal["auto", "solomon", "sigillum_dei", "behenian", "heptarchia", "agrippa_kamea", "old_norse_runic"] = "auto",
+    planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None,
+    canonical_name_or_hebrew: str | None = None,
+    allow_custom_hebrew: bool = False,
+    gematria_mode: Literal["standard", "gadol"] = "standard",
+    sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path",
+    include_hebrew_header_strokes: bool = True,
+    verified_lemmas: list[str] | None = None,
+    futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch",
+    render_mode: Literal["inscription", "historical_ligature", "coaxial_stave"] = "historical_ligature",
+    writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
+    twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
+    preserve_repeats: bool = True,
+    order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order",
+    edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
+    ornament_crosses: bool = True,
+    include_reverse_agla: bool = True,
+) -> tuple[dict[str, Any], str, dict[str, Any]]:
+    from scripts.ritual_stroke_ir import validate_stroke_program
+    from scripts.render_behenian_star_svg import compile_behenian_stroke_program
+    from scripts.render_heptarchia_svg import compile_heptarchia_stroke_program
+
+    has_eid = bool(entity_id and entity_id.strip())
+    eid_clean = entity_id.strip() if has_eid else ""
+    has_agrippa_full = bool(planet and canonical_name_or_hebrew and canonical_name_or_hebrew.strip())
+    has_any_agrippa = (planet is not None) or bool(canonical_name_or_hebrew and canonical_name_or_hebrew.strip())
+    has_any_runic = verified_lemmas is not None
+
+    # 1) Cross-validate tradition vs legacy alias tradition_mode
+    if tradition != "auto" and tradition_mode != "auto":
+        mapped = _TRADITION_MODE_TO_CANONICAL.get(tradition_mode)
+        if mapped != tradition:
+            raise ValueError(f"tradition={tradition!r} 与兼容参数 tradition_mode={tradition_mode!r} 冲突")
+
+    # 2) Resolve unified internal dispatch mode
+    mode = tradition_mode
+    if mode == "auto" and tradition != "auto":
+        if tradition == "solomon_clavicula_1889":
+            mode = "solomon"
+        elif tradition == "picatrix_latin_ms":
+            mode = "behenian"
+        elif tradition == "agrippa_1533":
+            mode = "agrippa_kamea"
+        elif tradition == "old_norse_runic":
+            mode = "old_norse_runic"
+        elif tradition == "dee_enochian_1580s":
+            if eid_clean in {"enochian:sigillum_dei", "enochian:sigillum_dei_aemeth", ""}:
+                mode = "sigillum_dei"
+            elif eid_clean.startswith("enochian:heptarchia:"):
+                mode = "heptarchia"
+            else:
+                raise ValueError(f"dee_enochian_1580s 体系不支持该 entity_id={eid_clean!r}")
+        else:
+            raise ValueError(f"不支持的 tradition: {tradition!r}")
+
+    if mode == "auto":
+        active_specs = sum([has_eid, has_any_agrippa, has_any_runic])
+        if has_any_agrippa and not has_agrippa_full:
+            raise ValueError("Agrippa 必须同时提供 planet 与 canonical_name_or_hebrew")
+        if active_specs == 0:
+            raise ValueError("tradition='auto' 时必须提供 entity_id、(planet + canonical_name_or_hebrew) 或 verified_lemmas 之一")
+        if active_specs > 1:
+            raise ValueError("tradition='auto' 禁止同时混传多体系输入参数（严守单体系隔离）")
+        if has_eid:
+            if eid_clean.startswith("solomon:"):
+                mode = "solomon"
+            elif eid_clean in {"enochian:sigillum_dei", "enochian:sigillum_dei_aemeth"}:
+                mode = "sigillum_dei"
+            elif eid_clean.startswith("picatrix:behenian:"):
+                mode = "behenian"
+            elif eid_clean.startswith("enochian:heptarchia:"):
+                mode = "heptarchia"
+            else:
+                raise ValueError(f"无法从 entity_id={eid_clean!r} 自动推导笔画序体系")
+        elif has_agrippa_full:
+            mode = "agrippa_kamea"
+        else:
+            mode = "old_norse_runic"
+
+    if mode in {"solomon", "behenian", "heptarchia", "sigillum_dei"} and (has_any_agrippa or has_any_runic):
+        raise ValueError(f"mode={mode!r} 禁止混传 Agrippa 或 Old Norse 参数（严守单体系隔离）")
+    if mode == "agrippa_kamea" and (has_eid or has_any_runic):
+        raise ValueError("agrippa_1533 禁止混传 entity_id 或 Old Norse 参数（严守单体系隔离）")
+    if mode == "old_norse_runic" and (has_eid or has_any_agrippa):
+        raise ValueError("old_norse_runic 禁止混传 entity_id 或 Agrippa 参数（严守单体系隔离）")
+
+    params_sig: dict[str, Any] = {"mode": mode}
+    if mode == "solomon":
+        if not has_eid or not eid_clean.startswith("solomon:"):
+            raise ValueError("solomon_clavicula_1889 / solomon 需提供合法的 solomon:* entity_id")
+        prog = sol_render.compile_solomon_stroke_program(CANON_DB_PATH, eid_clean)
+        slug = re.sub(r"[^a-zA-Z0-9_]+", "_", eid_clean).strip("_")
+        params_sig["entity_id"] = eid_clean
+    elif mode == "sigillum_dei":
+        if has_eid and eid_clean not in {"enochian:sigillum_dei", "enochian:sigillum_dei_aemeth"}:
+            raise ValueError(f"sigillum_dei 仅接受 'enochian:sigillum_dei' 或 'enochian:sigillum_dei_aemeth'，收到 {entity_id!r}")
+        prog = enoch_sda_render.compile_sigillum_stroke_program(
+            CANON_DB_PATH,
+            order_mode=order_mode,
+            edition_variant=edition_variant,
+            ornament_crosses=ornament_crosses,
+            include_reverse_agla=include_reverse_agla,
+        )
+        slug = "enochian_sigillum_dei_aemeth"
+        params_sig.update({
+            "order_mode": order_mode,
+            "edition_variant": edition_variant,
+            "ornament_crosses": ornament_crosses,
+            "include_reverse_agla": include_reverse_agla,
+        })
+    elif mode == "behenian":
+        if not has_eid or not eid_clean.startswith("picatrix:behenian:"):
+            raise ValueError("picatrix_latin_ms / behenian 需提供合法的 picatrix:behenian:* entity_id")
+        prog = compile_behenian_stroke_program(CANON_DB_PATH, eid_clean)
+        slug = re.sub(r"[^a-zA-Z0-9_]+", "_", eid_clean).strip("_")
+        params_sig["entity_id"] = eid_clean
+    elif mode == "heptarchia":
+        if not has_eid or not eid_clean.startswith("enochian:heptarchia:"):
+            raise ValueError("dee_enochian_1580s / heptarchia 需提供合法的 enochian:heptarchia:* entity_id")
+        prog = compile_heptarchia_stroke_program(CANON_DB_PATH, eid_clean)
+        slug = re.sub(r"[^a-zA-Z0-9_]+", "_", eid_clean).strip("_")
+        params_sig["entity_id"] = eid_clean
+    elif mode == "agrippa_kamea":
+        if not planet or not canonical_name_or_hebrew or not canonical_name_or_hebrew.strip():
+            raise ValueError("agrippa_1533 / agrippa_kamea 必须同时提供 planet 与 canonical_name_or_hebrew")
+        prog = compile_agrippa_stroke_program(
+            CANON_DB_PATH,
+            planet=planet,
+            name_query=canonical_name_or_hebrew.strip(),
+            allow_custom_hebrew=allow_custom_hebrew,
+            gematria_mode=gematria_mode,
+            sigil_style=sigil_style,
+            include_hebrew_header_strokes=include_hebrew_header_strokes,
+        )
+        slug = f"agrippa_kamea_{planet}"
+        params_sig.update({
+            "planet": planet,
+            "name": canonical_name_or_hebrew.strip(),
+            "allow_custom_hebrew": allow_custom_hebrew,
+            "gematria_mode": gematria_mode,
+            "sigil_style": sigil_style,
+            "include_hebrew_header_strokes": include_hebrew_header_strokes,
+        })
+    elif mode == "old_norse_runic":
+        if not verified_lemmas or not isinstance(verified_lemmas, list):
+            raise ValueError("old_norse_runic 必须提供非空 verified_lemmas 列表")
+        prog = compile_runic_stroke_program(
+            CANON_DB_PATH,
+            lemmas=verified_lemmas,
+            futhark_variant=futhark_variant,
+            render_mode=render_mode,
+            writing_direction=writing_direction,
+            twig_ductus_mode=twig_ductus_mode,
+            preserve_repeats=preserve_repeats,
+        )
+        slug = f"old_norse_{futhark_variant}"
+        params_sig.update({
+            "lemmas": verified_lemmas,
+            "futhark_variant": futhark_variant,
+            "render_mode": render_mode,
+            "writing_direction": writing_direction,
+            "twig_ductus_mode": twig_ductus_mode,
+            "preserve_repeats": preserve_repeats,
+        })
+    else:
+        raise ValueError(f"不支持的 tradition_mode: {mode!r}")
+
+    validate_stroke_program(prog)
+    return prog, slug, params_sig
+
+
+def compile_ritual_stroke_program(
+    tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto",
+    entity_id: str | None = None,
+    tradition_mode: Literal["auto", "solomon", "sigillum_dei", "behenian", "heptarchia", "agrippa_kamea", "old_norse_runic"] = "auto",
+    planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None,
+    canonical_name_or_hebrew: str | None = None,
+    allow_custom_hebrew: bool = False,
+    gematria_mode: Literal["standard", "gadol"] = "standard",
+    sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path",
+    include_hebrew_header_strokes: bool = True,
+    verified_lemmas: list[str] | None = None,
+    futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch",
+    render_mode: Literal["inscription", "historical_ligature", "coaxial_stave"] = "historical_ligature",
+    writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
+    twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
+    preserve_repeats: bool = True,
+    order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order",
+    edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
+    ornament_crosses: bool = True,
+    include_reverse_agla: bool = True,
+    write_ir_json: bool = True,
+    include_full_program: bool = False,
+) -> dict[str, Any]:
+    """Unified Ritual Stroke Program IR compiler across all 5 canonical traditions (Tool #24)."""
+    from scripts.ritual_stroke_ir import iter_all_strokes
+
+    if not isinstance(write_ir_json, bool):
+        raise ValueError("write_ir_json 必须为 bool")
+    if not isinstance(include_full_program, bool):
+        raise ValueError("include_full_program 必须为 bool")
+
+    prog, slug, params_sig = _resolve_stroke_program_internal(
+        tradition=tradition,
+        entity_id=entity_id,
+        tradition_mode=tradition_mode,
+        planet=planet,
+        canonical_name_or_hebrew=canonical_name_or_hebrew,
+        allow_custom_hebrew=allow_custom_hebrew,
+        gematria_mode=gematria_mode,
+        sigil_style=sigil_style,
+        include_hebrew_header_strokes=include_hebrew_header_strokes,
+        verified_lemmas=verified_lemmas,
+        futhark_variant=futhark_variant,
+        render_mode=render_mode,
+        writing_direction=writing_direction,
+        twig_ductus_mode=twig_ductus_mode,
+        preserve_repeats=preserve_repeats,
+        order_mode=order_mode,
+        edition_variant=edition_variant,
+        ornament_crosses=ornament_crosses,
+        include_reverse_agla=include_reverse_agla,
+    )
+
+    param_hash = hashlib.sha256(json.dumps(params_sig, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:12]
+    all_strokes = list(iter_all_strokes(prog))
+    phases_summary = [
+        {
+            "phase_id": ph["phase_id"],
+            "phase_order": ph["phase_order"],
+            "label": ph["label"],
+            "ductus_provenance": ph["ductus_provenance"],
+            "stroke_count": sum(len(u["strokes"]) for u in ph["units"]),
+        }
+        for ph in prog["phases"]
+    ]
+
+    ir_path_str: str | None = None
+    ir_sha: str | None = None
+    if write_ir_json:
+        ir_dir = OUTPUT_SVG_DIR / "stroke_ir"
+        ir_dir.mkdir(parents=True, exist_ok=True)
+        ir_path = ir_dir / f"{slug}_{param_hash}.strokes.json"
+        ir_bytes = (json.dumps(prog, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+        ir_path.write_bytes(ir_bytes)
+        ir_path_str = str(ir_path)
+        ir_sha = hashlib.sha256(ir_bytes).hexdigest()
+
+    out: dict[str, Any] = {
+        "entity_id": prog["entity_id"],
+        "tradition_id": prog["tradition_id"],
+        "resolved_mode": params_sig["mode"],
+        "order_mode": prog["order_mode"],
+        "phase_count": len(phases_summary),
+        "total_strokes": len(all_strokes),
+        "phases_summary": phases_summary,
+        "stroke_ir_path": ir_path_str,
+        "stroke_ir_sha256": ir_sha,
+    }
+    if include_full_program:
+        out["program"] = prog
+    return out
+
+
+def render_ritual_ductus_svg(
+    tradition: Literal["auto", "agrippa_1533", "solomon_clavicula_1889", "picatrix_latin_ms", "dee_enochian_1580s", "old_norse_runic"] = "auto",
+    entity_id: str | None = None,
+    tradition_mode: Literal["auto", "solomon", "sigillum_dei", "behenian", "heptarchia", "agrippa_kamea", "old_norse_runic"] = "auto",
+    planet: Literal["saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon"] | None = None,
+    canonical_name_or_hebrew: str | None = None,
+    allow_custom_hebrew: bool = False,
+    gematria_mode: Literal["standard", "gadol"] = "standard",
+    sigil_style: Literal["hermetic_kamea_path", "agrippa_ringlet"] = "hermetic_kamea_path",
+    include_hebrew_header_strokes: bool = True,
+    verified_lemmas: list[str] | None = None,
+    futhark_variant: Literal["younger_long_branch", "younger_short_twig", "elder_futhark"] = "younger_long_branch",
+    render_mode: Literal["inscription", "historical_ligature", "coaxial_stave"] = "historical_ligature",
+    writing_direction: Literal["ltr", "rtl", "boustrophedon"] = "ltr",
+    twig_ductus_mode: Literal["converging_downcut", "outward_branch"] = "converging_downcut",
+    preserve_repeats: bool = True,
+    order_mode: Literal["physical_fabrication_order", "manuscript_dictation_order"] = "physical_fabrication_order",
+    edition_variant: Literal["sloane_3188_text", "sloane_3188_fol30r"] = "sloane_3188_text",
+    ornament_crosses: bool = True,
+    include_reverse_agla: bool = True,
+    animated: bool = True,
+    theme: Literal["parchment", "monochrome"] = "parchment",
+    speed_px_per_sec: float = 260.0,
+    stroke_gap_sec: float = 0.06,
+    show_stroke_numbers: bool = True,
+    show_direction_arrows: bool = True,
+    export_gcode: bool = False,
+    target_width_mm: float = 80.0,
+    machine_profile: Literal["plotter_pen", "laser_single_line", "cnc_vcarve"] = "plotter_pen",
+    back_orientation: Literal["flip_direct_engrave", "mirror_through_substrate"] = "flip_direct_engrave",
+) -> dict[str, Any]:
+    """Render zero-CDN arc-length constant-speed CSS animated Ritual Ductus SVG + optional order-preserving G-code/DXF/HPGL (Tool #25)."""
+    import math as _math
+    from scripts.render_ductus_animation import render_ductus_animation_svg
+
+    if not isinstance(export_gcode, bool):
+        raise ValueError(f"export_gcode 必须为 bool，收到 {export_gcode!r}")
+    if isinstance(target_width_mm, bool) or not isinstance(target_width_mm, (int, float)) or not _math.isfinite(float(target_width_mm)):
+        raise ValueError(f"target_width_mm 必须为有限数值（禁止 bool），收到 {target_width_mm!r}")
+    target_width_f = float(target_width_mm)
+    if not (20.0 <= target_width_f <= 300.0):
+        raise ValueError(f"target_width_mm 必须位于 [20.0, 300.0] mm，收到 {target_width_f}")
+
+    compiled = compile_ritual_stroke_program(
+        tradition=tradition,
+        entity_id=entity_id,
+        tradition_mode=tradition_mode,
+        planet=planet,
+        canonical_name_or_hebrew=canonical_name_or_hebrew,
+        allow_custom_hebrew=allow_custom_hebrew,
+        gematria_mode=gematria_mode,
+        sigil_style=sigil_style,
+        include_hebrew_header_strokes=include_hebrew_header_strokes,
+        verified_lemmas=verified_lemmas,
+        futhark_variant=futhark_variant,
+        render_mode=render_mode,
+        writing_direction=writing_direction,
+        twig_ductus_mode=twig_ductus_mode,
+        preserve_repeats=preserve_repeats,
+        order_mode=order_mode,
+        edition_variant=edition_variant,
+        ornament_crosses=ornament_crosses,
+        include_reverse_agla=include_reverse_agla,
+        write_ir_json=True,
+        include_full_program=True,
+    )
+    prog = compiled["program"]
+    slug = re.sub(r"[^a-zA-Z0-9_]+", "_", prog["entity_id"]).strip("_")
+    render_sig = {
+        "ir_sha": compiled["stroke_ir_sha256"],
+        "animated": animated,
+        "theme": theme,
+        "speed_px_per_sec": speed_px_per_sec,
+        "stroke_gap_sec": stroke_gap_sec,
+        "show_stroke_numbers": show_stroke_numbers,
+        "show_direction_arrows": show_direction_arrows,
+    }
+    rhash = hashlib.sha256(json.dumps(render_sig, sort_keys=True).encode("utf-8")).hexdigest()[:12]
+    ductus_dir = OUTPUT_SVG_DIR / "ductus_svg"
+    ductus_dir.mkdir(parents=True, exist_ok=True)
+    out_svg = ductus_dir / f"{slug}_{rhash}.ductus.svg"
+
+    _svg_str, audit = render_ductus_animation_svg(
+        prog,
+        out_path=out_svg,
+        animated=animated,
+        show_stroke_numbers=show_stroke_numbers,
+        show_direction_arrows=show_direction_arrows,
+        speed_px_per_sec=speed_px_per_sec,
+        stroke_gap_sec=stroke_gap_sec,
+        theme=theme,
+    )
+    res: dict[str, Any] = {
+        "entity_id": compiled["entity_id"],
+        "tradition_id": compiled["tradition_id"],
+        "resolved_mode": compiled["resolved_mode"],
+        "order_mode": compiled["order_mode"],
+        "svg_path": str(out_svg),
+        "svg_sha256_prefix": _svg_fingerprint(out_svg),
+        "stroke_ir_path": compiled["stroke_ir_path"],
+        "stroke_ir_sha256": compiled["stroke_ir_sha256"],
+        "phase_count": compiled["phase_count"],
+        "total_strokes": audit["stroke_count"],
+        "total_duration_sec": audit["total_duration_sec"],
+        "theme": theme,
+        "animated": animated,
+        "badges_rendered": audit["badge_count"],
+        "badges_auto_thinned": audit["badges_auto_thinned"],
+        "zero_external_urls_verified": True,
+    }
+    if export_gcode:
+        fab_sig = hashlib.sha256(json.dumps({
+            "ir_sha": compiled["stroke_ir_sha256"],
+            "target_width_mm": target_width_f,
+            "machine_profile": machine_profile,
+            "back_orientation": back_orientation,
+        }, sort_keys=True).encode("utf-8")).hexdigest()[:10]
+        fab_res = fab_export.export_single_stroke_fabrication(
+            stroke_program=prog,
+            target_width_mm=target_width_f,
+            machine_profile=machine_profile,
+            back_orientation=back_orientation,
+            out_dir=OUTPUT_SVG_DIR / "fabrication",
+            slug=f"{slug}_{fab_sig}",
+        )
+        res["fabrication"] = {
+            "dxf_path": fab_res["dxf_path"],
+            "gcode_path": fab_res["gcode_path"],
+            "hpgl_path": fab_res["hpgl_path"],
+            "audit_path": fab_res["audit_path"],
+            "audit": fab_res["audit"],
+        }
+    return res
+
 
 def resource_canon_inventory() -> str: return json.dumps(get_canon_inventory(), ensure_ascii=False, indent=2)
 def resource_canon_witnesses() -> str: return json.dumps(get_canon_inventory()["witnesses"], ensure_ascii=False, indent=2)
@@ -896,7 +1361,7 @@ def resource_canon_certifications() -> str: return json.dumps(get_canon_inventor
 def ritual_sigil_workflow(user_wish: str, tradition: str = "auto", location_hint: str = "") -> str:
     return f"请严格按确定性规程响应用户愿望「{user_wish}」（偏好体系：{tradition}；地点：{location_hint or '未提供'}），先调 plan_ritual_from_intent 再调单体系渲染器。"
 
-ALL_TOOLS = [get_canon_inventory, plan_ritual_from_intent, evaluate_classical_election, find_next_electional_windows, search_lunar_mansions, lookup_agrippa_kamea, render_agrippa_kamea_svg, search_solomon_pentacles, render_solomon_pentacle_svg, query_and_render_enochian, verify_old_norse_lexicon, render_old_norse_runic_svg, export_fabrication_bundle, compute_and_search_gematria, lookup_solomon_book2_rituals, lookup_agrippa_scales_and_alphabets, search_picatrix_decans_and_stars, evaluate_behenian_star_election, render_behenian_star_sigil_svg, search_runic_canon_corpus, render_bindrune_svg, query_enochian_keys_and_lexicon, query_and_render_heptarchia]
+ALL_TOOLS = [get_canon_inventory, plan_ritual_from_intent, evaluate_classical_election, find_next_electional_windows, search_lunar_mansions, lookup_agrippa_kamea, render_agrippa_kamea_svg, search_solomon_pentacles, render_solomon_pentacle_svg, query_and_render_enochian, verify_old_norse_lexicon, render_old_norse_runic_svg, export_fabrication_bundle, compute_and_search_gematria, lookup_solomon_book2_rituals, lookup_agrippa_scales_and_alphabets, search_picatrix_decans_and_stars, evaluate_behenian_star_election, render_behenian_star_sigil_svg, search_runic_canon_corpus, render_bindrune_svg, query_enochian_keys_and_lexicon, query_and_render_heptarchia, compile_ritual_stroke_program, render_ritual_ductus_svg]
 
 def build_mcp_app():
     app = sdk_used = None

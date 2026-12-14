@@ -1348,6 +1348,675 @@ def render_sigillum_reverse_svg(
     return svg_text, report
 
 
+
+
+def _sigillum_circle_bezier(cx: float, cy: float, r: float) -> tuple[str, list[float], list[float]]:
+    k = 0.5522847498 * r
+    x0, y0 = round(cx + r, 3), round(cy, 3)
+    d = (
+        f"M {x0:.3f} {y0:.3f} "
+        f"C {cx + r:.3f} {cy + k:.3f} {cx + k:.3f} {cy + r:.3f} {cx:.3f} {cy + r:.3f} "
+        f"C {cx - k:.3f} {cy + r:.3f} {cx - r:.3f} {cy + k:.3f} {cx - r:.3f} {cy:.3f} "
+        f"C {cx - r:.3f} {cy - k:.3f} {cx - k:.3f} {cy - r:.3f} {cx:.3f} {cy - r:.3f} "
+        f"C {cx + k:.3f} {cy - r:.3f} {cx + r:.3f} {cy - k:.3f} {x0:.3f} {y0:.3f} Z"
+    )
+    return d, [x0, y0], [x0, y0]
+
+
+def _single_line_cross_strokes(
+    cx: float,
+    cy: float,
+    r: float,
+    rot_deg: float,
+    role: str,
+    note: str,
+    recitation_ref: str | None = None,
+) -> list[dict[str, Any]]:
+    rad = math.radians(rot_deg)
+    ca, sa = math.cos(rad), math.sin(rad)
+    def _rot(lx: float, ly: float) -> tuple[float, float]:
+        return round(cx + lx * ca - ly * sa, 3), round(cy + lx * sa + ly * ca, 3)
+    p_top, p_bot = _rot(0.0, -r), _rot(0.0, r)
+    p_lft, p_rgt = _rot(-r, 0.0), _rot(r, 0.0)
+    return [
+        {
+            "d": f"M {p_top[0]:.3f} {p_top[1]:.3f} L {p_bot[0]:.3f} {p_bot[1]:.3f}",
+            "start_pt": [p_top[0], p_top[1]],
+            "end_pt": [p_bot[0], p_bot[1]],
+            "stroke_role": role,
+            "ductus_provenance": "primary_manuscript_explicit",
+            "note": f"{note} vertical bar",
+            "recitation_ref": recitation_ref,
+        },
+        {
+            "d": f"M {p_lft[0]:.3f} {p_lft[1]:.3f} L {p_rgt[0]:.3f} {p_rgt[1]:.3f}",
+            "start_pt": [p_lft[0], p_lft[1]],
+            "end_pt": [p_rgt[0], p_rgt[1]],
+            "stroke_role": role,
+            "ductus_provenance": "primary_manuscript_explicit",
+            "note": f"{note} horizontal bar",
+            "recitation_ref": recitation_ref,
+        },
+    ]
+
+
+def compile_sigillum_stroke_program(
+    sqlite_path: Path,
+    order_mode: str = "physical_fabrication_order",
+    edition_variant: str = "sloane_3188_text",
+    ornament_crosses: bool = True,
+    include_reverse_agla: bool = True,
+) -> dict[str, Any]:
+    """Compile a validated Ritual Stroke Program IR for John Dee's Sigillum Dei Aemeth (dual order modes)."""
+    if order_mode not in ("physical_fabrication_order", "manuscript_dictation_order"):
+        raise ValueError(
+            f"Unsupported order_mode={order_mode!r}; allowed: ('physical_fabrication_order', 'manuscript_dictation_order')"
+        )
+    if edition_variant not in VALID_EDITION_VARIANTS:
+        raise ValueError(f"Unsupported edition_variant={edition_variant!r}; allowed: {VALID_EDITION_VARIANTS}")
+
+    from ductus_glyphs import layout_single_stroke_latin
+    from ritual_stroke_ir import validate_stroke_program
+
+    data = load_sigillum_from_sqlite(sqlite_path)
+    ring_eff = _apply_edition_variant_to_ring(data, edition_variant)
+    layers = data.get("full_seal_layers") or {}
+
+    cx, cy = SEAL_CANVAS / 2.0, SEAL_CANVAS / 2.0
+    r_outer_rim = R_SEAL
+    r_40_out = 510.0
+    r_40_in = 450.0
+    r_h1_out = 446.0
+    r_h1_in = 406.0
+    w_rib = 30.0
+    w_b1 = 27.0
+    w_b2 = 27.0
+    r_pentagram = 167.26
+    cos_pi7 = math.cos(math.pi / 7.0)
+    step_7 = 360.0 / 7.0
+    slot_step = 9.0
+
+    def _text_strokes(text: str, x: float, y: float, fs: float, rot: float, ref: str, prov: str = "primary_manuscript_explicit") -> list[dict[str, Any]]:
+        lay = layout_single_stroke_latin(text, x, y, fs, anchor="middle", angle_deg=rot)
+        out = []
+        for s in lay["strokes"]:
+            out.append({
+                "d": s["d"],
+                "start_pt": s["start_pt"],
+                "end_pt": s["end_pt"],
+                "stroke_role": "latin_stroke",
+                "ductus_provenance": prov,
+                "note": s["note"],
+                "recitation_ref": ref,
+            })
+        return out
+
+    rev_spec = layers.get("reverse_agla_seal") or {
+        "quadrant_letters": {"top_left": "A", "top_right": "G", "bottom_left": "L", "bottom_right": "A"},
+        "locator": "BL Sloane MS 3188, fol. 10a (1582-03-10)",
+    }
+    rev_loc = rev_spec.get("locator") or "BL Sloane MS 3188, fol. 10a (1582-03-10)"
+    q_letters = rev_spec.get("quadrant_letters") or {"top_left": "A", "top_right": "G", "bottom_left": "L", "bottom_right": "A"}
+
+    def _build_reverse_agla_phase() -> dict[str, Any]:
+        c_rev_d, c_rev_s, c_rev_e = _sigillum_circle_bezier(cx, cy, r_outer_rim)
+        arm = 240.0
+        crosslet_bar = 68.0
+        crosslet_off = 175.0
+        agla_strokes: list[dict[str, Any]] = [
+            {
+                "d": c_rev_d, "start_pt": c_rev_s, "end_pt": c_rev_e,
+                "stroke_role": "compass_circle", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse AGLA seal circumference (flip wax disc)", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx:.3f} {cy - arm:.3f} L {cx:.3f} {cy + arm:.3f}",
+                "start_pt": [round(cx, 3), round(cy - arm, 3)], "end_pt": [round(cx, 3), round(cy + arm, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet main vertical shaft", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx - arm:.3f} {cy:.3f} L {cx + arm:.3f} {cy:.3f}",
+                "start_pt": [round(cx - arm, 3), round(cy, 3)], "end_pt": [round(cx + arm, 3), round(cy, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet main horizontal beam", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx - crosslet_bar:.3f} {cy - crosslet_off:.3f} L {cx + crosslet_bar:.3f} {cy - crosslet_off:.3f}",
+                "start_pt": [round(cx - crosslet_bar, 3), round(cy - crosslet_off, 3)],
+                "end_pt": [round(cx + crosslet_bar, 3), round(cy - crosslet_off, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet top terminal bar", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx - crosslet_bar:.3f} {cy + crosslet_off:.3f} L {cx + crosslet_bar:.3f} {cy + crosslet_off:.3f}",
+                "start_pt": [round(cx - crosslet_bar, 3), round(cy + crosslet_off, 3)],
+                "end_pt": [round(cx + crosslet_bar, 3), round(cy + crosslet_off, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet bottom terminal bar", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx - crosslet_off:.3f} {cy - crosslet_bar:.3f} L {cx - crosslet_off:.3f} {cy + crosslet_bar:.3f}",
+                "start_pt": [round(cx - crosslet_off, 3), round(cy - crosslet_bar, 3)],
+                "end_pt": [round(cx - crosslet_off, 3), round(cy + crosslet_bar, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet left terminal bar", "recitation_ref": rev_loc,
+            },
+            {
+                "d": f"M {cx + crosslet_off:.3f} {cy - crosslet_bar:.3f} L {cx + crosslet_off:.3f} {cy + crosslet_bar:.3f}",
+                "start_pt": [round(cx + crosslet_off, 3), round(cy - crosslet_bar, 3)],
+                "end_pt": [round(cx + crosslet_off, 3), round(cy + crosslet_bar, 3)],
+                "stroke_role": "agla_crosslet", "ductus_provenance": "primary_manuscript_explicit",
+                "note": "Reverse cross-crosslet right terminal bar", "recitation_ref": rev_loc,
+            },
+        ]
+        agla_letter_strokes: list[dict[str, Any]] = []
+        for q_key, (ox, oy) in (("top_left", (-108.0, -108.0)), ("top_right", (108.0, -108.0)), ("bottom_left", (-108.0, 108.0)), ("bottom_right", (108.0, 108.0))):
+            ch = q_letters.get(q_key, "A")
+            agla_letter_strokes.extend(_text_strokes(ch, cx + ox, cy + oy, 56.0, 0.0, rev_loc))
+
+        flip_note = " (physical reverse flip after obverse)" if order_mode == "physical_fabrication_order" else " (1582-03-10 fol. 10a first received)"
+        return {
+            "phase_id": "reverse_agla_cross_crosslet",
+            "phase_order": 0,
+            "label": f"Reverse AGLA Five-Fold Cross-Crosslet{flip_note}",
+            "ductus_provenance": "primary_manuscript_explicit",
+            "recitation_refs": ["1582-03-10 BL Sloane MS 3188 fol. 10a: AGLA"],
+            "units": [
+                {
+                    "unit_id": "unit_reverse_agla_crosslet",
+                    "label": "Reverse AGLA Cross-Crosslet Frame (1582-03-10, fol. 10a)",
+                    "script": "geometry",
+                    "writing_direction": "clockwise",
+                    "unit_tangent_vec": [1.0, 0.0],
+                    "strokes": agla_strokes,
+                },
+                {
+                    "unit_id": "unit_reverse_agla_letters",
+                    "label": "Reverse AGLA Quadrant Letters (A / G / L / A)",
+                    "script": "latin_hershey",
+                    "writing_direction": "ltr",
+                    "unit_tangent_vec": [1.0, 0.0],
+                    "strokes": agla_letter_strokes,
+                },
+            ],
+        }
+
+    obverse_phases: list[dict[str, Any]] = []
+
+    # Layer 1: Outer rim, 40-slot ring & 40 automaton chars/numbers
+    l1_frame: list[dict[str, Any]] = []
+    for rad_c, lbl_c in ((r_outer_rim, "Outer rim circle"), (r_40_out, "40-slot outer border"), (r_40_in, "40-slot inner border")):
+        cd, cs, ce = _sigillum_circle_bezier(cx, cy, rad_c)
+        l1_frame.append({
+            "d": cd, "start_pt": cs, "end_pt": ce,
+            "stroke_role": "compass_circle", "ductus_provenance": "primary_manuscript_explicit",
+            "note": lbl_c, "recitation_ref": "1582-03-19 fol. 19r",
+        })
+    for k in range(40):
+        x1, y1 = polar(cx, cy, r_40_in, -90.0 + k * slot_step)
+        x2, y2 = polar(cx, cy, r_40_out, -90.0 + k * slot_step)
+        l1_frame.append({
+            "d": f"M {x1:.3f} {y1:.3f} L {x2:.3f} {y2:.3f}",
+            "start_pt": [round(x1, 3), round(y1, 3)], "end_pt": [round(x2, 3), round(y2, 3)],
+            "stroke_role": "frame_line", "ductus_provenance": "primary_manuscript_explicit",
+            "note": f"40-slot radial divider {k}", "recitation_ref": "1582-03-19 fol. 19r",
+        })
+    l1_chars: list[dict[str, Any]] = []
+    l1_centers: list[list[float]] = []
+    for slot in ring_eff:
+        mid_ang = -90.0 + (slot["slot_index"] + 0.5) * slot_step
+        rot_deg = normalize_text_angle(mid_ang + 90.0, False)
+        j_num, j_dir = slot["jump_number"], slot["jump_direction"]
+        r_char, r_num = (468.0, 498.5) if j_dir == "above_cw" else ((491.5, 460.0) if j_dir == "below_ccw" else (480.0, None))
+        lx, ly = polar(cx, cy, r_char, mid_ang)
+        l1_centers.append([round(lx, 3), round(ly, 3)])
+        disp_ch = slot.get("display_char") or slot["char"]
+        l1_chars.extend(_text_strokes(disp_ch, lx, ly, 20.0, rot_deg, f"40-slot #{slot['slot_index']} ({disp_ch})"))
+        if j_num is not None and r_num is not None:
+            nx, ny = polar(cx, cy, r_num, mid_ang)
+            l1_chars.extend(_text_strokes(str(j_num), nx, ny, 11.5, rot_deg, f"40-slot #{slot['slot_index']} jump={j_num}"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_1_outer_40_ring",
+        "phase_order": 0,
+        "label": "Obverse Layer 1 — Outer Circumference & 40-Slot Automaton Ring (1582-03-19)",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 19r (1582-03-19)"],
+        "units": [
+            {
+                "unit_id": "unit_40_ring_frame", "label": "Outer Circles & 40 Radial Dividers",
+                "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l1_frame,
+            },
+            {
+                "unit_id": "unit_40_ring_glyphs", "label": f"40-Slot Ring Letters & Numbers ({edition_variant})",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "arc_center": [cx, cy], "glyph_centers": l1_centers,
+                "strokes": l1_chars,
+            },
+        ],
+    })
+
+    # Layer 2: 7 Outer Lunette Cross Appendages (+ optional 14 Maltese crosses)
+    apothem_h1_out = r_h1_out * cos_pi7
+    r_lunette_mid = (r_h1_out + apothem_h1_out) / 2.0
+    l2_strokes: list[dict[str, Any]] = []
+    for arc in sorted(data["outer_heptagon_arcs"], key=lambda a: a["arc_index"]):
+        mid_ang = -90.0 - (arc["arc_index"] + 0.5) * step_7
+        ax, ay = polar(cx, cy, r_lunette_mid + 2.0, mid_ang)
+        tan_deg = normalize_text_angle(mid_ang + 90.0, False)
+        glyph_txt = arc.get("manuscript_glyph_text") or arc["base_letter"]
+        l2_strokes.extend(_single_line_cross_strokes(ax, ay, 11.0, tan_deg, "ornament_cross", f"Lunette #{arc['arc_index']+1} cross appendage", "fol. 20r"))
+        l2_strokes.extend(_text_strokes(glyph_txt, ax, ay, 16.0, tan_deg, f"Lunette #{arc['arc_index']+1}: {glyph_txt}"))
+        if ornament_crosses:
+            for d_ang in (-16.5, 16.5):
+                mx_c, my_c = polar(cx, cy, r_h1_out - 15.0, mid_ang + d_ang)
+                l2_strokes.extend(_single_line_cross_strokes(mx_c, my_c, 6.0, mid_ang + d_ang + 90.0, "ornament_cross", f"Lunette #{arc['arc_index']+1} Maltese cross", "fol. 30r"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_2_outer_lunettes",
+        "phase_order": 0,
+        "label": "Obverse Layer 2 — Seven Outer Lunette Cross Appendages",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 20r"],
+        "units": [
+            {
+                "unit_id": "unit_outer_lunette_sigils", "label": "7 Outer Lunette Cross Sigils",
+                "script": "latin_hershey", "writing_direction": "counterclockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l2_strokes,
+            }
+        ],
+    })
+
+    # Layer 3: Outer Heptagon 49 Cells — strictly filled in 7 Archangel Column Flows (Zaphkiel..Gabriel+)
+    hept_out_pts = polygon_vertices(cx, cy, r_h1_out, 7, -90.0)
+    hept_in_pts = polygon_vertices(cx, cy, r_h1_in, 7, -90.0)
+    l3_frame: list[dict[str, Any]] = []
+    for poly_pts, lbl in ((hept_out_pts, "Outer heptagon boundary"), (hept_in_pts, "Outer heptagon inner boundary")):
+        d_p = f"M {poly_pts[0][0]:.3f} {poly_pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in poly_pts[1:]) + " Z"
+        l3_frame.append({
+            "d": d_p, "start_pt": [round(poly_pts[0][0], 3), round(poly_pts[0][1], 3)],
+            "end_pt": [round(poly_pts[0][0], 3), round(poly_pts[0][1], 3)],
+            "stroke_role": "frame_line", "ductus_provenance": "primary_manuscript_explicit",
+            "note": lbl, "recitation_ref": "fol. 20v",
+        })
+    for k in range(7):
+        o0, o1 = hept_out_pts[k], hept_out_pts[(k + 1) % 7]
+        i0, i1 = hept_in_pts[k], hept_in_pts[(k + 1) % 7]
+        for c in range(7):
+            po, pi = _lerp_pt(o0, o1, c / 7.0), _lerp_pt(i0, i1, c / 7.0)
+            l3_frame.append({
+                "d": f"M {po[0]:.3f} {po[1]:.3f} L {pi[0]:.3f} {pi[1]:.3f}",
+                "start_pt": [round(po[0], 3), round(po[1], 3)], "end_pt": [round(pi[0], 3), round(pi[1], 3)],
+                "stroke_role": "frame_line", "ductus_provenance": "primary_manuscript_explicit",
+                "note": f"49-cell divider side={k} col={c}", "recitation_ref": "fol. 20v",
+            })
+
+    cells_49 = layers.get("outer_heptagon_49_cells") or []
+    archangel_col_names = ["Zaphkiel", "Zadkiel", "Cumael", "Raphael", "Haniel", "Michael", "Gabriel+"]
+    l3_col_units: list[dict[str, Any]] = [
+        {
+            "unit_id": "unit_outer_heptagon_frame", "label": "Outer Heptagon 49-Cell Grid Frame",
+            "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+            "strokes": l3_frame,
+        }
+    ]
+    for col_c in range(7):
+        col_strokes: list[dict[str, Any]] = []
+        col_name = archangel_col_names[col_c]
+        for side_k in range(7):
+            if side_k < len(cells_49) and col_c < len(cells_49[side_k]):
+                ch = cells_49[side_k][col_c]
+                o0, o1 = hept_out_pts[side_k], hept_out_pts[(side_k + 1) % 7]
+                i0, i1 = hept_in_pts[side_k], hept_in_pts[(side_k + 1) % 7]
+                side_ang = math.degrees(math.atan2(o1[1] - o0[1], o1[0] - o0[0]))
+                cell_rot = normalize_text_angle(side_ang, False)
+                p_o0, p_o1 = _lerp_pt(o0, o1, col_c / 7.0), _lerp_pt(o0, o1, (col_c + 1) / 7.0)
+                p_i0, p_i1 = _lerp_pt(i0, i1, col_c / 7.0), _lerp_pt(i0, i1, (col_c + 1) / 7.0)
+                mx = (p_o0[0] + p_o1[0] + p_i0[0] + p_i1[0]) / 4.0
+                my = (p_o0[1] + p_o1[1] + p_i0[1] + p_i1[1]) / 4.0
+                if ch == "+":
+                    col_strokes.extend(_single_line_cross_strokes(mx, my, 8.5, cell_rot, "ornament_cross", "49th cell Gabriel+ Maltese cross", col_name))
+                else:
+                    col_strokes.extend(_text_strokes(ch, mx, my, 18.0, cell_rot, f"Archangel column {col_name} ({side_k},{col_c}): {ch}"))
+        l3_col_units.append({
+            "unit_id": f"unit_49_col_{col_c+1}_{col_name.lower().replace('+', '')}",
+            "label": f"49-Cell Archangel Column {col_c+1}: {col_name}",
+            "script": "latin_hershey",
+            "writing_direction": "clockwise",
+            "unit_tangent_vec": [1.0, 0.0],
+            "strokes": col_strokes,
+        })
+
+    obverse_phases.append({
+        "phase_id": "obverse_3_outer_heptagon_49_cells",
+        "phase_order": 0,
+        "label": "Obverse Layer 3 — Outer Heptagon 49-Cell Archangel Columns (Zaphkiel..Gabriel+)",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 20v: Zaphkiel..Gabriel+"],
+        "units": l3_col_units,
+    })
+
+    # Layer 4: 7 Outer Triangular Secret Name Zones
+    secret_inscribed = layers.get("secret_names_inscribed") or []
+    l4_strokes: list[dict[str, Any]] = []
+    for k, s_item in enumerate(secret_inscribed[:7]):
+        mid_ang = -90.0 + (k + 0.5) * step_7
+        sx, sy = polar(cx, cy, 340.0, mid_ang)
+        s_rot = normalize_text_angle(mid_ang + 90.0, False)
+        flat_txt = "".join(str(seg.get("text", "")) for seg in s_item.get("segments", [])) or s_item.get("canonical_name", "")
+        l4_strokes.extend(_text_strokes(flat_txt, sx, sy, 15.0, s_rot, f"Secret Name #{k+1}: {s_item.get('canonical_name', flat_txt)}"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_4_secret_names_triangles",
+        "phase_order": 0,
+        "label": "Obverse Layer 4 — Seven Secret Names of God in Outer Triangles",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 21r"],
+        "units": [
+            {
+                "unit_id": "unit_secret_names_7", "label": "7 Secret Names of God",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l4_strokes,
+            }
+        ],
+    })
+
+    # Layer 5: {7/2} Woven Heptagram Ribbons + Filiae Filiarum Lucis + Filiae Lucis (+2 step order!)
+    woven = _compute_woven_heptagram_geometry(cx, cy, r_h1_in, w_rib)
+    l5_ribbons: list[dict[str, Any]] = []
+    for idx_r, (pa, pb) in enumerate(woven["clipped_lines"], start=1):
+        l5_ribbons.append({
+            "d": f"M {pa[0]:.3f} {pa[1]:.3f} L {pb[0]:.3f} {pb[1]:.3f}",
+            "start_pt": [round(pa[0], 3), round(pa[1], 3)],
+            "end_pt": [round(pb[0], 3), round(pb[1], 3)],
+            "stroke_role": "ribbon_segment",
+            "ductus_provenance": "primary_manuscript_explicit",
+            "note": f"Woven {{7/2}} heptagram ribbon segment {idx_r}",
+            "recitation_ref": "fol. 21v",
+        })
+
+    orders = layers.get("four_orders_28_angels") or {}
+    filiae_filiarum = orders.get("filiae_filiarum_lucis") or []
+    filiae_lucis = orders.get("filiae_lucis") or []
+    filii_filiorum = orders.get("filii_filiorum_lucis") or []
+    filii_lucis_map = orders.get("filii_lucis") or {}
+    filii_lucis = filii_lucis_map.get(edition_variant) or filii_lucis_map.get("sloane_3188_text") or []
+
+    l5_tips: list[dict[str, Any]] = []
+    for k, angel in enumerate(filiae_filiarum[:7]):
+        tip_ang = -90.0 + k * step_7
+        tx, ty = polar(cx, cy, 294.0, tip_ang)
+        a_rot = normalize_text_angle(tip_ang + 90.0, False)
+        l5_tips.extend(_text_strokes(angel, tx, ty, 13.5, a_rot, f"Filiae Filiarum Lucis #{k+1}: {angel}"))
+        if ornament_crosses:
+            mx_c, my_c = polar(cx, cy, 326.0, tip_ang)
+            l5_tips.extend(_single_line_cross_strokes(mx_c, my_c, 6.0, tip_ang + 90.0, "ornament_cross", f"Star tip #{k+1} Maltese cross", angel))
+
+    ap_rib_mid = r_h1_in * math.cos(2.0 * math.pi / 7.0) - w_rib / 2.0
+    l5_filiae_strokes: list[dict[str, Any]] = []
+    l5_filiae_centers: list[list[float]] = []
+    step2_indices = [(k * 2) % 7 for k in range(7)]
+    for order_idx, j in enumerate(step2_indices, start=1):
+        if j < len(filiae_lucis):
+            angel = filiae_lucis[j]
+            mid_ang = -90.0 + j * step_7
+            rx, ry = polar(cx, cy, ap_rib_mid, mid_ang)
+            r_rot = normalize_text_angle(mid_ang + 90.0, False)
+            l5_filiae_centers.append([round(rx, 3), round(ry, 3)])
+            l5_filiae_strokes.extend(_text_strokes(angel, rx, ry, 15.0, r_rot, f"Filiae Lucis {{7/2}} #{order_idx}: {angel}"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_5_heptagram_7_2_and_filiae",
+        "phase_order": 0,
+        "label": "Obverse Layer 5 — Woven {7/2} Heptagram Ribbons, Filiae Filiarum Lucis & Filiae Lucis (+2 order)",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 21v: I->Ih->Ilr->Dmal->Heeoa->Beigia->Stimcul"],
+        "units": [
+            {
+                "unit_id": "unit_heptagram_7_2_ribbons", "label": "Woven {7/2} Heptagram Double-Line Ribbons",
+                "script": "geometry", "writing_direction": "heptagram_7_2", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l5_ribbons,
+            },
+            {
+                "unit_id": "unit_filiae_filiarum_lucis", "label": "Filiae Filiarum Lucis (7 Star Tips)",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l5_tips,
+            },
+            {
+                "unit_id": "unit_filiae_lucis_7_2_order",
+                "label": "Filiae Lucis in {7/2} +2 Step Order (I->Ih->Ilr->Dmal->Heeoa->Beigia->Stimcul)",
+                "script": "latin_hershey",
+                "writing_direction": "heptagram_7_2",
+                "unit_tangent_vec": [1.0, 0.0],
+                "glyph_centers": l5_filiae_centers,
+                "strokes": l5_filiae_strokes,
+            },
+        ],
+    })
+
+    # Layers 6 & 7: Inner Heptagon Bands
+    ap0 = r_h1_in * math.cos(2.0 * math.pi / 7.0) - w_rib
+    ap1 = ap0 - w_b1
+    ap2 = ap1 - w_b2
+    start_flat_top = -90.0 - step_7 / 2.0
+    ih0_pts = polygon_vertices(cx, cy, ap0 / cos_pi7, 7, start_flat_top)
+    ih1_pts = polygon_vertices(cx, cy, ap1 / cos_pi7, 7, start_flat_top)
+    ih2_pts = polygon_vertices(cx, cy, ap2 / cos_pi7, 7, start_flat_top)
+
+    def _hept_poly_stroke(pts: list[tuple[float, float]], note: str) -> dict[str, Any]:
+        d_p = f"M {pts[0][0]:.3f} {pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pts[1:]) + " Z"
+        return {
+            "d": d_p, "start_pt": [round(pts[0][0], 3), round(pts[0][1], 3)],
+            "end_pt": [round(pts[0][0], 3), round(pts[0][1], 3)],
+            "stroke_role": "frame_line", "ductus_provenance": "primary_manuscript_explicit",
+            "note": note, "recitation_ref": "fol. 22r",
+        }
+
+    def _band_angels_strokes(names: list[str], r_mid: float, fs: float, label_prefix: str) -> list[dict[str, Any]]:
+        st: list[dict[str, Any]] = []
+        for j, angel in enumerate(names[:7]):
+            mid_ang = -90.0 + j * step_7
+            bx, by = polar(cx, cy, r_mid, mid_ang)
+            b_rot = normalize_text_angle(mid_ang + 90.0, False)
+            st.extend(_text_strokes(angel, bx, by, fs, b_rot, f"{label_prefix} #{j+1}: {angel}"))
+            if ornament_crosses:
+                tan_rad = math.radians(mid_ang + 90.0)
+                ux, uy = math.cos(tan_rad), math.sin(tan_rad)
+                off = max(14.0, len(angel) * fs * 0.30 + 10.0)
+                for sign in (-1.0, 1.0):
+                    st.extend(_single_line_cross_strokes(bx + sign * off * ux, by + sign * off * uy, 4.0, b_rot, "ornament_cross", f"{label_prefix} #{j+1} dot cross", angel))
+        return st
+
+    obverse_phases.append({
+        "phase_id": "obverse_6_inner_heptagon_outer_band",
+        "phase_order": 0,
+        "label": "Obverse Layer 6 — Inner Heptagon Outer Band (Filii Filiarum Lucis)",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 22r"],
+        "units": [
+            {
+                "unit_id": "unit_inner_hept_outer_frame", "label": "Inner Heptagon Outer & Mid Boundaries",
+                "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": [_hept_poly_stroke(ih0_pts, "Inner heptagon outer"), _hept_poly_stroke(ih1_pts, "Inner heptagon middle")],
+            },
+            {
+                "unit_id": "unit_filii_filiorum_lucis", "label": "Filii Filiarum Lucis (7 Angels)",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": _band_angels_strokes(filii_filiorum, (ap0 + ap1) / 2.0, 14.0, "Filii Filiarum Lucis"),
+            },
+        ],
+    })
+
+    obverse_phases.append({
+        "phase_id": "obverse_7_inner_heptagon_middle_band",
+        "phase_order": 0,
+        "label": f"Obverse Layer 7 — Inner Heptagon Middle Band (Filii Lucis, {edition_variant})",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 22r"],
+        "units": [
+            {
+                "unit_id": "unit_inner_hept_inner_frame", "label": "Innermost Heptagon Boundary",
+                "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": [_hept_poly_stroke(ih2_pts, "Innermost heptagon boundary")],
+            },
+            {
+                "unit_id": "unit_filii_lucis", "label": f"Filii Lucis ({edition_variant})",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": _band_angels_strokes(filii_lucis, (ap1 + ap2) / 2.0, 13.5, "Filii Lucis"),
+            },
+        ],
+    })
+
+    # Layer 8: Innermost Heptagon Zabathiel
+    zab_tokens = layers.get("innermost_heptagon_zabathiel") or ["Z", "A", "B", "A", "T", "H", "I_21_8"]
+    zab_slots = [(-112.0, 136.0), (-50.0, 136.0), (18.0, 142.0), (74.0, 138.0), (106.0, 138.0), (162.0, 142.0), (-142.0, 134.0)]
+    l8_strokes: list[dict[str, Any]] = []
+    for tok, (z_ang, z_rad) in zip(zab_tokens[:7], zab_slots):
+        zx, zy = polar(cx, cy, z_rad, z_ang)
+        disp = "I 21/8" if tok == "I_21_8" else tok
+        l8_strokes.extend(_text_strokes(disp, zx, zy, 14.0 if tok == "I_21_8" else 17.0, 0.0, f"Zabathiel: {tok}"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_8_innermost_zabathiel",
+        "phase_order": 0,
+        "label": "Obverse Layer 8 — Innermost Heptagon (Zabathiel / Saturn)",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 22b & fol. 30a: Zabathiel"],
+        "units": [
+            {
+                "unit_id": "unit_zabathiel_7", "label": "Zabathiel 7 Cavity Tokens",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l8_strokes,
+            }
+        ],
+    })
+
+    # Layer 9: Central Pentagram {5/2}, 5 Split Archangels, Central Pentagon & Levanael Cross
+    pent_pts = polygon_vertices(cx, cy, r_pentagram, 5, -90.0)
+    pent_ord = [pent_pts[0], pent_pts[2], pent_pts[4], pent_pts[1], pent_pts[3]]
+    d_pent = f"M {pent_ord[0][0]:.3f} {pent_ord[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in pent_ord[1:]) + " Z"
+    inner_pent_pts = [
+        line_intersection(pent_pts[k], pent_pts[(k + 2) % 5], pent_pts[(k + 1) % 5], pent_pts[(k + 3) % 5])
+        for k in range(5)
+    ]
+    d_ipent = f"M {inner_pent_pts[0][0]:.3f} {inner_pent_pts[0][1]:.3f}" + "".join(f" L {px:.3f} {py:.3f}" for px, py in inner_pent_pts[1:]) + " Z"
+    l9_geom = [
+        {
+            "d": d_pent, "start_pt": [round(pent_ord[0][0], 3), round(pent_ord[0][1], 3)],
+            "end_pt": [round(pent_ord[0][0], 3), round(pent_ord[0][1], 3)],
+            "stroke_role": "geometry_stroke", "ductus_provenance": "primary_manuscript_explicit",
+            "note": "Central {5/2} pentagram unicursal outline", "recitation_ref": "fol. 22b",
+        },
+        {
+            "d": d_ipent, "start_pt": [round(inner_pent_pts[0][0], 3), round(inner_pent_pts[0][1], 3)],
+            "end_pt": [round(inner_pent_pts[0][0], 3), round(inner_pent_pts[0][1], 3)],
+            "stroke_role": "frame_line", "ductus_provenance": "primary_manuscript_explicit",
+            "note": "Central inner pentagon", "recitation_ref": "fol. 22b",
+        },
+    ]
+    split_arch = layers.get("pentagram_split_archangels") or [
+        ["Z", "EDEKIEIL"], ["M", "ADIMIEL"], ["S", "EMELIEL"], ["N", "OGAHEL"], ["C", "ORABIEL"]
+    ]
+    l9_arch: list[dict[str, Any]] = []
+    for k, (tip_init, bay_rest) in enumerate(split_arch[:5]):
+        p_tip, p_l, p_r = pent_pts[k], inner_pent_pts[(k - 1) % 5], inner_pent_pts[k]
+        tcx, tcy = (p_tip[0] + p_l[0] + p_r[0]) / 3.0, (p_tip[1] + p_l[1] + p_r[1]) / 3.0
+        l9_arch.extend(_text_strokes(tip_init, tcx, tcy, 16.5, 0.0, f"Pentagram Tip #{k+1}: {tip_init}"))
+        bay_ang = -54.0 + k * 72.0
+        bx, by = polar(cx, cy, r_pentagram * 0.54, bay_ang)
+        b_rot = normalize_text_angle(bay_ang + 90.0, False)
+        l9_arch.extend(_text_strokes(bay_rest, bx, by, 10.5, b_rot, f"Pentagram Bay #{k+1}: {tip_init}{bay_rest}"))
+
+    cross_arm = 38.0
+    l9_lev: list[dict[str, Any]] = [
+        {
+            "d": f"M {cx:.3f} {cy - cross_arm:.3f} L {cx:.3f} {cy + cross_arm:.3f}",
+            "start_pt": [round(cx, 3), round(cy - cross_arm, 3)], "end_pt": [round(cx, 3), round(cy + cross_arm, 3)],
+            "stroke_role": "geometry_stroke", "ductus_provenance": "primary_manuscript_explicit",
+            "note": "Central Levanael cross vertical arm", "recitation_ref": "Levanael",
+        },
+        {
+            "d": f"M {cx - cross_arm:.3f} {cy:.3f} L {cx + cross_arm:.3f} {cy:.3f}",
+            "start_pt": [round(cx - cross_arm, 3), round(cy, 3)], "end_pt": [round(cx + cross_arm, 3), round(cy, 3)],
+            "stroke_role": "geometry_stroke", "ductus_provenance": "primary_manuscript_explicit",
+            "note": "Central Levanael cross horizontal arm", "recitation_ref": "Levanael",
+        },
+    ]
+    lev = layers.get("central_cross_levanael") or {"top": "VA", "left": "LE", "right": "NA", "bottom": "el"}
+    for pos_key, (ox, oy) in (("top", (0.0, -23.0)), ("left", (-24.0, 0.0)), ("right", (24.0, 0.0)), ("bottom", (0.0, 23.0))):
+        l9_lev.extend(_text_strokes(lev.get(pos_key, ""), cx + ox, cy + oy, 11.0, 0.0, f"Levanael ({pos_key})"))
+
+    obverse_phases.append({
+        "phase_id": "obverse_9_pentagram_and_levanael_cross",
+        "phase_order": 0,
+        "label": "Obverse Layer 9 — Central {5/2} Pentagram, 5 Archangels & Levanael Cross",
+        "ductus_provenance": "primary_manuscript_explicit",
+        "recitation_refs": ["BL Sloane MS 3188 fol. 22b: Levanael"],
+        "units": [
+            {
+                "unit_id": "unit_pentagram_frame", "label": "Central {5/2} Pentagram & Inner Pentagon",
+                "script": "geometry", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l9_geom,
+            },
+            {
+                "unit_id": "unit_pentagram_5_archangels", "label": "5 Split Planetary Archangels",
+                "script": "latin_hershey", "writing_direction": "clockwise", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l9_arch,
+            },
+            {
+                "unit_id": "unit_central_levanael_cross", "label": "Central Orthogonal Cross & Levanael",
+                "script": "latin_hershey", "writing_direction": "ltr", "unit_tangent_vec": [1.0, 0.0],
+                "strokes": l9_lev,
+            },
+        ],
+    })
+
+    if order_mode == "manuscript_dictation_order":
+        ordered_phases = ([_build_reverse_agla_phase()] if include_reverse_agla else []) + obverse_phases
+    else:
+        ordered_phases = obverse_phases + ([_build_reverse_agla_phase()] if include_reverse_agla else [])
+
+    seq_id = 0
+    for p_idx, ph in enumerate(ordered_phases, start=1):
+        ph["phase_order"] = p_idx
+        for u in ph["units"]:
+            for st in u["strokes"]:
+                seq_id += 1
+                st["seq_id"] = seq_id
+
+    program: dict[str, Any] = {
+        "ir_version": "1.0",
+        "tradition_id": "dee_enochian_1580s",
+        "entity_id": data["entity_id"],
+        "order_mode": order_mode,
+        "canvas": {
+            "width": float(SEAL_CANVAS),
+            "height": float(SEAL_CANVAS),
+            "units": "px",
+            "physical_width_mm": 228.6,
+        },
+        "semantic_plan": {
+            "intent_or_tokens": ["Sigillum Dei Aemeth", edition_variant, order_mode, "AGLA"],
+            "canonical_tables": ["enochian_sigillum_dei", "witnesses"],
+            "foreign_keys": [data["entity_id"], data["witness_id"]],
+            "historical_notes": [
+                f"Witness: {data['witness_id']} ({data['locator']}).",
+                f"Order mode: {order_mode}; edition_variant={edition_variant}; ornament_crosses={ornament_crosses}; include_reverse_agla={include_reverse_agla}.",
+                "Manuscript chronology: Reverse AGLA received 1582-03-10 (fol. 10a); obverse layers dictated 1582-03-19..21 (fol. 19r-22b).",
+            ],
+            "recitation_refs": [
+                "1582-03-10 BL Sloane MS 3188 fol. 10a (Reverse AGLA)",
+                "1582-03-19..21 BL Sloane MS 3188 fol. 19r-22b (Obverse 9 Layers)",
+            ],
+        },
+        "phases": ordered_phases,
+    }
+    validate_stroke_program(program)
+    return program
+
+
 def run_self_test(require_outline: bool = False) -> None:
     from init_enochian_seeds import build_smoke_sigillum_dei
 
@@ -1410,6 +2079,13 @@ def main() -> None:
     parser.add_argument("--edition-variant", choices=list(VALID_EDITION_VARIANTS), default="sloane_3188_text", help="一手见证异文版本")
     parser.add_argument("--with-manuscript-header", action="store_true", help="在印面顶部绘制 Sloane MS 3188 fol. 30r 原典标题栏")
     parser.add_argument("--render-reverse-agla", action="store_true", help="渲染背面 AGLA 五重十字（输出至 enochian_sigillum_dei_aemeth_reverse.svg）")
+    parser.add_argument("--emit-stroke-ir", action="store_true", help="导出保序单线仪轨笔画序 IR (*.strokes.json)")
+    parser.add_argument(
+        "--order-mode",
+        choices=["physical_fabrication_order", "manuscript_dictation_order"],
+        default="physical_fabrication_order",
+        help="笔画序模式：physical_fabrication_order 或 manuscript_dictation_order",
+    )
     parser.add_argument("--outline-text", action="store_true")
     parser.add_argument("--require-outline", action="store_true", help="在 --self-test 模式下强制要求执行轮廓化自检（缺少 uharfbuzz 时报错）")
     args = parser.parse_args()
@@ -1444,6 +2120,17 @@ def main() -> None:
         svg_path = args.out_dir / "enochian_sigillum_dei_aemeth.svg"
         aud_path = args.out_dir / "enochian_sigillum_dei_aemeth.audit.json"
     svg_path.write_text(svg_text, encoding="utf-8", newline="\n")
+    if args.emit_stroke_ir:
+        prog = compile_sigillum_stroke_program(
+            args.sqlite,
+            order_mode=args.order_mode,
+            edition_variant=args.edition_variant,
+            ornament_crosses=args.ornament_crosses,
+            include_reverse_agla=True,
+        )
+        ir_path = args.out_dir / f"enochian_sigillum_dei_aemeth_{args.order_mode}.strokes.json"
+        ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        report["strokes_ir_path"] = str(ir_path)
     aud_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"[OK] Sigillum Dei Aemeth ({report['side']}, {report['text_mode']}) -> {svg_path} ({len(svg_text):,} B) + {aud_path.name}")
 
