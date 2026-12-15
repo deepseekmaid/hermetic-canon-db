@@ -1,4 +1,4 @@
-"""从只读 dist/canon.sqlite 读取阿格里帕七大幻方，按希伯来 Gematria + Aiq Beker 渲染确定性 SVG 与多阶避让弧仪轨笔画序 IR（v4.0.2 / 1.0.2）。"""
+"""从只读 dist/canon.sqlite 读取阿格里帕七大幻方，按希伯来 Gematria + Aiq Beker 渲染确定性 SVG 与多阶避让弧仪轨笔画序 IR（v4.0.3 / 1.0.3）。"""
 from __future__ import annotations
 
 import hashlib
@@ -11,12 +11,8 @@ from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape
 
-SCRIPTS_DIR = Path(__file__).resolve().parent.parent / "scripts"
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
-
-from ductus_glyphs import layout_hebrew_stam_word
-from ritual_stroke_ir import validate_stroke_program
+from mcp_server.engines.ductus_glyphs import layout_hebrew_stam_word
+from mcp_server.engines.ritual_stroke_ir import validate_stroke_program
 
 HEBREW_ONLY_RE = re.compile(r"^[\u05D0-\u05EA\s]+$")
 HEBREW_STANDARD = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9, "י": 10, "כ": 20, "ל": 30, "מ": 40, "נ": 50, "ס": 60, "ע": 70, "פ": 80, "צ": 90, "ק": 100, "ר": 200, "ש": 300, "ת": 400, "ך": 20, "ם": 40, "ן": 50, "ף": 80, "ץ": 90}
@@ -55,7 +51,7 @@ def _emit_kamea_text(
     outline_text: bool = False,
 ) -> str:
     if outline_text:
-        from svg_text_outliner import shape_and_outline_linear
+        from mcp_server.engines.svg_text_outliner import shape_and_outline_linear
 
         res = shape_and_outline_linear(
             text=text,
@@ -612,7 +608,7 @@ def render_agrippa_kamea(
     svg_path.write_text(svg_text, encoding="utf-8", newline="\n")
     font_manifest_sha = None
     if outline_text:
-        from svg_text_outliner import get_font_manifest_sha256
+        from mcp_server.engines.svg_text_outliner import get_font_manifest_sha256
 
         font_manifest_sha = get_font_manifest_sha256()
     audit: dict[str, Any] = {

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hermetic-canon-db"
-version = "1.0.2.post1"
-description = "Verifiable, license-audited classical Western esoteric rule database, deterministic SVG engines, Whole-Sign electional engine, and anti-hallucination MCP Server (v4.0.2-fix)."
+version = "1.0.3"
+description = "Verifiable, license-audited classical Western esoteric rule database, deterministic SVG engines, Whole-Sign electional engine, and anti-hallucination MCP Server (v4.0.3)."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE", "LICENSE-DATA.md", "assets/fonts/OFL-1.1.txt"]
@@ -50,6 +50,14 @@ fabrication = [
 [tool.setuptools.packages.find]
 include = ["mcp_server*"]
 
+[tool.setuptools.package-data]
+mcp_server = ["schemas/*.json"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
+filterwarnings = [
+    "error::DeprecationWarning:mcp_server.*",
+    "error::DeprecationWarning:scripts.*",
+    "error::DeprecationWarning:tests.*",
+]
