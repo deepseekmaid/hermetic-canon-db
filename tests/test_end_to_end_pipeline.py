@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v4.0.2-fix (1.0.2.post1) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v4.0.3 (1.0.3) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -184,7 +184,7 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
             data = json.loads(line)
             if data.get("id") == expected_id: return data
     try:
-        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.2.post1"}}}); assert "result" in recv(1)
+        send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.3"}}}); assert "result" in recv(1)
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 25
         send({"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}}); assert {"canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"}.issubset({r["uri"] for r in recv(3)["result"]["resources"]})
@@ -224,9 +224,11 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
             data = json.loads(full["content"][0]["text"])
             assert data["program"] and Path(data["stroke_ir_path"]).is_file()
 
-            # An unrelated integer parameter keeps accepting integral JSON numbers.
-            mansions = await client.call_tool("search_lunar_mansions", {"mansion_index": 1.0})
-            assert not mansions.model_dump(by_alias=True)["isError"], mansions
+            # v4.0.3 StrictInt: integral int passes, while float (1.0) is strictly rejected.
+            mansions_ok = await client.call_tool("search_lunar_mansions", {"mansion_index": 1})
+            assert not mansions_ok.model_dump(by_alias=True)["isError"], mansions_ok
+            mansions_float = await client.call_tool("search_lunar_mansions", {"mansion_index": 1.0})
+            assert mansions_float.model_dump(by_alias=True)["isError"], mansions_float
 
             listed = {t.name: t.model_dump(by_alias=True)["inputSchema"] for t in (await client.list_tools()).tools}
             assert len(listed) == 25
@@ -240,8 +242,8 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
 def test_verified_canon_workspace_integrity(tmp_path):
     """直接核验工作区 5/5 verified_canon 生产库、v3.4.2 终审不变量及 dist/svg/ 90 个成对产物（空白仓库 CI 自动跳过，设置 REQUIRE_VERIFIED_CANON=1 强制执行）。"""
     import mcp_server
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
-    assert mcp_server.__version__ == "1.0.2.post1"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.3"
+    assert mcp_server.__version__ == "1.0.3"
     ws_db = ROOT / "dist" / "canon.sqlite"
     require_full = os.getenv("REQUIRE_VERIFIED_CANON", "0") == "1"
     if not ws_db.exists():
@@ -717,7 +719,7 @@ def test_v3_7_wave2_picatrix_decans_behenian_and_runic_corpus(tmp_path):
     assert any(r["signum"] == "DR 42" for r in inscr_res["inscriptions"])
 
     # 4. Deterministic Coaxial Bindrune (0 <text> + master stave + closed-set dictionary gate)
-    bind_res = render_coaxial_bindrune(db, ["maðr", "sól"], tmp_path, outline_text=True)
+    bind_res = render_coaxial_bindrune(db, ["maðr", "sól"], tmp_path, outline_text=True, ligature_mode="coaxial_stave")
     bind_svg = Path(bind_res["svg_path"]).read_text(encoding="utf-8")
     assert "<text" not in bind_svg and "<textPath" not in bind_svg
     assert 'data-role="master_stave"' in bind_svg
@@ -840,8 +842,8 @@ def test_v3_8_1_p1_p2_final_polish_regressions():
         pytest.skip("canon.sqlite not built")
 
     # P2-1: Package & module version aligned to 0.10.1
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.2.post1"
-    assert mcp_server.__version__ == "1.0.2.post1"
+    assert importlib.metadata.version("hermetic-canon-db") == "1.0.3"
+    assert mcp_server.__version__ == "1.0.3"
 
     conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     try:
@@ -1191,7 +1193,7 @@ def test_v4_0_alpha1_semantic_runes_agrippa_and_gcode(tmp_path, monkeypatch):
     assert coax_strokes[0]["seq_id"] == 1 and coax_strokes[0]["stroke_role"] == "main_stave"
     sem_ctx = res_coax.get("semantic_context", {})
     assert len(sem_ctx.get("rune_poems", [])) > 0
-    assert len(sem_ctx.get("epigraphic_parallels", [])) > 0
+    assert all(p.get("match_reason") != "historical_bindrune_ligature_attested" for p in sem_ctx.get("epigraphic_parallels", []))
     all_text_coax = json.dumps(ir_coax, ensure_ascii=False).lower()
     assert "blóta" not in all_text_coax and "sóa" not in all_text_coax
 
@@ -1201,6 +1203,7 @@ def test_v4_0_alpha1_semantic_runes_agrippa_and_gcode(tmp_path, monkeypatch):
         ligature_mode="historical_ligature",
         emit_stroke_ir=True,
     )
+    assert len(res_hist["semantic_context"]["epigraphic_parallels"]) > 0
     ir_hist = json.loads(Path(res_hist["strokes_ir_path"]).read_text(encoding="utf-8"))
     assert ir_mod.validate_stroke_program(ir_hist)["valid"] is True
 
@@ -1742,10 +1745,22 @@ def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
     monkeypatch.setattr(server, "CANON_DB_PATH", canon_db)
     monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
     assert len(server.ALL_TOOLS) == 25
+    # Anti-regression: zero loose bool/int/float annotations across all 25 MCP tools
+    import ast as _ast, re as _re
+    _srv_tree = _ast.parse((ROOT / "mcp_server" / "server.py").read_text(encoding="utf-8"))
+    _tool_names = {fn.__name__ for fn in server.ALL_TOOLS}
+    for _n in _srv_tree.body:
+        if isinstance(_n, _ast.FunctionDef) and _n.name in _tool_names:
+            for _a in _n.args.args + _n.args.kwonlyargs:
+                if _a.annotation:
+                    _ann = _ast.unparse(_a.annotation)
+                    assert not _re.search(r"\b(bool|int|float)\b", _ann), f"Loose annotation {_n.name}.{_a.arg}: {_ann}"
+    # Anti-regression: OUTPUT_SVG_DIR never defaults inside site-packages
+    assert "site-packages" not in str(server.OUTPUT_SVG_DIR)
 
     # P1-1: semantic_compiler recommended_stroke_ir_calls -> Tool #24 100% zero-breakage execution
     plan = compile_canonical_semantic_plan(canon_db, ["wisdom", "protection"])
-    assert plan["compiler_version"] == "v4.0.2"
+    assert plan["compiler_version"] == "v4.0.3"
     rec_calls = plan["recommended_stroke_ir_calls"]
     assert len(rec_calls) >= 5
     for call in rec_calls:
@@ -1897,3 +1912,224 @@ def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
 
     sda_ir = json.loads((strokes_dir / "enochian_sigillum_dei_aemeth.strokes.json").read_text(encoding="utf-8"))
     assert float(sda_ir["canvas"]["width"]) == 1160.0 and float(sda_ir["canvas"]["height"]) == 1160.0
+
+def test_v4_0_3_honesty_mcp_stdio_wheel_and_hardening(tmp_path: Path):
+    """v4.0.3 (1.0.3) 全面质量加固反回归：P0-1 诚实度门禁、卢恩重构、25 工具 StrictBool/StrictInt/Docstring、单包 Wheel 与制造路径守卫。"""
+    import inspect
+    import logging
+    import subprocess
+
+    from mcp_server.engines import export_fabrication, ritual_stroke_ir
+    from mcp_server.old_norse_runic_renderer import compile_runic_stroke_program, render_coaxial_bindrune
+    from mcp_server import server
+
+    # --- A. Always-on structural & hygiene checks (clean-clone safe) ---
+    repo_schema = (ROOT / "schema" / "ritual_stroke_program.schema.json").read_bytes()
+    pkg_schema = (ROOT / "mcp_server" / "schemas" / "ritual_stroke_program.schema.json").read_bytes()
+    assert repo_schema == pkg_schema, "Packaged schema drifted from schema/ritual_stroke_program.schema.json"
+
+    pyp_txt = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
+    assert "error::DeprecationWarning:mcp_server.*" in pyp_txt
+    assert 'mcp_server = ["schemas/*.json"]' in pyp_txt
+    rel_yml = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
+    assert "workflow_dispatch" not in rel_yml
+
+    assert logging.getLogger("ezdxf").level == logging.ERROR
+
+    assert inspect.signature(server.render_bindrune_svg).parameters["ligature_mode"].default == "historical_ligature"
+    assert inspect.signature(render_coaxial_bindrune).parameters["ligature_mode"].default == "historical_ligature"
+
+    sample_ir = {
+        "ir_version": "1.0",
+        "tradition_id": "old_norse_runic",
+        "entity_id": "runic:test",
+        "order_mode": "physical_fabrication_order",
+        "canvas": {"width": 200.0, "height": 200.0, "units": "px", "physical_width_mm": 80.0},
+        "phases": [
+            {
+                "phase_id": "1_carve",
+                "phase_order": 1,
+                "label": "Test Carve",
+                "ductus_provenance": "traditional_algorithmic",
+                "units": [
+                    {
+                        "unit_id": "u1",
+                        "label": "Line",
+                        "script": "runic",
+                        "writing_direction": "top_to_bottom",
+                        "strokes": [
+                            {
+                                "seq_id": 1,
+                                "d": "M 100.0 20.0 L 100.0 180.0",
+                                "start_pt": [100.0, 20.0],
+                                "end_pt": [100.0, 180.0],
+                                "stroke_role": "main_stave",
+                                "ductus_provenance": "traditional_algorithmic",
+                                "note": "test stroke",
+                            }
+                        ],
+                    }
+                ],
+            }
+        ],
+    }
+    with pytest.raises(ValueError):
+        export_fabrication.export_single_stroke_fabrication(
+            stroke_program=sample_ir,
+            out_dir=tmp_path / "fab_evil",
+            slug="../../evil",
+        )
+
+    # --- B. Verified-canon DB + real MCP stdio checks ---
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.exists():
+        if os.getenv("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail(f"REQUIRE_VERIFIED_CANON=1 但未找到 {ws_db}")
+        return
+
+    lemmas_4 = ["sigr", "friðr", "heill", "styrkr"]
+    prog_coax = compile_runic_stroke_program(ws_db, lemmas_4, render_mode="coaxial_stave")
+    for ph in prog_coax["phases"]:
+        assert ph["ductus_provenance"] == "traditional_algorithmic"
+        for u in ph["units"]:
+            for st in u["strokes"]:
+                assert st["ductus_provenance"] == "traditional_algorithmic"
+    for ep in prog_coax["semantic_plan"]["epigraphic_parallels"]:
+        assert ep.get("match_reason") != "historical_bindrune_ligature_attested"
+    assert "epigraphic_scope_note" in prog_coax["semantic_plan"]
+
+    bad_coax = json.loads(json.dumps(prog_coax))
+    bad_coax["phases"][1]["ductus_provenance"] = "attested_scribal_epigraphic"
+    with pytest.raises(ValueError):
+        ritual_stroke_ir.validate_stroke_program(bad_coax)
+
+    res_11 = render_coaxial_bindrune(ws_db, lemmas_4, tmp_path / "runes", ligature_mode="coaxial_stave", emit_stroke_ir=True)
+    assert max(s["aspect_w_over_h"] for s in res_11["audit"]["coaxial_slots"]) <= 1.3
+    svg_11 = Path(res_11["svg_path"]).read_text(encoding="utf-8")
+    assert 'data-role="coaxial_bindrune_geometry"' in svg_11
+    assert 'data-role="master_stave"' in svg_11
+    import re as _re_t31
+    for line in svg_11.splitlines():
+        if "[zoega_1910_old_icelandic]" in line:
+            plain = _re_t31.sub(r"<[^>]+>", "", line).strip()
+            assert len(plain) <= 108, f"Footer line too wide for 800px canvas ({len(plain)} chars): {plain}"
+
+    prog_hist = compile_runic_stroke_program(ws_db, ["sigr", "friðr"], render_mode="historical_ligature", writing_direction="ltr")
+    r_twigs = [
+        st for ph in prog_hist["phases"] for u in ph["units"] for st in u["strokes"]
+        if "ᚱ" in st["note"] and st["stroke_role"] == "twig"
+    ]
+    r_staves = [
+        st for ph in prog_hist["phases"] for u in ph["units"] for st in u["strokes"]
+        if st["stroke_role"] == "main_stave" and ("ᚱ" in st["note"] or "Standalone rune ᚱ" in st["note"])
+    ]
+    assert len(r_twigs) > 0 and len(r_staves) > 0
+    for st in r_twigs:
+        nearest_sx = min((ms["start_pt"][0] for ms in r_staves), key=lambda sx: abs(sx - st["start_pt"][0]))
+        assert max(st["start_pt"][0], st["end_pt"][0]) >= nearest_sx - 1e-3, f"Asymmetric ᚱ appears mirrored left: {st}"
+
+    # Real MCP stdio JSON-RPC adversarial probes (P1-1..P1-4 + NEW-2)
+    env = dict(os.environ)
+    env["HERMETIC_CANON_DB"] = str(ws_db)
+    stdio_out = tmp_path / "mcp_stdio_out"
+    env["HERMETIC_SVG_OUT"] = str(stdio_out)
+    proc = subprocess.Popen(
+        [sys.executable, "-m", "mcp_server.server"],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+        env=env,
+        cwd=str(ROOT),
+    )
+    assert proc.stdin and proc.stdout
+    req_id = 0
+
+    def _rpc(method: str, params: dict | None = None) -> dict:
+        nonlocal req_id
+        req_id += 1
+        msg: dict = {"jsonrpc": "2.0", "id": req_id, "method": method}
+        if params is not None:
+            msg["params"] = params
+        proc.stdin.write(json.dumps(msg) + "\n")
+        proc.stdin.flush()
+        while True:
+            line = proc.stdout.readline()
+            if not line:
+                raise RuntimeError("MCP server EOF")
+            resp = json.loads(line)
+            if resp.get("id") == req_id:
+                return resp
+
+    def _call_tool(name: str, arguments: dict) -> dict:
+        resp = _rpc("tools/call", {"name": name, "arguments": arguments})
+        return resp.get("result", resp)
+
+    try:
+        init_r = _rpc("initialize", {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v403", "version": "1.0.3"}})
+        assert "result" in init_r
+        proc.stdin.write(json.dumps({"jsonrpc": "2.0", "method": "notifications/initialized"}) + "\n")
+        proc.stdin.flush()
+
+        tl = _rpc("tools/list")["result"]["tools"]
+        assert len(tl) == 25
+        for t in tl:
+            assert isinstance(t.get("description"), str) and len(t["description"].strip()) >= 10, f"Empty/short doc on {t['name']}"
+
+        for bad_q in ("a-b", "first-born", "OR", "NOT", "foo)bar", '"""'):
+            r = _call_tool("query_enochian_keys_and_lexicon", {"word_query": bad_q})
+            assert not r.get("isError"), f"Unexpected error for word_query={bad_q!r}: {r}"
+
+        for bad_lim in (-5, True):
+            r = _call_tool("query_enochian_keys_and_lexicon", {"word_query": "reign", "limit": bad_lim})
+            assert r.get("isError") is True, f"Expected isError for limit={bad_lim!r}: {r}"
+
+        for bad_f in (float("nan"), float("inf"), float("-inf")):
+            with pytest.raises(ValueError):
+                server.search_picatrix_decans_and_stars(mode="decan", longitude_deg=bad_f)
+
+        r_gc = _call_tool(
+            "render_ritual_ductus_svg",
+            {"tradition": "solomon_clavicula_1889", "entity_id": "solomon:sun:01", "export_gcode": "true"},
+        )
+        assert r_gc.get("isError") is True, f"export_gcode='true' was not rejected: {r_gc}"
+        assert not (stdio_out / "fabrication").exists(), "Rejected export_gcode='true' wrote fabrication files!"
+
+        for tool_name, args in [
+            ("compile_ritual_stroke_program", {"tradition": "agrippa_1533", "planet": "mars", "canonical_name_or_hebrew": "מאדים", "allow_custom_hebrew": "yes"}),
+            ("render_ritual_ductus_svg", {"tradition": "solomon_clavicula_1889", "entity_id": "solomon:sun:01", "animated": "false"}),
+            ("export_fabrication_bundle", {"entity_id": "solomon:sun:01", "mirror_back": "true"}),
+            ("search_lunar_mansions", {"mansion_index": True}),
+            ("verify_old_norse_lexicon", {"query": "victory", "limit": True}),
+            ("find_next_electional_windows", {"target_planet": "sun", "latitude": 35.68, "longitude": 139.76, "horizon_days": True}),
+        ]:
+            r_bad = _call_tool(tool_name, args)
+            assert r_bad.get("isError") is True, f"Expected isError for {tool_name}({args}): {r_bad}"
+    finally:
+        proc.stdin.close()
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+
+def test_v403_20round_regression_guards():
+    """反回归测试：覆盖 20 轮实机深度测试捕获的 _parse_utc 空字符串与以诺 recension/mode/tower 校验缺陷。"""
+    import pytest
+    from mcp_server import server
+
+    for bad_iso in ["", "   ", "\t\n"]:
+        with pytest.raises(ValueError, match="utc_iso 不能为空字符串"):
+            server._parse_utc(bad_iso)
+        with pytest.raises(ValueError, match="utc_iso 不能为空字符串"):
+            server.evaluate_classical_election("sun", 51.5, 0.0, utc_iso=bad_iso)
+
+    assert server._parse_utc(None).tzinfo is not None
+
+    with pytest.raises(ValueError, match="非法 recension"):
+        server.query_and_render_enochian(mode="great_table_governors", recension="bad_recension", aethyr="LIL")
+    with pytest.raises(ValueError, match="非法 mode"):
+        server.query_and_render_enochian(mode="bad_mode")
+    with pytest.raises(ValueError, match="非法 tower"):
+        server.query_and_render_enochian(mode="watchtower", tower="aether")
+

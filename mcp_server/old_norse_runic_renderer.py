@@ -1,4 +1,4 @@
-"""古诺尔斯语闭集词典防幻觉校验 + 语义驱动卢恩/合体卢恩渲染与仪轨笔画序 IR（v4.0.2 / 1.0.2）。"""
+"""古诺尔斯语闭集词典防幻觉校验 + 语义驱动卢恩/合体卢恩渲染与仪轨笔画序 IR（v4.0.3 / 1.0.3）。"""
 from __future__ import annotations
 
 import hashlib
@@ -10,16 +10,12 @@ from pathlib import Path
 from typing import Any
 from xml.sax.saxutils import escape
 
-SCRIPTS_DIR = Path(__file__).resolve().parent.parent / "scripts"
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
-
-from ductus_glyphs import (
+from mcp_server.engines.ductus_glyphs import (
     RUNIC_DUCTUS,
     get_rune_ductus,
     rune_has_shared_vertical_stave,
 )
-from ritual_stroke_ir import validate_stroke_program
+from mcp_server.engines.ritual_stroke_ir import validate_stroke_program
 
 try:
     from riimut import younger_futhark as _riimut_yf, elder_futhark as _riimut_ef
@@ -98,6 +94,7 @@ def collect_runic_semantic_context(
     sqlite_path: Path,
     verified_lemmas: list[dict[str, Any]],
     rune_text: str,
+    render_mode: str = "historical_ligature",
 ) -> dict[str, Any]:
     """Query old_norse_rune_poems and old_norse_runic_inscriptions to ground semantic & epigraphic context."""
     conn = sqlite3.connect(f"file:{sqlite_path}?mode=ro", uri=True)
@@ -164,8 +161,8 @@ def collect_runic_semantic_context(
                     except sqlite3.OperationalError:
                         pass
 
-            # 2. Historical ligature ('^') attested parallels
-            if len(epigraphic_parallels) < 5:
+            # 2. Historical ligature ('^') attested parallels (strictly scoped to historical_ligature)
+            if render_mode == "historical_ligature" and len(epigraphic_parallels) < 5:
                 lig_rows = conn.execute(
                     "SELECT signum, region, period, transliteration, old_norse_normalized, "
                     "english_translation, carving_category, witness_id "
@@ -190,7 +187,14 @@ def collect_runic_semantic_context(
     finally:
         conn.close()
 
-    return {
+    scope_note = (
+        "coaxial_stave is a modern single-axis stacked bindrune composition, not isomorphic to "
+        "Viking-Age horizontal shared-stave ligatures (MacLeod 2002, Runrön 15); Rundata '^' "
+        "ligature parallels are intentionally excluded from coaxial_stave mode."
+        if render_mode == "coaxial_stave"
+        else None
+    )
+    res_ctx: dict[str, Any] = {
         "rune_poems": poem_matches,
         "epigraphic_parallels": epigraphic_parallels,
         "havamal_144_carving_verbs": ["ráða", "rísta", "fá", "freista"],
@@ -199,6 +203,9 @@ def collect_runic_semantic_context(
             "apply to inscription crafting; the latter sacrificial verbs belong to separate cultic rites and are excluded."
         ),
     }
+    if scope_note is not None:
+        res_ctx["epigraphic_scope_note"] = scope_note
+    return res_ctx
 
 
 def _emit_runic_text(
@@ -214,7 +221,7 @@ def _emit_runic_text(
     outline_text: bool = False,
 ) -> str:
     if outline_text:
-        from svg_text_outliner import shape_and_outline_linear
+        from mcp_server.engines.svg_text_outliner import shape_and_outline_linear
 
         res = shape_and_outline_linear(
             text=text,
@@ -258,7 +265,7 @@ def compile_runic_stroke_program(
     verified = _lookup_verified_lemmas(sqlite_path, lemmas)
     phrase = " ".join(v["lemma"] for v in verified)
     rune_text, engine_used = transliterate_old_norse(phrase, futhark_variant, preserve_repeats=preserve_repeats)
-    semantic_ctx = collect_runic_semantic_context(sqlite_path, verified, rune_text)
+    semantic_ctx = collect_runic_semantic_context(sqlite_path, verified, rune_text, render_mode=render_mode)
 
     rune_seq = [ch for ch in rune_text if ch in RUNIC_DUCTUS]
     if not rune_seq:
@@ -299,7 +306,7 @@ def compile_runic_stroke_program(
                 "start_pt": [cx, cy_top],
                 "end_pt": [cx, cy_bot],
                 "stroke_role": "main_stave",
-                "ductus_provenance": "attested_scribal_epigraphic",
+                "ductus_provenance": "traditional_algorithmic",
                 "note": f"Shared coaxial master stave top-to-bottom ({len(constituent)} runes)",
                 "recitation_ref": "Hávamál 144: rísta",
             }
@@ -327,7 +334,7 @@ def compile_runic_stroke_program(
                         "start_pt": [x0, y0],
                         "end_pt": [x1, y1],
                         "stroke_role": "twig",
-                        "ductus_provenance": "attested_scribal_epigraphic",
+                        "ductus_provenance": "traditional_algorithmic",
                         "note": f"Coaxial slot #{idx+1} rune {rch} ({duct['name']}) twig {t_idx} [{twig_ductus_mode}]",
                         "recitation_ref": poem_by_rune.get(rch),
                     }
@@ -346,7 +353,7 @@ def compile_runic_stroke_program(
                             "start_pt": [x0, y0],
                             "end_pt": [x1, y1],
                             "stroke_role": "main_stave",
-                            "ductus_provenance": "attested_scribal_epigraphic",
+                            "ductus_provenance": "traditional_algorithmic",
                             "note": f"Coaxial slot #{idx+1} rune {rch} secondary stave {ms_idx}",
                             "recitation_ref": poem_by_rune.get(rch),
                         }
@@ -374,15 +381,37 @@ def compile_runic_stroke_program(
                 lig_seq.append(ch)
         if not lig_seq:
             raise ValueError(f"历史合体卢恩未命中有效符文: {rune_text!r}")
+        mirror_line = writing_direction == "rtl"
+
+        def _twig_side_intervals(rch: str) -> dict[str, list[tuple[float, float]]]:
+            d = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=mirror_line)
+            sx = d["main_staves"][0][0][0]
+            sides: dict[str, list[tuple[float, float]]] = {"left": [], "right": []}
+            for p0, p1 in d["twigs"]:
+                y_lo, y_hi = (min(p0[1], p1[1]), max(p0[1], p1[1]))
+                if p0[0] < sx - 1e-4 or p1[0] < sx - 1e-4:
+                    sides["left"].append((y_lo, y_hi))
+                if p0[0] > sx + 1e-4 or p1[0] > sx + 1e-4:
+                    sides["right"].append((y_lo, y_hi))
+            return sides
+
+        def _can_pair_unmirrored(r_a: str, r_b: str) -> bool:
+            if not (rune_has_shared_vertical_stave(r_a) and rune_has_shared_vertical_stave(r_b)):
+                return False
+            sa, sb = _twig_side_intervals(r_a), _twig_side_intervals(r_b)
+            for side in ("left", "right"):
+                for a0, a1 in sa[side]:
+                    for b0, b1 in sb[side]:
+                        # Require gap >= 0.06 with no overlap when twigs occupy the same side
+                        if not (a1 + 0.06 <= b0 or b1 + 0.06 <= a0):
+                            return False
+            return True
+
         groups: list[tuple[str, ...]] = []
         i = 0
         while i < len(lig_seq):
             ch = lig_seq[i]
-            if (
-                i + 1 < len(lig_seq)
-                and rune_has_shared_vertical_stave(ch)
-                and rune_has_shared_vertical_stave(lig_seq[i + 1])
-            ):
+            if i + 1 < len(lig_seq) and _can_pair_unmirrored(ch, lig_seq[i + 1]):
                 groups.append((ch, lig_seq[i + 1]))
                 i += 2
             else:
@@ -422,8 +451,8 @@ def compile_runic_stroke_program(
                         "recitation_ref": poem_by_rune.get(r_a),
                     }
                 )
-                # 2. First rune twigs (mirrored left if needed so pair stays legible)
-                duct_a = get_rune_ductus(r_a, twig_ductus_mode=twig_ductus_mode, mirror_x=(not mirror_line))
+                # 2. First rune twigs (unmirrored upright orientation; verified collision-free)
+                duct_a = get_rune_ductus(r_a, twig_ductus_mode=twig_ductus_mode, mirror_x=mirror_line)
                 stave_xa = duct_a["main_staves"][0][0][0]
                 for t_idx, (p0, p1) in enumerate(duct_a["twigs"], start=1):
                     x0 = round(gx + (p0[0] - stave_xa) * cell_w * 0.85, 3)
@@ -611,6 +640,14 @@ def compile_runic_stroke_program(
                 f"Transliteration ({engine_used}): {rune_text}",
                 f"Render mode={render_mode}, writing_direction={writing_direction}, twig_ductus_mode={twig_ductus_mode}, preserve_repeats={preserve_repeats}.",
                 semantic_ctx["excluded_sacrificial_verbs_note"],
+                *(
+                    [
+                        "coaxial_stave uses a modern single-axis stacked bindrune layout (ductus_provenance='traditional_algorithmic'), "
+                        "distinct from Viking-Age horizontal shared-stave ligatures surveyed in MacLeod (2002, Runrön 15)."
+                    ]
+                    if render_mode == "coaxial_stave"
+                    else []
+                ),
             ],
             "recitation_refs": [
                 "Hávamál 144 (carving verbs only: ráða → rísta → fá → freista)",
@@ -620,13 +657,18 @@ def compile_runic_stroke_program(
             "rune_text": rune_text,
             "rune_poems": semantic_ctx["rune_poems"],
             "epigraphic_parallels": semantic_ctx["epigraphic_parallels"],
+            **(
+                {"epigraphic_scope_note": semantic_ctx["epigraphic_scope_note"]}
+                if "epigraphic_scope_note" in semantic_ctx
+                else {}
+            ),
         },
         "phases": [
             {
                 "phase_id": "1_rada_semantic_selection",
                 "phase_order": 1,
                 "label": "Ráða — Semantic & Lexical Selection (Zoëga 1910 + Rune Poems)",
-                "ductus_provenance": "attested_scribal_epigraphic",
+                "ductus_provenance": "traditional_algorithmic" if render_mode == "coaxial_stave" else "attested_scribal_epigraphic",
                 "recitation_refs": ["Hávamál 144: veiztu hvé ráða skal"],
                 "units": [],
             },
@@ -634,7 +676,7 @@ def compile_runic_stroke_program(
                 "phase_id": "2_rista_carving",
                 "phase_order": 2,
                 "label": f"Rísta — Single-Line Runic Carving ({render_mode}, {twig_ductus_mode})",
-                "ductus_provenance": "attested_scribal_epigraphic",
+                "ductus_provenance": "traditional_algorithmic" if render_mode == "coaxial_stave" else "attested_scribal_epigraphic",
                 "recitation_refs": ["Hávamál 144: veiztu hvé rísta skal"],
                 "units": units,
             },
@@ -642,7 +684,7 @@ def compile_runic_stroke_program(
                 "phase_id": "3_fa_coloring_guide",
                 "phase_order": 3,
                 "label": "Fá — Pigment / Reddening Guide along Carved Grooves",
-                "ductus_provenance": "attested_scribal_epigraphic",
+                "ductus_provenance": "traditional_algorithmic" if render_mode == "coaxial_stave" else "attested_scribal_epigraphic",
                 "recitation_refs": ["Hávamál 144: veiztu hvé fá skal"],
                 "units": [],
             },
@@ -650,7 +692,7 @@ def compile_runic_stroke_program(
                 "phase_id": "4_freista_recitation_verification",
                 "phase_order": 4,
                 "label": "Freista — Vocal Naming & Verification",
-                "ductus_provenance": "attested_scribal_epigraphic",
+                "ductus_provenance": "traditional_algorithmic" if render_mode == "coaxial_stave" else "attested_scribal_epigraphic",
                 "recitation_refs": ["Hávamál 144: veiztu hvé freista skal"],
                 "units": [],
             },
@@ -703,7 +745,7 @@ def verify_and_render_runes(
     svg_path.write_text(svg_text, encoding="utf-8", newline="\n")
     font_manifest_sha = None
     if outline_text:
-        from svg_text_outliner import get_font_manifest_sha256
+        from mcp_server.engines.svg_text_outliner import get_font_manifest_sha256
 
         font_manifest_sha = get_font_manifest_sha256()
     audit: dict[str, Any] = {
@@ -749,7 +791,7 @@ def render_coaxial_bindrune(
     futhark_variant: str = "younger_long_branch",
     outline_text: bool = False,
     filename_suffix: str = "",
-    ligature_mode: str = "coaxial_stave",
+    ligature_mode: str = "historical_ligature",
     twig_ductus_mode: str = "converging_downcut",
     writing_direction: str = "ltr",
     preserve_repeats: bool = False,
@@ -778,71 +820,66 @@ def render_coaxial_bindrune(
         raise ValueError(f"转写结果未包含可几何构图的卢恩符文: {rune_text!r}")
 
     svg_w, svg_h = 800, 900
-    cx, cy, scale = 400.0, 340.0, 290.0
+    cx, cy = 400.0, 340.0
     n = len(constituent_runes)
-    slot_half_h = min(0.32, 0.68 / max(1, n))
-    twig_elements: list[str] = []
     slot_audit: list[dict[str, Any]] = []
 
-    stave_y1 = round(cy - 0.78 * scale, 3)
-    stave_y2 = round(cy + 0.78 * scale, 3)
+    prog_preview = compile_runic_stroke_program(
+        sqlite_path,
+        lemmas,
+        futhark_variant=futhark_variant,
+        render_mode=ligature_mode,
+        writing_direction=writing_direction,
+        twig_ductus_mode=twig_ductus_mode,
+        preserve_repeats=preserve_repeats,
+    )
+    p_w = float(prog_preview["canvas"]["width"])
+    p_h = float(prog_preview["canvas"]["height"])
+    sc = min(480.0 / p_w, 420.0 / p_h)
+    ox = cx - p_w * sc * 0.5
+    oy = cy - p_h * sc * 0.5
 
     if ligature_mode == "coaxial_stave":
-        seq_no = 1
-        for i, rch in enumerate(constituent_runes):
-            slot_cy = 0.0 if n == 1 else (-0.66 + (1.32 * i) / (n - 1))
-            duct = get_rune_ductus(rch, twig_ductus_mode=twig_ductus_mode, mirror_x=False)
-            stave_x_norm = duct["main_staves"][0][0][0] if len(duct["main_staves"]) == 1 else 0.50
-            for p0, p1 in duct["twigs"]:
-                seq_no += 1
-                gx1 = round(cx + (p0[0] - stave_x_norm) * 0.92 * scale, 3)
-                gy1 = round(cy + (slot_cy + (p0[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
-                gx2 = round(cx + (p1[0] - stave_x_norm) * 0.92 * scale, 3)
-                gy2 = round(cy + (slot_cy + (p1[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
-                twig_elements.append(
-                    f'    <line x1="{gx1}" y1="{gy1}" x2="{gx2}" y2="{gy2}" '
-                    f'stroke="#1A1714" stroke-width="11" stroke-linecap="round" '
-                    f'data-role="bindrune_twig" data-rune="{escape(rch)}" data-stroke-seq="{seq_no}" />'
-                )
-            if len(duct["main_staves"]) > 1:
-                for p0, p1 in duct["main_staves"]:
-                    seq_no += 1
-                    gx1 = round(cx + (p0[0] - 0.50) * 0.92 * scale, 3)
-                    gy1 = round(cy + (slot_cy + (p0[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
-                    gx2 = round(cx + (p1[0] - 0.50) * 0.92 * scale, 3)
-                    gy2 = round(cy + (slot_cy + (p1[1] - 0.5) * 2.0 * slot_half_h) * scale, 3)
-                    twig_elements.append(
-                        f'    <line x1="{gx1}" y1="{gy1}" x2="{gx2}" y2="{gy2}" '
-                        f'stroke="#1A1714" stroke-width="11" stroke-linecap="round" '
-                        f'data-role="bindrune_twig" data-rune="{escape(rch)}" data-stroke-seq="{seq_no}" />'
+        coax_paths: list[str] = []
+        for phase in prog_preview["phases"]:
+            for unit in phase["units"]:
+                g_centers = unit.get("glyph_centers", [])
+                stave_h = 540.0
+                slot_h = min(170.0, (stave_h - 40.0) / max(1, n))
+                slot_w = slot_h * 0.92
+                for i, rch in enumerate(constituent_runes):
+                    gcy = g_centers[i][1] if i < len(g_centers) else 360.0
+                    slot_audit.append(
+                        {
+                            "rune": rch,
+                            "slot_index": i,
+                            "slot_cy_px": round(oy + gcy * sc, 3),
+                            "slot_h_px": round(slot_h * sc, 3),
+                            "slot_w_px": round(slot_w * sc, 3),
+                            "aspect_w_over_h": round(slot_w / slot_h, 4) if slot_h > 0 else 0.92,
+                        }
                     )
-            slot_audit.append({"rune": rch, "slot_index": i, "slot_cy_norm": round(slot_cy, 4), "slot_half_h_norm": round(slot_half_h, 4)})
+                for st in unit["strokes"]:
+                    is_master = st["seq_id"] == 1
+                    role_attr = "master_stave" if is_master else "bindrune_twig"
+                    sw = 14.0 if is_master else 10.0
+                    coax_paths.append(
+                        f'    <path d="{escape(st["d"])}" fill="none" stroke="#1A1714" stroke-width="{sw / sc:.2f}" '
+                        f'stroke-linecap="round" data-role="{role_attr}" data-stroke-seq="{st["seq_id"]}" '
+                        f'data-label-note="{escape(st["note"])}"/>'
+                    )
         geometry_group = [
-            f'  <g data-role="coaxial_bindrune_geometry" data-label-note="Shared master stave x=0, y in [-0.78, +0.78]; {n} constituent runes">',
-            f'    <line x1="{cx}" y1="{stave_y1}" x2="{cx}" y2="{stave_y2}" stroke="#1A1714" stroke-width="14" stroke-linecap="round" data-role="master_stave" data-stroke-seq="1"/>',
-            *twig_elements,
+            f'  <g transform="translate({ox:.2f},{oy:.2f}) scale({sc:.4f})" data-role="coaxial_bindrune_geometry" '
+            f'data-label-note="Modern coaxial bindrune (traditional_algorithmic); {n} constituent runes">',
+            *coax_paths,
             '  </g>',
         ]
     else:
-        prog_preview = compile_runic_stroke_program(
-            sqlite_path,
-            lemmas,
-            futhark_variant=futhark_variant,
-            render_mode="historical_ligature",
-            writing_direction=writing_direction,
-            twig_ductus_mode=twig_ductus_mode,
-            preserve_repeats=preserve_repeats,
-        )
-        p_w = float(prog_preview["canvas"]["width"])
-        p_h = float(prog_preview["canvas"]["height"])
-        sc = min(480.0 / p_w, 420.0 / p_h)
-        ox = cx - p_w * sc * 0.5
-        oy = cy - p_h * sc * 0.5
         lig_paths: list[str] = []
         for phase in prog_preview["phases"]:
             for unit in phase["units"]:
                 for st in unit["strokes"]:
-                    sw = 12 if st["stroke_role"] == "main_stave" else 9
+                    sw = 12.0 if st["stroke_role"] == "main_stave" else 9.0
                     lig_paths.append(
                         f'    <path d="{escape(st["d"])}" fill="none" stroke="#1A1714" stroke-width="{sw / sc:.2f}" '
                         f'stroke-linecap="round" data-role="bindrune_{escape(st["stroke_role"])}" data-stroke-seq="{st["seq_id"]}" '
@@ -870,7 +907,9 @@ def render_coaxial_bindrune(
 
     py = 748
     for v in verified[:6]:
-        line_txt = f"- {v['lemma']} ({v['pos']}) -- {v['definition'][:68]} [{v['witness_id']}]"
+        defn_raw = str(v["definition"])
+        defn_clip = (defn_raw[:48] + "...") if len(defn_raw) > 48 else defn_raw
+        line_txt = f"- {v['lemma']} ({v['pos']}) -- {defn_clip} [{v['witness_id']}]"
         els.append(_emit_runic_text(line_txt, 48.0, float(py), 11.0, "#5A534A", script="mono", anchor="start", bold=False, outline_text=outline_text))
         py += 20
     els.append("</svg>")
@@ -887,7 +926,7 @@ def render_coaxial_bindrune(
 
     font_manifest_sha = None
     if outline_text:
-        from svg_text_outliner import get_font_manifest_sha256
+        from mcp_server.engines.svg_text_outliner import get_font_manifest_sha256
         font_manifest_sha = get_font_manifest_sha256()
 
     audit: dict[str, Any] = {
@@ -911,23 +950,20 @@ def render_coaxial_bindrune(
         "svg_path": str(svg_path),
     }
     res: dict[str, Any] = {"svg_path": str(svg_path), "audit_path": str(audit_path), "audit": audit}
+    if "epigraphic_scope_note" in prog_preview["semantic_plan"]:
+        audit["epigraphic_scope_note"] = prog_preview["semantic_plan"]["epigraphic_scope_note"]
     if emit_stroke_ir:
-        prog = compile_runic_stroke_program(
-            sqlite_path,
-            lemmas,
-            futhark_variant=futhark_variant,
-            render_mode=ligature_mode,
-            writing_direction=writing_direction,
-            twig_ductus_mode=twig_ductus_mode,
-            preserve_repeats=preserve_repeats,
-        )
+        prog = prog_preview
         ir_path = out_dir / f"{stem}.strokes.json"
         ir_path.write_text(json.dumps(prog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         audit["strokes_ir_path"] = str(ir_path)
         res["strokes_ir_path"] = str(ir_path)
-        res["semantic_context"] = {
+        sem_ctx_out: dict[str, Any] = {
             "rune_poems": prog["semantic_plan"]["rune_poems"],
             "epigraphic_parallels": prog["semantic_plan"]["epigraphic_parallels"],
         }
+        if "epigraphic_scope_note" in prog["semantic_plan"]:
+            sem_ctx_out["epigraphic_scope_note"] = prog["semantic_plan"]["epigraphic_scope_note"]
+        res["semantic_context"] = sem_ctx_out
     audit_path.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     return res

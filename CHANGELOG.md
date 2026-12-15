@@ -4,6 +4,14 @@
 
 This log follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Each heading pairs the canon version with the Python package version in parentheses. Historical notes retain their original Chinese wording and describe the release at that time. The previous README supplied no release dates or separate v3.7.x entry.
 
+## [v4.0.3] (1.0.3) - 2026-12-15
+
+### Added & Fixed
+- **Single-Package Wheel Architecture (P2-1, NEW-4)**: Bundled all 15 runtime core engines under `mcp_server/engines/` with packaged `mcp_server/schemas/ritual_stroke_program.schema.json` and `importlib.resources` / `HERMETIC_FONT_DIR` fallback; retained thin compatibility wrappers in `scripts/` without polluting `site-packages/scripts/`.
+- **Coaxial Stave Honesty Gate & Runic Engine Refactor (P0-1, P1-5, P1-6, P1-7, P2-5)**: Enforced `ductus_provenance == "traditional_algorithmic"` for `coaxial_stave` in `validate_stroke_program()` and `old_norse_runic_renderer.py`; excluded Rundata `^` horizontal ligature parallels from `coaxial_stave`; unified Tool #21 default `ligature_mode` to `"historical_ligature"`; eliminated X/Y aspect-ratio distortion via single-source IR geometry; tightened footer clipping to 48 chars; replaced forced mirroring in `historical_ligature` with collision-aware unmirrored pairing.
+- **25-Tool MCP Hardening, Lazy Fabrication Import & Full Docstrings (P1-1..P1-4, NEW-1, NEW-2)**: Upgraded all 25 MCP tools to `StrictBool`/`StrictInt` + finite-float guards; fixed FTS5 sanitization & `limit` bounds in `query_enochian_keys_and_lexicon`; lazy-loaded `export_fabrication` so core MCP runs without `[fabrication]`; completed 25/25 tool docstrings.
+- **Fabrication & CI Hardening (P2-2, P2-3, P2-4, NEW-3)**: Silenced `ezdxf` stderr logs (`logging.ERROR`), added slug path-traversal & `is_relative_to()` guards in `export_single_stroke_fabrication()`, enabled scoped `DeprecationWarning` errors for repo modules in `pyproject.toml`, removed dead `workflow_dispatch` from `release.yml`, and aligned repository metadata to `v4.0.3 (1.0.3)`.
+
 ## [v4.0.2-fix] (1.0.2.post1) — 2026-12-15
 
 ### Fixed

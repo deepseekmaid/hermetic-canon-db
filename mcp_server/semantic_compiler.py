@@ -1,4 +1,4 @@
-"""跨五大体系原典语义编译器（v4.0.2 / 1.0.2）：只读 SQLite 单体系隔离、Picatrix 禁忌一票否决、阿格里帕善/驱役分列与可调用笔序 IR 推荐。"""
+"""跨五大体系原典语义编译器（v4.0.3 / 1.0.3）：只读 SQLite 单体系隔离、Picatrix 禁忌一票否决、阿格里帕善/驱役分列与可调用笔序 IR 推荐。"""
 from __future__ import annotations
 
 import argparse
@@ -559,7 +559,7 @@ def compile_canonical_semantic_plan(
         )
 
     return {
-        "compiler_version": "v4.0.2",
+        "compiler_version": "v4.0.3",
         "inferred_planet": inferred_planet,
         "raw_intent_keywords": intent_keywords,
         "normalized_english_keywords": norm_keywords,
@@ -620,7 +620,7 @@ def run_self_test(sqlite_path: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Hermetic Canon Cross-Tradition Semantic Compiler (v4.0.2)")
+    parser = argparse.ArgumentParser(description="Hermetic Canon Cross-Tradition Semantic Compiler (v4.0.3)")
     parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--intent", nargs="+", default=None)

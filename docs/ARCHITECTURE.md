@@ -1,4 +1,4 @@
-# Architecture (v4.0.2 / 1.0.2)
+# Architecture (v4.0.3 / 1.0.3)
 
 Hermetic Canon DB is a **deterministic build pipeline plus three consumers**. The build system compiles primary historical editions into a read-only SQLite canon (`dist/canon.sqlite`, 35 core tables); the consumers are:
 1. a **25-tool anti-hallucination MCP server** (`mcp_server/server.py`),

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-零外链离线交互式原典溯源图鉴构建器（v4.0.2 / 1.0.2）。
+零外链离线交互式原典溯源图鉴构建器（v4.0.3 / 1.0.2）。
 
 功能：
   - 从只读 dist/canon.sqlite + dist/svg_outlined/*.svg (44 枚所罗门护符 + 1 枚真神之印) 生成单文件离线 HTML：
@@ -394,7 +394,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hermetic Canon DB v4.0.2 — Offline Provenance &amp; Ritual Ductus Inspector</title>
+<title>Hermetic Canon DB v4.0.3 — Offline Provenance &amp; Ritual Ductus Inspector</title>
 <style>
 :root {
   --bg: #141210;
@@ -461,7 +461,7 @@ pre.bib { background: var(--bg); border: 1px solid var(--border); border-radius:
 <body>
 <div class="app">
   <header>
-    <h1>Hermetic Canon DB v4.0.2 — Offline Provenance &amp; Ritual Ductus Inspector</h1>
+    <h1>Hermetic Canon DB v4.0.3 — Offline Provenance &amp; Ritual Ductus Inspector</h1>
     <div class="meta">69 Outlined Vector Seals + 69 Sharded Ritual Ductus Programs (Zero External CDN / 100% Offline)</div>
   </header>
   <aside class="sidebar">
@@ -1102,7 +1102,7 @@ def build_static_inspector(sqlite_path: Path, svg_dir: Path, out_html: Path) -> 
         total_strokes_all += meta["stroke_count"]
 
     manifest_obj = {
-        "schema_version": "4.0.2",
+        "schema_version": "4.0.3",
         "entity_count": len(items),
         "shard_file_count": len(shard_hashes),
         "total_strokes": total_strokes_all,
@@ -1132,7 +1132,7 @@ def build_static_inspector(sqlite_path: Path, svg_dir: Path, out_html: Path) -> 
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Build zero-CDN offline interactive provenance & ritual ductus inspector HTML (v4.0.2)")
+    parser = argparse.ArgumentParser(description="Build zero-CDN offline interactive provenance & ritual ductus inspector HTML (v4.0.3)")
     parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
     parser.add_argument("--svg-dir", type=Path, default=DEFAULT_SVG_DIR)
     parser.add_argument("--out-html", type=Path, default=DEFAULT_OUT_HTML)

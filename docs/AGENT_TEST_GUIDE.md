@@ -1,6 +1,6 @@
-# Agent 自动化验收与真值原典核校指引（v4.0.2 / 1.0.2）
+# Agent 自动化验收与真值原典核校指引（v4.0.3 / 1.0.3）
 
-1. **安装完整开发与制造依赖并运行隔离测试（同时校验干净冒烟门禁、工作区 5/5 `verified_canon` 完整性与 v4.0.2 轮廓化/单线笔序 IR/制造/视觉/图鉴门禁）**：
+1. **安装完整开发与制造依赖并运行隔离测试（同时校验干净冒烟门禁、工作区 5/5 `verified_canon` 完整性与 v4.0.3 轮廓化/单线笔序 IR/制造/视觉/图鉴门禁）**：
    ```bash
    pip install -e ".[dev,fabrication]"
    REQUIRE_VERIFIED_CANON=1 pytest -v tests/test_end_to_end_pipeline.py
