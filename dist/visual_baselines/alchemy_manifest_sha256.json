@@ -1,0 +1,33 @@
+{
+  "version": "3.7.0",
+  "resvg_py_version": "0.5.0",
+  "total_svgs": 2,
+  "files": [
+    {
+      "filename": "alchemy_seven_metals_tria_prima.svg",
+      "svg_sha256": "237cb8315d7af392a8be269c6d7ecd905d8b19b57114309898c58894871f9759",
+      "png_sha256": "28f3bb833a23c360952a180596e79d68e0c77910be6678c237020994d1652c69",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 4.461,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    },
+    {
+      "filename": "alchemy_symbols_123_table.svg",
+      "svg_sha256": "6aa5c2e7f39b97d62fd8ce4034990ec05760e0f8a2ecc32847bbb02eb3bff9a4",
+      "png_sha256": "1a57ff8b425f1e029b6f95884fd5dfd581b1eeb94336aea518e4b492feb5b2a0",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 9.846,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BL Sloane MS 3189 Liber Loagaeth 49-Leaf Structural Codicological Catalog Schema",
+  "type": "array",
+  "minItems": 49,
+  "maxItems": 49,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "leaf_number",
+      "tradition_id",
+      "folio_range",
+      "recto_table_id",
+      "verso_table_id",
+      "layout_structure",
+      "grid_dimensions",
+      "reception_date_1583",
+      "sloane_3188_diary_locus",
+      "attested_incipit_or_rubric",
+      "transcription_completeness",
+      "scholarly_note_en",
+      "scholarly_note_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "leaf_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 49
+      },
+      "tradition_id": {
+        "const": "dee_enochian_1580s"
+      },
+      "folio_range": {
+        "type": "string",
+        "pattern": "^fol\\. [0-9]+r-[0-9]+v$"
+      },
+      "recto_table_id": {
+        "type": "string",
+        "minLength": 3
+      },
+      "verso_table_id": {
+        "type": "string",
+        "minLength": 3
+      },
+      "layout_structure": {
+        "type": "string",
+        "enum": [
+          "latin_oration_preface",
+          "49x49_recto_verso",
+          "49x49_recto_circular_verso",
+          "circular_wheel_diagram",
+          "49x49_undivided_liber_mysteriis_sextus"
+        ]
+      },
+      "grid_dimensions": {
+        "type": "string",
+        "minLength": 4
+      },
+      "reception_date_1583": {
+        "type": "string",
+        "minLength": 4
+      },
+      "sloane_3188_diary_locus": {
+        "type": "string",
+        "minLength": 5
+      },
+      "attested_incipit_or_rubric": {
+        "type": "string",
+        "minLength": 4
+      },
+      "transcription_completeness": {
+        "const": "catalog_and_incipit_verified"
+      },
+      "scholarly_note_en": {
+        "type": "string",
+        "minLength": 40
+      },
+      "scholarly_note_zh": {
+        "type": "string",
+        "minLength": 25
+      },
+      "witness_id": {
+        "const": "bl_sloane_ms_3189_loagaeth"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clavicula Salomonis Multi-Manuscript & Gollancz 1914 Hebrew Facsimile Collation Schema",
+  "type": "array",
+  "minItems": 55,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "variant_id",
+      "tradition_id",
+      "pentacle_id",
+      "manuscript_siglum",
+      "variant_category",
+      "mathers_1889_reading",
+      "wlc_or_manuscript_reading",
+      "wlc_osis_id",
+      "philological_note_en",
+      "philological_note_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "variant_id": {
+        "type": "string",
+        "pattern": "^solomon:variant:[a-z0-9_]+$"
+      },
+      "tradition_id": {
+        "const": "solomon_clavicula_1889"
+      },
+      "pentacle_id": {
+        "type": "string",
+        "pattern": "^solomon:(saturn|jupiter|mars|sun|venus|mercury|moon):0[1-7]$"
+      },
+      "manuscript_siglum": {
+        "type": "string",
+        "minLength": 3
+      },
+      "variant_category": {
+        "type": "string",
+        "enum": [
+          "hebrew_orthography_scribal",
+          "versicle_scripture_diff",
+          "color_and_metal_diff",
+          "geometry_or_name_diff",
+          "hebrew_maphteah_parallel"
+        ]
+      },
+      "mathers_1889_reading": {
+        "type": "string",
+        "minLength": 2
+      },
+      "wlc_or_manuscript_reading": {
+        "type": "string",
+        "minLength": 2
+      },
+      "wlc_osis_id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[A-Za-z0-9]+\\.[0-9]+\\.[0-9]+$"
+      },
+      "philological_note_en": {
+        "type": "string",
+        "minLength": 40
+      },
+      "philological_note_zh": {
+        "type": "string",
+        "minLength": 25
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "mathers_1889_key_of_solomon",
+          "gollancz_1914_maphteah_shelomo"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

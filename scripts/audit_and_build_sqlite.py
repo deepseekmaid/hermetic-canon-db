@@ -6,8 +6,8 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST_DIR, SQLITE_OUT, ATTRIBUTION_OUT = ROOT / "dist", ROOT / "dist" / "canon.sqlite", ROOT / "dist" / "ATTRIBUTION.md"
-ALLOWED_LICENSES = {"PD", "PDM", "CC0-1.0", "MIT", "CC-BY-4.0", "CC-BY-SA-4.0", "ODbL-1.0"}
-ATTRIBUTION_REQUIRED = {"MIT", "CC-BY-4.0", "CC-BY-SA-4.0", "ODbL-1.0"}
+ALLOWED_LICENSES = {"PD", "PDM", "CC0-1.0", "MIT", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-4.0", "ODbL-1.0"}
+ATTRIBUTION_REQUIRED = {"MIT", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-4.0", "ODbL-1.0"}
 DEGREE_TOLERANCE = 1e-4
 HEBREW_STANDARD = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9, "י": 10, "כ": 20, "ל": 30, "מ": 40, "נ": 50, "ס": 60, "ע": 70, "פ": 80, "צ": 90, "ק": 100, "ר": 200, "ש": 300, "ת": 400, "ך": 20, "ם": 40, "ן": 50, "ף": 80, "ץ": 90}
 HEBREW_GADOL = {**HEBREW_STANDARD, "ך": 500, "ם": 600, "ן": 700, "ף": 800, "ץ": 900}
@@ -86,6 +86,15 @@ def write_attribution_md(witnesses):
         lines.append("\n## 开源字体资产（Bundled Open-Source Fonts for Deterministic Text-to-Path）\n")
         for f in fm.get("fonts", []):
             lines.append(f"- **`{f['filename']}`** (`{f['script_role']}`) | 许可: `{f['license']}` | SHA-256: `{f['sha256'][:16]}...` | 来源: {f['source_url']}")
+    wasm_manifest = ROOT / "assets" / "wasm" / "manifest_sha256.json"
+    if wasm_manifest.exists():
+        wm = json.loads(wasm_manifest.read_text(encoding="utf-8"))
+        lines.append("\n## 离线 WebAssembly 数据库工作台运行时（Bundled MIT SQLite-WASM Runtime）\n")
+        for wname, wf in wm.get("files", {}).items():
+            lines.append(
+                f"- **`{wname}`** (`{wm.get('package', 'sql.js')}@{wm.get('version', '1.13.0')}`) | "
+                f"许可: `{wm.get('license', 'MIT')}` | SHA-256: `{wf['sha256'][:16]}...` | 来源: {wm.get('source_url', '')}"
+            )
     ATTRIBUTION_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 def compile_sqlite(witnesses, kameas, mansions, verses, zoega):

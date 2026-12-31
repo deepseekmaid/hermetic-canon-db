@@ -1,0 +1,302 @@
+[
+  {
+    "star_index": 1,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Caput Algol (Caput Larvae)",
+    "arabic_translit_variants": [
+      "Ra's al-Ghul",
+      "Algol",
+      "Rasalgol"
+    ],
+    "medieval_longitude_text": "Taurus 18 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Adamas (Diamond)",
+    "hermes_herb_latin": "Elleborus niger et Artemisia (Black Hellebore & Mugwort)",
+    "hermes_latin_excerpt": "Prima stella dicitur Caput Algol; lapis eius adamas, herba elleborus niger cum artemisia sub signo Tauri.",
+    "talisman_operation_en": "Engrave the diamond with iron or mount over black hellebore juice when the Moon conjoins Algol to ward off malice and preserve courage.",
+    "talisman_operation_zh": "于太阴合相大陵五之时将黑藜芦与艾草封入金刚石戒托，辟御怨毒侵害并固守胆魄。",
+    "agrippa_1533_latin_excerpt": "Caput Algol inter stellas fixas naturam Saturni et Iovis refert; gemma illi adamas, herba elleborus niger.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §1 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 2,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Pleiades ( Vergiliae / Alcyone)",
+    "arabic_translit_variants": [
+      "al-Thurayya",
+      "Athoraia",
+      "Alcyone"
+    ],
+    "medieval_longitude_text": "Taurus 22 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Crystallus et Lapis Diodocus (Rock Crystal & Diodocus)",
+    "hermes_herb_latin": "Foeniculum, Thus et Crista Galli (Fennel, Frankincense & Vervain-Crest)",
+    "hermes_latin_excerpt": "Secunda constitutio sunt Pleiades sex vel septem stellae; lapis crystallus, herba foeniculum et thus.",
+    "talisman_operation_en": "Set clear rock crystal over fennel seed and frankincense tear while the Pleiades ascend to safeguard eyesight and gather illuminating visions.",
+    "talisman_operation_zh": "趁昴宿东升之际于白水晶下垫茴香籽与乳香珠，专司明目护瞳并感通清澈灵视。",
+    "agrippa_1533_latin_excerpt": "Pleiades naturae Lunae et Martis subsunt; conferunt crystallum, foeniculum atque thus ad aciem oculorum.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §2 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 3,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Aldebaran (Oculus Tauri)",
+    "arabic_translit_variants": [
+      "al-Dabaran",
+      "Aldaboram",
+      "ah-Thaur"
+    ],
+    "medieval_longitude_text": "Gemini 02 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Carbunculus sive Rubinus (Carbuncle / Ruby)",
+    "hermes_herb_latin": "Carduus Lacteus et Matrisylva (Milk Thistle & Woodbine)",
+    "hermes_latin_excerpt": "Tertia stella magna rubea Aldebaran in oculo Tauri; lapis eius carbunculus ardens, herba carduus lacteus.",
+    "talisman_operation_en": "Inscribe a glowing ruby over milk-thistle root when Aldebaran culminates to augment wealth, honour, and princely favour.",
+    "talisman_operation_zh": "候毕宿五上中天时以红宝石配水飞蓟根镶嵌金环，增益丰厚资财与王侯礼敬。",
+    "agrippa_1533_latin_excerpt": "Aldebaran stella regia Martis et Veneris naturam participat, cui carbunculus et carduus lacteus famulantur.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §3 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 4,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Alhaioth (Hircus / Capella)",
+    "arabic_translit_variants": [
+      "al-Ayyuq",
+      "Alhaioth",
+      "Alhajoth"
+    ],
+    "medieval_longitude_text": "Gemini 14 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Sapphirus (Sapphire)",
+    "hermes_herb_latin": "Marrubium, Menta et Artemisia (Horehound, Mint & Mugwort)",
+    "hermes_latin_excerpt": "Quarta stella vocatur Alhaioth sive Hircus; lapis eius sapphirus, herba marrubium cum menta et mandragora.",
+    "talisman_operation_en": "Enclose horehound and mint leaves beneath a deep sapphire under Capella's rising ray to win exaltation before rulers and heal toothache.",
+    "talisman_operation_zh": "于五车二升起之光下将夏至草与薄荷叶藏于蓝宝石底，获致显贵尊崇并舒解齿痛。",
+    "agrippa_1533_latin_excerpt": "Hircus qui et Capella Iovis ac Saturni dotes habet; subiacent illi sapphirus, marrubium atque menta.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §4 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 5,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Canis Maior (Alabor / Sirius)",
+    "arabic_translit_variants": [
+      "al-Shi'ra al-Yamaniyah",
+      "Alabor",
+      " Alhabor"
+    ],
+    "medieval_longitude_text": "Cancer 07 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Berillus (Sea-Green Beryl)",
+    "hermes_herb_latin": "Sabina, Artemisia et Dracontea (Savin, Mugwort & Dragonwort)",
+    "hermes_latin_excerpt": "Quinta stella splendida Canis Maior quae dicitur Alabor; lapis berillus clarus, herba sabina et dracontea.",
+    "talisman_operation_en": "Mount a clear beryl over savin twigs and dragonwort root when Sirius is fortunate to reconcile sovereigns, air, and sea powers.",
+    "talisman_operation_zh": "择天狼星吉相之时以清透绿柱石覆圆柏枝与龙草根，调和君臣上下并靖安风涛。",
+    "agrippa_1533_latin_excerpt": "Canis maior Veneream aut Iovialem cum Marte virtutem gerit; lapis berillus, herba sabina et artemisia.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §5 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 6,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Canis Minor (Algomeiza / Procyon)",
+    "arabic_translit_variants": [
+      "al-Ghumaysa",
+      "Algomeiza",
+      "Algomeyza"
+    ],
+    "medieval_longitude_text": "Cancer 19 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Achates (Banded Agate)",
+    "hermes_herb_latin": "Solsequium et Pulegium (Marigold & Pennyroyal)",
+    "hermes_latin_excerpt": "Sexta stella est Canis Minor sive Algomeiza; lapis eius achates, herba flos solsequii et pulegium.",
+    "talisman_operation_en": "Seal marigold blossoms and pennyroyal under variegated agate while Procyon rules the angle to secure favour against witchcraft and calumny.",
+    "talisman_operation_zh": "当南河三临角宫主事时将金盏花与薄荷封入缠丝玛瑙，破除厌胜蛊惑与无端构陷。",
+    "agrippa_1533_latin_excerpt": "Canis minor naturae Mercurii et Martis respondet; convenit illi achates cum flore calthae et pulegio.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §6 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 7,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Cor Leonis (Calbaleb / Regulus)",
+    "arabic_translit_variants": [
+      "Qalb al-Asad",
+      "Calbaleb",
+      "Kalbeleced"
+    ],
+    "medieval_longitude_text": "Leo 22 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Granatus (Red Garnet)",
+    "hermes_herb_latin": "Chelidonia, Artemisia et Mastiche (Celandine, Mugwort & Mastic)",
+    "hermes_latin_excerpt": "Septima stella regia est Cor Leonis; lapis eius granatus rutilans, herba chelidonia cum mastiche.",
+    "talisman_operation_en": "Set a fiery garnet over celandine juice and mastic tear when Regulus holds the Midheaven to appease royal wrath and fortify temperance.",
+    "talisman_operation_zh": "候轩辕十四正临天顶时以红石榴石配白屈菜汁与洋乳香，平息君主雷霆之怒并养中和之气。",
+    "agrippa_1533_latin_excerpt": "Cor Leonis stella maxima Iovis et Martis; subest illi lapis granatus cum chelidonia et mastiche.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §7 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 8,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Cauda Ursae Maioris (Benenais / Alkaid)",
+    "arabic_translit_variants": [
+      "Banat Na'sh",
+      "Benenais",
+      "Benetnasch"
+    ],
+    "medieval_longitude_text": "Virgo 19 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Magnes (Loadstone / Magnetite)",
+    "hermes_herb_latin": "Cichorium, Artemisia et Pervinca (Chicory, Mugwort & Periwinkle)",
+    "hermes_latin_excerpt": "Octava stella in extremitate Caudae Ursae Maioris; lapis magnes trahens ferrum, herba cichorium et pervinca.",
+    "talisman_operation_en": "Bind chicory blossom and periwinkle fiber beneath loadstone under Alkaid's influence to guard wayfarers against robbers and venomous fangs.",
+    "talisman_operation_zh": "感摇光星曜之力于天然磁石下束菊苣花与长春花蔓，护佑行旅免遭盗寇与毒齿之厄。",
+    "agrippa_1533_latin_excerpt": "Cauda Ursae maioris Veneris et Lunae consortium tenet; lapis illius magnes, herba cichorium ac pervinca.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §11 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 9,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Ala Corvi (Algorab)",
+    "arabic_translit_variants": [
+      "al-Ghurab",
+      "Algorab",
+      "Alghorab"
+    ],
+    "medieval_longitude_text": "Libra 06 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Onychinus Niger (Black Onyx)",
+    "hermes_herb_latin": "Lappa, Hyoscyamus et Consolida (Burdock, Henbane & Comfrey)",
+    "hermes_latin_excerpt": "Nona stella dicitur Ala Corvi Dextri; lapis eius onychinus niger, herba lappa cum hyoscyamo et lingua ranae.",
+    "talisman_operation_en": "Fix black onyx over burdock seed and comfrey root under Saturn-Mars election of Algorab to restrain adversaries and turbulent spirits.",
+    "talisman_operation_zh": "循轸宿三土火合德之候以黑玛瑙压牛蒡籽与聚合草根，慑服强横敌手与躁戾邪气。",
+    "agrippa_1533_latin_excerpt": "Ala Corvi Saturni et Martis naturam induit; lapis onychinus niger, herba lappa atque hyoscyamus.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §8 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 10,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Spica Virginis (Alchimech / Azimech)",
+    "arabic_translit_variants": [
+      "al-Simak al-A'zal",
+      "Alchimech",
+      "Azimech"
+    ],
+    "medieval_longitude_text": "Libra 16 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Smaragdus (Emerald)",
+    "hermes_herb_latin": "Salvia, Trifolium, Pervinca et Artemisia (Sage, Trefoil & Periwinkle)",
+    "hermes_latin_excerpt": "Decima stella vocatur Spica quae est Azimech inermis; lapis smaragdus viridis, herba salvia et trifolium.",
+    "talisman_operation_en": "Mount a verdant emerald over garden sage and trefoil leaf when the Moon aspects Spica favorably to multiply harvest, grace, and learning.",
+    "talisman_operation_zh": "择太阴吉拱角宿一良辰于翠绿祖母绿下衬鼠尾草与三叶草，广增五谷丰稔与学术嘉誉。",
+    "agrippa_1533_latin_excerpt": "Spica Virginis Veneris ac Mercurii gratiam spargit; subiacent illi smaragdus, salvia et trifolium.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §9 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 11,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Alchameth (Arcturus / Lanceator)",
+    "arabic_translit_variants": [
+      "al-Simak al-Ramih",
+      "Alchameth",
+      "Alramech"
+    ],
+    "medieval_longitude_text": "Libra 17 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Iaspis Viridis vel Sanguineus (Jasper)",
+    "hermes_herb_latin": "Plantago Maior (Broadleaf Plantain)",
+    "hermes_latin_excerpt": "Undecima stella clara Alchameth quae est Arcturus; lapis iaspis, herba plantago cum semine suo.",
+    "talisman_operation_en": "Enclose plantain seed and root beneath red-flecked green jasper under Arcturus to staunch fevers and check hemorrhagic fluxes.",
+    "talisman_operation_zh": "借大角星朗耀之威于血斑绿碧玉下封车前草籽根，退散寒热往来并止血固脱。",
+    "agrippa_1533_latin_excerpt": "Alchameth sive Arcturus Iovis et Martis vim possidet; lapis iaspis, herba plantago contra febres.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §10 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 12,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Elpheia (Corona Septentrionalis / Alphecca)",
+    "arabic_translit_variants": [
+      "al-Fakkah",
+      "Elpheia",
+      "Alphecca"
+    ],
+    "medieval_longitude_text": "Scorpio 04 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Topazius (Golden Topaz)",
+    "hermes_herb_latin": "Rosmarinus, Trifolium et Hedera (Rosemary, Trefoil & Ivy)",
+    "hermes_latin_excerpt": "Duodecima stella lucida in Corona Septentrionali dicitur Elpheia; lapis topazius, herba rosmarinus et hedera.",
+    "talisman_operation_en": "Set golden topaz over rosemary sprigs and ivy leaf while Alphecca rises free of affliction to cultivate chaste love and lifelong friendship.",
+    "talisman_operation_zh": "候贯索四无克东升时以金黄托帕石覆迷迭香枝与常春藤叶，缔结纯洁情谊与白首交契。",
+    "agrippa_1533_latin_excerpt": "Elpheia in Corona boreali Veneris et Mercurii naturam redolet; gemma topazius, herba rosmarinus.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §12 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 13,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Cor Scorpionis (Calbalacrab / Antares)",
+    "arabic_translit_variants": [
+      "Qalb al-Aqrab",
+      "Calbalacrab",
+      "Antares"
+    ],
+    "medieval_longitude_text": "Sagittarius 02 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Sardonychus et Amethystus (Sardonyx & Amethyst)",
+    "hermes_herb_latin": "Aristolochia Longa et Crocus (Long Birthwort & Saffron)",
+    "hermes_latin_excerpt": "Decima tertia stella rubea Cor Scorpionis; lapis sardonychus cum amethysto, herba aristolochia longa et crocus.",
+    "talisman_operation_en": "Join sardonyx over long birthwort root and saffron threads under dignified Antares to sharpen memory, healthy complexion, and strategic insight.",
+    "talisman_operation_zh": "于心宿二得位吉时将长马兜铃根与藏红花丝压入缠丝红玛瑙，强固记忆、润泽气色并明察韬略。",
+    "agrippa_1533_latin_excerpt": "Cor Scorpionis Martis et Iovis influxum iungit; subest illi sardonychus cum aristolochia et croco.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §13 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 14,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Vultur Cadens (Alnasr al-Waqi / Vega)",
+    "arabic_translit_variants": [
+      "al-Nasr al-Waqi'",
+      "Wega",
+      "Vultur Cadens"
+    ],
+    "medieval_longitude_text": "Capricorn 07 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Chrysolithus (Olivine Chrysolite)",
+    "hermes_herb_latin": "Satureia, Cichorium et Fumusterrae (Savory, Chicory & Fumitory)",
+    "hermes_latin_excerpt": "Decima quarta stella fulgens Vultur Cadens; lapis chrysolithus aureus, herba cichorium et fumusterrae.",
+    "talisman_operation_en": "Mount translucent chrysolite above fumitory and chicory root while Vega culminates to gain authority over beasts, phantasms, and lyric arts.",
+    "talisman_operation_zh": "当织女星正临中天之际以透亮金绿石镇延胡索与菊苣根，折服鸟兽魇魅并精擅音律。",
+    "agrippa_1533_latin_excerpt": "Vultur cadens Mercurii ac Veneris radios emittit; lapis chrysolithus, herba cichorium et fumusterrae.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §14 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  },
+  {
+    "star_index": 15,
+    "tradition_id": "picatrix_latin_ms",
+    "hermes_star_name_latin": "Cauda Capricorni (Deneb Algedi)",
+    "arabic_translit_variants": [
+      "Dhanab al-Jady",
+      "Denebalgedi",
+      "Cauda Capricorni"
+    ],
+    "medieval_longitude_text": "Aquarius 16 deg (Medieval Tropical)",
+    "hermes_stone_latin": "Chalcedonius (Translucent Chalcedony)",
+    "hermes_herb_latin": "Maiorana, Artemisia, Nepeta et Mandragora (Marjoram, Catnip & Mugwort)",
+    "hermes_latin_excerpt": "Decima quinta stella in Cauda Capricorni; lapis chalcedonius, herba maiorana cum nepeta et radice mandragorae.",
+    "talisman_operation_en": "Seal sweet marjoram and catnip leaf beneath pale chalcedony when the Moon joins Deneb Algedi to win lawsuits, domestic improvement, and wealth.",
+    "talisman_operation_zh": "择太阴会合垒壁阵四之时以淡白玉髓封马郁兰与荆芥叶，助讼事胜诉、家业兴旺与财用充裕。",
+    "agrippa_1533_latin_excerpt": "Cauda Capricorni Saturni et Mercurii temperamentum tenet; lapis chalcedonius, herba maiorana.",
+    "hermes_witness_id": "hermes_de_xv_stellis_latin_1508",
+    "agrippa_latin_witness_id": "agrippa_1533_cologne_latin",
+    "locator": "Liber Hermetis de XV Stellis §15 & Agrippa 1533 Lib. I Cap. XXXII / Lib. II Cap. XLVII"
+  }
+]

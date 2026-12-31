@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sefer Yetzirah Complete 64-Mishnah Corpus (PD Hebrew, Westcott 1887 & Kalisch 1877)",
+  "type": "array",
+  "minItems": 60,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "verse_id",
+      "chapter",
+      "mishnah",
+      "topic_tag",
+      "hebrew_short",
+      "hebrew_long",
+      "hebrew_gra",
+      "english_westcott_1887",
+      "english_kalisch_1877",
+      "witness_id",
+      "english_witness_id",
+      "kalisch_witness_id",
+      "kalisch_locator",
+      "locator"
+    ],
+    "properties": {
+      "verse_id": {
+        "type": "string",
+        "pattern": "^SY\\.[1-6]\\.[0-9]+$"
+      },
+      "chapter": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "mishnah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 20
+      },
+      "topic_tag": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hebrew_short": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hebrew_long": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hebrew_gra": {
+        "type": "string",
+        "minLength": 1
+      },
+      "english_westcott_1887": {
+        "type": "string",
+        "minLength": 1
+      },
+      "english_kalisch_1877": {
+        "type": "string",
+        "minLength": 10
+      },
+      "witness_id": {
+        "const": "sefer_yetzirah_pd_hebrew"
+      },
+      "english_witness_id": {
+        "const": "westcott_1887_sefer_yetzirah"
+      },
+      "kalisch_witness_id": {
+        "const": "kalisch_1877_sepher_yezirah"
+      },
+      "kalisch_locator": {
+        "type": "string",
+        "minLength": 3
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

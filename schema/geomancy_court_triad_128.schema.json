@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/geomancy_court_triad_128.schema.json",
+  "title": "MedievalGeomancyCourtTriads128",
+  "type": "array",
+  "minItems": 128,
+  "maxItems": 128,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "triad_id",
+      "tradition_id",
+      "right_witness_id",
+      "left_witness_id",
+      "judge_figure_id",
+      "witness_parity_class",
+      "elemental_relation",
+      "perfection_verdict",
+      "triad_synthesis_en",
+      "triad_synthesis_zh",
+      "witness_id",
+      "secondary_witness_id",
+      "locator"
+    ],
+    "properties": {
+      "triad_id": {
+        "type": "string",
+        "pattern": "^geomancy:triad:[a-z_]+__[a-z_]+$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "medieval_geomancy"
+      },
+      "right_witness_id": {
+        "type": "string",
+        "pattern": "^geomancy:[a-z_]+$"
+      },
+      "left_witness_id": {
+        "type": "string",
+        "pattern": "^geomancy:[a-z_]+$"
+      },
+      "judge_figure_id": {
+        "type": "string",
+        "pattern": "^geomancy:[a-z_]+$"
+      },
+      "witness_parity_class": {
+        "type": "string",
+        "enum": [
+          "even_pair",
+          "odd_pair"
+        ]
+      },
+      "elemental_relation": {
+        "type": "string",
+        "minLength": 4
+      },
+      "perfection_verdict": {
+        "type": "string",
+        "enum": [
+          "favorable",
+          "unfavorable",
+          "delayed_favorable",
+          "contested_mixed"
+        ]
+      },
+      "triad_synthesis_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "triad_synthesis_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "cattan_1591_geomancie",
+          "eebo_pseudo_agrippa_1655_a26563"
+        ]
+      },
+      "secondary_witness_id": {
+        "type": "string",
+        "enum": [
+          "cattan_1591_geomancie",
+          "eebo_pseudo_agrippa_1655_a26563"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

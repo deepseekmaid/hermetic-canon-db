@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:charakteres:pgm_vii_homeromanteion",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "charakteres_pgm_vii_homeromanteion",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM VII.1-148, 396-404, 579-590 (P.Lond. I 121, TM 60204)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 3,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "0e906c0a5e34e90d0c73f139b9dae163a4f3ab5444b765d69538ab8fd8dbd5cc",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

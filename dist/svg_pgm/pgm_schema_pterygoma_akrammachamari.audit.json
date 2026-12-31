@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:schema:pterygoma_akrammachamari",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "pterygoma_akrammachamari",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM VII.396-404 (P.Lond. I 121 col. XI, TM 60204)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 13,
+  "charakter_count": 2,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "2962853e821dc8fc41801f871c04b58099700ac097f6c55a0e17d4febdb4c2d8",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

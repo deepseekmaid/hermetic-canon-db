@@ -1,0 +1,1230 @@
+[
+  {
+    "seal_id": "agrippa:woodcut_1533:saturn:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "saturn",
+    "kamea_entity_id": "agrippa:kamea:saturn",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 45,
+    "latin_1533_rubric": "Signacula sive characteres Saturni (Tabula ternaria 15 / 45)",
+    "structural_description_en": "Symmetric three-by-three Agrippa 1533 woodcut seal uniting cardinal cross, diagonal saltire, and four diamond cell bridges with crosslet serifs.",
+    "structural_description_zh": "阿格里帕1533科隆木刻土星本印，以正十字、斜交叉线与四方菱桥贯通三阶九宫格并饰短横端饰。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.68 0.00 L 0.68 0.00",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 seal horizontal axis"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.68 L 0.00 0.68",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 seal vertical axis"
+      },
+      {
+        "type": "path",
+        "d": "M -0.56 -0.56 L 0.56 0.56",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 seal NW-SE diagonal"
+      },
+      {
+        "type": "path",
+        "d": "M 0.56 -0.56 L -0.56 0.56",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 seal NE-SW diagonal"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.56 L 0.56 0.00 L 0.00 0.56 L -0.56 0.00 Z",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 seal inner lozenge"
+      },
+      {
+        "type": "path",
+        "d": "M -0.14 -0.68 L 0.14 -0.68",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 north crosslet bar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.14 0.68 L 0.14 0.68",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Saturn 1533 south crosslet bar"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.0,
+        "r": 0.07,
+        "stroke_role": "ringlet",
+        "label_note": "Saturn 1533 central cell-5 ringlet"
+      }
+    ],
+    "primitives_sha256": "79592fa8806c5fc7dda5ae334af3bccc07db40ae27cf3d2a463c689b275b3dd5",
+    "woodcut_folio_1533": "1533 Cologne p. 151 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 151 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:saturn:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "saturn",
+    "kamea_entity_id": "agrippa:kamea:saturn",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "אגיאל",
+    "associated_transliteration": "Agiel",
+    "gematria_value": 45,
+    "latin_1533_rubric": "Character Intelligentiae Saturni: 45 Agiel (אגיאל)",
+    "structural_description_en": "Angular five-node woodcut character of Agiel stepping from right-center cell 1 across top-left and lower corners with twin terminal ringlets.",
+    "structural_description_zh": "土星善智灵阿吉尔木刻符印，自右中一格折向左上与下隅五节点，首尾缀双圆环端。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.54 0.52 L -0.52 0.00 L 0.00 -0.54 L 0.54 0.52 L -0.52 -0.54",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Agiel 1533 woodcut trace"
+      },
+      {
+        "type": "path",
+        "d": "M -0.62 -0.44 L -0.42 -0.64",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Agiel terminal cross-serif"
+      },
+      {
+        "type": "circle",
+        "cx": 0.54,
+        "cy": 0.52,
+        "r": 0.075,
+        "stroke_role": "ringlet",
+        "label_note": "Agiel opening ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": -0.52,
+        "cy": -0.54,
+        "r": 0.07,
+        "stroke_role": "ringlet",
+        "label_note": "Agiel closing ringlet"
+      }
+    ],
+    "primitives_sha256": "9c7dd5791f356539513c89016a9ff6557225b19c9b290b2cc659a50871a48404",
+    "woodcut_folio_1533": "1533 Cologne p. 151 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 151 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:saturn:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "saturn",
+    "kamea_entity_id": "agrippa:kamea:saturn",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "זאזל",
+    "associated_transliteration": "Zazel",
+    "gematria_value": 45,
+    "latin_1533_rubric": "Character Daemonii Saturni: 45 Zazel (זאזל)",
+    "structural_description_en": "Hourglass saltire woodcut character of Zazel linking right-middle cell 7 to cell 1 and top-left cell 4 with four ringed finials.",
+    "structural_description_zh": "土星灵体扎泽尔1533木刻符印，呈沙漏斜交折线贯联七、一、四诸格，四角饰圆环端。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.55 -0.48 L -0.55 0.48 L 0.55 0.48 L -0.55 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Zazel 1533 hourglass body"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.36 L 0.00 0.36",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Zazel central vertical bar"
+      },
+      {
+        "type": "circle",
+        "cx": 0.55,
+        "cy": -0.48,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Zazel NE ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": -0.55,
+        "cy": -0.48,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Zazel NW ringlet"
+      }
+    ],
+    "primitives_sha256": "da02ffbc8ce6c0cfc6a51e0c8721b6fde51b0b1ee59476ce0971b4d4ae47ef4e",
+    "woodcut_folio_1533": "1533 Cologne p. 151 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 151 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:jupiter:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "jupiter",
+    "kamea_entity_id": "agrippa:kamea:jupiter",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 136,
+    "latin_1533_rubric": "Signacula sive characteres Iovis (Tabula quaternaria 34 / 136)",
+    "structural_description_en": "Four-by-four woodcut Seal of Jupiter featuring an X-saltire with curled trefoil hooks bisected by a Latin cross-staff.",
+    "structural_description_zh": "阿格里帕1533木刻木星本印，由带卷钩端饰的斜交大叉与居中纵横十字杖交织于四阶方阵。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.58 -0.58 L 0.58 0.58",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Jupiter 1533 seal diagonal A"
+      },
+      {
+        "type": "path",
+        "d": "M 0.58 -0.58 L -0.58 0.58",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Jupiter 1533 seal diagonal B"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.70 L 0.00 0.70",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Jupiter 1533 central staff"
+      },
+      {
+        "type": "path",
+        "d": "M -0.44 -0.22 L 0.44 -0.22",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Jupiter 1533 upper crossbar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.30 0.34 L 0.30 0.34",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Jupiter 1533 lower crossbar"
+      },
+      {
+        "type": "circle",
+        "cx": -0.58,
+        "cy": -0.58,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Jupiter NW woodcut ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.58,
+        "cy": -0.58,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Jupiter NE woodcut ringlet"
+      }
+    ],
+    "primitives_sha256": "8656093c263bf7bc1325b47d41c1958042b8b9abf8e9d93268bb2da00acfe1a5",
+    "woodcut_folio_1533": "1533 Cologne p. 152 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 152 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:jupiter:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "jupiter",
+    "kamea_entity_id": "agrippa:kamea:jupiter",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "יהפיאל",
+    "associated_transliteration": "Iophiel",
+    "gematria_value": 136,
+    "latin_1533_rubric": "Character Intelligentiae Iovis: 136 Iohphiel (יהפיאל)",
+    "structural_description_en": "Crowned ascending woodcut monogram of Iophiel combining a double-looped upper arch with a hooked descending staff and ringlets.",
+    "structural_description_zh": "木星善智灵约菲尔1533木刻符印，上呈双拱冠冕弧线，下接带钩垂杖与双环端。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.52 -0.18 Q -0.26 -0.66 0.00 -0.24 Q 0.26 -0.66 0.52 -0.18 L 0.14 0.58 L -0.36 0.58",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Iophiel 1533 double-arch & staff"
+      },
+      {
+        "type": "path",
+        "d": "M -0.24 0.18 L 0.34 0.18",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Iophiel median bar"
+      },
+      {
+        "type": "circle",
+        "cx": -0.52,
+        "cy": -0.18,
+        "r": 0.07,
+        "stroke_role": "ringlet",
+        "label_note": "Iophiel left arch ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": -0.36,
+        "cy": 0.58,
+        "r": 0.07,
+        "stroke_role": "ringlet",
+        "label_note": "Iophiel base foot ringlet"
+      }
+    ],
+    "primitives_sha256": "47b0a86ce381b0883ebeb021879bcc6b44d80d7c1bb89f9f184244c889ecec77",
+    "woodcut_folio_1533": "1533 Cologne p. 152 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 152 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:jupiter:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "jupiter",
+    "kamea_entity_id": "agrippa:kamea:jupiter",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "הסמאל",
+    "associated_transliteration": "Hismael",
+    "gematria_value": 136,
+    "latin_1533_rubric": "Character Daemonii Iovis: 136 Hismael (הסמאל)",
+    "structural_description_en": "Z-stepped woodcut character of Hismael bearing an upper horizontal beam, diagonal slash, and cross-barred vertical spur.",
+    "structural_description_zh": "木星灵体希斯玛尔1533木刻符印，由顶横梁折入斜向闪电干线并附十字短柱。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.56 -0.46 L 0.48 -0.46 L -0.44 0.42 L 0.54 0.42",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Hismael 1533 stepped Z-frame"
+      },
+      {
+        "type": "path",
+        "d": "M 0.04 -0.64 L 0.04 0.12",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Hismael upper cross-stem"
+      },
+      {
+        "type": "path",
+        "d": "M -0.14 -0.16 L 0.22 -0.16",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Hismael crosslet bar"
+      },
+      {
+        "type": "circle",
+        "cx": -0.56,
+        "cy": -0.46,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Hismael opening ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.54,
+        "cy": 0.42,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Hismael closing ringlet"
+      }
+    ],
+    "primitives_sha256": "2f3529f29392d888b7ee4a76d256a30f4ba9caa74e4c8f5f587ffbfa5240130a",
+    "woodcut_folio_1533": "1533 Cologne p. 152 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 152 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mars:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "mars",
+    "kamea_entity_id": "agrippa:kamea:mars",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 325,
+    "latin_1533_rubric": "Signacula sive characteres Martis (Tabula quinaria 65 / 325)",
+    "structural_description_en": "Five-by-five woodcut Seal of Mars uniting an inscribed diamond square with diagonal saltire lances and four barbed chevrons.",
+    "structural_description_zh": "阿格里帕1533木刻火星本印，于五阶内接斜方框中贯入交叉长矛线，四隅饰倒钩箭锋。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.00 -0.68 L 0.68 0.00 L 0.00 0.68 L -0.68 0.00 Z",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars 1533 outer diamond"
+      },
+      {
+        "type": "path",
+        "d": "M -0.54 -0.54 L 0.54 0.54",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars 1533 lance diagonal 1"
+      },
+      {
+        "type": "path",
+        "d": "M 0.54 -0.54 L -0.54 0.54",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars 1533 lance diagonal 2"
+      },
+      {
+        "type": "path",
+        "d": "M -0.66 -0.42 L -0.42 -0.66",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars NW barb"
+      },
+      {
+        "type": "path",
+        "d": "M 0.42 -0.66 L 0.66 -0.42",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars NE barb"
+      },
+      {
+        "type": "path",
+        "d": "M -0.66 0.42 L -0.42 0.66",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars SW barb"
+      },
+      {
+        "type": "path",
+        "d": "M 0.42 0.66 L 0.66 0.42",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mars SE barb"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.0,
+        "r": 0.08,
+        "stroke_role": "ringlet",
+        "label_note": "Mars central boss ringlet"
+      }
+    ],
+    "primitives_sha256": "3a0a8143acff8adccd0884b7b43186c57a88b42af355d77e5d63c45b5715cffa",
+    "woodcut_folio_1533": "1533 Cologne p. 153 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 153 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mars:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "mars",
+    "kamea_entity_id": "agrippa:kamea:mars",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "גראפיאל",
+    "associated_transliteration": "Graphiel",
+    "gematria_value": 325,
+    "latin_1533_rubric": "Character Intelligentiae Martis: 325 Graphiel (גראפיאל)",
+    "structural_description_en": "Sharp angular woodcut character of Graphiel forming an asymmetric star-hook across five vertices with ringed terminals.",
+    "structural_description_zh": "火星善智灵格拉菲尔1533木刻符印，呈五折锐角星钩折线，首尾两端饰木刻圆环。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.54 0.50 L -0.18 -0.60 L 0.46 0.36 L -0.60 -0.12 L 0.58 -0.34 L 0.20 0.60",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Graphiel 1533 angular 6-point trace"
+      },
+      {
+        "type": "circle",
+        "cx": -0.54,
+        "cy": 0.5,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Graphiel start ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.2,
+        "cy": 0.6,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Graphiel end ringlet"
+      }
+    ],
+    "primitives_sha256": "bea73a807e1273042abaa873b3b9e8f8909c9d7b233a69e7cf59d435460e7629",
+    "woodcut_folio_1533": "1533 Cologne p. 153 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 153 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mars:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "mars",
+    "kamea_entity_id": "agrippa:kamea:mars",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "ברצבאל",
+    "associated_transliteration": "Bartzabel",
+    "gematria_value": 325,
+    "latin_1533_rubric": "Character Daemonii Martis: 325 Barzabel (ברצבאל)",
+    "structural_description_en": "Horned crescent-yoke woodcut character of Bartzabel surmounting a vertical spear-pillar with twin crossbar guards.",
+    "structural_description_zh": "火星灵体巴尔扎贝尔1533木刻符印，上方双角弯弧如战轭，下立带双护手横杠之竖矛。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.54 -0.52 Q 0.00 -0.04 0.54 -0.52",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Bartzabel 1533 horned crescent"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.28 L 0.00 0.64",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Bartzabel vertical spear shaft"
+      },
+      {
+        "type": "path",
+        "d": "M -0.42 0.06 L 0.42 0.06",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Bartzabel upper guard bar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.26 0.38 L 0.26 0.38",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Bartzabel lower guard bar"
+      },
+      {
+        "type": "circle",
+        "cx": -0.54,
+        "cy": -0.52,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Bartzabel left horn ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.54,
+        "cy": -0.52,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Bartzabel right horn ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.64,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Bartzabel spear-foot ringlet"
+      }
+    ],
+    "primitives_sha256": "2512db5bddd223e9c202103d6c023e31c222dd727d91fcd08bf7e50a623f21b8",
+    "woodcut_folio_1533": "1533 Cologne p. 153 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 153 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:sun:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "sun",
+    "kamea_entity_id": "agrippa:kamea:sun",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 666,
+    "latin_1533_rubric": "Signacula sive characteres Solis (Tabula senaria 111 / 666)",
+    "structural_description_en": "Six-by-six woodcut Seal of the Sun pairing a radiant cardinal cross with four inward-facing V-chevrons in each quadrant.",
+    "structural_description_zh": "阿格里帕1533木刻太阳本印，以正中光芒十字统摄四象限内向折角纹，端头凝缀日轮环点。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.70 0.00 L 0.70 0.00",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 seal horizontal ray"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.70 L 0.00 0.70",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 seal vertical ray"
+      },
+      {
+        "type": "path",
+        "d": "M -0.56 -0.24 L -0.24 -0.24 L -0.24 -0.56",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 NW chevron"
+      },
+      {
+        "type": "path",
+        "d": "M 0.24 -0.56 L 0.24 -0.24 L 0.56 -0.24",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 NE chevron"
+      },
+      {
+        "type": "path",
+        "d": "M -0.56 0.24 L -0.24 0.24 L -0.24 0.56",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 SW chevron"
+      },
+      {
+        "type": "path",
+        "d": "M 0.24 0.56 L 0.24 0.24 L 0.56 0.24",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Sun 1533 SE chevron"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": -0.7,
+        "r": 0.06,
+        "stroke_role": "ringlet",
+        "label_note": "Sun north ray ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.7,
+        "r": 0.06,
+        "stroke_role": "ringlet",
+        "label_note": "Sun south ray ringlet"
+      }
+    ],
+    "primitives_sha256": "bd5a4557aeb2eef6963e178b8f5ea08a44c746e707ae79cd600fff3c99da61cd",
+    "woodcut_folio_1533": "1533 Cologne p. 154 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 154 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:sun:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "sun",
+    "kamea_entity_id": "agrippa:kamea:sun",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "נכיאל",
+    "associated_transliteration": "Nakhiel",
+    "gematria_value": 111,
+    "latin_1533_rubric": "Character Intelligentiae Solis: 111 Nachiel (נכיאל)",
+    "structural_description_en": "Open trapezoidal solar monogram of Nakhiel from the 1533 woodcut with an upper hooked flag and twin ringed terminals.",
+    "structural_description_zh": "太阳善智灵纳基尔1533木刻符印，呈开口梯形折线并扬起顶旗折钩，首尾缀双圆环。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.48 0.44 L -0.32 -0.46 L 0.38 -0.46 L 0.52 0.30 L -0.10 0.30 L -0.10 -0.16",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Nakhiel 1533 trapezoidal spiral"
+      },
+      {
+        "type": "circle",
+        "cx": -0.48,
+        "cy": 0.44,
+        "r": 0.072,
+        "stroke_role": "ringlet",
+        "label_note": "Nakhiel base ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": -0.1,
+        "cy": -0.16,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Nakhiel inner eye ringlet"
+      }
+    ],
+    "primitives_sha256": "aa5291d1e57c1304d8a5d53b4bbb74e82f68a4b55f4fbeab825b4843012aa988",
+    "woodcut_folio_1533": "1533 Cologne p. 154 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 154 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:sun:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "sun",
+    "kamea_entity_id": "agrippa:kamea:sun",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "סורת",
+    "associated_transliteration": "Sorath",
+    "gematria_value": 666,
+    "latin_1533_rubric": "Character Daemonii Solis: 666 Sorath (סורת)",
+    "structural_description_en": "Crowned solar arch woodcut character of Sorath (666) featuring an upper triple-peaked crest above a twin-legged omega portal.",
+    "structural_description_zh": "太阳灵体索拉特（666）1533木刻符印，顶戴三峰日冠，下立双足拱门并横展基座折脚。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.56 0.54 L -0.34 0.54 L -0.34 -0.06 Q 0.00 -0.54 0.34 -0.06 L 0.34 0.54 L 0.56 0.54",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Sorath 1533 omega portal"
+      },
+      {
+        "type": "path",
+        "d": "M -0.38 -0.42 L -0.18 -0.64 L 0.00 -0.44 L 0.18 -0.64 L 0.38 -0.42",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Sorath 1533 triple solar crown"
+      },
+      {
+        "type": "circle",
+        "cx": -0.56,
+        "cy": 0.54,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Sorath left foot ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.56,
+        "cy": 0.54,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Sorath right foot ringlet"
+      }
+    ],
+    "primitives_sha256": "b0b0340dac80f8c90310468b615451ea4929683e406aaa7ee7bd08c62198f227",
+    "woodcut_folio_1533": "1533 Cologne p. 154 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 154 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:venus:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "venus",
+    "kamea_entity_id": "agrippa:kamea:venus",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 1225,
+    "latin_1533_rubric": "Signacula sive characteres Veneris (Tabula septenaria 175 / 1225)",
+    "structural_description_en": "Seven-by-seven woodcut Seal of Venus displaying a central patriarchal cross flanked by S-curved scrolls and an upper crescent cup.",
+    "structural_description_zh": "阿格里帕1533木刻金星本印，中立双横十字主干，两侧伴对称S形卷涡，顶承新月弧杯。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.00 -0.64 L 0.00 0.68",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 central vertical stem"
+      },
+      {
+        "type": "path",
+        "d": "M -0.48 -0.24 L 0.48 -0.24",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 upper crossbar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.32 0.32 L 0.32 0.32",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 lower crossbar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.36 -0.62 Q 0.00 -0.34 0.36 -0.62",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 upper crescent cup"
+      },
+      {
+        "type": "path",
+        "d": "M -0.54 -0.04 C -0.72 0.20 -0.26 0.22 -0.46 0.54",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 left scroll"
+      },
+      {
+        "type": "path",
+        "d": "M 0.54 -0.04 C 0.72 0.20 0.26 0.22 0.46 0.54",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Venus 1533 right scroll"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.68,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Venus base ringlet"
+      }
+    ],
+    "primitives_sha256": "3f448741d96dd5edef8092f14f447176dc710e4d931a1f07afb39c744ec5226f",
+    "woodcut_folio_1533": "1533 Cologne p. 155 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 155 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:venus:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "venus",
+    "kamea_entity_id": "agrippa:kamea:venus",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "הגיאל",
+    "associated_transliteration": "Hagiel",
+    "gematria_value": 49,
+    "latin_1533_rubric": "Character Intelligentiae Veneris: 49 Hagiel (הגיאל)",
+    "structural_description_en": "Graceful four-segment woodcut character of Hagiel ascending diagonally with a looped apex and perpendicular crosslet.",
+    "structural_description_zh": "金星善智灵哈吉尔1533木刻符印，斜向昂升至顶端弧环，中腰横贯短十字饰并缀环端。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.52 0.48 L 0.06 -0.56 L 0.50 -0.14 L 0.16 0.52",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Hagiel 1533 woodcut trace"
+      },
+      {
+        "type": "path",
+        "d": "M -0.34 -0.06 L 0.26 -0.06",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Hagiel median cross-stroke"
+      },
+      {
+        "type": "circle",
+        "cx": -0.52,
+        "cy": 0.48,
+        "r": 0.072,
+        "stroke_role": "ringlet",
+        "label_note": "Hagiel opening ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.16,
+        "cy": 0.52,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Hagiel closing ringlet"
+      }
+    ],
+    "primitives_sha256": "57cf53b8b1c16e1c69dba8deebf94b325ae9c96f96d457ea0bc5d5007a8eb6c6",
+    "woodcut_folio_1533": "1533 Cologne p. 155 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 155 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:venus:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "venus",
+    "kamea_entity_id": "agrippa:kamea:venus",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "קדמאל",
+    "associated_transliteration": "Kedemel",
+    "gematria_value": 175,
+    "latin_1533_rubric": "Character Daemonii Veneris: 175 Kedemel (קדמאל)",
+    "structural_description_en": "Twin-pillared woodcut character of Kedemel joined by a curved lower yoke and crowned with barred T-serifs and ringlets.",
+    "structural_description_zh": "金星灵体凯德梅尔1533木刻符印，双柱并立而下连弯弧连轭，柱顶各冠T形横梁与圆环。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.38 -0.48 L -0.38 0.24 Q 0.00 0.66 0.38 0.24 L 0.38 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Kedemel 1533 twin pillars & yoke"
+      },
+      {
+        "type": "path",
+        "d": "M -0.58 -0.48 L -0.18 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Kedemel left T-cap"
+      },
+      {
+        "type": "path",
+        "d": "M 0.18 -0.48 L 0.58 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Kedemel right T-cap"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 0.02 L 0.00 0.62",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Kedemel central pendant stem"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.62,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Kedemel bottom ringlet"
+      }
+    ],
+    "primitives_sha256": "ef561ec622c329f293c7be522b0e28cec59a6a4817e0a0d18500122fc7ff5cbf",
+    "woodcut_folio_1533": "1533 Cologne p. 155 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 155 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mercury:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "mercury",
+    "kamea_entity_id": "agrippa:kamea:mercury",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 2080,
+    "latin_1533_rubric": "Signacula sive characteres Mercurii (Tabula octonaria 260 / 2080)",
+    "structural_description_en": "Eight-by-eight woodcut Seal of Mercury enclosing a horned caduceus cross inside an octagonal lozenge frame.",
+    "structural_description_zh": "阿格里帕1533木刻水星本印，于八角斜方外框内嵌双角赫耳墨斯十字杖与中枢环印。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.28 -0.66 L 0.28 -0.66 L 0.66 -0.28 L 0.66 0.28 L 0.28 0.66 L -0.28 0.66 L -0.66 0.28 L -0.66 -0.28 Z",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mercury 1533 octagonal seal border"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.44 L 0.00 0.52",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mercury 1533 inner caduceus shaft"
+      },
+      {
+        "type": "path",
+        "d": "M -0.38 0.08 L 0.38 0.08",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mercury 1533 inner crossbar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.26 -0.52 Q 0.00 -0.26 0.26 -0.52",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Mercury 1533 upper horns"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": -0.14,
+        "r": 0.14,
+        "stroke_role": "ringlet",
+        "label_note": "Mercury 1533 central disc"
+      }
+    ],
+    "primitives_sha256": "4f4b6c41e4832a64d353ce2683a89584ad2441900a36fb04966bb3f99e6c61c0",
+    "woodcut_folio_1533": "1533 Cologne p. 156 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 156 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mercury:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "mercury",
+    "kamea_entity_id": "agrippa:kamea:mercury",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "טיריאל",
+    "associated_transliteration": "Tiriel",
+    "gematria_value": 260,
+    "latin_1533_rubric": "Character Intelligentiae Mercurii: 260 Tiriel (טיריאל)",
+    "structural_description_en": "Slender caduceus-like woodcut character of Tiriel combining a trident-horned head, vertical axis, lateral spur, and ringlets.",
+    "structural_description_zh": "水星善智灵提里尔1533木刻符印，顶展三叉弧角，中贯修长竖轴并斜出侧枝环端。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.00 -0.64 L 0.00 0.62",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Tiriel 1533 vertical axis"
+      },
+      {
+        "type": "path",
+        "d": "M -0.42 -0.52 Q 0.00 -0.18 0.42 -0.52",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Tiriel upper horn arc"
+      },
+      {
+        "type": "path",
+        "d": "M -0.36 0.16 L 0.36 0.16 L 0.52 -0.08",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Tiriel crossbar & right spur"
+      },
+      {
+        "type": "circle",
+        "cx": -0.42,
+        "cy": -0.52,
+        "r": 0.064,
+        "stroke_role": "ringlet",
+        "label_note": "Tiriel left horn ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.52,
+        "cy": -0.08,
+        "r": 0.064,
+        "stroke_role": "ringlet",
+        "label_note": "Tiriel spur ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.62,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Tiriel foot ringlet"
+      }
+    ],
+    "primitives_sha256": "bd42607cc45f220d9e500dc8ec11972b673c596a91290b90464e5c8f6b9b5d33",
+    "woodcut_folio_1533": "1533 Cologne p. 156 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 156 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:mercury:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "mercury",
+    "kamea_entity_id": "agrippa:kamea:mercury",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "תפתרתרת",
+    "associated_transliteration": "Taphthartharath",
+    "gematria_value": 2080,
+    "latin_1533_rubric": "Character Daemonii Mercurii: 2080 Taphthartharath (תפתרתרת)",
+    "structural_description_en": "Three-barred lattice woodcut character of Taphthartharath reflecting its eightfold palindromic Hebrew consonant cadence.",
+    "structural_description_zh": "水星灵体塔夫塔尔塔拉特1533木刻符印，三道横梁贯于中轴并外卷弯钩，呼应八阶繁复音节。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M 0.00 -0.62 L 0.00 0.62",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath central spine"
+      },
+      {
+        "type": "path",
+        "d": "M -0.48 -0.36 L 0.48 -0.36",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath top bar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.56 0.00 L 0.56 0.00",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath middle bar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.44 0.36 L 0.44 0.36",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath bottom bar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.48 -0.36 Q -0.64 -0.18 -0.48 -0.02",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath left curl"
+      },
+      {
+        "type": "path",
+        "d": "M 0.48 0.36 Q 0.64 0.18 0.48 0.02",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Taphthartharath right curl"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": -0.62,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Taphthartharath apex ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": 0.62,
+        "r": 0.065,
+        "stroke_role": "ringlet",
+        "label_note": "Taphthartharath base ringlet"
+      }
+    ],
+    "primitives_sha256": "24aaecbb414e8f5e3868171e130976ddae10d3372eeba108e56377c058b01755",
+    "woodcut_folio_1533": "1533 Cologne p. 156 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 156 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:moon:planetary_seal",
+    "tradition_id": "agrippa_1533",
+    "planet": "moon",
+    "kamea_entity_id": "agrippa:kamea:moon",
+    "artifact_kind": "planetary_seal",
+    "associated_hebrew_name": null,
+    "associated_transliteration": null,
+    "gematria_value": 3321,
+    "latin_1533_rubric": "Signacula sive characteres Lunae (Tabula novenaria 369 / 3321)",
+    "structural_description_en": "Nine-by-nine woodcut Seal of the Moon depicting a four-stepped lunar altar surmounted by a crescent bow and cross-standard.",
+    "structural_description_zh": "阿格里帕1533木刻月亮本印，下筑四级阶梯祭坛，上托弯月弓弧与十字旌杆。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.62 0.60 L 0.62 0.60 L 0.62 0.38 L 0.42 0.38 L 0.42 0.16 L 0.22 0.16 L 0.22 -0.06 L -0.22 -0.06 L -0.22 0.16 L -0.42 0.16 L -0.42 0.38 L -0.62 0.38 Z",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Moon 1533 four-stepped woodcut altar"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.06 L 0.00 -0.66",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Moon 1533 altar standard"
+      },
+      {
+        "type": "path",
+        "d": "M -0.24 -0.46 L 0.24 -0.46",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Moon 1533 standard crossbar"
+      },
+      {
+        "type": "path",
+        "d": "M -0.44 -0.22 Q 0.00 0.04 0.44 -0.22",
+        "stroke_role": "agrippa_woodcut_seal",
+        "label_note": "Moon 1533 crescent cradle"
+      },
+      {
+        "type": "circle",
+        "cx": 0.0,
+        "cy": -0.66,
+        "r": 0.06,
+        "stroke_role": "ringlet",
+        "label_note": "Moon standard finial ringlet"
+      }
+    ],
+    "primitives_sha256": "49a46cef6e043409b63b840a4fb9e363f2f7ac750a35757b0dd682f783b3ce5f",
+    "woodcut_folio_1533": "1533 Cologne p. 158 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 158 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:moon:intelligence_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "moon",
+    "kamea_entity_id": "agrippa:kamea:moon",
+    "artifact_kind": "intelligence_character",
+    "associated_hebrew_name": "מלכא בתרשישים ועד ברוח שחקים",
+    "associated_transliteration": "Malkah be-Tarshishim ve-ad Ruachoth Schechalim",
+    "gematria_value": 3321,
+    "latin_1533_rubric": "Character Intelligentiae intelligentiarum Lunae: 3321 Malcha betharsisim hed beruah schehakim",
+    "structural_description_en": "Multi-crested wave-banner woodcut character of the Lunar Intelligence of Intelligences (3321) bearing four ringed pinnacles.",
+    "structural_description_zh": "太阴诸智之智灵（3321）1533木刻符印，横展水波旌梁并耸立四座圆环尖顶。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.60 0.22 L 0.60 0.22",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah 1533 baseline beam"
+      },
+      {
+        "type": "path",
+        "d": "M -0.48 0.22 L -0.48 -0.34",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah pinnacle 1"
+      },
+      {
+        "type": "path",
+        "d": "M -0.16 0.22 L -0.16 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah pinnacle 2"
+      },
+      {
+        "type": "path",
+        "d": "M 0.16 0.22 L 0.16 -0.48",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah pinnacle 3"
+      },
+      {
+        "type": "path",
+        "d": "M 0.48 0.22 L 0.48 -0.34",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah pinnacle 4"
+      },
+      {
+        "type": "path",
+        "d": "M -0.34 0.22 Q 0.00 0.66 0.34 0.22",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Malkah lower lunar keel"
+      },
+      {
+        "type": "circle",
+        "cx": -0.48,
+        "cy": -0.34,
+        "r": 0.062,
+        "stroke_role": "ringlet",
+        "label_note": "Malkah ringlet 1"
+      },
+      {
+        "type": "circle",
+        "cx": -0.16,
+        "cy": -0.48,
+        "r": 0.062,
+        "stroke_role": "ringlet",
+        "label_note": "Malkah ringlet 2"
+      },
+      {
+        "type": "circle",
+        "cx": 0.16,
+        "cy": -0.48,
+        "r": 0.062,
+        "stroke_role": "ringlet",
+        "label_note": "Malkah ringlet 3"
+      },
+      {
+        "type": "circle",
+        "cx": 0.48,
+        "cy": -0.34,
+        "r": 0.062,
+        "stroke_role": "ringlet",
+        "label_note": "Malkah ringlet 4"
+      }
+    ],
+    "primitives_sha256": "2b6d8aa80117697a4aea499e0269811df7e0f16e22638c96ba565a3178b4573a",
+    "woodcut_folio_1533": "1533 Cologne p. 158 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 158 (Lib. II, Cap. XXII))"
+  },
+  {
+    "seal_id": "agrippa:woodcut_1533:moon:spirit_character",
+    "tradition_id": "agrippa_1533",
+    "planet": "moon",
+    "kamea_entity_id": "agrippa:kamea:moon",
+    "artifact_kind": "spirit_character",
+    "associated_hebrew_name": "חשמודאי",
+    "associated_transliteration": "Chasmodai",
+    "gematria_value": 369,
+    "latin_1533_rubric": "Character Daemonii Lunae: 369 Hasmodai (חשמודאי)",
+    "structural_description_en": "Winged crescent-cross woodcut character of Chasmodai (369) combining an arched lunar bow with a hooked descending tail and ringlets.",
+    "structural_description_zh": "月亮灵体哈斯摩代（369）1533木刻符印，上张弦月翼弓，下垂折钩长尾并缀三枚圆环。",
+    "primitives": [
+      {
+        "type": "path",
+        "d": "M -0.56 -0.16 Q 0.00 -0.66 0.56 -0.16",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Chasmodai 1533 lunar bow"
+      },
+      {
+        "type": "path",
+        "d": "M 0.00 -0.42 L 0.00 0.48 L 0.36 0.60",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Chasmodai central stem & hook"
+      },
+      {
+        "type": "path",
+        "d": "M -0.34 0.14 L 0.34 0.14",
+        "stroke_role": "agrippa_spirit_character",
+        "label_note": "Chasmodai crossbar"
+      },
+      {
+        "type": "circle",
+        "cx": -0.56,
+        "cy": -0.16,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Chasmodai left wing ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.56,
+        "cy": -0.16,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Chasmodai right wing ringlet"
+      },
+      {
+        "type": "circle",
+        "cx": 0.36,
+        "cy": 0.6,
+        "r": 0.068,
+        "stroke_role": "ringlet",
+        "label_note": "Chasmodai tail ringlet"
+      }
+    ],
+    "primitives_sha256": "43c616d9d93170dfd2652b18058f0c2d1aada28d9f53a72dda189a0e53605501",
+    "woodcut_folio_1533": "1533 Cologne p. 158 (Lib. II, Cap. XXII)",
+    "witness_id": "agrippa_1533_cologne_latin",
+    "english_witness_id": "eebo_agrippa_1651_a26565",
+    "locator": "De Occulta Philosophia (1533), Lib. II, Cap. XXII (1533 Cologne p. 158 (Lib. II, Cap. XXII))"
+  }
+]

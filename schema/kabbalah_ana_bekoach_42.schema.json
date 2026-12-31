@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Classical Kabbalah 42-Letter Divine Name Derived via Notarikon from Ana BeKoach",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "full_42_letter_name",
+    "total_words",
+    "total_letters",
+    "gematria_standard_total",
+    "lines",
+    "witness_id",
+    "locator"
+  ],
+  "properties": {
+    "full_42_letter_name": {
+      "type": "string",
+      "minLength": 42,
+      "maxLength": 42
+    },
+    "total_words": {
+      "const": 42
+    },
+    "total_letters": {
+      "const": 42
+    },
+    "gematria_standard_total": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "witness_id": {
+      "const": "sefer_yetzirah_pd_hebrew"
+    },
+    "locator": {
+      "type": "string",
+      "minLength": 5
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "line_number",
+          "liturgical_words",
+          "six_letter_notarikon",
+          "split_triplets",
+          "gematria_standard",
+          "sephirah_correspondence",
+          "weekday_correspondence"
+        ],
+        "properties": {
+          "line_number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 7
+          },
+          "liturgical_words": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "six_letter_notarikon": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 6
+          },
+          "split_triplets": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "maxLength": 3
+            }
+          },
+          "gematria_standard": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sephirah_correspondence": {
+            "type": "string",
+            "minLength": 3
+          },
+          "weekday_correspondence": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    }
+  }
+}

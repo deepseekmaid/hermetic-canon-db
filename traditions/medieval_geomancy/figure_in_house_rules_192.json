@@ -1,0 +1,1730 @@
+[
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 1,
+    "judgment_summary_en": "A restless, mobile querent inclined to swift departures; good for launching journeys, poor for staying settled.",
+    "judgment_summary_zh": "问卜者身动难安，利启程远行与开拓新局，不利久守一隅。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 2,
+    "judgment_summary_en": "Cash and movable goods flow through the purse rapidly; income arrives in small streams yet slips away just as fast.",
+    "judgment_summary_zh": "钱财动产流转极速，进项零散而不易积聚，须防随手耗散。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 3,
+    "judgment_summary_en": "Short errands, courier dispatches, and visits with siblings proceed smoothly along open roads without hindrance.",
+    "judgment_summary_zh": "短途奔波、书信往返与手足探访皆顺畅无阻，消息来得迅捷。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 4,
+    "judgment_summary_en": "Unstable footing in real estate or paternal affairs; foundations shift, urging relocation rather than permanent purchase.",
+    "judgment_summary_zh": "田宅家基变动不定，父辈或房产事务难稳，宜迁徙过渡而不宜长购。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 5,
+    "judgment_summary_en": "Fleeting amusements, brief courtships, and children who travel early; pregnancies progress quickly with sudden changes.",
+    "judgment_summary_zh": "欢宴情缘来去匆匆，子息早年多奔走，孕产进程偏快且多变数。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 6,
+    "judgment_summary_en": "A passing watery distemper or transient fatigue that shifts symptoms rapidly; hired servants seldom stay long.",
+    "judgment_summary_zh": "病症多属游走性寒湿或短暂倦怠，来去皆快；雇仆流动性强。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 7,
+    "judgment_summary_en": "A partner or adversary who is elusive and hard to pin down; lawsuits drag through transfers, and fugitives escape swiftly.",
+    "judgment_summary_zh": "伴侣或对手行踪飘忽难定，讼事多经转折，失物或逃者易沿路远遁。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 8,
+    "judgment_summary_en": "Legacies and dowries arrive piecemeal via intermediaries; fear of sudden loss on the road subsides once movement resumes.",
+    "judgment_summary_zh": "遗产嫁妆经他人辗转分批而至，途中虚惊虽起，动身化解则无大碍。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 9,
+    "judgment_summary_en": "Excellent omen for long sea voyages, pilgrimages, and foreign missions; dreams point toward distant horizons.",
+    "judgment_summary_zh": "远航朝圣与涉外差遣大吉，道途畅达，梦兆亦多指向远方新境。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H9 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 10,
+    "judgment_summary_en": "Public office or trade involves constant travel, diplomacy, or brokerage; authority endures only through continuous adaptation.",
+    "judgment_summary_zh": "公职事业须靠奔走斡旋与贸易往来维系，唯有随时应变方可保位。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 11,
+    "judgment_summary_en": "Acquaintances come and go along life's road; hopes materialize through passing introductions rather than lifelong patrons.",
+    "judgment_summary_zh": "宾朋来往如过客，所愿多借萍水引荐而成，非赖固定权贵久助。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Via)"
+  },
+  {
+    "figure_id": "geomancy:via",
+    "house_number": 12,
+    "judgment_summary_en": "A prisoner finds an unexpected route to release; secret foes scatter before they can coordinate a lasting ambush.",
+    "judgment_summary_zh": "受困者可得脱身之径，暗敌行迹分散，难以聚力成久害。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Via)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 1,
+    "judgment_summary_en": "The querent mirrors surrounding opinion and crowd moods; character is adaptable, passive, and swayed by companions.",
+    "judgment_summary_zh": "问卜者性情随和易受众议左右，自身立场随所交之人而起伏。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 2,
+    "judgment_summary_en": "Revenue depends on retail crowds, public trade, or collective funds; gains fluctuate with popular demand.",
+    "judgment_summary_zh": "财源仰赖市井客流与众人集资，盈亏随市面人气冷暖波动。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 3,
+    "judgment_summary_en": "Busy neighborhood gossip, frequent letters, and crowded local gatherings; rumors multiply faster than verified facts.",
+    "judgment_summary_zh": "邻里议论纷纭，书信聚会繁多，流言传播远快于实情。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 4,
+    "judgment_summary_en": "A bustling household or shared ancestral estate; decisions about land require consensus among many relatives.",
+    "judgment_summary_zh": "宅第人丁喧杂或产业为家族共有，田土处分须经众人商议难独断。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 5,
+    "judgment_summary_en": "Lively banquets, theatrical festivals, and sociable children; romance thrives in public company rather than solitude.",
+    "judgment_summary_zh": "宴饮游乐热闹非凡，子息合群好动，情事多生于众目欢聚之所。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 6,
+    "judgment_summary_en": "Epidemic or phlegmatic complaints shared across a household; many servants work together with uneven discipline.",
+    "judgment_summary_zh": "疾厄多属时气传染或痰湿杂症，仆役人数虽众却难齐心受约束。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 7,
+    "judgment_summary_en": "Marriage or contract involves many witnesses and family voices; in litigation, public sentiment tips the balance.",
+    "judgment_summary_zh": "婚约合伙牵涉众多亲友见证，讼事胜负往往取决于舆论与众证。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 8,
+    "judgment_summary_en": "An estate divided among numerous heirs, leaving modest shares; debts are owed to or collected from a wide circle.",
+    "judgment_summary_zh": "遗产须由多位继承人分摊，各得有限；债项往来牵连甚广。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 9,
+    "judgment_summary_en": "Group pilgrimages, crowded ships, and popular sermons prosper; solitary arcane study is distracted by noise.",
+    "judgment_summary_zh": "结伴远游、商船同行与大众教化皆顺，唯独闭门幽研易受尘嚣所扰。",
+    "dignity_polarity": "neutral",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H9 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 10,
+    "judgment_summary_en": "Civic reputation rests on popular acclaim and public assemblies; magistrates win support by courting the commons.",
+    "judgment_summary_zh": "官声名望系于民意推举与公议场合，主事者须顺应众望方得稳固。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 11,
+    "judgment_summary_en": "A wide circle of acquaintances and guild allies rallies around the querent; collective backing brings quiet success.",
+    "judgment_summary_zh": "交游广阔且同行盟友众多，众人合力襄助使所谋渐成。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:populus",
+    "house_number": 12,
+    "judgment_summary_en": "Whispers and envious cliques circulate behind closed doors; large herds or public assemblies bring hidden friction.",
+    "judgment_summary_zh": "暗处多见小人结党蜚语，大牲口或拥挤场所亦潜藏隐忧。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Populus)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 1,
+    "judgment_summary_en": "Sharp intellect and diplomatic poise; the querent thrives when collaborating, adapting quality to the company kept.",
+    "judgment_summary_zh": "问卜者聪敏善交、长于斡旋，遇善则吉、遇恶则染，贵在择邻而处。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 2,
+    "judgment_summary_en": "Profit arises through brokerage, written agreements, and joint ventures; lost coins are often recovered through inquiry.",
+    "judgment_summary_zh": "财利得自居间撮合、契约合股与精算账目，遗失财物经打听多可复得。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 3,
+    "judgment_summary_en": "Reconciliation among estranged brothers and productive correspondence; contracts signed on local visits hold firm.",
+    "judgment_summary_zh": "失和手足冰释前嫌，书信往来契合无间，近郊洽谈所订契约牢靠。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 4,
+    "judgment_summary_en": "Scattered family holdings reunite under one deed; buried objects or missing title papers come back to light.",
+    "judgment_summary_zh": "分散家产得以合契归宗，遗失地契或埋藏旧物有望重见天日。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 5,
+    "judgment_summary_en": "Mutual affection ripens into betrothal; creative collaborations and gifted, studious children bring pride.",
+    "judgment_summary_zh": "两情相悦渐成定盟，文艺协作顺遂，子息聪慧好学可期。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 6,
+    "judgment_summary_en": "Two ailments overlap or an old complaint returns alongside a new one; careful diagnosis by a skilled physician is vital.",
+    "judgment_summary_zh": "旧疾未清又添新恙，症候交错复杂，须延明医细辨方药。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 7,
+    "judgment_summary_en": "Classic sign of marriage, business partnership, and negotiated peace; rival litigants settle amicably out of court.",
+    "judgment_summary_zh": "婚配缔结、商伙联盟与庭外和解之上兆，争端双方终可握手言和。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H7 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 8,
+    "judgment_summary_en": "Joint accounts, dowry settlements, and pooled inheritances require clear ledgers to prevent quiet disputes.",
+    "judgment_summary_zh": "共有资产、嫁妆核算与合份遗产须立明账，方免日后暗生龃龉。",
+    "dignity_polarity": "neutral",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 9,
+    "judgment_summary_en": "Scholarly congresses, translation work, and intellectual correspondence across borders flourish remarkably.",
+    "judgment_summary_zh": "跨邦游学、典籍译注与学术论道大兴，远方同道相得甚欢。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 10,
+    "judgment_summary_en": "Advancement comes via secretariat work, treaties, or coalition leadership rather than solitary command.",
+    "judgment_summary_zh": "仕途事业借幕僚文案、盟约协调与联席主政而升迁，非靠独断专行。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 11,
+    "judgment_summary_en": "Loyal confidants reunite and introduce lucrative alliances; shared aspirations find practical partners.",
+    "judgment_summary_zh": "故交重聚并引荐得力盟友，夙愿借志同道合者协力而落实。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:conjunctio",
+    "house_number": 12,
+    "judgment_summary_en": "Former rivals collude secretly or hidden debts surface together; vigilance exposes plots before harm matures.",
+    "judgment_summary_zh": "宿敌暗中串通或隐债同时浮现，唯有早察细防方可先机制敌。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Conjunctio)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 1,
+    "judgment_summary_en": "The querent feels hemmed in by duty, melancholy, or self-imposed caution; endurance outlasts impulsive escape.",
+    "judgment_summary_zh": "问卜者深感掣肘郁结，或为重责与谨小慎微所缚，宜忍耐守拙。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 2,
+    "judgment_summary_en": "Capital is locked in vaults, escrows, or slow-moving goods; spending is curbed, preserving principal against waste.",
+    "judgment_summary_zh": "资财锁于库藏或质押难动，短期周转虽涩，反能护本防漏。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 3,
+    "judgment_summary_en": "Delayed letters, blocked local roads, and cold distance between siblings; travel plans face frustrating checkpoints.",
+    "judgment_summary_zh": "邮驿迟滞、近道受阻，手足间言语疏冷，短途行程屡遭盘查耽搁。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 4,
+    "judgment_summary_en": "Strong protection for walled estates, strongboxes, and buried hoards; property remains tightly held within the family.",
+    "judgment_summary_zh": "高墙宅院、地窖密藏与祖传田产守御极固，产业牢归本家不失。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H4 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 5,
+    "judgment_summary_en": "Stifled pleasures and guarded romance; in pregnancy questions, Cattan notes secure retention of the womb.",
+    "judgment_summary_zh": "欢情受抑难伸，恋爱多拘礼法；若问胎孕，卡坦谓胎气固守不漏。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 6,
+    "judgment_summary_en": "Protracted chronic obstruction, joint stiffness, or melancholy requiring patient regimen; servants are bound by strict terms.",
+    "judgment_summary_zh": "痼疾沉滞、筋骨拘挛或郁症绵延，须耐心调养；仆役受严约所限。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 7,
+    "judgment_summary_en": "A binding, rigid marriage or deadlocked lawsuit; neither side yields easily, though stolen property stays concealed nearby.",
+    "judgment_summary_zh": "婚约拘束难解或讼案陷入僵局，双方固执不让，失物仍藏匿近处。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 8,
+    "judgment_summary_en": "Inheritances tied up in probate and frozen debts; fear of sudden catastrophe is unfounded, as matters move glacially.",
+    "judgment_summary_zh": "遗产滞于官司查封，债项冻结难清，虽无骤祸而拖延日久。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 9,
+    "judgment_summary_en": "Voyages are detained by quarantine, storms, or customs; austere monastic study succeeds better than worldly travel.",
+    "judgment_summary_zh": "远航遭风阻关隘滞留，外游不利，反宜闭关潜修冷门深学。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 10,
+    "judgment_summary_en": "Office carries heavy bureaucratic chains and slow promotion; steady tenure is kept only by rigid adherence to statute.",
+    "judgment_summary_zh": "职权受繁文缛节牵制，升迁极缓，唯严守规章方可保住现有位置。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 11,
+    "judgment_summary_en": "Few friends, yet those few are discreet and steadfast; lofty ambitions face institutional barriers before bearing fruit.",
+    "judgment_summary_zh": "知交虽寡却沉稳守密，宏愿须先破除体制壁垒方能渐见成效。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:carcer",
+    "house_number": 12,
+    "judgment_summary_en": "Strongest traditional warning of confinement, debt-prison, or prolonged seclusion; patience and legal counsel are essential.",
+    "judgment_summary_zh": "土占经典最重羁押幽闭之象，须防牢狱债务或长期孤困，宜慎谋法理自保。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H12 (Carcer)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 1,
+    "judgment_summary_en": "Radiant personal dignity, robust health, and inner command; the querent triumphs through merit rather than chance.",
+    "judgment_summary_zh": "问卜者气度恢宏、体健神旺，凭真才实德主导全局，终成大器。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 2,
+    "judgment_summary_en": "Substantial, lasting wealth built on sound trade, gold, or honorable stipends; reserves grow steadily.",
+    "judgment_summary_zh": "厚财久聚，得自正业贸易、贵金属或体面俸禄，家底日益殷实。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 3,
+    "judgment_summary_en": "Noble siblings offer genuine support, journeys bring prestige, and letters carry welcome, authoritative news.",
+    "judgment_summary_zh": "手足贤达相助，近途往来添彩，所接书信多载佳音与重托。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 4,
+    "judgment_summary_en": "Illustrious patrimony, secure lands, and an honorable conclusion to the entire matter; hidden mines or treasures prosper.",
+    "judgment_summary_zh": "祖业显赫、田宅稳固，全盘终局圆满光明，矿藏或置产皆大兴。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H4 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 5,
+    "judgment_summary_en": "Distinguished offspring, joyful celebrations, and sincere romance; artistic creations earn enduring acclaim.",
+    "judgment_summary_zh": "子息出类拔萃，庆典喜乐融融，情意真挚且创作声名长传。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 6,
+    "judgment_summary_en": "Swift recovery from fever or exhaustion; faithful servants execute duties honorably and livestock flourish.",
+    "judgment_summary_zh": "热病倦疾速愈，仆从忠谨尽责，所畜牲口亦健壮繁盛。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 7,
+    "judgment_summary_en": "A magnanimous spouse or high-minded business ally; in court, justice shines cleanly in favor of the righteous cause.",
+    "judgment_summary_zh": "配偶端方大度、商伙信义卓著，公堂对簿则正理昭彰而胜诉。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 8,
+    "judgment_summary_en": "Generous inheritances, honorable dowries, and clean settlement of old liabilities without scandal.",
+    "judgment_summary_zh": "遗产丰厚、嫁妆体面，宿债得以光明清偿而不损清誉。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 9,
+    "judgment_summary_en": "Safe, prestigious foreign voyages, prophetic clarity in dreams, and high distinction in theology or jurisprudence.",
+    "judgment_summary_zh": "远涉重洋平安荣耀，梦兆清明，神学法理等高深学问可登堂入室。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 10,
+    "judgment_summary_en": "Supreme emblem of royal favor, high magistracy, and unshakable career triumph; authority rests on solid virtue.",
+    "judgment_summary_zh": "官禄事业至吉之象，得上峰赏识与显赫职权，威望稳如磐石。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H10 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 11,
+    "judgment_summary_en": "Influential patrons and noble friends champion the querent's ambitions, turning long-held hopes into reality.",
+    "judgment_summary_zh": "显贵挚友倾力提携，多年宿愿借高层助力化为实绩。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_major",
+    "house_number": 12,
+    "judgment_summary_en": "Hidden adversaries are disarmed by daylight truth; deliverance from captivity and protection against secret malice.",
+    "judgment_summary_zh": "暗箭阴谋遇光明而自散，受困者终获昭雪，小人难施其害。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Fortuna Major)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 1,
+    "judgment_summary_en": "Bright charm and quick initiative, though vitality and resolve rely on external encouragement to stay steady.",
+    "judgment_summary_zh": "问卜者机敏有光彩，临事起手甚快，但须借外援鼓舞方能持久。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 2,
+    "judgment_summary_en": "Brisk windfalls, commissions, or gifts brighten the purse, yet extravagant display soon trims the surplus.",
+    "judgment_summary_zh": "佣金馈赠与偏财来得迅捷，然若好面子挥霍则盈余亦散得快。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 3,
+    "judgment_summary_en": "Cheerful short excursions and flattering messages; minor sibling rivalries dissolve quickly in shared activity.",
+    "judgment_summary_zh": "短途出游顺心，书信多美言，手足小隙在共事间很快烟消云散。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 4,
+    "judgment_summary_en": "Cosmetic improvements to house or estate shine brightly, but long-term title security requires deeper reinforcement.",
+    "judgment_summary_zh": "宅院修葺一时焕然一新，然田土长远根基仍须另行夯实。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 5,
+    "judgment_summary_en": "Sparkling courtships, gallant entertainments, and lively children; quick victories in games and wagers.",
+    "judgment_summary_zh": "情场光鲜热络、宴游尽兴，子息灵动，博弈竞技每有小胜。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 6,
+    "judgment_summary_en": "Mild acute indisposition that clears rapidly with light remedies; staff perform well under visible praise.",
+    "judgment_summary_zh": "小恙急起急退，轻剂即可平复；仆从在嘉奖督促下办事利落。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 7,
+    "judgment_summary_en": "Rapid courtship or brisk negotiation; legal disputes settle early if the querent seizes the opening advantage.",
+    "judgment_summary_zh": "婚谈与商务洽谈进展飞快，讼事若乘先手求和即可迅速了结。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 8,
+    "judgment_summary_en": "Modest legacies or swift credit relief arrive from outside benefactors, though funds pass quickly to other uses.",
+    "judgment_summary_zh": "外援解困或小额遗赠及时到账，唯资金到手后很快转作他用。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 9,
+    "judgment_summary_en": "Pleasant foreign travel with helpful escorts; scholarship wins quick applause, though depth demands further study.",
+    "judgment_summary_zh": "远行一路多遇照应，学业论辩易获喝彩，若求精深仍须沉潜。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 10,
+    "judgment_summary_en": "Swift promotion through patronage and court visibility; maintain momentum, as favor cools if neglected.",
+    "judgment_summary_zh": "借贵人举荐与声名曝光迅速晋升，然须趁势固位，懈怠则恩宠易淡。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H10 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 11,
+    "judgment_summary_en": "Warm assistance from well-placed acquaintances speeds immediate goals, though alliances are more seasonal than permanent.",
+    "judgment_summary_zh": "得势相识顺手相帮令近愿速成，唯交情偏重一时机缘。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:fortuna_minor",
+    "house_number": 12,
+    "judgment_summary_en": "Quick escape from minor traps and rapid exposure of petty slander; outside intervention clears quiet obstacles.",
+    "judgment_summary_zh": "小难易得外力斡旋脱身，暗中流言很快败露而不成大患。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Fortuna Minor)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 1,
+    "judgment_summary_en": "Ambitious, resourceful querent focused on tangible growth; vitality strengthens through steady accumulation.",
+    "judgment_summary_zh": "问卜者志在进取、精于筹划，精气渐充，行事重实利与积累。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 2,
+    "judgment_summary_en": "Archetypal sign of monetary profit, lucrative bargains, and growing treasuries; commercial ventures yield rich margins.",
+    "judgment_summary_zh": "正财进益之经典吉象，商贸买卖获利丰厚，库藏积蓄节节攀升。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H2 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 3,
+    "judgment_summary_en": "Profitable dealings with brothers and neighbors; useful intelligence arrives by post, enriching local standing.",
+    "judgment_summary_zh": "与手足邻里合作生财，邮信传来紧要商机，乡里声望渐隆。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 4,
+    "judgment_summary_en": "Acquisition of fertile land, houses, or abundant harvests; patrimony expands and the final outcome yields surplus.",
+    "judgment_summary_zh": "购置良田房产顺遂，收成丰稔，祖业扩增且终局必有盈余。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 5,
+    "judgment_summary_en": "Fertility, prosperous children, and profitable entertainment ventures; gifts and favors flow freely in courtship.",
+    "judgment_summary_zh": "子嗣兴旺、喜事添丁，文娱投资见利，情场亦多馈赠美意。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 6,
+    "judgment_summary_en": "Mixed omen for health: the body retains excess humors or weight, so purging helps; yet servants and flocks bring profit.",
+    "judgment_summary_zh": "问病则防湿热壅积或食滞，宜疏导清减；雇仆与家畜反能带来增益。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 7,
+    "judgment_summary_en": "A wealthy match or mutually profitable contract; in disputes, the querent secures favorable terms, though greed can overreach.",
+    "judgment_summary_zh": "良缘带财或合伙共赢，讼事谈判可争得优厚条件，唯戒贪心过甚。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 8,
+    "judgment_summary_en": "Substantial legacies, dowries, and recovered debts flow into the querent's hands; financial claims succeed.",
+    "judgment_summary_zh": "丰厚遗产、嫁妆及久欠旧账顺利追回入囊，索赔主张易获准。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 9,
+    "judgment_summary_en": "Overseas trade, academic degrees, and ecclesiastical benefices reward the traveler with lasting prestige and income.",
+    "judgment_summary_zh": "海外通商、科举学位与教职俸禄皆大有所获，名利双收。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 10,
+    "judgment_summary_en": "Lucrative office, expanding commercial empire, and honors backed by tangible revenue; authority grows steadily.",
+    "judgment_summary_zh": "显职厚禄并至，事业版图稳步扩张，权位皆有实利相托。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H10 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 11,
+    "judgment_summary_en": "Generous benefactors and prosperous allies open their purses; cherished hopes materialize with concrete gain.",
+    "judgment_summary_zh": "慷慨贵人与殷实盟友倾囊相助，所盼之事终得实在回报。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:acquisitio",
+    "house_number": 12,
+    "judgment_summary_en": "Caution: an entering figure in the house of sorrow warns of accumulating secret enemies or heavier burdens if unguarded.",
+    "judgment_summary_zh": "吸纳之卦落困厄宫须慎：防隐忧暗敌日积，或无端揽入额外重担。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Acquisitio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 1,
+    "judgment_summary_en": "Energy and attention disperse outward; the querent feels drained by generosity or overcommitment and must conserve strength.",
+    "judgment_summary_zh": "问卜者心力外泄，易因好施或过度操劳而耗神，当及时收敛养气。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 2,
+    "judgment_summary_en": "Direct warning of cash outflow, bad bargains, or uncollectible loans; postpone risky purchases and audit expenses.",
+    "judgment_summary_zh": "破财耗损之明戒，慎防亏本交易与呆账外流，宜暂缓大额支出。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H2 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 3,
+    "judgment_summary_en": "Mislaid letters, fruitless short errands, and friction over shared family costs with siblings or neighbors.",
+    "judgment_summary_zh": "书信易失、短途奔走徒劳，与手足邻里易因琐碎开销生怨。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 4,
+    "judgment_summary_en": "Diminishing equity in land or house, costly repairs, or sale of ancestral holdings; let go of dead weight cleanly.",
+    "judgment_summary_zh": "田宅贬值或修缮耗资，祖业有割舍出售之象，不如干脆断尾止损。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 5,
+    "judgment_summary_en": "In love, Venusian Amissio dissolves cold pride into tender surrender; yet wagers, speculation, and lavish feasts drain funds.",
+    "judgment_summary_zh": "问情则金星柔化矜持、反易倾心相许；然博弈投机与奢宴必致破费。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 6,
+    "judgment_summary_en": "Favorable for shedding fever, toxins, and lingering illness—the disease departs; however, servants may quit abruptly.",
+    "judgment_summary_zh": "问病反吉，邪气病根随之消散脱体；唯雇仆易生离去之念。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H6 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 7,
+    "judgment_summary_en": "Estrangement, broken contracts, or unrecovered theft; in love it softens bitterness, but in commerce it erodes equity.",
+    "judgment_summary_zh": "契约松动、失物难追，商战易失份额；若论私情则尚可化解宿怨。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 8,
+    "judgment_summary_en": "Expected legacies shrink through taxes or rival claims; yet burdensome debts can be written off or settled for less.",
+    "judgment_summary_zh": "预期遗产因税费或争议缩水，然沉重宿债亦有望折价减免了清。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 9,
+    "judgment_summary_en": "Expensive long journeys with scant material return; spiritual detachment and renunciation thrive over worldly ambition.",
+    "judgment_summary_zh": "远行花费甚巨而实利微薄，反宜放下执念、潜心出世清修。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 10,
+    "judgment_summary_en": "Declining patronage, resignation, or eroded office perks; pivot early rather than clinging to a fading post.",
+    "judgment_summary_zh": "官运职权渐衰或恩宠减退，与其死守虚衔，不如早作转圜另谋出路。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 11,
+    "judgment_summary_en": "Fair-weather companions drift away when favors cease; trim unrealistic expectations to preserve core friendships.",
+    "judgment_summary_zh": "酒肉之交随利益散去，宜筛去浮华奢望，方能留住真挚故人。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:amissio",
+    "house_number": 12,
+    "judgment_summary_en": "Welcome release from captivity, secret anxieties, and hidden foes—troubles ebb away and lose their grip.",
+    "judgment_summary_zh": "忧患、羁绊与暗敌之势随卦消散，久困之人终得解脱松绑。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H12 (Amissio)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 1,
+    "judgment_summary_en": "Buoyant spirits, cheerful countenance, and generous bearing; optimism lifts the querent above petty setbacks.",
+    "judgment_summary_zh": "问卜者神清气爽、豁达开朗，凭仁厚与乐观化解眼前琐困。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 2,
+    "judgment_summary_en": "Comfortable earnings and cheerful gifts sustain the household; money flows nicely though joviality invites generous spending.",
+    "judgment_summary_zh": "财禄宽舒、偶得喜馈，家用丰足，唯性喜乐施须稍节排场。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 3,
+    "judgment_summary_en": "Glad tidings by courier, affectionate siblings, and enjoyable short excursions in pleasant company.",
+    "judgment_summary_zh": "驿信频传喜讯，手足和睦相亲，短途出行一路欢愉顺意。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 4,
+    "judgment_summary_en": "Warm domestic harmony, thriving gardens, and a happy close to the enterprise; elders bless the home.",
+    "judgment_summary_zh": "家宅和乐融融、园圃兴旺，长辈康泰且全盘终局喜气洋洋。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 5,
+    "judgment_summary_en": "Unmistakable omen of mirth, festive banquets, healthy joyful children, and reciprocated affection.",
+    "judgment_summary_zh": "喜乐欢宴、良缘相投与子嗣康乐之纯吉象，诸般情趣皆称心。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H5 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 6,
+    "judgment_summary_en": "Convalescence speeds up and spirits rebound quickly; willing servants keep domestic tasks running smoothly.",
+    "judgment_summary_zh": "病体渐愈、元气迅速回升，仆从心情舒畅而家务井井有条。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 7,
+    "judgment_summary_en": "A cheerful, kindhearted spouse and cordial allies; legal quarrels soften into courteous reconciliation.",
+    "judgment_summary_zh": "配偶温厚喜悦、同盟融洽，讼争亦易转为礼让和解。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 8,
+    "judgment_summary_en": "Relief from dread and pleasant settlements of shared finances; legacies arrive peacefully without bitter feuds.",
+    "judgment_summary_zh": "心中隐忧冰释，遗产与共有财务平和交割，无争产之烦。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 9,
+    "judgment_summary_en": "Uplifting pilgrimages, hospitable foreign hosts, and inspiring philosophical or religious studies.",
+    "judgment_summary_zh": "远游朝圣一路受礼遇，异邦见闻令人欣喜，哲理经学颇有悟境。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 10,
+    "judgment_summary_en": "Public applause, gracious rulers, and honorable advancement; leadership succeeds through benevolence rather than harshness.",
+    "judgment_summary_zh": "仕途得上峰嘉许与众望拥戴，以宽仁治事则名位日显。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 11,
+    "judgment_summary_en": "Festive camaraderie, faithful friends, and cheerful realization of heartfelt wishes through goodwill.",
+    "judgment_summary_zh": "挚友欢聚相助，借善缘好意使心头所愿欣然达成。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H11 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:laetitia",
+    "house_number": 12,
+    "judgment_summary_en": "Hidden sorrows lighten and secret ill-wishers lose their venom; quiet solace heals past grievances.",
+    "judgment_summary_zh": "暗中忧烦渐散，小人恶意难逞，静处反得宽慰释怀。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Laetitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 1,
+    "judgment_summary_en": "Heavy-hearted mood, solitary introspection, and somber bearing; guard against despair while honoring sober realism.",
+    "judgment_summary_zh": "问卜者心绪沉郁、寡言独思，须防过度悲观，但胜在务实沉稳。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 2,
+    "judgment_summary_en": "Lean margins, reluctant payers, and anxious hoarding; strict austerity avoids outright ruin.",
+    "judgment_summary_zh": "财路紧涩、欠款难催，守财心切而少生气，唯有节俭可免亏空。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 3,
+    "judgment_summary_en": "Sobering letters, gloomy neighborhood news, and strained silence among brothers; defer nonessential short trips.",
+    "judgment_summary_zh": "书信多传烦忧，邻里气氛沉闷，手足疏离，非必要短途宜暂缓。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 4,
+    "judgment_summary_en": "Paradoxical earthy strength: Cattan praises Tristitia for deep foundations, mining, agriculture, and buried treasure, though elders grieve.",
+    "judgment_summary_zh": "土象沉降反利深基建屋、采矿耕作与地藏之物，唯家中长辈多愁绪。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 5,
+    "judgment_summary_en": "Dampened celebrations, unrequited longing, and anxious worry over children; artistic work turns elegiac.",
+    "judgment_summary_zh": "宴游兴致索然，情路多生怅惘，操心子息安危，文艺偏于苍凉。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 6,
+    "judgment_summary_en": "Cold, melancholic infirmities, lingering fatigue, or sullen servants; warmth, rest, and steady care are needed.",
+    "judgment_summary_zh": "寒郁沉疴绵缠难速清，仆从亦多怨怼怠工，宜温补静养。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 7,
+    "judgment_summary_en": "Coldness in marriage, harsh opponents, and protracted litigation; compromise requires patient humility.",
+    "judgment_summary_zh": "婚侣情意渐冷，对手严苛难缠，官司旷日持久，唯谦忍可求转机。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 8,
+    "judgment_summary_en": "Classical domain of mourning, funeral duties, and somber estate settlements; yet hidden inheritances from elders may endure.",
+    "judgment_summary_zh": "哀悼丧仪与沉重遗产交割之象，然长辈遗留之不动产尚可保全。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H8 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 9,
+    "judgment_summary_en": "Hardship on distant roads and bleak weather at sea; austere theology or antiquarian research fares better than travel.",
+    "judgment_summary_zh": "远途风霜劳顿、海程晦暗，不利观光，反宜专研古籍与幽深义理。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 10,
+    "judgment_summary_en": "Burdened authority, public criticism, and delayed recognition; hold duty quietly until the heavy cycle passes.",
+    "judgment_summary_zh": "职权承压、外议苛责且赏拔迟来，唯默默履职以待寒潮过境。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 11,
+    "judgment_summary_en": "Disappointed expectations from fair-weather allies; lean on one sober elder rather than broad crowds.",
+    "judgment_summary_zh": "所托泛交多令希望落空，不如倚重一二沉稳旧友商议对策。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:tristitia",
+    "house_number": 12,
+    "judgment_summary_en": "Deep private grief, covert hostility, and oppressive confinement; watch closely against self-undoing and isolation.",
+    "judgment_summary_zh": "暗室独悲、宿怨深伏，防自困心牢与小人暗算，宜早寻明助。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H12 (Tristitia)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 1,
+    "judgment_summary_en": "Gracious, peace-loving querent with refined tastes; wins hearts through courtesy rather than blunt force.",
+    "judgment_summary_zh": "问卜者温文尔雅、崇尚和美，行事以柔克刚，易得旁人好感。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 2,
+    "judgment_summary_en": "Income through art, fine fabrics, music, or hospitality; money arrives smoothly though spent readily on adornment.",
+    "judgment_summary_zh": "财源多涉艺文、丝帛、乐舞与款待之业，进项平顺亦好修饰开销。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 3,
+    "judgment_summary_en": "Affectionate sisters, polite neighbors, and charming letters; local outings are pleasant and cultured.",
+    "judgment_summary_zh": "姊妹情深、邻里温睦，书信辞藻优美，近郊雅集令人心旷神怡。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 4,
+    "judgment_summary_en": "A tasteful, tranquil dwelling adorned with gardens and music; peaceful settlement of family property.",
+    "judgment_summary_zh": "居室雅致宁静、花木怡人，家产事务得以和平圆融处理。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 5,
+    "judgment_summary_en": "Sweet romance, artistic inspiration, and graceful daughters; courtships blossom in music and refined leisure.",
+    "judgment_summary_zh": "情意缠绵雅致，文艺灵感泉涌，子息秀美，欢聚多伴丝竹之乐。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H5 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 6,
+    "judgment_summary_en": "Mild imbalance from rich diet or overindulgence; gentle remedies restore health, and domestic staff stay courteous.",
+    "judgment_summary_zh": "小疾多起于甘肥失节或劳逸失调，温润调理即安，仆役恭顺。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 7,
+    "judgment_summary_en": "Harmonious marriage, charming partner, and gracious treaties; in war or harsh lawsuits, softness lacks ruthless punch.",
+    "judgment_summary_zh": "佳偶天成、签约和气，然若遇铁血争战或严酷讼事则嫌柔弱少威。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 8,
+    "judgment_summary_en": "Favorable dowry arrangements and courteous handling of joint estates; avoids bitter quarrels over inheritance.",
+    "judgment_summary_zh": "嫁妆礼金丰美妥帖，共有家产得以礼让分割，免于对簿公堂。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 9,
+    "judgment_summary_en": "Delightful cultural journeys, diplomatic missions, and aesthetic or musical scholarship thrive abroad.",
+    "judgment_summary_zh": "异邦艺文游历与礼宾差遣大顺，域外音乐美学研习颇见收获。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 10,
+    "judgment_summary_en": "Favor among noblewomen, courts, and patrons of the arts; reputation shines for diplomacy rather than martial rigor.",
+    "judgment_summary_zh": "在宫廷雅士与女贵人圈中声望甚佳，靠礼仪辞令而非武力立功。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 11,
+    "judgment_summary_en": "Devoted female friends and cultured patrons lend gentle, effective support to cherished ambitions.",
+    "judgment_summary_zh": "得贤淑挚友与风雅贵人温柔相助，心中雅愿顺势而就。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puella",
+    "house_number": 12,
+    "judgment_summary_en": "Secret jealousies or romantic gossip lurk quietly, yet soft diplomacy disarms covert rivals without open scandal.",
+    "judgment_summary_zh": "暗处偶有妒意蜚语或私情风波，以柔婉手段化解则不致酿成大祸。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Puella)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 1,
+    "judgment_summary_en": "Bold, hot-blooded, and impatient querent; excels in courageous initiatives, yet rash anger invites avoidable bruises.",
+    "judgment_summary_zh": "问卜者血气方刚、果敢急进，利冲锋破局，唯戒暴躁招损。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 2,
+    "judgment_summary_en": "Money is won through daring enterprise, ironworks, or military pay, yet impulsive spending depletes reserves fast.",
+    "judgment_summary_zh": "财利得自冒险开拓、金铁工坊或军功赏赐，然出手冲动亦难久存。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 3,
+    "judgment_summary_en": "Heated arguments with brothers or neighbors and abrupt messages; travel briskly while watching for road quarrels.",
+    "judgment_summary_zh": "与手足邻里易起口角，来信措辞激烈，短途疾行须防路途争执。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 4,
+    "judgment_summary_en": "Disputes over boundaries, paternal authority, or fire hazards in the house; secure locks and temper domestic clashes.",
+    "judgment_summary_zh": "田界家产易生争执，宅中须防火烛躁气，宜缓和父子家室冲突。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 5,
+    "judgment_summary_en": "Passionate, impulsive love affairs and spirited sons; athletic contests flourish, though reckless wagers backfire.",
+    "judgment_summary_zh": "恋情炽烈急骤、子息刚健好动，竞技比武占优，唯赌博冒进易亏。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 6,
+    "judgment_summary_en": "Acute fevers, minor cuts, or inflammatory flare-ups strike suddenly; unruly servants require firm, fair command.",
+    "judgment_summary_zh": "须防急性热病、刀伤磕碰或燥火骤发，雇仆桀骜难驯须严明驾驭。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 7,
+    "judgment_summary_en": "Classic sign of open combat, vigorous rivalry, and fiery romance; victorious in battle, quarrelsome in quiet marriage.",
+    "judgment_summary_zh": "疆场争锋与硬碰对决得势，然于寻常婚姻合伙则嫌火气过盛多争吵。",
+    "dignity_polarity": "mixed",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H7 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 8,
+    "judgment_summary_en": "Sharp quarrels over inheritances or sudden debt demands; guard against hasty risks with weapons or horses.",
+    "judgment_summary_zh": "遗产债项易起锋芒争端，出行操持器物或骑乘须防突发意外。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 9,
+    "judgment_summary_en": "Daring expeditions and militant debates; long journeys face skirmishes or hasty detours unless disciplined.",
+    "judgment_summary_zh": "远征探险胆气十足，论辩锋利，然长途易遇摩擦改道，须严守纪律。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 10,
+    "judgment_summary_en": "Advancement in military command, surgery, engineering, or competitive trade; bold action wins rapid respect.",
+    "judgment_summary_zh": "武职统御、外科工艺与激烈商战易立奇功，果断出击可速得威名。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H10 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 11,
+    "judgment_summary_en": "Loyal comrades-in-arms rally swiftly in a crisis, though hot tempers can spark brief fallouts among allies.",
+    "judgment_summary_zh": "患难之际得血性盟友仗义拔刀，唯平日相处须防意气之争。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:puer",
+    "house_number": 12,
+    "judgment_summary_en": "Aggressive secret foes, ambush risks, or self-inflicted trouble through recklessness; stay alert and avoid provocation.",
+    "judgment_summary_zh": "暗敌凶悍须防突袭设伏，更戒因鲁莽挑衅而自陷险境。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Puer)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 1,
+    "judgment_summary_en": "Clear-headed, prudent, and peaceable querent; quiet wisdom and fair judgment earn lasting trust.",
+    "judgment_summary_zh": "问卜者头脑清明、处事沉静公允，凭学识与德望赢得久信。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 2,
+    "judgment_summary_en": "Steady, honest livelihood through teaching, writing, medicine, or clean commerce; modest yet utterly dependable.",
+    "judgment_summary_zh": "财帛清白稳健，得自授业著述、医药或诚信商贾，虽不暴富而长久可靠。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 3,
+    "judgment_summary_en": "Lucid correspondence, truthful news, and calm counsel among siblings; short trips for study or mediation succeed.",
+    "judgment_summary_zh": "书信明晰、消息真实，手足商议心平气和，短途求学调解皆成。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 4,
+    "judgment_summary_en": "A clean, orderly home and clear legal title; hidden matters come to light peacefully at the conclusion.",
+    "judgment_summary_zh": "家宅洁净安宁、产权明晰无瑕，隐情终局水落石出且平和收场。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 5,
+    "judgment_summary_en": "Chaste, sincere affection and studious, well-mannered children; intellectual pastimes outshine rowdy revelry.",
+    "judgment_summary_zh": "情意纯洁真挚，子息温雅聪颖，雅集清谈胜过喧闹狂欢。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 6,
+    "judgment_summary_en": "Clear diagnosis and gentle, effective healing; honest servants maintain cleanliness and order.",
+    "judgment_summary_zh": "病源明晰易辨、调治平顺见效，仆役忠实勤谨且家室整洁。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 7,
+    "judgment_summary_en": "A wise, faithful spouse and transparent contracts; disputes resolve through impartial arbitration and truth.",
+    "judgment_summary_zh": "配偶明理忠贞、契约清朗无欺，争端经公正仲裁而冰释。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 8,
+    "judgment_summary_en": "Orderly wills, honest executors, and serene settlement of estates; fear gives way to philosophical calm.",
+    "judgment_summary_zh": "遗嘱分明、受托人公正不私，遗产债项清爽结案，心境恬然。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 9,
+    "judgment_summary_en": "Supreme house for scholarship, sacred philosophy, true dreams, and peaceful voyages in search of knowledge.",
+    "judgment_summary_zh": "游学问道、圣哲义理与清明梦兆之至佳宫位，远航求知一路安泰。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H9 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 10,
+    "judgment_summary_en": "Reputation for integrity, judicial wisdom, or learned counsel; rulers trust the querent with delicate affairs.",
+    "judgment_summary_zh": "以清廉明断与博学见重于朝野，主政者愿托以机要清职。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 11,
+    "judgment_summary_en": "Virtuous, learned friends offer sober counsel and quiet backing; honorable aspirations ripen smoothly.",
+    "judgment_summary_zh": "得端方博学之益友指点扶持，正大愿景水到渠成。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:albus",
+    "house_number": 12,
+    "judgment_summary_en": "Quiet vigilance uncovers covert intrigues before they bite; solitude becomes a sanctuary for reflection rather than woe.",
+    "judgment_summary_zh": "冷静洞察使暗中诡计无所遁形，独处反成澄思静修之福地。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Albus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 1,
+    "judgment_summary_en": "Cattan's primary red-flag warning: fierce passion, volatile temper, or deceit clouds judgment—suspend hasty verdicts.",
+    "judgment_summary_zh": "卡坦卷三首要警兆：问卜者血气炽盛或局中暗藏诡变，宜暂缓轻断。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 2,
+    "judgment_summary_en": "Hazardous speculation, contested money, or sudden loss by fire, theft, or fraud; guard strongboxes strictly.",
+    "judgment_summary_zh": "财库须防冒进亏折、火盗诈骗或账目纷争，严禁高险赌注。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 3,
+    "judgment_summary_en": "Bitter feuds with siblings, inflammatory rumors, and perilous local roads; verify every provocative rumor twice.",
+    "judgment_summary_zh": "手足邻里易爆激烈冲突，挑拨流言四起，短途行车须防横祸。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 4,
+    "judgment_summary_en": "Domestic strife, danger of fire or structural damage, and hostile endings if pride goes unchecked.",
+    "judgment_summary_zh": "家宅不宁、须防火患破损，若意气用事则全盘终局多生乖舛。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 5,
+    "judgment_summary_en": "Stormy passions, scandal in romance, and risky gambles; excess heat threatens peace at banquets.",
+    "judgment_summary_zh": "情欲炽烈易惹绯闻风波，赌局高险必损，宴饮间须防醉怒失仪。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 6,
+    "judgment_summary_en": "Violent fevers, bloodletting, or surgical intervention—paradoxically favorable only for surgeons and bleeders, harsh for patients.",
+    "judgment_summary_zh": "主高热血症或外科刀针之苦，唯医者放血割治反合其象，病患须急慎。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H6 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 7,
+    "judgment_summary_en": "Fierce adversaries, treacherous allies, and bitter lawsuits; in martial siege it grants ruthless ferocity, never peace.",
+    "judgment_summary_zh": "强敌凶狡、合伙易生背叛，讼事撕扯惨烈，唯攻城死战可借其煞气。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 8,
+    "judgment_summary_en": "Violent disputes over estates, sudden liability shocks, and sharp danger in reckless deeds; avoid debt traps.",
+    "judgment_summary_zh": "遗产债项引发剧烈撕扯，须防突发财务震荡与鲁莽致险。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 9,
+    "judgment_summary_en": "Stormy voyages, sectarian fanaticism, and troubled nightmares; postpone long departures until skies clear.",
+    "judgment_summary_zh": "远航风涛险恶，学理易陷偏执争端，梦多惊悸，宜暂缓长途启程。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 10,
+    "judgment_summary_en": "Scandal, tyrannical superiors, or perilous rivalry for office; advancement won by force invites swift backlash.",
+    "judgment_summary_zh": "仕途多遇严酷上峰或恶性倾轧，强夺权位反易招致猛烈反噬。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 11,
+    "judgment_summary_en": "Treacherous flatterers and hot-headed factions sabotage plans from within; trust deeds, never fiery promises.",
+    "judgment_summary_zh": "虚伪朋党与躁进同伙易从内部坏事，当察其行而勿轻信狂言。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:rubeus",
+    "house_number": 12,
+    "judgment_summary_en": "Malicious covert enemies, venomous plots, and grave risk of betrayal; double security and keep counsel strictly silent.",
+    "judgment_summary_zh": "暗处劲敌怀恨设毒计，背叛风险极高，务须严守机密并加倍防卫。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H12 (Rubeus)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 1,
+    "judgment_summary_en": "Auspicious threshold of fresh beginnings; the querent steps upward into new dignity and expanding horizons.",
+    "judgment_summary_zh": "万象更新之吉门，问卜者步入上升新局，气运与声望同步舒展。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 2,
+    "judgment_summary_en": "New streams of income open cleanly; capital entering now compounds well when stewarded with discipline.",
+    "judgment_summary_zh": "新财源顺势开启，此时入局之资财若善加打理则日后增值可观。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 3,
+    "judgment_summary_en": "Fresh correspondence, helpful introductions among neighbors, and promising beginnings to short local ventures.",
+    "judgment_summary_zh": "新讯传来良机，邻里手足牵线引路，短途往来与初创小事皆顺。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 4,
+    "judgment_summary_en": "Laying cornerstones, purchasing land, and opening new family chapters thrive under benefic entry.",
+    "judgment_summary_zh": "动土奠基、新购田宅与开立家业皆得吉气入户，根基日益丰厚。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H4 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 5,
+    "judgment_summary_en": "Promising birth, budding romance, and fresh creative commissions; new delights arrive cleanly.",
+    "judgment_summary_zh": "喜迎添丁、良缘初萌与艺文新约皆大吉，生活渐添清雅乐趣。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 6,
+    "judgment_summary_en": "Caution in illness: an entering figure can signify a rising complaint if ignored, though hiring capable staff succeeds.",
+    "judgment_summary_zh": "问病须防初起之恙渐长，宜早治勿拖；招募贤仆与扩充帮手则吉。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H6 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 7,
+    "judgment_summary_en": "A fortunate new marriage or strategic alliance begins with mutual goodwill; legal petitions open on strong footing.",
+    "judgment_summary_zh": "新婚缔盟与战略合作开局甚佳，公堂呈诉亦得先声之利。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 8,
+    "judgment_summary_en": "Unexpected windfalls from estates, dowries, or new financial backers enter the querent's ledger.",
+    "judgment_summary_zh": "遗产、嫁妆或外部金主的新资金顺势注入，财务后盾增强。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 9,
+    "judgment_summary_en": "Exalted omen for higher learning, spiritual initiation, and ambitious foreign enterprises.",
+    "judgment_summary_zh": "高等深造、灵性启迪与远大涉外事业之佳兆，格局豁然开朗。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 10,
+    "judgment_summary_en": "Rising star in public life: new appointments, lofty patronage, and honorable ascent into wider authority.",
+    "judgment_summary_zh": "仕途新星初升，新职任命与高层赏拔齐至，权责步步高升。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H10 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 11,
+    "judgment_summary_en": "Valuable new patrons join the querent's circle, opening doors that once seemed firmly shut.",
+    "judgment_summary_zh": "新结识之贵人盟友敞开要道，昔日难企之愿渐现通途。",
+    "dignity_polarity": "favorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:caput_draconis",
+    "house_number": 12,
+    "judgment_summary_en": "Guard the gate: new hidden obligations or quiet rivals may slip in unnoticed if boundaries remain lax.",
+    "judgment_summary_zh": "须守门户：防新添隐秘负担或暗敌趁虚潜入，宜早立界限。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H12 (Caput Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 1,
+    "judgment_summary_en": "Cattan's second classic suspension warning: the querent stands at a bitter exit or flawed premise—recheck intent before acting.",
+    "judgment_summary_zh": "卡坦卷三第二警兆：问卜者正处退场关口或立意有偏，宜先审初衷再动。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H1 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 2,
+    "judgment_summary_en": "Sharp drain on reserves, deceptive deals, and vanishing assets; liquidate weak positions and avoid new loans.",
+    "judgment_summary_zh": "财帛骤泄、谨防欺诈虚局，宜果断清理劣质资产且勿轻易借贷。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H2 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 3,
+    "judgment_summary_en": "Broken communication, slanderous letters, and parting ways with neighbors or siblings; cut ties with toxic chatter.",
+    "judgment_summary_zh": "音讯中断、书信含谤，与邻里手足渐行渐远，宜远离是非口舌。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H3 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 4,
+    "judgment_summary_en": "Abrupt departure from an old residence or closure of a troubled chapter; good only for ending what has decayed.",
+    "judgment_summary_zh": "迁离旧宅或彻底斩断积弊旧局，唯利结束腐朽事务而不利新置基业。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H4 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 5,
+    "judgment_summary_en": "Soured amusements, deceitful flings, and wasted wagers; step back from hollow pleasures before regret deepens.",
+    "judgment_summary_zh": "欢场生厌、露水情缘多欺瞒，投机必亏，宜早抽身免留后患。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H5 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 6,
+    "judgment_summary_en": "Exiting figure drives chronic ailments out through purgation, yet warns of dishonest servants departing with goods.",
+    "judgment_summary_zh": "排出之象反利痼疾随排毒去体，然须严防不忠仆役携物潜逃。",
+    "dignity_polarity": "mixed",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H6 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 7,
+    "judgment_summary_en": "Dissolution of partnerships, divorce, and elusive thieves; clean separation beats prolonging a poisoned bond.",
+    "judgment_summary_zh": "合伙拆伙、婚盟瓦解且窃贼远遁，与其勉强纠缠不如干脆切割。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H7 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 8,
+    "judgment_summary_en": "Disputed legacies vanish in legal fees; yet final closure of old debts frees the querent from lingering ghosts.",
+    "judgment_summary_zh": "争议遗产恐耗于讼费，然借此彻底结清旧账亦得一身轻。",
+    "dignity_polarity": "mixed",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H8 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 9,
+    "judgment_summary_en": "Disillusionment with false teachers and troubled foreign routes; question dogma rather than trusting blindly.",
+    "judgment_summary_zh": "远途多乖违且须防伪师误导，宜独立审辨而勿盲从旧说。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H9 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 10,
+    "judgment_summary_en": "Fall from grace, demotion, or abrupt exit from an untenable office; safeguard integrity while stepping down cleanly.",
+    "judgment_summary_zh": "职权失势、去职退场之象，与其恋栈受辱，不如保全名节体面抽身。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H10 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 11,
+    "judgment_summary_en": "False friends reveal their self-interest and scatter; losing hollow allies clears room for truer company later.",
+    "judgment_summary_zh": "虚情假意之徒原形毕露而散去，早清损友反为日后良缘腾地。",
+    "dignity_polarity": "unfavorable",
+    "witness_id": "cattan_1591_geomancie",
+    "locator": "Cattan 1591, Book III, H11 (Cauda Draconis)"
+  },
+  {
+    "figure_id": "geomancy:cauda_draconis",
+    "house_number": 12,
+    "judgment_summary_en": "Traditional paradox: an exiting malefic in the house of captivity signals escape from prison and departure of secret foes.",
+    "judgment_summary_zh": "经典反吉之象：出离之卦落囚厄宫，主脱出樊笼、暗敌与宿怨一并退散。",
+    "dignity_polarity": "favorable",
+    "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+    "locator": "Gerard 1655, Astronomical Geomancy, H12 (Cauda Draconis)"
+  }
+]

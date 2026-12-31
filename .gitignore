@@ -25,10 +25,21 @@ dist/*.tar.xz
 dist/*.zip
 dist/*.sqlite.xz
 release_artifacts/
+*.whl
+*.bsp
+*.stl
+*.kicad_pcb
+*.gbr
+*.drl
+*.gcode
+*.nc
+*.hpgl
+*.dxf
 
 # Large upstream corpus mirrors (re-fetched deterministically via --fetch-upstream)
 traditions/solomon_clavicula_1889/hebrew_verses_wlc.jsonl
 traditions/old_norse_runic/zoega_lexicon.jsonl
+traditions/renaissance_alchemy/alchemy_lexicon_entries.jsonl
 
 # Upstream download cache (preserve ONLY the 6 lightweight SHA-256 manifests)
 upstream_cache/*
@@ -38,3 +49,4 @@ upstream_cache/primary_editions/*
 !upstream_cache/primary_editions/*/
 upstream_cache/primary_editions/*/*
 !upstream_cache/primary_editions/*/manifest_sha256.json
+traditions/pgm_ancient_papyri/pgm_papyri_texts.jsonl

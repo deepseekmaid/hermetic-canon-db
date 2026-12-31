@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/alchemy_lexicon_entry.schema.json",
+  "title": "AlchemyLexiconEntry",
+  "type": "object",
+  "required": [
+    "entry_id",
+    "tradition_id",
+    "headword",
+    "headword_lower",
+    "language",
+    "definition",
+    "locator",
+    "witness_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "entry_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "tradition_id": {
+      "type": "string",
+      "const": "renaissance_alchemy"
+    },
+    "headword": {
+      "type": "string",
+      "minLength": 1
+    },
+    "headword_lower": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pos_or_type": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "witness_id": {
+      "type": "string",
+      "enum": [
+        "ruland_1612_lexicon_alchemiae",
+        "sommerhoff_1701_lexicon_chymicum"
+      ]
+    }
+  }
+}

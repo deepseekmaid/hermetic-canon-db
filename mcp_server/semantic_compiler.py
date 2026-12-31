@@ -1,4 +1,4 @@
-"""跨五大体系原典语义编译器（v4.0.3 / 1.0.3）：只读 SQLite 单体系隔离、Picatrix 禁忌一票否决、阿格里帕善/驱役分列与可调用笔序 IR 推荐。"""
+"""跨九大体系原典语义编译器（v6.0.0 / 3.0.0）：只读 SQLite 单体系隔离、Picatrix 禁忌一票否决、阿格里帕善/驱役分列、卡巴拉/土占术/文艺复兴炼金术/希腊魔法纸莎草 PGM 支持与可调用笔序 IR 推荐。"""
 from __future__ import annotations
 
 import argparse
@@ -25,6 +25,10 @@ VALID_TRADITIONS = (
     "picatrix_latin_ms",
     "dee_enochian_1580s",
     "old_norse_runic",
+    "kabbalah_sefer_yetzirah",
+    "medieval_geomancy",
+    "renaissance_alchemy",
+    "pgm_ancient_papyri",
 )
 VALID_PLANETS = ("saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon")
 VALID_ROLE_PREFS = ("auto", "intelligence", "spirit")
@@ -100,7 +104,7 @@ def compile_canonical_semantic_plan(
     utc_iso: str | None = None,
     forbid_malefic_houses: bool = False,
 ) -> dict[str, Any]:
-    """跨五大体系编译单体系隔离的原典语义方案（绝不跨体系混搭、绝不编造现代伪语义）。"""
+    """跨九大体系编译单体系隔离的原典语义方案（绝不跨体系混搭、绝不编造现代伪语义）。"""
     if not isinstance(intent_keywords, list) or not intent_keywords or not all(isinstance(k, str) and k.strip() for k in intent_keywords):
         raise ValueError("intent_keywords 必须为非空字符串列表")
     if preferred_tradition != "auto" and preferred_tradition not in VALID_TRADITIONS:
@@ -531,6 +535,7 @@ def compile_canonical_semantic_plan(
                 "certification_tier": certifications.get("old_norse_runic", {}).get("certification_tier"),
                 "verified_zoega_lemmas": verified_top,
                 "younger_long_branch_preview": rune_text,
+                "medieval_futhork_preview": " ".join(transliterate_old_norse(x["lemma"], "medieval_futhork")[0] for x in verified_top),
                 "havamal_144_carving_stages": ["ráða", "rísta", "fá", "freista"],
                 "historical_rune_poems_and_inscriptions": runic_ctx,
                 "honesty_guard": "严格限定 Hávamál 144 前四刻符动词（ráða/rísta/fá/freista），不混入祭祀动词，不引入现代逆位卢恩伪语义。",
@@ -547,6 +552,251 @@ def compile_canonical_semantic_plan(
                     },
                     "render_tool": "render_ritual_ductus_svg",
                 })
+
+        # ------------------------------------------------------------------
+        # 6. Classical Kabbalah (Sefer Yetzirah, 22 Letters, 72 Shem, 231 Gates)
+        # ------------------------------------------------------------------
+        if "kabbalah_sefer_yetzirah" in want_traditions:
+            sy_hits = []
+            fts_q = _sanitize_fts5_term(" ".join(norm_keywords + intent_keywords))
+            if fts_q:
+                try:
+                    sy_hits = [
+                        {"verse_id": r[0], "topic_tag": r[1], "english_westcott_1887": r[2], "witness_id": r[3], "locator": r[4]}
+                        for r in conn.execute(
+                            "SELECT v.verse_id, v.topic_tag, v.english_westcott_1887, v.witness_id, v.locator "
+                            "FROM kabbalah_sy_fts f JOIN kabbalah_sefer_yetzirah_verses v ON f.verse_id = v.verse_id "
+                            "WHERE kabbalah_sy_fts MATCH ? LIMIT 4",
+                            (fts_q,),
+                        ).fetchall()
+                    ]
+                except sqlite3.OperationalError:
+                    sy_hits = []
+            if not sy_hits:
+                sy_hits = [
+                    {"verse_id": r[0], "topic_tag": r[1], "english_westcott_1887": r[2], "witness_id": r[3], "locator": r[4]}
+                    for r in conn.execute(
+                        "SELECT verse_id, topic_tag, english_westcott_1887, witness_id, locator "
+                        "FROM kabbalah_sefer_yetzirah_verses WHERE verse_id IN ('SY.1.1', 'SY.2.4', 'SY.4.4') ORDER BY verse_id"
+                    ).fetchall()
+                ]
+            planet_cap = inferred_planet.capitalize()
+            matched_letters = []
+            for r in conn.execute(
+                "SELECT letter_index, hebrew_letter, letter_name, letter_class, gra_recension_json, short_recension_json, recension_divergence_note "
+                "FROM kabbalah_letter_correspondences ORDER BY letter_index"
+            ).fetchall():
+                if planet_cap.lower() in (r[4] or "").lower() or planet_cap.lower() in (r[5] or "").lower():
+                    matched_letters.append({
+                        "letter_index": r[0],
+                        "hebrew_letter": r[1],
+                        "letter_name": r[2],
+                        "letter_class": r[3],
+                        "gra_recension": json.loads(r[4]),
+                        "short_recension": json.loads(r[5]),
+                        "recension_divergence_note": r[6],
+                    })
+            shem_count = conn.execute("SELECT COUNT(*) FROM kabbalah_shem_72_names").fetchone()[0]
+            tradition_plans["kabbalah_sefer_yetzirah"] = {
+                "tradition_id": "kabbalah_sefer_yetzirah",
+                "certification_tier": certifications.get("kabbalah_sefer_yetzirah", {}).get("certification_tier"),
+                "target_planet": inferred_planet,
+                "matched_sefer_yetzirah_verses": sy_hits,
+                "planetary_double_letters": matched_letters[:4],
+                "shem_72_available_count": shem_count,
+                "gates_231_total": 231,
+                "tradition_isolation_note": "仅采纳公有领域希伯来《形成之书》/ Westcott 1887 译本与 WLC 出埃及记 14:19-21 三字母原典神名；与拉结之书 1701 五字母天使名严格区分。",
+            }
+            recommended_stroke_ir_calls.append({
+                "tradition": "kabbalah_sefer_yetzirah",
+                "tool": "compile_ritual_stroke_program",
+                "arguments": {"tradition": "kabbalah_sefer_yetzirah", "entity_id": "kabbalah:231_gates_k22"},
+                "render_tool": "render_ritual_ductus_svg",
+            })
+
+        # ------------------------------------------------------------------
+        # 7. Medieval & Renaissance Geomancy (16 Figures, Shield & House Charts)
+        # ------------------------------------------------------------------
+        if "medieval_geomancy" in want_traditions:
+            planet_cap = inferred_planet.capitalize()
+            g_rows = conn.execute(
+                "SELECT figure_id, latin_name, english_name, chinese_name, bit_code, can_be_judge, element, planet, auspiciousness, witness_id, locator "
+                "FROM geomancy_figures_16 WHERE LOWER(planet) = ? ORDER BY figure_id",
+                (inferred_planet,),
+            ).fetchall()
+            if not g_rows:
+                g_rows = conn.execute(
+                    "SELECT figure_id, latin_name, english_name, chinese_name, bit_code, can_be_judge, element, planet, auspiciousness, witness_id, locator "
+                    "FROM geomancy_figures_16 WHERE auspiciousness = 'good' ORDER BY figure_id LIMIT 3"
+                ).fetchall()
+            matched_figs = [
+                {
+                    "figure_id": r[0], "latin_name": r[1], "english_name": r[2], "chinese_name": r[3],
+                    "bit_code": r[4], "can_be_judge": bool(r[5]), "element": r[6], "planet": r[7],
+                    "auspiciousness": r[8], "witness_id": r[9], "locator": r[10],
+                }
+                for r in g_rows
+            ]
+            tradition_plans["medieval_geomancy"] = {
+                "tradition_id": "medieval_geomancy",
+                "certification_tier": certifications.get("medieval_geomancy", {}).get("certification_tier"),
+                "target_planet": inferred_planet,
+                "planetary_geomantic_figures": matched_figs,
+                "recommended_casting_tool": "cast_geomancy_chart",
+                "tradition_isolation_note": "基于 Pseudo-Agrippa (1655, 伪托史实显式标注，区别于 1533 真本) 与 Christopher Cattan (1591)；支持 F_2^4 盾形图与双宫位映射。",
+            }
+            recommended_stroke_ir_calls.append({
+                "tradition": "medieval_geomancy",
+                "tool": "compile_ritual_stroke_program",
+                "arguments": {"tradition": "medieval_geomancy", "entity_id": "geomancy:shield_chart"},
+                "render_tool": "render_ritual_ductus_svg",
+            })
+
+        # ------------------------------------------------------------------
+        # 8. Renaissance Alchemy (Ruland 1612 / Sommerhoff 1701 / 123 Symbols / 12 Operations)
+        # ------------------------------------------------------------------
+        if "renaissance_alchemy" in want_traditions:
+            metal_rows = conn.execute(
+                "SELECT symbol_id, codepoint, char, english_name, latin_name, category, agrippa_planet, witness_id "
+                "FROM alchemy_symbols_123 WHERE agrippa_planet = ? ORDER BY codepoint",
+                (inferred_planet,),
+            ).fetchall()
+            tria_rows = conn.execute(
+                "SELECT symbol_id, codepoint, char, english_name, latin_name, category, agrippa_planet, witness_id "
+                "FROM alchemy_symbols_123 WHERE codepoint IN ('U+1F70D', 'U+263F', 'U+1F714') ORDER BY codepoint"
+            ).fetchall()
+            op_rows = conn.execute(
+                "SELECT operation_id, gate_order, english_name, chinese_name, latin_name, witness_id "
+                "FROM alchemy_operations_12 ORDER BY gate_order LIMIT 4"
+            ).fetchall()
+            lex_hits: list[dict[str, Any]] = []
+            fts_q = _sanitize_fts5_term(" ".join(norm_keywords + intent_keywords))
+            if fts_q:
+                try:
+                    for r in conn.execute(
+                        "SELECT e.entry_id, e.headword, e.language, e.witness_id, substr(e.definition, 1, 140) "
+                        "FROM alchemy_lexicon_fts f JOIN alchemy_lexicon_entries e ON f.rowid = e.rowid "
+                        "WHERE alchemy_lexicon_fts MATCH ? LIMIT 5",
+                        (fts_q,),
+                    ).fetchall():
+                        lex_hits.append({
+                            "entry_id": r[0], "headword": r[1], "language": r[2],
+                            "witness_id": r[3], "definition_preview": r[4],
+                        })
+                except sqlite3.Error:
+                    pass
+            tradition_plans["renaissance_alchemy"] = {
+                "tradition_id": "renaissance_alchemy",
+                "certification_tier": certifications.get("renaissance_alchemy", {}).get("certification_tier"),
+                "target_planet": inferred_planet,
+                "planetary_metal_symbols": [
+                    {
+                        "symbol_id": r[0], "codepoint": r[1], "char": r[2],
+                        "name_en": r[3], "name_la": r[4], "category": r[5],
+                        "agrippa_planet": r[6], "witness_id": r[7],
+                    }
+                    for r in metal_rows
+                ],
+                "tria_prima_symbols": [
+                    {"symbol_id": r[0], "codepoint": r[1], "char": r[2], "name_en": r[3], "name_la": r[4]}
+                    for r in tria_rows
+                ],
+                "ripley_operations_preview": [
+                    {"operation_id": r[0], "gate_number": r[1], "name_en": r[2], "name_zh": r[3], "ruland_latin_headword": r[4], "witness_id": r[5]}
+                    for r in op_rows
+                ],
+                "lexicon_matches": lex_hits,
+                "recommended_query_tool": "query_alchemy_lexicon_and_symbols",
+                "tradition_isolation_note": "基于 Ruland 1612 (CC-BY-4.0) 与 Sommerhoff 1701 (CC-BY-4.0) 原典词典、123 枚古典符号（零矮行星）与 Ripley 1591 十二道工序；EMLAP 印本目录单表 CC-BY-SA-4.0 严格隔离。",
+            }
+            recommended_stroke_ir_calls.append({
+                "tradition": "renaissance_alchemy",
+                "tool": "compile_ritual_stroke_program",
+                "arguments": {"tradition": "renaissance_alchemy", "entity_id": "alchemy:seven_metals_tria_prima"},
+                "render_tool": "render_ritual_ductus_svg",
+            })
+
+        # ------------------------------------------------------------------
+        # 9. Greek & Graeco-Egyptian Magical Papyri (PGM: DCLP EpiDoc CC-BY-3.0 & Kenyon 1893 PD)
+        # ------------------------------------------------------------------
+        if "pgm_ancient_papyri" in want_traditions:
+            pgm_spells_hits: list[dict[str, Any]] = []
+            fts_q_pgm = _sanitize_fts5_term(" ".join(norm_keywords + intent_keywords))
+            if fts_q_pgm:
+                try:
+                    for r in conn.execute(
+                        "SELECT t.spell_id, t.pgm_id, t.shelfmark, t.ritual_category, t.summary_en, t.witness_id, t.locator "
+                        "FROM pgm_papyri_fts f JOIN pgm_papyri_texts t ON f.rowid = t.rowid "
+                        "WHERE pgm_papyri_fts MATCH ? LIMIT 4",
+                        (fts_q_pgm,),
+                    ).fetchall():
+                        pgm_spells_hits.append({
+                            "spell_id": r[0], "pgm_id": r[1], "shelfmark": r[2],
+                            "ritual_category": r[3], "summary_en": r[4],
+                            "witness_id": r[5], "locator": r[6],
+                        })
+                except sqlite3.Error:
+                    pass
+            if not pgm_spells_hits:
+                for r in conn.execute(
+                    "SELECT spell_id, pgm_id, shelfmark, ritual_category, summary_en, witness_id, locator "
+                    "FROM pgm_papyri_texts ORDER BY spell_id LIMIT 4"
+                ).fetchall():
+                    pgm_spells_hits.append({
+                        "spell_id": r[0], "pgm_id": r[1], "shelfmark": r[2],
+                        "ritual_category": r[3], "summary_en": r[4],
+                        "witness_id": r[5], "locator": r[6],
+                    })
+            pgm_voces_rows = conn.execute(
+                "SELECT voces_id, greek_formula, transliteration, isopsephy_value, is_palindrome, associated_planet_or_deity, witness_id "
+                "FROM pgm_voces_magicae WHERE LOWER(associated_planet_or_deity) LIKE ? ORDER BY isopsephy_value LIMIT 5",
+                (f"%{inferred_planet.lower()}%",),
+            ).fetchall()
+            if not pgm_voces_rows:
+                pgm_voces_rows = conn.execute(
+                    "SELECT voces_id, greek_formula, transliteration, isopsephy_value, is_palindrome, associated_planet_or_deity, witness_id "
+                    "FROM pgm_voces_magicae WHERE voces_id IN ('pgm:voces:abrasax', 'pgm:voces:iao', 'pgm:voces:ablanathanalba', 'pgm:voces:aeioyo_7') ORDER BY voces_id"
+                ).fetchall()
+            pgm_schem_rows = conn.execute(
+                "SELECT schema_id, schema_kind, title_en, base_formula, row_count, witness_id "
+                "FROM pgm_schemata_templates ORDER BY schema_id LIMIT 4"
+            ).fetchall()
+            pgm_char_rows = conn.execute(
+                "SELECT charakter_id, name_en, shelfmark, pgm_locator, ringlet_count, witness_id "
+                "FROM pgm_charakteres_catalog ORDER BY charakter_id LIMIT 4"
+            ).fetchall()
+            tradition_plans["pgm_ancient_papyri"] = {
+                "tradition_id": "pgm_ancient_papyri",
+                "certification_tier": certifications.get("pgm_ancient_papyri", {}).get("certification_tier"),
+                "target_planet": inferred_planet,
+                "matched_papyri_spells": pgm_spells_hits,
+                "matched_voces_magicae": [
+                    {
+                        "voces_id": r[0], "greek_formula": r[1], "transliteration": r[2],
+                        "isopsephy_value": r[3], "is_palindrome": bool(r[4]),
+                        "associated_planet_or_deity": r[5], "witness_id": r[6],
+                    }
+                    for r in pgm_voces_rows
+                ],
+                "schemata_templates_preview": [
+                    {"schema_id": r[0], "schema_kind": r[1], "title_en": r[2], "base_formula": r[3], "row_count": r[4], "witness_id": r[5]}
+                    for r in pgm_schem_rows
+                ],
+                "charakteres_preview": [
+                    {"charakter_id": r[0], "name_en": r[1], "shelfmark": r[2], "pgm_locator": r[3], "ringlet_count": r[4], "witness_id": r[5]}
+                    for r in pgm_char_rows
+                ],
+                "homeromanteion_throws_total": 216,
+                "recommended_oracle_tool": "consult_pgm_homeromanteion",
+                "recommended_query_tool": "query_pgm_papyri_and_charakteres",
+                "tradition_isolation_note": "严格采纳 DCLP EpiDoc (CC-BY-3.0) 希腊纸莎草原文与 Kenyon 1893 (PD) 大英博物馆初版目录；零 Betz 1986 受版权英译、零 NC 非商业语料。",
+            }
+            recommended_stroke_ir_calls.append({
+                "tradition": "pgm_ancient_papyri",
+                "tool": "compile_ritual_stroke_program",
+                "arguments": {"tradition": "pgm_ancient_papyri", "entity_id": "pgm:schema:pterygoma_ablanathanalba"},
+                "render_tool": "render_ritual_ductus_svg",
+            })
     finally:
         conn.close()
 
@@ -559,7 +809,7 @@ def compile_canonical_semantic_plan(
         )
 
     return {
-        "compiler_version": "v4.0.3",
+        "compiler_version": "v6.0.0",
         "inferred_planet": inferred_planet,
         "raw_intent_keywords": intent_keywords,
         "normalized_english_keywords": norm_keywords,
@@ -612,6 +862,14 @@ def run_self_test(sqlite_path: Path) -> None:
     for star in pic["behenian_stars"]:
         assert "De Quindecim Stellis" in star["tradition_note"]
 
+    # 6. Wave 5C 9-tradition coverage
+    assert plan_m["compiler_version"] == "v6.0.0"
+    assert len(plan_m["tradition_plans"]) == 9, f"Expected 9 traditions, got {list(plan_m['tradition_plans'])}"
+    assert "pgm_ancient_papyri" in plan_m["tradition_plans"]
+    assert "renaissance_alchemy" in plan_m["tradition_plans"]
+    assert "kabbalah_sefer_yetzirah" in plan_m["tradition_plans"]
+    assert "medieval_geomancy" in plan_m["tradition_plans"]
+
     print(
         f"[PASS] semantic_compiler.py self-test passed "
         f"(vetoed_mansions={sorted(vetoed_idx)}, traditions={len(plan_m['tradition_plans'])}, "
@@ -620,7 +878,7 @@ def run_self_test(sqlite_path: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Hermetic Canon Cross-Tradition Semantic Compiler (v4.0.3)")
+    parser = argparse.ArgumentParser(description="Hermetic Canon Cross-Tradition Semantic Compiler (v6.0.0)")
     parser.add_argument("--sqlite", type=Path, default=DEFAULT_SQLITE)
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--intent", nargs="+", default=None)

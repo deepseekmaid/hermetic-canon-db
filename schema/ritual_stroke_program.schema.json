@@ -194,7 +194,24 @@
         },
         "script": {
           "type": "string",
-          "minLength": 1
+          "minLength": 1,
+          "enum": [
+            "behenian_character",
+            "enochian",
+            "enochian_sigil",
+            "geometric",
+            "geometry",
+            "greek_epigraphic",
+            "hebrew",
+            "hebrew_square",
+            "hebrew_stam",
+            "latin",
+            "latin_hershey",
+            "latin_single_line",
+            "mystic_plate15",
+            "runic",
+            "sigil"
+          ]
         },
         "writing_direction": {
           "type": "string",
@@ -279,7 +296,25 @@
             "agla_crosslet",
             "geometry_stroke",
             "star_character_stroke",
-            "heptarchia_stroke"
+            "heptarchia_stroke",
+            "gate_chord",
+            "geomantic_dot",
+            "geomantic_frame",
+            "alchemical_stroke",
+            "alchemical_circle",
+            "greek_stroke",
+            "charakter_stroke",
+            "charakter_ringlet",
+            "ouroboros_stroke",
+            "stung_dot",
+            "dice_pip",
+            "dice_frame",
+            "sephirah_circle",
+            "tree_path_channel",
+            "agrippa_woodcut_seal",
+            "agrippa_spirit_character",
+            "musical_staff_line",
+            "musical_note_glyph"
           ]
         },
         "ductus_provenance": {

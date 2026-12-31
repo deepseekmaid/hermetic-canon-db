@@ -1,0 +1,22 @@
+{
+  "package": "sql.js",
+  "version": "1.13.0",
+  "license": "MIT",
+  "source_url": "https://registry.npmjs.org/sql.js/-/sql.js-1.13.0.tgz",
+  "upstream_repository": "https://github.com/sql-js/sql.js",
+  "npm_tarball_sha1": "f73cba7eaba0bc881f466c9149e00cf598fb01e0",
+  "files": {
+    "sql-wasm.js": {
+      "size_bytes": 48788,
+      "sha256": "694ca5b36aa3e6e71f417819d7df390b65343665fcfa5c69015ca33d93d291b3"
+    },
+    "sql-wasm.wasm": {
+      "size_bytes": 659806,
+      "sha256": "0734155c83e493983d1f2ff5b09a4fab6e35a32e9449c7e4e545756439f62d73"
+    },
+    "LICENSE-MIT-sqljs.txt": {
+      "size_bytes": 2199,
+      "sha256": "60a3f6e4d7b29b4321359e683b36cf198d24f58e24582070f56e6fa89d5ee2be"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": "3.7.0",
+  "resvg_py_version": "0.5.0",
+  "total_svgs": 2,
+  "files": [
+    {
+      "filename": "kabbalah_231_gates_k22.svg",
+      "svg_sha256": "e03d454d2b446c3c2eb913367a13ca75e07e76f64c859f593135e9dc1e5e843b",
+      "png_sha256": "1031f8ca06bc90ae7327cf741a53c97d89310c87295d73faf1fba369e9bd0d3a",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 18.2581,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    },
+    {
+      "filename": "kabbalah_shem_72_wheel.svg",
+      "svg_sha256": "196f9b0979b39aef739f72b113215c99fc32f24305def092c1f36a4c4e89149c",
+      "png_sha256": "dc8540ebfc9c42e94105dc519c54901be6712e8a5e38658df066fb3832179ec8",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 7.8312,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    }
+  ]
+}

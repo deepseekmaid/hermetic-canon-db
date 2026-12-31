@@ -13,17 +13,76 @@
     "old_norse_normalized",
     "english_translation",
     "carving_category",
+    "futhark_script",
+    "object_type",
+    "latitude",
+    "longitude",
     "witness_id"
   ],
   "properties": {
-    "signum": { "type": "string", "minLength": 2 },
-    "tradition_id": { "type": "string", "const": "old_norse_runic" },
-    "region": { "type": "string", "minLength": 2 },
-    "period": { "type": "string", "minLength": 1 },
-    "transliteration": { "type": "string", "minLength": 2 },
-    "old_norse_normalized": { "type": "string", "minLength": 2 },
-    "english_translation": { "type": "string", "minLength": 2 },
-    "carving_category": { "type": "string", "minLength": 2 },
-    "witness_id": { "type": "string", "const": "rundata_uppsala_odbl" }
+    "signum": {
+      "type": "string",
+      "minLength": 2
+    },
+    "tradition_id": {
+      "type": "string",
+      "const": "old_norse_runic"
+    },
+    "region": {
+      "type": "string",
+      "minLength": 2
+    },
+    "period": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transliteration": {
+      "type": "string",
+      "minLength": 2
+    },
+    "old_norse_normalized": {
+      "type": "string",
+      "minLength": 2
+    },
+    "english_translation": {
+      "type": "string",
+      "minLength": 2
+    },
+    "carving_category": {
+      "type": "string",
+      "minLength": 2
+    },
+    "futhark_script": {
+      "type": "string",
+      "enum": [
+        "elder_futhark",
+        "viking_age_younger",
+        "medieval_runic"
+      ]
+    },
+    "object_type": {
+      "type": "string",
+      "minLength": 2
+    },
+    "latitude": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -90.0,
+      "maximum": 90.0
+    },
+    "longitude": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": -180.0,
+      "maximum": 180.0
+    },
+    "witness_id": {
+      "type": "string",
+      "const": "rundata_uppsala_odbl"
+    }
   }
 }

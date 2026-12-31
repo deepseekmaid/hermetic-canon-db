@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:charakteres:pgm_i_apollo",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "charakteres_pgm_i_apollo",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM I.262-347 (P.Berol. inv. 5025 col. V, TM 88396)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 2,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "a1f58bba683f94f9419ccc6536b1ba79be120eeda18e09090c8887966cbc615a",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

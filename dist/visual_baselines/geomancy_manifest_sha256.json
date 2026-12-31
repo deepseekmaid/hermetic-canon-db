@@ -1,0 +1,33 @@
+{
+  "version": "3.7.0",
+  "resvg_py_version": "0.5.0",
+  "total_svgs": 2,
+  "files": [
+    {
+      "filename": "geomancy_figures_16_reference.svg",
+      "svg_sha256": "5a6cc8e57e03a2fdcec90cf6159d7b40f1397ec77a7f8355d7d068f540641606",
+      "png_sha256": "d95ddb37ba5c804e23db875b56745c049c7465b8a83a7349be6741acbeb7efcb",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 6.8102,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    },
+    {
+      "filename": "geomancy_shield_chart.svg",
+      "svg_sha256": "3fcb7700f490b180b71a593445c310ec18e70a7ab442e350d970384b330c699a",
+      "png_sha256": "ab265dcab2b0fb233e9523b75ecb30f0182ce1afd8922be0cb2ea4d390e3258f",
+      "width": 1000,
+      "height": 1000,
+      "ink_coverage_pct": 5.4847,
+      "border_bleed_pixels": 0,
+      "text_element_count": 0,
+      "arc_coverage_ratio": 0.0,
+      "inner_bbox_overlaps": 0,
+      "inner_ring_overflows": 0
+    }
+  ]
+}

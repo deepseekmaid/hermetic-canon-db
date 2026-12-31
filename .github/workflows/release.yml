@@ -35,6 +35,9 @@ jobs:
       - run: python scripts/build_static_inspector.py
       - run: python scripts/render_ductus_animation.py --self-test
       - run: python mcp_server/semantic_compiler.py --self-test
+      - run: python mcp_server/electional_engine.py --self-test
+      - run: python scripts/export_kicad_pcb.py --self-test
+      - run: python scripts/export_stl_3d.py --self-test
       - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/
       - name: Package source, database and inspector bundle
         shell: bash
@@ -43,7 +46,7 @@ jobs:
           TAG="$GITHUB_REF_NAME"
           mkdir /tmp/release_out
           prefix="/tmp/release_out/hermetic-canon-db-${TAG}"
-          git archive --prefix=hermetic-canon-db/ --format=tar HEAD | xz -9e > "${prefix}-source.tar.xz"
+          git archive --prefix="hermetic-canon-db-${TAG}/" --format=tar HEAD | xz -9e > "${prefix}-source.tar.xz"
           xz -9ec dist/canon.sqlite > "${prefix}-canon.sqlite.xz"
           python - "${prefix}-inspector.zip" <<'PY'
           import sys, zipfile
@@ -58,13 +61,16 @@ jobs:
 
           with zipfile.ZipFile(out_zip, "r") as zf:
               names = zf.namelist()
-              assert len(names) == 140, f"Expected 140 inspector files, got {len(names)}"
+              assert len(names) == 205, f"Expected 205 inspector files, got {len(names)}"
               assert "hermetic-canon-db-inspector/index.html" in names
               assert "hermetic-canon-db-inspector/strokes/manifest_sha256.json" in names
+              assert "hermetic-canon-db-inspector/wasm/sql-wasm.js" in names
+              assert "hermetic-canon-db-inspector/wasm/sql-wasm.wasm" in names
+              assert "hermetic-canon-db-inspector/wasm/manifest_sha256.json" in names
               json_shards = [n for n in names if n.startswith("hermetic-canon-db-inspector/strokes/") and n.endswith(".strokes.json")]
               js_shards = [n for n in names if n.startswith("hermetic-canon-db-inspector/strokes/") and n.endswith(".strokes.js")]
-              assert len(json_shards) == 69 and len(js_shards) == 69, f"Expected 69/69 shards, got {len(json_shards)}/{len(js_shards)}"
-          print(f"[PASS] Packaged {out_zip.name} ({len(names)} files, 69/69 shard pairs verified)")
+              assert len(json_shards) == 100 and len(js_shards) == 100, f"Expected 100/100 shards, got {len(json_shards)}/{len(js_shards)}"
+          print(f"[PASS] Packaged {out_zip.name} ({len(names)} files, 100/100 shard pairs + SQLite-WASM runtime verified)")
           PY
           python -m zipfile -t "${prefix}-inspector.zip"
           cd /tmp/release_out

@@ -27,7 +27,14 @@ jobs:
           python -m pip install --upgrade pip "setuptools>=77.0.3"
           python -m pip install -e ".[fabrication]"
       - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon
-      - run: python scripts/build_static_inspector.py --out-html _site/index.html
+      - run: python scripts/build_static_inspector.py --out-html _site/index.html --bundle-wasm-db
+      - name: Verify bundled SQLite-WASM database and runtime assets
+        run: |
+          test -s _site/index.html
+          test -s _site/wasm/sql-wasm.js
+          test -s _site/wasm/sql-wasm.wasm
+          test -s _site/db/canon.sqlite3
+          test -s _site/db/db_manifest.json
       - run: touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

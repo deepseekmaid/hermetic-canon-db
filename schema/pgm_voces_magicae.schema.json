@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/pgm_voces_magicae.schema.json",
+  "title": "PGMVocesMagicae",
+  "type": "array",
+  "minItems": 45,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "voces_id",
+      "tradition_id",
+      "greek_formula",
+      "transliteration",
+      "letter_count",
+      "isopsephy_value",
+      "digital_root",
+      "is_palindrome",
+      "vowel_counts",
+      "associated_planet_or_deity",
+      "function_note_en",
+      "function_note_zh",
+      "attestation_spell_id",
+      "locator",
+      "witness_id"
+    ],
+    "properties": {
+      "voces_id": {
+        "type": "string",
+        "pattern": "^pgm:voces:[a-z0-9_]+$"
+      },
+      "tradition_id": {
+        "const": "pgm_ancient_papyri"
+      },
+      "greek_formula": {
+        "type": "string",
+        "minLength": 2
+      },
+      "transliteration": {
+        "type": "string",
+        "minLength": 2
+      },
+      "letter_count": {
+        "type": "integer",
+        "minimum": 2
+      },
+      "isopsephy_value": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "digital_root": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 9
+      },
+      "is_palindrome": {
+        "type": "boolean"
+      },
+      "vowel_counts": {
+        "type": "object"
+      },
+      "associated_planet_or_deity": {
+        "type": "string",
+        "minLength": 2
+      },
+      "function_note_en": {
+        "type": "string",
+        "minLength": 20
+      },
+      "function_note_zh": {
+        "type": "string",
+        "minLength": 10
+      },
+      "attestation_spell_id": {
+        "type": "string",
+        "pattern": "^pgm:[a-z0-9_:-]+$"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 3
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "idp_dclp_pgm_epidoc",
+          "kenyon_1893_british_museum_papyri"
+        ]
+      }
+    }
+  }
+}

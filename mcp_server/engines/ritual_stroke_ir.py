@@ -299,6 +299,13 @@ def render_stroke_program_preview_svg(
         "geometry_stroke": "#2C2824",
         "star_character_stroke": "#0F4C5C",
         "heptarchia_stroke": "#582F0E",
+        "stung_dot": "#8C2D19",
+        "dice_pip": "#8C2D19",
+        "dice_frame": "#3B2F2F",
+        "greek_stroke": "#1F4E8C",
+        "charakter_stroke": "#582F0E",
+        "charakter_ringlet": "#8C2D19",
+        "ouroboros_stroke": "#1E6B43",
     }
 
     lines = [

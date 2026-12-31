@@ -13,7 +13,7 @@ body:
     attributes:
       label: Release / package version
       description: Output of `python -c "import importlib.metadata as m; print(m.version('hermetic-canon-db'))"`
-      placeholder: "1.0.3 (v4.0.3)"
+      placeholder: "3.0.0 (v6.0.0)"
     validations:
       required: true
   - type: dropdown
@@ -24,8 +24,9 @@ body:
         - MCP server tool call
         - MCP server transport / handshake
         - Deterministic build (build_all_canon.py)
+        - Classical electional / fixed-star engine
         - SVG renderer
-        - DXF / 1:1 PDF export
+        - 2D DXF/PDF, KiCad PCB/Gerber, or 3D STL fabrication export
         - Offline inspector (dist/inspector/index.html)
         - Packaging / installation
         - CI workflow
@@ -50,7 +51,7 @@ body:
     id: environment
     attributes:
       label: Environment
-      placeholder: "Windows 11 / Python 3.11 / resvg-py 0.5.0"
+      placeholder: "Windows 11 / Python 3.11 / astronomy-engine 2.1.19"
     validations:
       required: true
   - type: checkboxes
@@ -60,4 +61,3 @@ body:
       options:
         - label: I have not attached credentials, personal paths, or the 34 MB database
           required: true
-

@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/alchemy_atalanta_emblem_50.schema.json",
+  "title": "Maier1618AtalantaFugiens50EmblemsAndFugues",
+  "type": "array",
+  "minItems": 50,
+  "maxItems": 50,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "emblem_number",
+      "entity_id",
+      "tradition_id",
+      "latin_motto",
+      "german_1618_motto",
+      "english_motto",
+      "chinese_motto",
+      "latin_epigram_6lines",
+      "fugue_title_latin",
+      "fugue_spec",
+      "associated_symbols",
+      "alchemical_stage",
+      "iconography_en",
+      "iconography_zh",
+      "discourse_gist_en",
+      "discourse_gist_zh",
+      "page_1618",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "emblem_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50
+      },
+      "entity_id": {
+        "type": "string",
+        "pattern": "^alchemy:atalanta_emblem:(0[1-9]|[1-4][0-9]|50)$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "renaissance_alchemy"
+      },
+      "latin_motto": {
+        "type": "string",
+        "minLength": 10
+      },
+      "german_1618_motto": {
+        "type": "string",
+        "minLength": 8
+      },
+      "english_motto": {
+        "type": "string",
+        "minLength": 10
+      },
+      "chinese_motto": {
+        "type": "string",
+        "minLength": 4
+      },
+      "latin_epigram_6lines": {
+        "type": "string",
+        "minLength": 80
+      },
+      "fugue_title_latin": {
+        "type": "string",
+        "pattern": "^Fuga [IVXLCDM]+$"
+      },
+      "fugue_spec": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "voices",
+          "cantus_firmus_voice",
+          "dux_voice",
+          "comes_voice",
+          "canon_interval",
+          "entry_delay_beats",
+          "church_mode",
+          "time_signature",
+          "pomum_morans_cantus_firmus",
+          "atalanta_fugiens_dux",
+          "hippomenes_sequens_comes"
+        ],
+        "properties": {
+          "voices": {
+            "type": "integer",
+            "const": 3
+          },
+          "cantus_firmus_voice": {
+            "type": "string",
+            "const": "Pomum Morans"
+          },
+          "dux_voice": {
+            "type": "string",
+            "const": "Atalanta Fugiens"
+          },
+          "comes_voice": {
+            "type": "string",
+            "const": "Hippomenes Sequens"
+          },
+          "canon_interval": {
+            "type": "string",
+            "minLength": 3
+          },
+          "entry_delay_beats": {
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 16.0
+          },
+          "church_mode": {
+            "type": "string",
+            "minLength": 4
+          },
+          "time_signature": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pomum_morans_cantus_firmus": {
+            "type": "array",
+            "minItems": 6,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-G](#|b)?[2-6]$"
+            }
+          },
+          "atalanta_fugiens_dux": {
+            "type": "array",
+            "minItems": 6,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-G](#|b)?[2-6]$"
+            }
+          },
+          "hippomenes_sequens_comes": {
+            "type": "array",
+            "minItems": 6,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-G](#|b)?[2-6]$"
+            }
+          }
+        }
+      },
+      "associated_symbols": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 6,
+        "items": {
+          "type": "string",
+          "pattern": "^alchemy:U\\+[0-9A-F]{4,5}$"
+        }
+      },
+      "alchemical_stage": {
+        "type": "string",
+        "enum": [
+          "nigredo_putrefactio",
+          "ablutio_albedo",
+          "conjunctio_rebis",
+          "citrinitas_fermentatio",
+          "rubedo_lapis"
+        ]
+      },
+      "iconography_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "iconography_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "discourse_gist_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "discourse_gist_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "page_1618": {
+        "type": "integer",
+        "minimum": 8,
+        "maximum": 215
+      },
+      "witness_id": {
+        "type": "string",
+        "const": "maier_1618_atalanta_fugiens"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 8
+      }
+    }
+  }
+}

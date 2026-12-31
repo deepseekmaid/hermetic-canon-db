@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:schema:pterygoma_ablanathanalba",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "pterygoma_ablanathanalba",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM XIXa.1-54 & PGM IV (DCLP CC-BY-3.0)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 7,
+  "charakter_count": 2,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "6d1dcfe95731940d40b50f23153fe527a7d75e03d8a07f98ac01209426cbb108",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

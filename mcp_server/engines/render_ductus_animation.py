@@ -69,6 +69,13 @@ ROLE_COLOR_KEY: dict[str, str] = {
     "agla_crosslet": "ink_accent",
     "latin_label": "ink_teal",
     "annotation": "ink_teal",
+    "stung_dot": "ink_accent",
+    "dice_pip": "ink_accent",
+    "dice_frame": "ink_primary",
+    "greek_stroke": "ink_indigo",
+    "charakter_stroke": "ink_primary",
+    "charakter_ringlet": "ink_ochre",
+    "ouroboros_stroke": "ink_teal",
 }
 
 _EXT_URL_RE = re.compile(r"https?://(?!www\.w3\.org/2000/svg\b)[^\s\"'<>]+", re.IGNORECASE)

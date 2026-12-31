@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Medieval & Renaissance Geomancy 16 Canonical Figures",
+  "type": "array",
+  "minItems": 16,
+  "maxItems": 16,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "figure_id",
+      "latin_name",
+      "english_name",
+      "chinese_name",
+      "rows_fire_air_water_earth",
+      "bit_code",
+      "point_sum",
+      "can_be_judge",
+      "element",
+      "planet",
+      "zodiac_sign",
+      "motion_quality",
+      "auspiciousness",
+      "witness_id",
+      "secondary_witness_id",
+      "locator",
+      "historical_note"
+    ],
+    "properties": {
+      "figure_id": {
+        "type": "string",
+        "pattern": "^geomancy:[a-z_]+$"
+      },
+      "latin_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "english_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "chinese_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "rows_fire_air_water_earth": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        }
+      },
+      "bit_code": {
+        "type": "string",
+        "pattern": "^[12]{4}$"
+      },
+      "point_sum": {
+        "type": "integer",
+        "minimum": 4,
+        "maximum": 8
+      },
+      "can_be_judge": {
+        "type": "boolean"
+      },
+      "element": {
+        "type": "string",
+        "enum": [
+          "fire",
+          "air",
+          "water",
+          "earth"
+        ]
+      },
+      "planet": {
+        "type": "string",
+        "minLength": 1
+      },
+      "zodiac_sign": {
+        "type": "string",
+        "minLength": 1
+      },
+      "motion_quality": {
+        "type": "string",
+        "enum": [
+          "entering",
+          "exiting",
+          "mobile",
+          "stable"
+        ]
+      },
+      "auspiciousness": {
+        "type": "string",
+        "enum": [
+          "good",
+          "evil",
+          "mixed",
+          "common"
+        ]
+      },
+      "witness_id": {
+        "const": "eebo_pseudo_agrippa_1655_a26563"
+      },
+      "secondary_witness_id": {
+        "const": "cattan_1591_geomancie"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      },
+      "historical_note": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

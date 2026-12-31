@@ -4,6 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WITNESSES_PATH, PENTACLES_OUT, VERSES_OUT = ROOT / "sources" / "witnesses.json", ROOT / "traditions" / "solomon_clavicula_1889" / "pentacles.json", ROOT / "traditions" / "solomon_clavicula_1889" / "hebrew_verses_wlc.jsonl"
+GOLLANCZ_WITNESS = {"witness_id": "gollancz_1914_maphteah_shelomo", "work_title": "Sepher Maphteah Shelomo (Book of the Key of Solomon): An Exact Facsimile of an Original Book of Magic in Hebrew", "author": "Anonymous Hebrew Scribe (ed. Hermann Gollancz)", "translator_or_scribe": "Hermann Gollancz", "date_composed": 1700, "date_witness": 1914, "language": "he/en", "archive": "Oxford University Press / Internet Archive (1914 Public Domain Facsimile)", "identifier": "sefermafteashelo00golluoft", "license": "PD", "attribution_notice": "1914 Public Domain Oxford University Press facsimile and introduction by Hermann Gollancz.", "url": "https://archive.org/details/sefermafteashelo00golluoft"}
 MATHERS_WITNESS = {"witness_id": "mathers_1889_key_of_solomon", "work_title": "The Key of Solomon the King (Clavicula Salomonis)", "author": "Pseudo-Solomon", "translator_or_scribe": "S. L. MacGregor Mathers", "date_witness": 1889, "language": "en", "archive": "Internet Archive / Wikimedia Commons (George Redway 1889)", "identifier": "b24884431", "license": "PDM", "url": "https://archive.org/details/b24884431"}
 SMOKE_WLC_VERSES = [
     {"osis_id": "Ps.72.9", "tradition_id": "solomon_clavicula_1889", "book": "Ps", "chapter": 72, "verse": 9, "pointed_hebrew": "לְ֭פָנָיו יִכְרְע֣וּ צִיִּ֑ים וְ֝אֹיְבָ֗יו עָפָ֥ר יְלַחֵֽכוּ׃", "consonantal_hebrew": "לפניו יכרעו ציים ואיביו עפר ילחכו", "witness_id": "openscriptures_morphhb_wlc"},
@@ -65,15 +66,20 @@ def main():
     parser.add_argument("--reset-base-6", action="store_true")
     args = parser.parse_args()
     witnesses = json.loads(WITNESSES_PATH.read_text(encoding="utf-8"))
-    if not any(w["witness_id"] == MATHERS_WITNESS["witness_id"] for w in witnesses):
-        witnesses.append(MATHERS_WITNESS)
+    changed_w = False
+    for sw in (MATHERS_WITNESS, GOLLANCZ_WITNESS):
+        if not any(w["witness_id"] == sw["witness_id"] for w in witnesses):
+            witnesses.append(sw)
+            changed_w = True
+    if changed_w:
         WITNESSES_PATH.write_text(json.dumps(witnesses, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     PENTACLES_OUT.parent.mkdir(parents=True, exist_ok=True)
     merged = {p["entity_id"]: p for p in build_representative_pentacles()}
     if not args.reset_base_6 and PENTACLES_OUT.exists():
         for item in json.loads(PENTACLES_OUT.read_text(encoding="utf-8")): merged[item["entity_id"]] = item
     ordered = sorted(merged.values(), key=lambda x: x["mathers_figure"])
-    PENTACLES_OUT.write_text(json.dumps(ordered, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    if not PENTACLES_OUT.exists() or args.reset_base_6 or json.loads(PENTACLES_OUT.read_text(encoding="utf-8")) != ordered:
+        PENTACLES_OUT.write_text(json.dumps(ordered, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
     if args.with_smoke_verses:
         existing = {json.loads(l)["osis_id"]: json.loads(l) for l in VERSES_OUT.read_text(encoding="utf-8").splitlines() if l.strip()} if VERSES_OUT.exists() else {}
         for rec in SMOKE_WLC_VERSES: existing.setdefault(rec["osis_id"], rec)

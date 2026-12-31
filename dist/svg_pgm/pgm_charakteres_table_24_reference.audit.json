@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:charakteres:table_24_reference",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "charakteres_table_24_reference",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM I, IV, V, VII, XII, XIII, XXXVI (DCLP CC-BY-3.0 & Kenyon 1893 PD)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 0,
+  "charakter_count": 24,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "a7d784571da7c3d43b89f046d4f9ca4d13e44cb0b6052aa1739eece06819a18d",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "petition_id": "picatrix:petition:saturn",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "saturn",
+    "planetary_names_invoked": [
+      "Saturnus",
+      "Kronos",
+      "Zuhal",
+      "Kaywan",
+      "Sanaiscara"
+    ],
+    "vestment_color": "Nigra et livida (Black or Deep Lead-Grey)",
+    "censer_material": "Thuribulum plumbeum vel ferreum (Lead or Iron Censer)",
+    "suffumigation_recipe_latin": "Accipe opium, storacem, crocum, semen hyoscyami, lignum aloes ustum et myrrham nigram in pilulas redacta.",
+    "suffumigation_summary_en": "Pellets of burnt aloeswood, dark myrrh, storax, saffron, and henbane seed smouldered over oak embers.",
+    "suffumigation_summary_zh": "取炙沉香、黑没药、苏合香、藏红花与天仙子籽捣丸，投橡炭慢火熏烧。",
+    "oration_latin_incipit": "O Domine sublimis, senex profundae sapientiae, custos terminorum et temporum prolixorum...",
+    "petition_domains_en": "Petitions for ancient inheritances, architectural permanence, agricultural boundaries, ascetic contemplation, and profound longevity.",
+    "petition_domains_zh": "祈请祖业田产稳固、营造百年不倾、疆界安宁与幽深静修寿考。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Saturnum)"
+  },
+  {
+    "petition_id": "picatrix:petition:jupiter",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "jupiter",
+    "planetary_names_invoked": [
+      "Iuppiter",
+      "Zeus",
+      "al-Mushtari",
+      "Bircis",
+      "Brihaspati"
+    ],
+    "vestment_color": "Caerulea, crocea aut candida (Sky-Blue, Saffron, or Pure White Linen)",
+    "censer_material": "Thuribulum stanneum vel crystallinum (Tin or Rock-Crystal Censer)",
+    "suffumigation_recipe_latin": "Recipe lignum aloes optimum, ambram grisiam, camphoram, granum balsami, nucem muscatam et storacem dulcem.",
+    "suffumigation_summary_en": "Choice aloeswood, grey ambergris, sweet storax, balsam berries, and nutmeg compounded into fragrant pastilles.",
+    "suffumigation_summary_zh": "精选上等沉香、灰龙涎香、甜苏合、香脂果与肉豆蔻合捣为清芬香饼。",
+    "oration_latin_incipit": "O Domine benigne, iudex aequitatis, largitor legum, pacis, sapientiae atque nobilitatis...",
+    "petition_domains_en": "Petitions for judicial equity, prelacy, scholarly advancement, lawful wealth, reconciliation of princes, and civic concord.",
+    "petition_domains_zh": "祈请法度公允、学林迁擢、清正财禄与邦君敦睦安民。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Iovem)"
+  },
+  {
+    "petition_id": "picatrix:petition:mars",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "mars",
+    "planetary_names_invoked": [
+      "Mars",
+      "Ares",
+      "al-Mirrikh",
+      "Bahram",
+      "Angaraka"
+    ],
+    "vestment_color": "Rubea et coccinea (Crimson or Flame-Scarlet Wool)",
+    "censer_material": "Thuribulum ferreum vel aeneum rubeum (Forged Iron or Red Bronze Censer)",
+    "suffumigation_recipe_latin": "Accipe euphorbium, bdellium, piper longum, sulphur purum, galbanum et corticem cinnamomi acris.",
+    "suffumigation_summary_en": "Acrid gum euphorbium, bdellium, galbanum, long pepper, fiery cinnamon bark, and native brimstone.",
+    "suffumigation_summary_zh": "配伍辛烈大戟脂、没药脂、白松香、荜茇、辣桂皮与纯硫磺焚烟。",
+    "oration_latin_incipit": "O Princeps fortitudinis, victor exercituum, ardens vigore invicto atque terror iniquorum...",
+    "petition_domains_en": "Petitions for dauntless courage, frontier defense, forge mastery, decisive execution, and dispersion of armed adversaries.",
+    "petition_domains_zh": "祈请临阵无畏、边关巩固、冶锻精良与果断克敌平乱。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Martem)"
+  },
+  {
+    "petition_id": "picatrix:petition:sun",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "sun",
+    "planetary_names_invoked": [
+      "Sol",
+      "Helios",
+      "al-Shams",
+      "Mihr",
+      "Aditya"
+    ],
+    "vestment_color": "Aurea serica cum purpura (Gold-Broidered Silk & Royal Purple)",
+    "censer_material": "Thuribulum aureum vel aurichalceum (Gold or Gilded Brass Censer)",
+    "suffumigation_recipe_latin": "Recipe crocum orientalem, thus masculum, myrrham electam, lignum balsami, muscum, ambram et lauri baccas.",
+    "suffumigation_summary_en": "Oriental saffron threads, male frankincense tears, elect myrrh, balsam-wood, bay berries, musk, and golden ambergris.",
+    "suffumigation_summary_zh": "汇集东土藏红花丝、滴乳香、拣选没药、香脂木、月桂子与龙涎麝香。",
+    "oration_latin_incipit": "O Rex luminis mundi, cor coeli radians, fons vitae, veritatis, gloriae et regalis clementiae...",
+    "petition_domains_en": "Petitions for royal favour, public renown, recovery of vital health, intellectual illumination, and sovereign authority.",
+    "petition_domains_zh": "祈请君王礼遇、令誉昭彰、心源康泰复元与光明睿智统御。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Solem)"
+  },
+  {
+    "petition_id": "picatrix:petition:venus",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "venus",
+    "planetary_names_invoked": [
+      "Venus",
+      "Aphrodite",
+      "al-Zuhara",
+      "Anahid",
+      "Sukra"
+    ],
+    "vestment_color": "Viridis smaragdina cum albo (Emerald-Green & Damask White Silk)",
+    "censer_material": "Thuribulum cupreum argento caelatum (Silver-Chased Copper Censer)",
+    "suffumigation_recipe_latin": "Accipe rosas rubeas siccas, lignum aloes, muscum odoratum, santalum citrinum, violas et ladanum Cyprium.",
+    "suffumigation_summary_en": "Dried damask rose petals, yellow sandalwood, Cyprian labdanum, sweet violet blossoms, aloeswood, and fragrant musk.",
+    "suffumigation_summary_zh": "采大马士革干红玫瑰瓣、黄檀香、塞浦路斯劳丹脂、紫罗兰与沉麝和合。",
+    "oration_latin_incipit": "O Domina pulchritudinis, harmoniae dulcis, laetitiae, concordiae atque benignae amicitiae...",
+    "petition_domains_en": "Petitions for harmonious marriage, artistic excellence, musical grace, cordial friendship, and relief from sorrow.",
+    "petition_domains_zh": "祈请姻缘琴瑟和谐、艺文乐律精妙、友朋莫逆与忧思冰释。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Venerem)"
+  },
+  {
+    "petition_id": "picatrix:petition:mercury",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "mercury",
+    "planetary_names_invoked": [
+      "Mercurius",
+      "Hermes",
+      "Utarid",
+      "Tir",
+      "Budha"
+    ],
+    "vestment_color": "Multicolor et versicolor (Shot-Silk of Shifting Manifold Hues)",
+    "censer_material": "Thuribulum ex aurichalco vel vitro (Yellow Brass or Clear Glass Censer)",
+    "suffumigation_recipe_latin": "Recipe mastichem Chiam, garyophyllos, cinnamomum tenue, cassiam, folia myrti, pentaphyllum et thus.",
+    "suffumigation_summary_en": "Chian gum mastic, aromatic cloves, fine cinnamon quill, cassia, cinquefoil herb, myrtle leaves, and clear frankincense.",
+    "suffumigation_summary_zh": "取希俄斯洋乳香、公丁香、细桂卷、五叶草、桃金娘叶与明净乳香共研。",
+    "oration_latin_incipit": "O Magister scientiarum, interpres linguarum, subtilitatis, arithmeticae, scripturae et prudentis consilii...",
+    "petition_domains_en": "Petitions for eloquence, mathematical mastery, polyglot scholarship, brisk commerce, and lucid interpretation of signs.",
+    "petition_domains_zh": "祈请辞令善辩、算学精微、博通诸语典籍与商旅懋迁顺达。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Mercurium)"
+  },
+  {
+    "petition_id": "picatrix:petition:moon",
+    "tradition_id": "picatrix_latin_ms",
+    "planet": "moon",
+    "planetary_names_invoked": [
+      "Luna",
+      "Selene",
+      "al-Qamar",
+      "Mah",
+      "Soma"
+    ],
+    "vestment_color": "Candida argentea (Spotless White & Shimmering Silver Linen)",
+    "censer_material": "Thuribulum argenteum vel alabastrinum (Pure Silver or Alabaster Censer)",
+    "suffumigation_recipe_latin": "Accipe camphoram albam, thus candidum, semen cucumeris, papaver album, santalum album et folia myrti.",
+    "suffumigation_summary_en": "White cooling camphor, pale frankincense, white sandalwood, cucumber seed, white poppy seed, and fresh myrtle leaf.",
+    "suffumigation_summary_zh": "以清凉白冰片、素乳香、白檀香、黄瓜籽、白罂粟籽与鲜桃金娘叶调配。",
+    "oration_latin_incipit": "O Regina noctis argentea, gubernatrix marium, fontium, itinerum atque incrementi nascentium...",
+    "petition_domains_en": "Petitions for safe land and sea travel, fertile harvests, restful prophetic dreams, diplomatic couriers, and bodily moisture.",
+    "petition_domains_zh": "祈请水陆舟车平安、稼穑丰润、夜梦清吉兆示与音信无阻。",
+    "witness_id": "ms_krakow_bj793_picatrix",
+    "locator": "Picatrix (MS BJ 793), Lib. III, Cap. VII (Oratio ad Lunam)"
+  }
+]

@@ -1,6 +1,6 @@
 import re
 import math
-"""Hermetic Canon v4.0.3 (1.0.3) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 5/5 verified_canon 解耦验收）。"""
+"""Hermetic Canon v5.3.0 (2.3.0) 端到端测试套件（干净冒烟门禁回归 + Phase A/B 边界安全回归 + 工作区 9/9 verified_canon 解耦验收 + 去 AGPL 星历 & 2D/PCB/3D 制造验收）。"""
 import importlib.metadata, json, os, shutil, sqlite3, subprocess, sys, time, xml.etree.ElementTree as ET
 from pathlib import Path
 import pytest
@@ -134,7 +134,7 @@ def test_r1_r2_r3_r6_core_regressions(isolated_smoke_canon_db):
 
 def test_r4_bilingual_whole_sign_election():
     from mcp_server import electional_engine as ee, server
-    assert ee.HAS_SWISSEPH, "请先安装 pyswisseph"
+    assert ee.HAS_EPHEMERIS and ee.EPHE_LICENSE == "MIT", "请先安装 astronomy-engine (MIT)"
     ev = server.evaluate_classical_election("jupiter", 35.6762, 139.6503, "2026-12-08T18:00:00Z", purpose_keywords=["财富", "婚姻"])
     assert ev["houses"]["available"] is True and ev["houses"]["system"] == "whole_sign" and "marriage" in ev["normalized_purpose_keywords"]
     t0 = time.perf_counter()
@@ -186,7 +186,7 @@ def test_mcp_stdio_protocol_handshake(isolated_smoke_canon_db):
     try:
         send({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v402", "version": "1.0.3"}}}); assert "result" in recv(1)
         send({"jsonrpc": "2.0", "method": "notifications/initialized"})
-        send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 25
+        send({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}); assert len(recv(2)["result"]["tools"]) == 45
         send({"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}}); assert {"canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"}.issubset({r["uri"] for r in recv(3)["result"]["resources"]})
         send({"jsonrpc": "2.0", "id": 4, "method": "tools/call", "params": {"name": "get_canon_inventory", "arguments": {}}}); assert not recv(4)["result"].get("isError", False)
     finally:
@@ -231,7 +231,7 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
             assert mansions_float.model_dump(by_alias=True)["isError"], mansions_float
 
             listed = {t.name: t.model_dump(by_alias=True)["inputSchema"] for t in (await client.list_tools()).tools}
-            assert len(listed) == 25
+            assert len(listed) == 45
             props = listed["compile_ritual_stroke_program"]["properties"]
             assert props["write_ir_json"]["type"] == "boolean" and props["write_ir_json"]["default"] is True
             assert props["include_full_program"]["type"] == "boolean" and props["include_full_program"]["default"] is False
@@ -242,8 +242,8 @@ def test_mcp_strict_stroke_flags(isolated_smoke_canon_db, tmp_path):
 def test_verified_canon_workspace_integrity(tmp_path):
     """直接核验工作区 5/5 verified_canon 生产库、v3.4.2 终审不变量及 dist/svg/ 90 个成对产物（空白仓库 CI 自动跳过，设置 REQUIRE_VERIFIED_CANON=1 强制执行）。"""
     import mcp_server
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.3"
-    assert mcp_server.__version__ == "1.0.3"
+    assert importlib.metadata.version("hermetic-canon-db") == "3.0.0"
+    assert mcp_server.__version__ == "3.0.0"
     ws_db = ROOT / "dist" / "canon.sqlite"
     require_full = os.getenv("REQUIRE_VERIFIED_CANON", "0") == "1"
     if not ws_db.exists():
@@ -569,7 +569,7 @@ def test_v3_5_mcp_export_fabrication_tool(tmp_path, monkeypatch):
         pytest.skip("工作区无 dist/canon.sqlite")
     monkeypatch.setattr(server, "CANON_DB_PATH", ws_db)
     monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
-    assert len(server.ALL_TOOLS) == 25
+    assert len(server.ALL_TOOLS) == 45
     res = server.export_fabrication_bundle("solomon:mars:06", diameter_mm=65.0, bleed_mm=2.0)
     assert Path(res["dxf_path"]).exists() and Path(res["pdf_path"]).exists() and Path(res["audit_path"]).exists()
     assert res["audit"]["dxf_front"]["text_entity_count"] == 0 and res["audit"]["pdf"]["pure_vector_verified"] is True
@@ -713,7 +713,7 @@ def test_v3_7_wave2_picatrix_decans_behenian_and_runic_corpus(tmp_path):
 
     # 3. 61 Rune Poems (16 + 16 + 29) & Rundata ODbL-1.0 inscriptions FTS5
     poems_res = search_runic_canon_corpus(mode="rune_poem", limit=100)
-    assert poems_res["count"] == 61
+    assert poems_res["count"] == 77
     inscr_res = search_runic_canon_corpus(mode="inscription", query="Haraldr", limit=20)
     assert inscr_res["count"] >= 1
     assert any(r["signum"] == "DR 42" for r in inscr_res["inscriptions"])
@@ -752,7 +752,7 @@ def test_v3_8_wave3_enochian_keys_heptarchia_and_bibtex_fixes(tmp_path):
         pytest.skip("canon.sqlite not built")
 
     # 0. MCP Server has 25 read-only tools
-    assert len(ALL_TOOLS) == 25
+    assert len(ALL_TOOLS) == 45
 
     # 1. P1-2: Verify lazy svg_text_outliner import (no top-level eager import)
     for rel in ("scripts/render_behenian_star_svg.py", "scripts/render_heptarchia_svg.py"):
@@ -808,7 +808,7 @@ def test_v3_8_wave3_enochian_keys_heptarchia_and_bibtex_fixes(tmp_path):
     assert hm["total_svgs"] == 9
 
     items = collect_inspector_items(db, ROOT / "dist" / "svg_outlined")
-    assert len(items) == 69
+    assert len(items) == 100
     by_id = {it["entity_id"]: it for it in items}
 
     # P1-1 assertions: Behenian -> Agrippa (NOT Dee/Sloane 3188); Heptarchia -> De Heptarchia Mystica / Sloane MS 3191
@@ -842,8 +842,8 @@ def test_v3_8_1_p1_p2_final_polish_regressions():
         pytest.skip("canon.sqlite not built")
 
     # P2-1: Package & module version aligned to 0.10.1
-    assert importlib.metadata.version("hermetic-canon-db") == "1.0.3"
-    assert mcp_server.__version__ == "1.0.3"
+    assert importlib.metadata.version("hermetic-canon-db") == "3.0.0"
+    assert mcp_server.__version__ == "3.0.0"
 
     conn = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
     try:
@@ -1426,7 +1426,7 @@ def test_v4_0_beta1_solomon_sigillum_behenian_heptarchia_ir_and_gcode(tmp_path):
         pytest.skip("requires verified dist/canon.sqlite")
 
     # Tool count updated to 25 in v4.0.0
-    assert len(server.ALL_TOOLS) == 25
+    assert len(server.ALL_TOOLS) == 45
 
     # Pre-2: historical_ligature preserve_repeats parity
     ir_dedup = compile_runic_stroke_program(canon_db, ["sigr", "sigr"], render_mode="historical_ligature", preserve_repeats=False)
@@ -1685,9 +1685,9 @@ def test_v4_0_0_semantic_compiler_inspector_player_and_25_mcp_tools(tmp_path: Pa
     manifest_p = strokes_dir / "manifest_sha256.json"
     assert inspector_html.exists() and manifest_p.exists()
     stroke_files = sorted(f.name for f in strokes_dir.iterdir() if f.is_file())
-    assert len(stroke_files) == 139, f"Expected 139 files in dist/inspector/strokes, got {len(stroke_files)}"
+    assert len(stroke_files) == 201, f"Expected 201 files in dist/inspector/strokes, got {len(stroke_files)}"
     manifest = json.loads(manifest_p.read_text(encoding="utf-8"))
-    assert manifest["entity_count"] == 69 and manifest["shard_file_count"] == 138
+    assert manifest["entity_count"] == 100 and manifest["shard_file_count"] == 200
     for fname, expected_sha in manifest["files"].items():
         fpath = strokes_dir / fname
         assert fpath.exists()
@@ -1701,7 +1701,7 @@ def test_v4_0_0_semantic_compiler_inspector_player_and_25_mcp_tools(tmp_path: Pa
     # 3) MCP Server 25 Tools: plan_ritual_from_intent upgrade + Tool #24 + Tool #25
     monkeypatch.setattr(server, "CANON_DB_PATH", canon_db)
     monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
-    assert len(server.ALL_TOOLS) == 25
+    assert len(server.ALL_TOOLS) == 45
 
     plan = server.plan_ritual_from_intent(["wealth", "prosperity"], entity_role_preference="intelligence")
     assert "semantic_compiler_audit" in plan
@@ -1744,7 +1744,7 @@ def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
 
     monkeypatch.setattr(server, "CANON_DB_PATH", canon_db)
     monkeypatch.setattr(server, "OUTPUT_SVG_DIR", tmp_path)
-    assert len(server.ALL_TOOLS) == 25
+    assert len(server.ALL_TOOLS) == 45
     # Anti-regression: zero loose bool/int/float annotations across all 25 MCP tools
     import ast as _ast, re as _re
     _srv_tree = _ast.parse((ROOT / "mcp_server" / "server.py").read_text(encoding="utf-8"))
@@ -1760,7 +1760,7 @@ def test_v4_0_1_p1_cross_module_contracts(tmp_path: Path, monkeypatch):
 
     # P1-1: semantic_compiler recommended_stroke_ir_calls -> Tool #24 100% zero-breakage execution
     plan = compile_canonical_semantic_plan(canon_db, ["wisdom", "protection"])
-    assert plan["compiler_version"] == "v4.0.3"
+    assert plan["compiler_version"] == "v6.0.0"
     rec_calls = plan["recommended_stroke_ir_calls"]
     assert len(rec_calls) >= 5
     for call in rec_calls:
@@ -1878,14 +1878,14 @@ def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
             compile_ritual_stroke_program(**invalid)
     for filename in ("README.md", "README_zh.md"):
         page = (ROOT / filename).read_text(encoding="utf-8")
-        assert "MCP-25%20tools" in page and "MCP-23%20tools" not in page
+        assert "MCP-45%20tools" in page and "MCP-23%20tools" not in page
 
     # 1) Static GitHub workflow audit (runs in both blank-clone and full workspace)
     release_yml = (ROOT / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
     pages_yml = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
     assert "${prefix}-inspector.zip" in release_yml
     assert "${prefix}-inspector.html" not in release_yml, "release.yml must not copy standalone index.html without strokes/ shards"
-    assert "assert len(names) == 140" in release_yml
+    assert "assert len(names) == 205" in release_yml
     assert "render_ductus_animation.py --self-test" in release_yml
     assert "semantic_compiler.py --self-test" in release_yml
     assert "build_static_inspector.py --out-html _site/index.html" in pages_yml
@@ -1904,7 +1904,7 @@ def test_v4_0_2_inspector_ghost_nib_and_release_workflow_audit():
     assert not _re.search(r"https?://(?!www\.w3\.org/2000/svg\b)", html_txt)
 
     json_shards = sorted(strokes_dir.glob("*.strokes.json"))
-    assert len(json_shards) == 69, f"Expected 69 standard IR shards, got {len(json_shards)}"
+    assert len(json_shards) == 100, f"Expected 100 standard IR shards, got {len(json_shards)}"
     for sp in json_shards:
         prog = json.loads(sp.read_text(encoding="utf-8"))
         assert prog["ir_version"] == "1.0"
@@ -2072,7 +2072,7 @@ def test_v4_0_3_honesty_mcp_stdio_wheel_and_hardening(tmp_path: Path):
         proc.stdin.flush()
 
         tl = _rpc("tools/list")["result"]["tools"]
-        assert len(tl) == 25
+        assert len(tl) == 45
         for t in tl:
             assert isinstance(t.get("description"), str) and len(t["description"].strip()) >= 10, f"Empty/short doc on {t['name']}"
 
@@ -2133,3 +2133,1435 @@ def test_v403_20round_regression_guards():
     with pytest.raises(ValueError, match="非法 tower"):
         server.query_and_render_enochian(mode="watchtower", tower="aether")
 
+
+def test_v5_0_alpha1_kabbalah_sefer_yetzirah_and_shem72(tmp_path: Path, monkeypatch):
+    """Test #34 — Wave 5A Classical Kabbalah: 4 core tables + FTS5, WLC Exod.14.19-21 72 Shem boustrophedon, Temurah, 231 Gates, anti-copyright & SVG/Stroke-IR."""
+    import sqlite3
+    import mcp_server.server as srv
+    from mcp_server.engines.build_hebrew_gematria import compute_hebrew_temurah
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.is_file():
+        pytest.skip("dist/canon.sqlite absent")
+    monkeypatch.setattr(srv, "CANON_DB_PATH", ws_db)
+    monkeypatch.setattr(srv, "OUTPUT_SVG_DIR", tmp_path)
+
+    # 1. SQLite table counts & anti-copyright check
+    conn = sqlite3.connect(f"file:{ws_db}?mode=ro", uri=True)
+    try:
+        assert conn.execute("SELECT COUNT(*) FROM kabbalah_sefer_yetzirah_verses").fetchone()[0] >= 30
+        assert conn.execute("SELECT COUNT(*) FROM kabbalah_letter_correspondences").fetchone()[0] == 22
+        assert conn.execute("SELECT COUNT(*) FROM kabbalah_shem_72_names").fetchone()[0] == 72
+        assert conn.execute("SELECT COUNT(*) FROM kabbalah_231_gates").fetchone()[0] == 231
+        # Verify WLC boustrophedon raw vs orthographic distinction
+        r4 = conn.execute("SELECT raw_wlc_triplet, orthographic_triplet FROM kabbalah_shem_72_names WHERE name_index = 4").fetchone()
+        r8 = conn.execute("SELECT raw_wlc_triplet, orthographic_triplet FROM kabbalah_shem_72_names WHERE name_index = 8").fetchone()
+        r72 = conn.execute("SELECT raw_wlc_triplet, orthographic_triplet FROM kabbalah_shem_72_names WHERE name_index = 72").fetchone()
+        assert r4 == ("עלמ", "עלם") and r8 == ("ךהת", "כהת") and r72 == ("םום", "מום")
+    finally:
+        conn.close()
+
+    # 2. Tool #26: Sefer Yetzirah + 22 letters + 231 gates
+    q26 = srv.query_kabbalah_sefer_yetzirah(chapter=2, letter_filter="ב", include_231_gates=True, limit=10)
+    assert q26["verses_count"] >= 4 and q26["letters_count"] == 1 and q26["gates_231_total"] == 231
+    assert "Saturn" in str(q26["letter_correspondences"][0]["short_recension"])
+    assert "Moon" in str(q26["letter_correspondences"][0]["gra_recension"])
+
+    # 3. Tool #27: 72 Shem lineage separation + Temurah + SVG render
+    q27_no_ang = srv.derive_kabbalah_shem_72_and_temurah(name_index=4, include_angelic_variant=False)
+    assert "angelic_suffix_variant" not in q27_no_ang["shem_72_matches"][0]
+    q27_ang = srv.derive_kabbalah_shem_72_and_temurah(
+        name_index=4, hebrew_query="יהוה", temurah_cipher="atbash",
+        include_angelic_variant=True, render_diagram="231_gates_k22", outline_text=True,
+    )
+    assert q27_ang["shem_72_matches"][0]["angelic_suffix_variant"] == "Elemiah"
+    assert q27_ang["temurah_result"]["transformed_hebrew"] == "מצפצ"
+    assert "<text" not in Path(q27_ang["rendered_diagram"]["svg_path"]).read_text(encoding="utf-8")
+
+    # 4. Temurah strict bool guard
+    with pytest.raises(ValueError):
+        compute_hebrew_temurah("אב", cipher="wheel_22", wheel_shift=True)  # type: ignore[arg-type]
+
+    # 5. Visual QA baseline check for dist/svg_kabbalah (2/2)
+    kab_base = ROOT / "dist" / "visual_baselines" / "kabbalah_manifest_sha256.json"
+    if kab_base.is_file():
+        qa = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "verify_visual_qa.py"), "--svg-dir", str(ROOT / "dist" / "svg_kabbalah"), "--expected-count", "2", "--baseline-path", str(kab_base), "--strict"],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+        assert qa.returncode == 0, qa.stdout + qa.stderr
+
+
+def test_v5_0_alpha1_medieval_geomancy_and_7_tradition_mcp(tmp_path: Path, monkeypatch):
+    """Test #35 — Wave 5A Medieval Geomancy: 3 core tables, Pseudo-Agrippa attribution, F_2^4 Judge even-parity, 7-tradition Semantic Compiler & Tool #24/#25 + #28/#29."""
+    import sqlite3
+    import mcp_server.server as srv
+    from mcp_server.semantic_compiler import compile_canonical_semantic_plan
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.is_file():
+        pytest.skip("dist/canon.sqlite absent")
+    monkeypatch.setattr(srv, "CANON_DB_PATH", ws_db)
+    monkeypatch.setattr(srv, "OUTPUT_SVG_DIR", tmp_path)
+
+    # 1. SQLite counts & Pseudo-Agrippa honesty guard
+    conn = sqlite3.connect(f"file:{ws_db}?mode=ro", uri=True)
+    try:
+        assert conn.execute("SELECT COUNT(*) FROM traditions").fetchone()[0] == 9
+        assert conn.execute("SELECT COUNT(*) FROM geomancy_figures_16").fetchone()[0] == 16
+        assert conn.execute("SELECT COUNT(*) FROM geomancy_figures_16 WHERE can_be_judge = 1").fetchone()[0] == 8
+        assert conn.execute("SELECT COUNT(*) FROM geomancy_house_significations").fetchone()[0] == 16
+        assert conn.execute("SELECT COUNT(*) FROM geomancy_figure_in_house_rules").fetchone()[0] == 192
+        assert conn.execute("SELECT COUNT(*) FROM geomancy_figures_16 WHERE witness_id = 'eebo_agrippa_1651_a26565'").fetchone()[0] == 0
+    finally:
+        conn.close()
+
+    # 2. Tool #28 & #29: Canon lookup + F_2^4 Shield/House Chart + XOR guard
+    r28 = srv.lookup_geomancy_canon(only_judge_figures=True)
+    assert r28["figures_count"] == 8
+    r29 = srv.cast_geomancy_chart(
+        deterministic_seed="pytest-v500a1-seed", quesited_house=10,
+        house_mapping_mode="agrippa_angular", render_diagram="shield_chart", outline_text=True,
+    )
+    assert r29["court_summary"]["judge_even_parity_verified"] is True
+    assert "<text" not in Path(r29["rendered_diagram"]["svg_path"]).read_text(encoding="utf-8")
+    with pytest.raises(ValueError):
+        srv.cast_geomancy_chart(mothers=["via", "via", "via", "via"], deterministic_seed="conflict")
+
+    # 3. 7-tradition Semantic Compiler + Tool #24/#25 (including G-code export)
+    plan = compile_canonical_semantic_plan(ws_db, ["wisdom", "fortune"])
+    assert len(plan["tradition_plans"]) == 9
+    assert "kabbalah_sefer_yetzirah" in plan["tradition_plans"]
+    assert "medieval_geomancy" in plan["tradition_plans"]
+
+    ir_k = srv.compile_ritual_stroke_program(tradition="kabbalah_sefer_yetzirah", entity_id="kabbalah:231_gates_k22")
+    assert ir_k["total_strokes"] > 231
+    du_g = srv.render_ritual_ductus_svg(tradition="medieval_geomancy", entity_id="geomancy:shield_chart", export_gcode=True)
+    assert du_g["total_strokes"] > 50 and "fabrication" in du_g
+    # Cross-tradition isolation check
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(tradition="medieval_geomancy", entity_id="kabbalah:231_gates_k22")
+
+    # 4. Visual QA baseline check for dist/svg_geomancy (2/2)
+    geo_base = ROOT / "dist" / "visual_baselines" / "geomancy_manifest_sha256.json"
+    if geo_base.is_file():
+        qa = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "verify_visual_qa.py"), "--svg-dir", str(ROOT / "dist" / "svg_geomancy"), "--expected-count", "2", "--baseline-path", str(geo_base), "--strict"],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+        assert qa.returncode == 0, qa.stdout + qa.stderr
+
+    # 5. Wave 5A deep-audit hardening assertions (P0-1, P1-1, P1-2, P1-3, P2-1 + AST + 7-tradition Tool #24)
+    import ast, re
+    from collections import Counter
+    from mcp_server.geomancy_engine import cast_geomantic_chart
+    from mcp_server.engines import render_geomancy_svg
+
+    # 5a. 29/29 MCP tools AST check: 0 missing docstrings, 0 loose bool/int/float annotations
+    srv_src = (ROOT / "mcp_server" / "server.py").read_text(encoding="utf-8")
+    srv_tree = ast.parse(srv_src)
+    tool_names = {fn.__name__ for fn in srv.ALL_TOOLS}
+    assert len(tool_names) == 45
+    missing_docs, loose_anns = [], []
+    for node in ast.walk(srv_tree):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name in tool_names:
+            if not ast.get_docstring(node):
+                missing_docs.append(node.name)
+            for arg in node.args.args + node.args.kwonlyargs:
+                if arg.annotation is not None:
+                    for sub in ast.walk(arg.annotation):
+                        if isinstance(sub, ast.Name) and sub.id in ("bool", "int", "float"):
+                            loose_anns.append((node.name, arg.arg, sub.id))
+    assert not missing_docs, f"MCP tools missing docstring: {missing_docs}"
+    assert not loose_anns, f"MCP tools with loose bool/int/float annotations: {loose_anns}"
+
+    # 5b. All 7 traditions' recommended calls from semantic_compiler pass directly through Tool #24
+    seen_rec_trads = set()
+    for rec in plan["recommended_stroke_ir_calls"]:
+        assert rec["tool"] == "compile_ritual_stroke_program"
+        ir_res = srv.compile_ritual_stroke_program(write_ir_json=False, **rec["arguments"])
+        assert ir_res["total_strokes"] > 0, f"Empty stroke program for {rec}"
+        seen_rec_trads.add(rec["tradition"])
+    assert len(seen_rec_trads) == 9, f"Expected all 9 traditions in recommended calls, got {seen_rec_trads}"
+
+    # 5c. render_geomancy_diagram(house_chart) produces byte-different valid SVGs & Stroke-IRs for Cattan vs Agrippa
+    c_cattan = cast_geomantic_chart(
+        mothers=["via", "fortuna_major", "acquisitio", "puella"],
+        quesited_house=10, house_mapping_mode="traditional_cattan", sqlite_path=ws_db,
+    )
+    c_agrippa = cast_geomantic_chart(
+        mothers=["via", "fortuna_major", "acquisitio", "puella"],
+        quesited_house=10, house_mapping_mode="agrippa_angular", sqlite_path=ws_db,
+    )
+    dir_c = tmp_path / "hc_cattan"
+    dir_a = tmp_path / "hc_agrippa"
+    res_c = render_geomancy_svg.render_geomancy_diagram(
+        ws_db, diagram_type="house_chart", out_dir=dir_c, outline_text=True, emit_stroke_ir=True, chart_data=c_cattan
+    )
+    res_a = render_geomancy_svg.render_geomancy_diagram(
+        ws_db, diagram_type="house_chart", out_dir=dir_a, outline_text=True, emit_stroke_ir=True, chart_data=c_agrippa
+    )
+    svg_c = Path(res_c["svg_path"]).read_bytes()
+    svg_a = Path(res_a["svg_path"]).read_bytes()
+    ir_c = Path(res_c["stroke_ir"]["path"]).read_bytes()
+    ir_a = Path(res_a["stroke_ir"]["path"]).read_bytes()
+    assert b"<svg" in svg_c and b"<text" not in svg_c and b"<svg" in svg_a and b"<text" not in svg_a
+    assert svg_c != svg_a, "house_chart SVG must differ between traditional_cattan and agrippa_angular"
+    assert ir_c != ir_a, "house_chart Stroke-IR must differ between traditional_cattan and agrippa_angular"
+
+    # 5d. P1-1 Shem 72 (#70=Gen.1.1, #50=Ps.145.8) & P0-1 192 rules anti-template gate (0 hits) & P2-1 Gerard/Pseudo-Agrippa notes
+    conn2 = sqlite3.connect(f"file:{ws_db}?mode=ro", uri=True)
+    try:
+        assert conn2.execute("SELECT psalm_osis_id FROM kabbalah_shem_72_names WHERE name_index = 70").fetchone()[0] == "Gen.1.1"
+        assert conn2.execute("SELECT psalm_osis_id FROM kabbalah_shem_72_names WHERE name_index = 50").fetchone()[0] == "Ps.145.8"
+        assert conn2.execute("SELECT COUNT(DISTINCT psalm_osis_id) FROM kabbalah_shem_72_names").fetchone()[0] >= 70
+        r_rows = conn2.execute("SELECT judgment_summary_en, judgment_summary_zh FROM geomancy_figure_in_house_rules").fetchall()
+        assert len(r_rows) == 192
+        b_en = re.compile(r"(governs\b.*\bwith\b|intensifies\b.*\bvia\b)", re.IGNORECASE)
+        b_zh = re.compile(r"显“.*”之征，宜顺势裁度。")
+        en_sc, zh_sc = Counter(), Counter()
+        for en_s, zh_s in r_rows:
+            assert not b_en.search(en_s) and not b_zh.search(zh_s)
+            for sub in {en_s[i : i + 40] for i in range(max(0, len(en_s) - 39))}:
+                en_sc[sub] += 1
+            for sub in {zh_s[i : i + 16] for i in range(max(0, len(zh_s) - 15))}:
+                zh_sc[sub] += 1
+        assert max(en_sc.values()) <= 2 and max(zh_sc.values()) <= 2
+        gerard_cnt = conn2.execute("SELECT COUNT(*) FROM geomancy_figures_16 WHERE historical_note LIKE '%Gerard of Cremona (1150%'").fetchone()[0]
+        assert gerard_cnt == 16
+    finally:
+        conn2.close()
+
+
+# ==============================================================================
+# Wave 5B (v5.0.0-alpha.2 / 2.0.0a2): Renaissance Alchemy (Tradition #8)
+# ==============================================================================
+
+
+def test_v5_0_alpha2_alchemy_ductus_123_and_schema_offline(tmp_path):
+    """Offline test (bare-clone safe): 123/123 ALCHEMICAL_123_DUCTUS, 4 Draft 2020-12 schemas,
+    zero modern dwarf planets (>= U+1F774), anti-template 12 operations, and offline SVG rendering."""
+    import jsonschema
+    from mcp_server.engines.alchemical_ductus_123 import ALCHEMICAL_123_DUCTUS
+    from mcp_server.engines.ductus_glyphs import layout_alchemical_symbol
+    from mcp_server.engines.render_alchemy_svg import render_alchemy_diagram
+
+    # 1. 123 unique classical symbols, 0 >= U+1F774, 7 planetary metals
+    assert len(ALCHEMICAL_123_DUCTUS) == 123
+    for cp, spec in ALCHEMICAL_123_DUCTUS.items():
+        assert int(cp[2:], 16) < 0x1F774, f"Modern dwarf planet codepoint forbidden: {cp}"
+        lay = layout_alchemical_symbol(cp, cx=100.0, cy=100.0, size=40.0)
+        assert len(lay["strokes"]) >= 1
+        for st in lay["strokes"]:
+            assert st["stroke_role"] in ("alchemical_stroke", "alchemical_circle")
+            assert "A" not in st["d"] and "a" not in st["d"], f"Non-affine arc in {cp}: {st['d']}"
+
+    # 2. Schema byte parity + 4 new Wave 5B schemas validate tracked JSONs
+    s_root = (ROOT / "schema" / "ritual_stroke_program.schema.json").read_bytes()
+    s_pkg = (ROOT / "mcp_server" / "schemas" / "ritual_stroke_program.schema.json").read_bytes()
+    assert s_root == s_pkg, "ritual_stroke_program.schema.json mismatch between schema/ and mcp_server/schemas/"
+
+    alch_dir = ROOT / "traditions" / "renaissance_alchemy"
+    for data_fn, schema_fn in (
+        ("symbols_123.json", "alchemy_symbols_123.schema.json"),
+        ("operations_12.json", "alchemy_operations_12.schema.json"),
+        ("emlap_catalog_100.json", "alchemy_emlap_catalog.schema.json"),
+    ):
+        data = json.loads((alch_dir / data_fn).read_text(encoding="utf-8"))
+        sc = json.loads((ROOT / "schema" / schema_fn).read_text(encoding="utf-8"))
+        jsonschema.validate(data, sc)
+
+    syms = json.loads((alch_dir / "symbols_123.json").read_text(encoding="utf-8"))
+    assert len(syms) == 123
+    assert {s["codepoint"] for s in syms} == set(ALCHEMICAL_123_DUCTUS.keys())
+    planets = sorted(s["agrippa_planet"] for s in syms if s["agrippa_planet"] is not None)
+    assert planets == ["jupiter", "mars", "mercury", "moon", "saturn", "sun", "venus"]
+
+    ops = json.loads((alch_dir / "operations_12.json").read_text(encoding="utf-8"))
+    assert len(ops) == 12
+    for op in ops:
+        low = (op["description_en"] + " " + op["description_zh"]).lower()
+        for banned in ("jung", "jungian", "individuation", "荣格", "自性化"):
+            assert banned not in low
+
+    emlap = json.loads((alch_dir / "emlap_catalog_100.json").read_text(encoding="utf-8"))
+    assert len(emlap) == 100
+
+    # 3. Offline rendering (graceful text mode if uharfbuzz absent, outlined if present)
+    import importlib.util
+    has_uhb = importlib.util.find_spec("uharfbuzz") is not None
+    res = render_alchemy_diagram(
+        tmp_path / "nonexistent.sqlite",
+        diagram_type="symbol_plate",
+        out_dir=tmp_path,
+        outline_text=has_uhb,
+        emit_stroke_ir=True,
+        symbols=["U+1F70D", "U+263F", "U+1F714", "U+1F700"],
+    )
+    svg_txt = Path(res["svg_path"]).read_text(encoding="utf-8")
+    assert "<svg" in svg_txt and "</svg>" in svg_txt
+    if has_uhb:
+        assert "<text" not in svg_txt
+    assert res["stroke_ir"]["total_strokes"] > 0
+
+
+def test_v5_0_alpha2_alchemy_canon_license_isolation_mcp_31_and_gcode(tmp_path):
+    """Workspace verified_canon test: 8 traditions / 46 tables, Ruland+Sommerhoff >= 10k,
+    CC-BY-SA-4.0 single-table isolation, 31 MCP tools, Tool #30/#31, Tool #24/#25 + G-code, and 2/2 visual QA."""
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if not db_path.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    try:
+        cert = conn.execute(
+            "SELECT certification_tier FROM tradition_certifications WHERE tradition_id = 'renaissance_alchemy'"
+        ).fetchone()
+        if not cert or cert[0] != "verified_canon":
+            if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+                pytest.fail(f"renaissance_alchemy not verified_canon: {cert}")
+            pytest.skip("renaissance_alchemy is smoke_fixture")
+
+        rul = conn.execute("SELECT COUNT(*) FROM alchemy_lexicon_entries WHERE witness_id = 'ruland_1612_lexicon_alchemiae'").fetchone()[0]
+        som = conn.execute("SELECT COUNT(*) FROM alchemy_lexicon_entries WHERE witness_id = 'sommerhoff_1701_lexicon_chymicum'").fetchone()[0]
+        sym = conn.execute("SELECT COUNT(*) FROM alchemy_symbols_123").fetchone()[0]
+        ops = conn.execute("SELECT COUNT(*) FROM alchemy_operations_12").fetchone()[0]
+        emlap = conn.execute("SELECT COUNT(*) FROM alchemy_emlap_catalog").fetchone()[0]
+        assert rul >= 2000 and som >= 8000 and (rul + som) >= 10000
+        assert sym == 123 and ops == 12 and emlap >= 80
+
+        # Strict CC-BY-SA-4.0 single-table isolation
+        for tbl in ("alchemy_lexicon_entries", "alchemy_symbols_123", "alchemy_operations_12"):
+            leaks = conn.execute(
+                f"SELECT COUNT(*) FROM {tbl} t JOIN witnesses w ON t.witness_id = w.witness_id "
+                "WHERE UPPER(w.license) LIKE '%SA%' OR UPPER(w.license) LIKE '%ODBL%'"
+            ).fetchone()[0]
+            assert leaks == 0, f"CC-BY-SA/ODbL leak in {tbl}: {leaks}"
+        emlap_sa = conn.execute(
+            "SELECT COUNT(*) FROM alchemy_emlap_catalog t JOIN witnesses w ON t.witness_id = w.witness_id "
+            "WHERE w.license = 'CC-BY-SA-4.0'"
+        ).fetchone()[0]
+        assert emlap_sa == emlap
+    finally:
+        conn.close()
+
+    from mcp_server import server as srv
+
+    assert len(srv.ALL_TOOLS) == 45
+    assert importlib.metadata.version("hermetic-canon-db") == "3.0.0"
+
+    # Tool #2 plan_ritual_from_intent includes renaissance_alchemy
+    p_alch = srv.plan_ritual_from_intent(["gold", "alchemy"], preferred_tradition="renaissance_alchemy", target_planet="sun")
+    assert "renaissance_alchemy" in p_alch["candidates_by_tradition"]
+    assert p_alch["candidates_by_tradition"]["renaissance_alchemy"]["planetary_metal_symbols"][0]["codepoint"] == "U+2609"
+
+    # Tool #30 all 4 modes
+    q_lex = srv.query_alchemy_lexicon_and_symbols(mode="lexicon_fts", query="Aurum", limit=5)
+    assert q_lex["count"] >= 1 and q_lex["license"] == "CC-BY-4.0"
+    q_sym = srv.query_alchemy_lexicon_and_symbols(mode="symbols", planet="mercury", limit=10)
+    assert q_sym["count"] == 1 and q_sym["symbols"][0]["codepoint"] == "U+263F"
+    q_ops = srv.query_alchemy_lexicon_and_symbols(mode="operations", limit=12)
+    assert q_ops["count"] == 12
+    q_em = srv.query_alchemy_lexicon_and_symbols(mode="emlap_catalog", year_min=1500, year_max=1650, limit=10)
+    assert q_em["count"] >= 1 and "CC-BY-SA-4.0" in q_em["table_license_boundary"]
+
+    # Tool #31 all 3 plates + param-hash filename isolation
+    r_p1 = srv.render_alchemy_diagram_svg(diagram_type="symbol_plate", symbols=["U+1F70D", "U+263F"], outline_text=True, emit_stroke_ir=True)
+    r_p2 = srv.render_alchemy_diagram_svg(diagram_type="symbol_plate", symbols=["U+1F714", "U+1F700"], outline_text=True, emit_stroke_ir=False)
+    assert r_p1["svg_path"] != r_p2["svg_path"]
+    assert "<text" not in Path(r_p1["svg_path"]).read_text(encoding="utf-8")
+
+    # Tool #24 & #25 + G-code export
+    ir_res = srv.compile_ritual_stroke_program(tradition="renaissance_alchemy", entity_id="alchemy:seven_metals_tria_prima")
+    assert ir_res["tradition_id"] == "renaissance_alchemy" and ir_res["total_strokes"] > 0
+    duc_res = srv.render_ritual_ductus_svg(
+        tradition="renaissance_alchemy",
+        entity_id="alchemy:symbol_plate",
+        alchemy_symbols=["U+1F70D", "U+263F", "U+1F714"],
+        export_gcode=True,
+    )
+    assert duc_res["total_strokes"] > 0
+    assert Path(duc_res["fabrication"]["gcode_path"]).is_file()
+
+    # Visual baseline check
+    alch_svg_dir = ROOT / "dist" / "svg_alchemy"
+    alch_base = ROOT / "dist" / "visual_baselines" / "alchemy_manifest_sha256.json"
+    assert alch_base.is_file()
+    assert len(list(alch_svg_dir.glob("*.svg"))) == 2
+
+
+def test_v5_0_alpha2_redteam_adversarial_alchemy():
+    """Red-team adversarial bounds, injection, dwarf-planet rejection, and cross-tradition isolation."""
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if not db_path.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    from mcp_server import server as srv
+    from mcp_server.engines.ductus_glyphs import layout_alchemical_symbol
+
+    # 1. Forbidden modern dwarf planet codepoints >= U+1F774
+    for bad_cp in ("U+1F774", "U+1F775", "U+1F776", "U+1F77B", "U+1F77F"):
+        with pytest.raises((ValueError, KeyError)):
+            layout_alchemical_symbol(bad_cp, cx=100.0, cy=100.0, size=40.0)
+        with pytest.raises((ValueError, KeyError)):
+            srv.render_alchemy_diagram_svg(diagram_type="symbol_plate", symbols=[bad_cp])
+
+    # 2. Empty / > 12 symbols / symbols on wrong diagram_type
+    with pytest.raises(ValueError):
+        srv.render_alchemy_diagram_svg(diagram_type="symbol_plate", symbols=[])
+    with pytest.raises(ValueError):
+        srv.render_alchemy_diagram_svg(diagram_type="symbol_plate", symbols=["U+2609"] * 13)
+    with pytest.raises(ValueError):
+        srv.render_alchemy_diagram_svg(diagram_type="seven_metals_tria_prima", symbols=["U+2609"])
+
+    # 3. FTS5 injection & LIKE wildcard escape & strict int/bool checks on Tool #30
+    with pytest.raises(ValueError):
+        srv.query_alchemy_lexicon_and_symbols(mode="lexicon_fts", query="***;;;")
+    # Safe sanitized FTS5 query should not raise syntax error on quotes/operators
+    safe_fts = srv.query_alchemy_lexicon_and_symbols(mode="lexicon_fts", query='Aurum" OR 1=1 --', limit=5)
+    assert isinstance(safe_fts["matches"], list)
+    # LIKE wildcard '%' must NOT match all 123 symbols
+    wild_sym = srv.query_alchemy_lexicon_and_symbols(mode="symbols", query="%", limit=50)
+    assert wild_sym["count"] == 0, f"Unescaped LIKE wildcard matched {wild_sym['count']} symbols"
+    # Bool injection & inverted year range
+    with pytest.raises(ValueError):
+        srv.query_alchemy_lexicon_and_symbols(mode="symbols", limit=True)  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.query_alchemy_lexicon_and_symbols(mode="emlap_catalog", year_min=1700, year_max=1500)
+    with pytest.raises(ValueError):
+        srv.render_alchemy_diagram_svg(diagram_type="seven_metals_tria_prima", outline_text="yes")  # type: ignore[arg-type]
+
+    # 4. Cross-tradition parameter smuggling in Tool #24
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(
+            tradition="medieval_geomancy",
+            entity_id="geomancy:shield_chart",
+            alchemy_symbols=["U+1F70D"],
+        )
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(
+            tradition="renaissance_alchemy",
+            entity_id="alchemy:seven_metals_tria_prima",
+            geomancy_mothers=["via", "via", "via", "via"],
+        )
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(
+            tradition="renaissance_alchemy",
+            entity_id="alchemy:seven_metals_tria_prima",
+            alchemy_symbols=["U+1F70D"],
+        )
+
+
+
+# ==============================================================================
+# Stage 0 P2 & Wave 5C (v5.0.0-beta.1 / 2.0.0b1): Greek Magical Papyri (PGM)
+# ==============================================================================
+
+
+def test_v5_0_beta1_stage0_p2_regressions():
+    """Test #39 — Stage 0 P2 anti-regression: Tool #30 limit=123 & strict category Literal,
+    Sommerhoff 0 leading '>' headwords, and synced metadata across CITATION.cff & LICENSE-DATA.md."""
+    cit = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    assert 'version: "6.0.0"' in cit
+    assert "68 SQLite core tables across nine systems" in cit
+    assert "45-tool" in cit
+
+    lic_data = (ROOT / "LICENSE-DATA.md").read_text(encoding="utf-8")
+    assert "45-tool MCP 2026 server" in lic_data
+    assert "49 JSON Schemas" in lic_data
+    assert "CC-BY-3.0" in lic_data and "kenyon_1893_british_museum_papyri" in lic_data
+
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if not db_path.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    from mcp_server import server as srv
+
+    all_123 = srv.query_alchemy_lexicon_and_symbols(mode="symbols", limit=123)
+    assert all_123["count"] == 123
+    with pytest.raises(ValueError):
+        srv.query_alchemy_lexicon_and_symbols(mode="symbols", category="dwarf_planets")  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.query_alchemy_lexicon_and_symbols(mode="symbols", limit=201)
+
+    conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    try:
+        gt_cnt = conn.execute("SELECT COUNT(*) FROM alchemy_lexicon_entries WHERE headword LIKE '>%'").fetchone()[0]
+        assert gt_cnt == 0, f"Found {gt_cnt} Sommerhoff headwords starting with '>'"
+    finally:
+        conn.close()
+
+
+def test_v5_0_beta1_pgm_isopsephy_ductus_and_schema_offline(tmp_path):
+    """Test #40 — Bare-clone safe offline test: Milesian isopsephy zero-mental-math identities,
+    5 Schēmata formations, GREEK_27_DUCTUS (27/27) & PGM_CHARAKTERES_DUCTUS (24/24) uniqueness,
+    4 PGM Draft 2020-12 schemas, and offline SVG + Stroke-IR rendering."""
+    import importlib.util
+    import jsonschema
+    from mcp_server.greek_isopsephy import VALID_SCHEMA_KINDS, compute_greek_isopsephy, generate_pgm_schema_grid
+    from mcp_server.engines.pgm_greek_ductus import (
+        GREEK_27_DUCTUS,
+        PGM_CHARAKTERES_DUCTUS,
+        coarse_grid_signature,
+        layout_greek_epigraphic_word,
+        layout_pgm_charakter,
+    )
+    from mcp_server.engines.render_pgm_svg import STANDARD_12_DIAGRAMS, render_pgm_diagram
+
+    # 1. Exact Milesian isopsephy identities (zero mental math)
+    assert compute_greek_isopsephy("Ἀβρασάξ")["total_value"] == 365
+    assert compute_greek_isopsephy("Μείθρας")["total_value"] == 365
+    assert compute_greek_isopsephy("Ἰάω")["total_value"] == 811
+    abla = compute_greek_isopsephy("Ἀβλαναθαναλβα")
+    assert abla["total_value"] == 179 and abla["is_palindrome"] is True and abla["digital_root"] == 8
+    arch = compute_greek_isopsephy("ϛϙϡ")
+    assert arch["normalized_greek"] == "ϚϘϠ" and arch["total_value"] == 996
+    pal59 = compute_greek_isopsephy("ΙΑΕΩΒΑΦΡΕΝΕΜΟΥΝΟΘΙΛΑΡΙΚΡΙΦΙΑΕΥΕΑΙΦΙΡΚΙΡΑΛΙΘΟΝΥΟΜΕΝΕΡΦΑΒΩΕΑΙ")
+    assert pal59["letter_count"] == 59 and pal59["total_value"] == 6230 and pal59["is_palindrome"] is True
+
+    # 2. All 5 Schēmata formations
+    assert len(VALID_SCHEMA_KINDS) == 5
+    for sk in VALID_SCHEMA_KINDS:
+        g = generate_pgm_schema_grid("ΑΕΗΙΟΥΩ", sk)
+        assert g["row_count"] >= 1 and g["total_chars"] >= 7
+
+    # 3. GREEK_27_DUCTUS (27/27) & PGM_CHARAKTERES_DUCTUS (24/24) 0.05 coarse-grid uniqueness & 0 A/a arcs
+    assert len(GREEK_27_DUCTUS) == 27
+    g_sigs = set()
+    for ch, spec in GREEK_27_DUCTUS.items():
+        g_sigs.add(coarse_grid_signature(spec["strokes"], step=0.05))
+        for st in spec["strokes"]:
+            assert "A" not in st["d"] and "a" not in st["d"]
+    assert len(g_sigs) == 27
+
+    assert len(PGM_CHARAKTERES_DUCTUS) == 24
+    c_sigs = set()
+    for cid, spec in PGM_CHARAKTERES_DUCTUS.items():
+        assert spec["ringlet_count"] >= 1
+        c_sigs.add(coarse_grid_signature(spec["strokes"], step=0.05))
+        lay = layout_pgm_charakter(cid, cx=200.0, cy=200.0, size=60.0)
+        roles = [st["stroke_role"] for st in lay["strokes"]]
+        assert "charakter_stroke" in roles and "charakter_ringlet" in roles
+    assert len(c_sigs) == 24
+
+    lay_arch = layout_greek_epigraphic_word("ΑΒΡΑΣΑΞϚϘϠ", cx=400.0, cy=400.0, font_size=24.0)
+    assert len(lay_arch["strokes"]) >= 12
+
+    # 4. Schema byte parity + 4 PGM schemas validate tracked JSONs
+    s_root = (ROOT / "schema" / "ritual_stroke_program.schema.json").read_bytes()
+    s_pkg = (ROOT / "mcp_server" / "schemas" / "ritual_stroke_program.schema.json").read_bytes()
+    assert s_root == s_pkg
+
+    pgm_dir = ROOT / "traditions" / "pgm_ancient_papyri"
+    for data_fn, schema_fn in (
+        ("papyri_texts_44.json", "pgm_papyri_texts.schema.json"),
+        ("voces_magicae_48.json", "pgm_voces_magicae.schema.json"),
+        ("schemata_templates_14.json", "pgm_schemata_templates.schema.json"),
+        ("charakteres_catalog_24.json", "pgm_charakteres_catalog.schema.json"),
+    ):
+        data = json.loads((pgm_dir / data_fn).read_text(encoding="utf-8"))
+        sc = json.loads((ROOT / "schema" / schema_fn).read_text(encoding="utf-8"))
+        jsonschema.validate(data, sc)
+
+    # 5. Offline rendering (with archaic numerals Ϛ/Ϙ/Ϡ)
+    has_uhb = importlib.util.find_spec("uharfbuzz") is not None
+    assert len(STANDARD_12_DIAGRAMS) == 12
+    for dtype in ("pterygoma_ablanathanalba", "stele_akephalos_pgm_v", "custom_schema"):
+        res = render_pgm_diagram(
+            tmp_path / "nonexistent.sqlite",
+            diagram_type=dtype,
+            out_dir=tmp_path,
+            outline_text=has_uhb,
+            emit_stroke_ir=True,
+            custom_voces="ΑΒΡΑΣΑΞϚϘϠ" if dtype == "custom_schema" else None,
+            custom_schema_kind="climate_right_triangle" if dtype == "custom_schema" else "pterygoma_triangle",
+            use_param_hash_filename=(dtype == "custom_schema"),
+        )
+        svg_txt = Path(res["svg_path"]).read_text(encoding="utf-8")
+        assert "<svg" in svg_txt and "</svg>" in svg_txt
+        assert ".notdef" not in svg_txt
+        if has_uhb:
+            assert "<text" not in svg_txt
+        assert res["stroke_ir"]["total_strokes"] > 0
+
+
+def test_v5_0_beta1_pgm_canon_9_traditions_100_inspector_and_gcode(tmp_path):
+    """Test #41 — Workspace verified_canon e2e: 9 traditions / 50 core tables / 20 witnesses,
+    0 Betz/NC copyright hits, 12/12 PGM visual QA, 100-item / 202-file inspector across all 9 traditions,
+    and Tools #2/#24/#25 (+ G-code) + #32/#33/#34."""
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if not db_path.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    try:
+        certs = dict(conn.execute("SELECT tradition_id, certification_tier FROM tradition_certifications").fetchall())
+        if len(certs) < 9 or any(v != "verified_canon" for v in certs.values()):
+            if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+                pytest.fail(f"Not all 9 traditions are verified_canon: {certs}")
+            pytest.skip("canon.sqlite is smoke_fixture")
+
+        assert len(certs) == 9 and all(v == "verified_canon" for v in certs.values())
+        assert conn.execute("SELECT COUNT(*) FROM witnesses").fetchone()[0] == 31
+        assert conn.execute("SELECT COUNT(*) FROM pgm_papyri_texts").fetchone()[0] >= 40
+        assert conn.execute("SELECT COUNT(*) FROM pgm_voces_magicae").fetchone()[0] >= 45
+        assert conn.execute("SELECT COUNT(*) FROM pgm_schemata_templates").fetchone()[0] >= 12
+        assert conn.execute("SELECT COUNT(*) FROM pgm_charakteres_catalog").fetchone()[0] == 24
+        assert conn.execute("PRAGMA foreign_key_check;").fetchall() == []
+
+        # Anti-copyright & anti-NC check across all 4 PGM tables
+        blob = " ".join(
+            str(x)
+            for tbl in ("pgm_papyri_texts", "pgm_voces_magicae", "pgm_schemata_templates", "pgm_charakteres_catalog")
+            for row in conn.execute(f"SELECT * FROM {tbl}").fetchall()
+            for x in row
+        ).lower()
+        for banned in ("hans dieter betz", "university of chicago press", "cc-by-nc", "by-nc-sa", "non-commercial"):
+            assert banned not in blob
+    finally:
+        conn.close()
+
+    # 1. 12/12 PGM Visual QA strict baseline check
+    pgm_base = ROOT / "dist" / "visual_baselines" / "pgm_manifest_sha256.json"
+    assert pgm_base.is_file()
+    qa = subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "scripts" / "verify_visual_qa.py"),
+            "--svg-dir", str(ROOT / "dist" / "svg_pgm"),
+            "--expected-count", "12",
+            "--baseline-path", str(pgm_base),
+            "--strict",
+        ],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert qa.returncode == 0, qa.stdout + qa.stderr
+
+    # 2. 100-item / 202-file Offline Inspector across all 9 traditions
+    insp_dir = ROOT / "dist" / "inspector"
+    if insp_dir.is_dir():
+        all_insp_files = [f for f in insp_dir.rglob("*") if f.is_file()]
+        assert len(all_insp_files) in (205, 207), f"Expected 205 (or 207 with bundled DB) files in dist/inspector, got {len(all_insp_files)}"
+        html_txt = (insp_dir / "index.html").read_text(encoding="utf-8")
+        m = re.search(r"const ITEMS = (\[.*?\]);\n", html_txt, flags=re.S)
+        assert m is not None
+        records = json.loads(m.group(1))
+        assert len(records) == 100
+        seen_trads = {r["tradition_id"] for r in records}
+        assert len(seen_trads) == 9, f"Inspector missing traditions: {seen_trads}"
+        assert all(r.get("bibtex") and "@book{" in r["bibtex"] or "@misc{" in r["bibtex"] for r in records)
+
+    # 3. MCP Tools #2, #24, #25 (+ G-code), #32, #33, #34
+    from mcp_server import server as srv
+
+    assert len(srv.ALL_TOOLS) == 45
+    p_pgm = srv.plan_ritual_from_intent(["divination", "solar"], preferred_tradition="pgm_ancient_papyri", target_planet="sun")
+    assert "pgm_ancient_papyri" in p_pgm["candidates_by_tradition"]
+
+    q_fts = srv.query_pgm_papyri_and_charakteres(mode="spells_fts", query="Apollo", limit=5)
+    assert q_fts["count"] >= 1
+    q_det = srv.query_pgm_papyri_and_charakteres(mode="spell_detail", pgm_or_spell_id="pgm:v:96_172")
+    assert q_det["spell"]["spell_id"] == "pgm:v:96_172" and len(q_det["attested_charakteres"]) >= 2
+    q_voc = srv.query_pgm_papyri_and_charakteres(mode="voces_magicae", target_isopsephy=365)
+    assert {"ΑΒΡΑΣΑΞ", "ΜΕΙΘΡΑΣ"}.issubset({v["greek_formula"] for v in q_voc["voces_magicae"]})
+    q_sch = srv.query_pgm_papyri_and_charakteres(mode="schemata", limit=20)
+    assert q_sch["count"] >= 12
+    q_chr = srv.query_pgm_papyri_and_charakteres(mode="charakteres", limit=30)
+    assert q_chr["count"] == 24
+
+    r33 = srv.compute_greek_isopsephy_and_schema("Ἀβρασάξ", generate_schema=True, schema_kind="climate_right_triangle")
+    assert r33["isopsephy"]["total_value"] == 365
+    assert len(r33["equal_isopsephy_canon_voces"]) >= 2
+    assert r33["schema_formation"]["row_count"] == 7
+
+    r34_a = srv.render_pgm_diagram_svg(diagram_type="custom_schema", custom_voces="ΑΒΡΑΣΑΞ", custom_schema_kind="climate_right_triangle", emit_stroke_ir=True)
+    r34_b = srv.render_pgm_diagram_svg(diagram_type="custom_schema", custom_voces="ΙΑΩ", custom_schema_kind="botrydon_diamond", emit_stroke_ir=False)
+    assert r34_a["svg_path"] != r34_b["svg_path"]
+    assert "<text" not in Path(r34_a["svg_path"]).read_text(encoding="utf-8")
+
+    duc = srv.render_ritual_ductus_svg(
+        tradition="pgm_ancient_papyri",
+        entity_id="pgm:schema:custom",
+        pgm_custom_voces="ΑΒΡΑΣΑΞϚϘϠ",
+        pgm_custom_schema_kind="climate_right_triangle",
+        export_gcode=True,
+    )
+    assert duc["total_strokes"] > 0
+    assert Path(duc["fabrication"]["gcode_path"]).is_file()
+    assert duc["fabrication"]["audit"]["gcode"]["verification"]["verified"] is True
+
+
+def test_v5_0_beta1_redteam_34_mcp_tools_ast_injection_and_stdio(tmp_path):
+    """Test #42 — Red-team adversarial audit across 34 MCP tools: AST docstrings & strict annotations,
+    FTS5 / LIKE wildcard injection resistance on Tool #32, cross-tradition parameter smuggling rejection,
+    and live MCP stdio JSON-RPC tools/list == 34."""
+    import ast
+    from mcp_server import server as srv
+
+    # 1. Static AST audit across all 34 tools
+    srv_tree = ast.parse((ROOT / "mcp_server" / "server.py").read_text(encoding="utf-8"))
+    tool_names = {fn.__name__ for fn in srv.ALL_TOOLS}
+    assert len(tool_names) == 45
+    for node in ast.walk(srv_tree):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name in tool_names:
+            assert ast.get_docstring(node), f"Missing docstring on {node.name}"
+            for arg in node.args.args + node.args.kwonlyargs:
+                if arg.annotation is not None:
+                    for sub in ast.walk(arg.annotation):
+                        if isinstance(sub, ast.Name):
+                            assert sub.id not in ("bool", "int", "float"), f"Loose {sub.id} on {node.name}.{arg.arg}"
+
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if not db_path.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    # 2. FTS5 injection & LIKE '%' wildcard escape on Tool #32
+    with pytest.raises(ValueError):
+        srv.query_pgm_papyri_and_charakteres(mode="spells_fts", query="***;;;")
+    safe_fts = srv.query_pgm_papyri_and_charakteres(mode="spells_fts", query='Apollo" OR 1=1 --', limit=5)
+    assert isinstance(safe_fts["spells"], list)
+    assert srv.query_pgm_papyri_and_charakteres(mode="voces_magicae", query="%", limit=50)["count"] == 0
+    assert srv.query_pgm_papyri_and_charakteres(mode="charakteres", query="%", limit=50)["count"] == 0
+    assert srv.query_pgm_papyri_and_charakteres(mode="schemata", query="%", limit=50)["count"] == 0
+    assert srv.query_pgm_papyri_and_charakteres(mode="schemata", query="___", limit=50)["count"] == 0
+
+    # 3. Strict bool / bounds / empty Greek / cross-tradition smuggling checks
+    with pytest.raises(ValueError):
+        srv.query_pgm_papyri_and_charakteres(mode="voces_magicae", limit=True)  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.query_pgm_papyri_and_charakteres(mode="voces_magicae", palindromes_only="yes")  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.compute_greek_isopsephy_and_schema("12345 !@#")
+    with pytest.raises(ValueError):
+        srv.render_pgm_diagram_svg(diagram_type="stele_akephalos_pgm_v", custom_voces="ΙΑΩ")
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(
+            tradition="renaissance_alchemy",
+            entity_id="alchemy:seven_metals_tria_prima",
+            pgm_custom_voces="ΙΑΩ",
+        )
+    with pytest.raises(ValueError):
+        srv.compile_ritual_stroke_program(
+            tradition="pgm_ancient_papyri",
+            entity_id="pgm:stele:akephalos_pgm_v",
+            alchemy_symbols=["U+2609"],
+        )
+
+    # 4. Live MCP stdio JSON-RPC handshake: tools/list == 34 & PGM tool execution
+    env = dict(os.environ)
+    env["HERMETIC_CANON_DB"] = str(db_path)
+    env["HERMETIC_SVG_OUT"] = str(tmp_path / "stdio_pgm_out")
+    proc = subprocess.Popen(
+        [sys.executable, "-m", "mcp_server.server"],
+        stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+        text=True, env=env, cwd=str(ROOT),
+    )
+    assert proc.stdin and proc.stdout
+    try:
+        proc.stdin.write(json.dumps({
+            "jsonrpc": "2.0", "id": 1, "method": "initialize",
+            "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v500b1", "version": "2.0.0"}},
+        }) + "\n")
+        proc.stdin.write(json.dumps({"jsonrpc": "2.0", "method": "notifications/initialized"}) + "\n")
+        proc.stdin.write(json.dumps({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}}) + "\n")
+        proc.stdin.write(json.dumps({
+            "jsonrpc": "2.0", "id": 3, "method": "tools/call",
+            "params": {"name": "compute_greek_isopsephy_and_schema", "arguments": {"greek_text": "Ἀβλαναθαναλβα", "generate_schema": True}},
+        }) + "\n")
+        proc.stdin.flush()
+        got = {}
+        while len(got) < 3:
+            line = proc.stdout.readline()
+            if not line:
+                break
+            obj = json.loads(line)
+            if "id" in obj:
+                got[obj["id"]] = obj
+        assert len(got[2]["result"]["tools"]) == 45
+        assert not got[3]["result"].get("isError")
+        assert "179" in json.dumps(got[3]["result"])
+    finally:
+        for fp in (proc.stdin, proc.stdout, proc.stderr):
+            if fp:
+                fp.close()
+        proc.terminate()
+        proc.wait(timeout=5)
+
+
+# ==============================================================================
+# Wave 5D (v5.0.0 / 2.0.0): D1 — MCP 2026 Full-Stack Upgrade & Stage 0 Gate
+# ==============================================================================
+
+
+def test_v5_0_0_mcp_2026_annotations_and_sep1865_mcp_apps(tmp_path):
+    """Test #43 (Wave 5D Test A) — Live stdio MCP 2026 handshake verifying 34/34 ToolAnnotations
+    (20 readOnlyHint=True, 14 readOnlyHint=False, 0 destructive, 0 openWorld), 7 MCP Resources
+    (4 canon:// + 3 ui:// text/html;profile=mcp-app), zero external URLs, postMessage receivers,
+    #__dp_nib_layer__, and SEP-1865 _meta.ui + zero-domain CSP."""
+    from mcp_server.mcp_apps_ui import MCP_APP_MIME_TYPE, TOOL_UI_RESOURCE_MAP, UI_RESOURCES, verify_zero_external_urls
+
+    env = dict(os.environ)
+    env["HERMETIC_SVG_OUT"] = str(tmp_path / "stdio_v500_ui_out")
+    proc = subprocess.Popen(
+        [sys.executable, "-m", "mcp_server.server"],
+        stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+        text=True, env=env, cwd=str(ROOT),
+    )
+    assert proc.stdin and proc.stdout
+    try:
+        reqs = [
+            {"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {"protocolVersion": "2024-11-05", "capabilities": {}, "clientInfo": {"name": "pytest-v500-a", "version": "2.0.0"}}},
+            {"jsonrpc": "2.0", "method": "notifications/initialized"},
+            {"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}},
+            {"jsonrpc": "2.0", "id": 3, "method": "resources/list", "params": {}},
+            {"jsonrpc": "2.0", "id": 4, "method": "resources/read", "params": {"uri": "ui://hermetic/ductus-player.html"}},
+            {"jsonrpc": "2.0", "id": 5, "method": "resources/read", "params": {"uri": "ui://hermetic/geomancy-chart.html"}},
+            {"jsonrpc": "2.0", "id": 6, "method": "resources/read", "params": {"uri": "ui://hermetic/cosmic-wheels.html"}},
+        ]
+        for rq in reqs:
+            proc.stdin.write(json.dumps(rq) + "\n")
+        proc.stdin.flush()
+
+        got = {}
+        while len(got) < 6:
+            line = proc.stdout.readline()
+            if not line:
+                break
+            msg = json.loads(line)
+            if "id" in msg:
+                got[msg["id"]] = msg
+
+        tools = got[2]["result"]["tools"]
+        assert len(tools) == 45
+        ro_true, ro_false = set(), set()
+        by_name = {}
+        for t in tools:
+            by_name[t["name"]] = t
+            assert isinstance(t.get("description"), str) and t["description"].strip(), f"Empty description on {t['name']}"
+            ann = t.get("annotations")
+            assert isinstance(ann, dict) and ann.get("title"), f"Missing annotations on {t['name']}"
+            assert ann["destructiveHint"] is False
+            assert ann["idempotentHint"] is True
+            assert ann["openWorldHint"] is False
+            if ann["readOnlyHint"] is True:
+                ro_true.add(t["name"])
+            else:
+                assert ann["readOnlyHint"] is False
+                ro_false.add(t["name"])
+        assert len(ro_true) == 28 and len(ro_false) == 17, f"Expected 28/17 split, got {len(ro_true)}/{len(ro_false)}"
+
+        for t_name, expected_uri in TOOL_UI_RESOURCE_MAP.items():
+            meta = by_name[t_name].get("_meta") or {}
+            assert meta.get("ui/resourceUri") == expected_uri
+            assert meta.get("ui", {}).get("resourceUri") == expected_uri
+            assert meta["ui"]["csp"] == {"connectDomains": [], "resourceDomains": [], "frameDomains": []}
+
+        resources = got[3]["result"]["resources"]
+        assert len(resources) == 7
+        res_by_uri = {r["uri"]: r for r in resources}
+        for c_uri in ("canon://inventory", "canon://witnesses", "canon://traditions", "canon://certifications"):
+            assert c_uri in res_by_uri
+        for u_uri in UI_RESOURCES:
+            assert u_uri in res_by_uri
+            assert res_by_uri[u_uri].get("mimeType") == MCP_APP_MIME_TYPE
+
+        for req_id, u_uri in ((4, "ui://hermetic/ductus-player.html"), (5, "ui://hermetic/geomancy-chart.html"), (6, "ui://hermetic/cosmic-wheels.html")):
+            contents = got[req_id]["result"]["contents"]
+            assert len(contents) == 1
+            assert contents[0].get("mimeType") == MCP_APP_MIME_TYPE
+            html_body = contents[0]["text"]
+            verify_zero_external_urls(html_body)
+            assert 'addEventListener("message"' in html_body
+            assert "ui/notifications/tool-result" in html_body
+            if u_uri.endswith("ductus-player.html"):
+                assert "__dp_nib_layer__" in html_body
+    finally:
+        for fp in (proc.stdin, proc.stdout, proc.stderr):
+            if fp:
+                fp.close()
+        proc.terminate()
+        proc.wait(timeout=5)
+
+
+def test_v5_0_0_stateless_streamable_http_and_fetch_db_redteam(tmp_path):
+    """Test #44 (Wave 5D Test B) — Real loopback 127.0.0.1:<ephemeral_port> stateless Streamable HTTP
+    e2e round-trip (initialize -> tools/list -> compute_greek_isopsephy_and_schema('ΑΒΡΑΣΑΞ') == 365)
+    plus --fetch-db HTTP/file:// LZMA SHA-256 & PRAGMA integrity_check verification and tamper rejection."""
+    import asyncio
+    import hashlib
+    import http.server
+    import lzma
+    import socket
+    import threading
+    from mcp.client.session import ClientSession
+    from mcp.client.streamable_http import streamable_http_client
+
+    # Prepare a valid read-only SQLite DB (use workspace dist/canon.sqlite if present, else minimal valid fixture)
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if ws_db.is_file():
+        active_db = ws_db
+    else:
+        active_db = tmp_path / "fixture_pgm.sqlite"
+        c = sqlite3.connect(str(active_db))
+        c.execute(
+            "CREATE TABLE pgm_voces_magicae (voces_id TEXT PRIMARY KEY, greek_formula TEXT, transliteration TEXT, "
+            "isopsephy_value INTEGER, is_palindrome INTEGER, attestation_spell_id TEXT, locator TEXT)"
+        )
+        c.execute(
+            "INSERT INTO pgm_voces_magicae VALUES ('pgm:voces:abrasax','ΑΒΡΑΣΑΞ','Abrasax',365,0,'pgm:viii:1_63','PGM VIII.49')"
+        )
+        c.commit()
+        c.close()
+
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.bind(("127.0.0.1", 0))
+        port = s.getsockname()[1]
+
+    env = dict(os.environ)
+    env["HERMETIC_CANON_DB"] = str(active_db)
+    env["HERMETIC_SVG_OUT"] = str(tmp_path / "http_mcp_out")
+
+    proc = subprocess.Popen(
+        [
+            sys.executable, "-m", "mcp_server.server",
+            "--transport", "streamable-http",
+            "--host", "127.0.0.1",
+            "--port", str(port),
+            "--stateless",
+        ],
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=env, cwd=str(ROOT),
+    )
+    try:
+        ready = False
+        for _ in range(60):
+            if proc.poll() is not None:
+                break
+            try:
+                with socket.create_connection(("127.0.0.1", port), timeout=0.2):
+                    ready = True
+                    break
+            except OSError:
+                import time
+                time.sleep(0.1)
+        assert ready, f"streamable-http server failed to bind 127.0.0.1:{port}: {proc.stderr.read() if proc.stderr else ''}"
+
+        async def _http_roundtrip():
+            async with streamable_http_client(f"http://127.0.0.1:{port}/mcp") as streams:
+                async with ClientSession(streams[0], streams[1]) as sess:
+                    init_res = await sess.initialize()
+                    assert init_res.server_info.name == "hermetic-canon-mcp"
+                    t_res = await sess.list_tools()
+                    assert len(t_res.tools) == 45
+                    c_res = await sess.call_tool("compute_greek_isopsephy_and_schema", {"greek_text": "ΑΒΡΑΣΑΞ"})
+                    assert not c_res.is_error
+                    payload = json.dumps(c_res.model_dump(by_alias=True))
+                    assert "365" in payload
+
+        asyncio.run(_http_roundtrip())
+    finally:
+        proc.terminate()
+        proc.wait(timeout=5)
+        for fp in (proc.stdout, proc.stderr):
+            if fp:
+                fp.close()
+
+    # --fetch-db valid & adversarial red-team test over a real local HTTP server
+    serve_dir = tmp_path / "http_mirror"
+    serve_dir.mkdir()
+    mini_db = tmp_path / "mini_canon.sqlite"
+    mc = sqlite3.connect(str(mini_db))
+    mc.execute("CREATE TABLE build_metadata (meta_key TEXT PRIMARY KEY, meta_value TEXT)")
+    mc.execute("INSERT INTO build_metadata VALUES ('canon_version', 'v5.0.0')")
+    mc.commit()
+    mc.close()
+
+    raw_sqlite = mini_db.read_bytes()
+    sqlite_sha = hashlib.sha256(raw_sqlite).hexdigest()
+    xz_bytes = lzma.compress(raw_sqlite, preset=3)
+    xz_sha = hashlib.sha256(xz_bytes).hexdigest()
+    (serve_dir / "valid.sqlite.xz").write_bytes(xz_bytes)
+
+    tampered = bytearray(xz_bytes)
+    tampered[len(tampered) // 2] ^= 0xFF
+    (serve_dir / "tampered.sqlite.xz").write_bytes(bytes(tampered))
+
+    class _QuietHandler(http.server.SimpleHTTPRequestHandler):
+        def __init__(self, *a, **kw):
+            super().__init__(*a, directory=str(serve_dir), **kw)
+
+        def log_message(self, fmt, *args):
+            pass
+
+    httpd = http.server.ThreadingHTTPServer(("127.0.0.1", 0), _QuietHandler)
+    hport = httpd.server_address[1]
+    th = threading.Thread(target=httpd.serve_forever, daemon=True)
+    th.start()
+    try:
+        # Case 1: Valid SHA-256 succeeds & passes PRAGMA integrity_check
+        xdg_ok = tmp_path / "xdg_ok"
+        f_env = {k: v for k, v in os.environ.items() if k != "HERMETIC_CANON_DB"}
+        f_env["XDG_CACHE_HOME"] = str(xdg_ok)
+        ok_run = subprocess.run(
+            [
+                sys.executable, "-m", "mcp_server.server",
+                "--fetch-db",
+                "--db-url", f"http://127.0.0.1:{hport}/valid.sqlite.xz",
+                "--expected-sha256", xz_sha,
+            ],
+            capture_output=True, text=True, env=f_env, cwd=str(tmp_path),
+        )
+        assert ok_run.returncode == 0, ok_run.stderr
+        info = json.loads(ok_run.stdout)
+        assert info["sqlite_sha256"] == sqlite_sha and info["integrity_check"] == "ok"
+        expected_cached = xdg_ok / "hermetic-canon-db" / "v6.0.0" / "canon.sqlite"
+        assert expected_cached.is_file() and expected_cached.read_bytes() == raw_sqlite
+
+        # Case 2a: Wrong --expected-sha256 rejected with zero residual files
+        xdg_bad_sha = tmp_path / "xdg_bad_sha"
+        f_env["XDG_CACHE_HOME"] = str(xdg_bad_sha)
+        wrong_sha = ("0" if xz_sha[0] != "0" else "1") + xz_sha[1:]
+        bad_sha_run = subprocess.run(
+            [
+                sys.executable, "-m", "mcp_server.server",
+                "--fetch-db",
+                "--db-url", f"http://127.0.0.1:{hport}/valid.sqlite.xz",
+                "--expected-sha256", wrong_sha,
+            ],
+            capture_output=True, text=True, env=f_env, cwd=str(tmp_path),
+        )
+        assert bad_sha_run.returncode != 0
+        assert list(xdg_bad_sha.rglob("*canon.sqlite*")) == []
+
+        # Case 2b: 1-byte tampered .sqlite.xz rejected with zero residual files
+        xdg_tamp = tmp_path / "xdg_tamp"
+        f_env["XDG_CACHE_HOME"] = str(xdg_tamp)
+        tamp_run = subprocess.run(
+            [
+                sys.executable, "-m", "mcp_server.server",
+                "--fetch-db",
+                "--db-url", f"http://127.0.0.1:{hport}/tampered.sqlite.xz",
+                "--expected-sha256", xz_sha,
+            ],
+            capture_output=True, text=True, env=f_env, cwd=str(tmp_path),
+        )
+        assert tamp_run.returncode != 0
+        assert list(xdg_tamp.rglob("*canon.sqlite*")) == []
+    finally:
+        httpd.shutdown()
+        httpd.server_close()
+
+
+def test_v5_0_0_registry_server_json_version_hygiene_and_stage0_p2_2():
+    """Test #45 (Wave 5D Test C) — Official MCP Registry server.json schema check, PyPI README
+    ownership marker, zero alpha/beta version drift across docs/config, CI suite parity, and
+    Stage 0 P2-2 optional target_isopsephy reverse lookup on Tool #33."""
+    import jsonschema
+    from mcp_server import server as srv
+
+    # 1. server.json + schema/mcp_registry_server.schema.json validation
+    srv_json_path = ROOT / "server.json"
+    srv_schema_path = ROOT / "schema" / "mcp_registry_server.schema.json"
+    assert srv_json_path.is_file() and srv_schema_path.is_file()
+    srv_meta = json.loads(srv_json_path.read_text(encoding="utf-8"))
+    srv_schema = json.loads(srv_schema_path.read_text(encoding="utf-8"))
+    jsonschema.validate(srv_meta, srv_schema)
+    assert srv_meta["name"] == "io.github.deepseekmaid/hermetic-canon-db"
+    assert 1 <= len(srv_meta["description"]) <= 100
+    assert srv_meta["version"] == "3.0.0"
+    assert srv_meta["packages"][0]["registryType"] == "pypi"
+    assert srv_meta["packages"][0]["identifier"] == "hermetic-canon-db"
+    assert srv_meta["packages"][0]["version"] == "3.0.0"
+    assert srv_meta["packages"][0]["transport"]["type"] == "stdio"
+
+    readme_en = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "mcp-name: io.github.deepseekmaid/hermetic-canon-db" in readme_en
+
+    # 2. Zero alpha.1 / alpha.2 / beta.1 / 31 Tools residuals across public metadata & docs
+    banned_tokens = ("alpha.1", "alpha.2", "beta.1", "2.0.0a1", "2.0.0a2", "2.0.0b1", "31 Tools", "31 tools")
+    for rel_doc in ("README.md", "README_zh.md", "CITATION.cff", "LICENSE-DATA.md", "pyproject.toml", "docs/ARCHITECTURE.md"):
+        content = (ROOT / rel_doc).read_text(encoding="utf-8")
+        for tok in banned_tokens:
+            assert tok not in content, f"Stale token {tok!r} found in {rel_doc}"
+
+    # Verify historical audit stamp (v3.4.2) in curate_solomon_exact_34.py is preserved
+    assert "(v3.4.2)" in (ROOT / "scripts" / "curate_solomon_exact_34.py").read_text(encoding="utf-8")
+
+    # 3. Stage 0 P1-1 CI workflow parity check
+    canon_ci = (ROOT / ".github" / "workflows" / "canon-ci.yml").read_text(encoding="utf-8")
+    assert "pytest -v tests/test_end_to_end_pipeline.py" not in canon_ci
+    assert canon_ci.count("pytest -v tests/") >= 2
+
+    # 4. Stage 0 P2-2: Tool #33 optional target_isopsephy validation & reverse lookup
+    for bad_kw in (
+        {},
+        {"greek_text": "   "},
+        {"target_isopsephy": 0},
+        {"target_isopsephy": -5},
+        {"target_isopsephy": True},
+        {"target_isopsephy": 365, "generate_schema": True},
+    ):
+        with pytest.raises(ValueError):
+            srv.compute_greek_isopsephy_and_schema(**bad_kw)  # type: ignore[arg-type]
+
+    pure_iso = srv.compute_greek_isopsephy_and_schema("Ἀβρασάξ", find_matching_canon_voces=False)
+    assert pure_iso["isopsephy"]["total_value"] == 365
+
+    db_path = ROOT / "dist" / "canon.sqlite"
+    if db_path.is_file():
+        conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+        try:
+            has_pgm = bool(
+                conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='pgm_voces_magicae'").fetchone()
+            )
+            pgm_cnt = conn.execute("SELECT COUNT(*) FROM pgm_voces_magicae WHERE isopsephy_value=365").fetchone()[0] if has_pgm else 0
+        finally:
+            conn.close()
+        if pgm_cnt >= 2:
+            rev = srv.compute_greek_isopsephy_and_schema(target_isopsephy=365)
+            assert rev["target_isopsephy"] == 365
+            formulas = {v["greek_formula"] for v in rev["equal_isopsephy_canon_voces"]}
+            assert {"ΑΒΡΑΣΑΞ", "ΜΕΙΘΡΑΣ"}.issubset(formulas)
+
+
+# ==============================================================================
+# Wave 6A (v5.1.0 / 2.1.0): De-AGPL-3.0 MIT Ephemeris, Classical Dignities/Parans
+# & All-9-Tradition 2D DXF/PDF + KiCad ENIG PCB/Gerber + 3D Watertight STL
+# ==============================================================================
+
+
+def test_v5_1_0_mit_ephemeris_agpl_isolation_and_classical_dignities():
+    """Test #47 (Wave 6A Test A) — Verify pure-MIT astronomy-engine default ephemeris, strict AGPL-3.0
+    swisseph non-autoload isolation, 3 house systems (Whole-Sign, Alcabitius, Regiomontanus) + polar guard,
+    5-level Essential Dignities (Egyptian Terms 360 deg + 36/36 Picatrix Chaldean Faces + strict peregrine),
+    5-hyleg Almuten, sect-reversed Arabic Lots, Antiscia, and Behenian true-mundane horizon + parans."""
+    import sys as _sys
+    from mcp_server import electional_engine as ee, server as srv
+
+    # 1. Core MIT backend & zero swisseph auto-import
+    assert ee.HAS_EPHEMERIS is True
+    assert ee.DEFAULT_EPHEMERIS_BACKEND == "astronomy_engine"
+    assert ee.EPHE_LICENSE == "MIT"
+
+    ev_ws = srv.evaluate_classical_election(
+        "jupiter", 35.6762, 139.6503, "2026-06-21T03:00:00Z",
+        house_system="whole_sign", ephemeris_backend="auto",
+    )
+    assert ev_ws["ephemeris_backend"] == "astronomy_engine"
+    assert ev_ws["ephemeris_license"] == "MIT"
+    assert "swisseph" not in _sys.modules, "swisseph MUST NOT be imported under ephemeris_backend='auto'"
+
+    # 2. All 3 house systems + quadrant spherical trigonometry invariants & polar guard
+    for hsys in ("whole_sign", "alcabitius", "regiomontanus"):
+        ev_h = srv.evaluate_classical_election(
+            "sun", 35.6762, 139.6503, "2026-06-21T03:00:00Z",
+            house_system=hsys, ephemeris_backend="astronomy_engine",
+        )
+        h_info = ev_h["houses"]
+        assert h_info["system"] == hsys
+        cusps = h_info["cusps_deg"]
+        assert len(cusps) == 12
+        if hsys in ("alcabitius", "regiomontanus"):
+            assert abs(((cusps[0] - h_info["ascendant_deg"] + 180.0) % 360.0) - 180.0) < 1e-3
+            assert abs(((cusps[9] - h_info["mc_deg"] + 180.0) % 360.0) - 180.0) < 1e-3
+            assert abs(((cusps[6] - ((h_info["ascendant_deg"] + 180.0) % 360.0) + 180.0) % 360.0) - 180.0) < 1e-3
+            assert abs(((cusps[3] - ((h_info["mc_deg"] + 180.0) % 360.0) + 180.0) % 360.0) - 180.0) < 1e-3
+            steps = [((cusps[(i + 1) % 12] - cusps[i]) % 360.0) for i in range(12)]
+            assert all(s > 0.5 for s in steps) and abs(sum(steps) - 360.0) < 1e-2
+
+    # Polar guard: |lat| > 66.5 rejected for quadrant houses (even on solstice), permitted for whole_sign on equinox
+    with pytest.raises(ValueError, match="66.5"):
+        srv.evaluate_classical_election("sun", 70.0, 25.0, "2026-06-21T12:00:00Z", house_system="alcabitius")
+    with pytest.raises(ValueError, match="66.5"):
+        srv.evaluate_classical_election("sun", -68.0, 25.0, "2026-03-21T12:00:00Z", house_system="regiomontanus")
+    ev_polar_ws = srv.evaluate_classical_election("sun", 70.0, 25.0, "2026-03-21T12:00:00Z", house_system="whole_sign")
+    assert ev_polar_ws["houses"]["system"] == "whole_sign"
+
+    # 3. 5-level Essential Dignities, Egyptian Terms (57+79+66+82+76=360), 36 Chaldean Faces, Peregrine, Almuten, Lots, Antiscia
+    term_totals = {"saturn": 0, "jupiter": 0, "mars": 0, "venus": 0, "mercury": 0}
+    for sign_idx, sign_terms in enumerate(ee.EGYPTIAN_TERMS):
+        prev_end = 0
+        for end_deg, ruler in sign_terms:
+            span = end_deg - prev_end
+            assert span > 0
+            term_totals[ruler] += span
+            prev_end = end_deg
+        assert prev_end == 30, f"Sign {sign_idx} Egyptian terms end at {prev_end}"
+    assert term_totals == {"saturn": 57, "jupiter": 79, "mars": 66, "venus": 82, "mercury": 76}
+    assert sum(term_totals.values()) == 360
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if ws_db.is_file():
+        c = sqlite3.connect(f"file:{ws_db}?mode=ro", uri=True)
+        try:
+            decan_rows = c.execute("SELECT decan_index, chaldean_ruler FROM picatrix_decans ORDER BY decan_index ASC").fetchall()
+        finally:
+            c.close()
+        if len(decan_rows) == 36:
+            for d_idx, db_ruler in decan_rows:
+                mid_lon = (d_idx - 1) * 10.0 + 5.0
+                face_ruler, face_num = ee.lookup_chaldean_face_ruler(mid_lon)
+                assert face_ruler == db_ruler.lower() and face_num == d_idx
+
+    # Strict classical peregrine check at 5 deg Aries daytime: Moon=0 (peregrine), Sun=4+3=7, Mars=5+1=6, Jupiter=2
+    d_aries5_day = ee.score_degree_dignities(5.0, is_daytime=True)
+    assert d_aries5_day["points_by_planet"]["moon"] == 0
+    assert d_aries5_day["points_by_planet"]["sun"] == 7
+    assert d_aries5_day["points_by_planet"]["mars"] == 6
+    assert d_aries5_day["points_by_planet"]["jupiter"] == 2
+
+    dig = ev_ws["target_planet_state"]
+    for key in (
+        "domicile_ruler",
+        "exaltation_ruler",
+        "triplicity_ruler_active",
+        "term_ruler",
+        "face_ruler",
+        "dignity_breakdown",
+        "positive_5level_dignities",
+        "is_peregrine",
+    ):
+        assert key in dig
+    alm = ev_ws["almuten_summary"]
+    assert set(alm["hyleg_points"].keys()) == {"sun", "moon", "ascendant", "lot_of_fortune", "prenatal_syzygy"}
+    assert alm["almuten_planet"] in ("saturn", "jupiter", "mars", "sun", "venus", "mercury", "moon")
+
+    lots_day = ee.compute_arabic_lots(10.0, 40.0, 95.0, is_daytime=True, cusps_deg=[i * 30.0 for i in range(12)])
+    lots_night = ee.compute_arabic_lots(10.0, 40.0, 95.0, is_daytime=False, cusps_deg=[i * 30.0 for i in range(12)])
+    assert abs(lots_day["lot_of_fortune"]["longitude_deg"] - ((10.0 + 95.0 - 40.0) % 360.0)) < 1e-4
+    assert abs(lots_night["lot_of_fortune"]["longitude_deg"] - ((10.0 + 40.0 - 95.0) % 360.0)) < 1e-4
+    assert abs(lots_day["lot_of_fortune"]["longitude_deg"] - lots_night["lot_of_spirit"]["longitude_deg"]) < 1e-4
+
+    ant = ev_ws["antiscia"]
+    t_lon = ev_ws["target_planet_state"]["longitude_deg"]
+    assert abs(ant["target_planet"]["antiscion_deg"] - ((180.0 - t_lon) % 360.0)) < 1e-3
+    assert abs(ant["target_planet"]["contra_antiscion_deg"] - ((360.0 - t_lon) % 360.0)) < 1e-3
+
+    # 4. Behenian fixed-star true mundane horizon, circumpolarity, heliacal visibility & parans
+    if ws_db.is_file():
+        st_mund = srv.evaluate_behenian_star_election(
+            "Regulus", 35.6762, 139.6503, utc_time_iso="2026-06-15T09:00:00Z",
+            orb_deg=1.5, angle_mode="true_mundane_horizon", paran_orb_deg=1.5,
+            search_windows=True, horizon_days=1, max_results=3,
+        )
+        assert st_mund["angle_mode"] == "true_mundane_horizon"
+        assert st_mund["ephemeris_backend"] == "astronomy_engine"
+        assert st_mund["mundane_state"]["diurnal_class"] == "rises_and_sets"
+        assert "heliacal_visibility" in st_mund and "diurnal_day_parans" in st_mund
+        assert len(st_mund["upcoming_windows"]) >= 1
+
+        st_circ = srv.evaluate_behenian_star_election(
+            "Alkaid", 60.0, 10.0, utc_time_iso="2026-06-15T12:00:00Z", angle_mode="either",
+        )
+        assert st_circ["mundane_state"]["diurnal_class"] == "circumpolar_never_sets"
+        st_never = srv.evaluate_behenian_star_election(
+            "Alkaid", -60.0, 10.0, utc_time_iso="2026-06-15T12:00:00Z", angle_mode="either",
+        )
+        assert st_never["mundane_state"]["diurnal_class"] == "never_rises"
+
+
+def test_v5_1_0_all_9_traditions_2d_dxf_pdf_and_kicad_pcb_gerber_parity(tmp_path, monkeypatch):
+    """Test #48 (Wave 6A Test B) — Verify all 9 traditions / 100 standard entity_ids supported across
+    2D DXF/PDF (circle & rounded_rect + external C1-tangent bail lug) and Tool #35 KiCad 7/8/9 .kicad_pcb
+    + RS-274X Gerber/Excellon .zip across all 3 surface finishes with hole-preserving Shapely CDT polygons."""
+    import zipfile
+    import ezdxf
+    from shapely.geometry import Polygon
+    from scripts.build_static_inspector import collect_inspector_items
+    from mcp_server import server as srv
+    from mcp_server.engines import export_fabrication as efab
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    monkeypatch.setattr(srv, "CANON_DB_PATH", ws_db)
+    monkeypatch.setattr(srv, "OUTPUT_SVG_DIR", tmp_path)
+
+    # 1. Exact 100/100 standard inspector entity_id coverage across all 9 traditions
+    supported = set(efab.list_supported_fabrication_entities(ws_db))
+    insp_items = collect_inspector_items(ws_db, ROOT / "dist" / "svg_outlined")
+    insp_ids = {it["entity_id"] for it in insp_items}
+    assert len(insp_ids) == 100
+    assert insp_ids.issubset(supported), f"Missing fabrication support for: {sorted(insp_ids - supported)}"
+
+    # 2. 2D DXF/PDF across rounded_rect & newly unlocked traditions + bail lug
+    for eid, expected_shape in (
+        ("agrippa:kamea:mercury", "rounded_rect"),
+        ("enochian:heptarchia:tabula_sancta", "circle"),
+        ("kabbalah:shem_72_wheel", "circle"),
+        ("geomancy:house_chart", "rounded_rect"),
+        ("alchemy:seven_metals_tria_prima", "rounded_rect"),
+        ("pgm:stele:akephalos_pgm_v", "rounded_rect"),
+    ):
+        res2d = srv.export_fabrication_bundle(
+            entity_id=eid, diameter_mm=72.0, bail_hole_mm=3.0, board_shape="auto", corner_radius_mm=3.5,
+        )
+        assert res2d["audit"]["board_shape_resolved"] == expected_shape
+        dxf_doc = ezdxf.readfile(res2d["dxf_path"])
+        msp = dxf_doc.modelspace()
+        assert sum(1 for e in msp if e.dxftype() in ("TEXT", "MTEXT")) == 0
+        assert Path(res2d["pdf_path"]).read_bytes().startswith(b"%PDF-")
+
+    # 3. KiCad 7/8/9 .kicad_pcb + RS-274X Gerber/Excellon .zip across all 3 surface finishes & duplex mirror
+    front_geom = efab.extract_seal_board_geometry(ws_db, "agrippa:kamea:mercury", diameter_mm=65.0, bail_hole_mm=3.2)
+    from mcp_server.engines.export_kicad_pcb import build_artwork_multipolygon_mm, iter_polygons
+    art_mp, _, _ = build_artwork_multipolygon_mm(front_geom)
+    hole_tested = 0
+    from shapely import constrained_delaunay_triangles
+    cdt_tris = [t for t in getattr(constrained_delaunay_triangles(art_mp), "geoms", []) if t.area > 1e-8]
+    assert abs(sum(t.area for t in cdt_tris) - art_mp.area) < 0.05
+    for poly in iter_polygons(art_mp):
+        for ring in poly.interiors:
+            empty_void = Polygon(ring).difference(art_mp)
+            if empty_void.area > 0.05:
+                rep_pt = empty_void.representative_point()
+                assert not poly.contains(rep_pt) and not art_mp.contains(rep_pt)
+                assert not any(t.contains(rep_pt) for t in cdt_tris), "CDT solid-filled an interior counter/cell void!"
+                hole_tested += 1
+    assert hole_tested >= 3
+
+    for finish in ("enig_exposed_gold", "solder_mask_relief", "silkscreen_art"):
+        pcb_res = srv.export_kicad_pcb_talisman(
+            entity_id="agrippa:kamea:mercury",
+            duplex_back_entity_id="solomon:mercury:03",
+            diameter_mm=65.0,
+            bail_hole_mm=3.2,
+            surface_finish=finish,
+        )
+        pcb_path = Path(pcb_res["kicad_pcb_path"])
+        gerber_zip = Path(pcb_res["gerber_zip_path"])
+        audit = pcb_res["audit"]
+        assert pcb_path.is_file() and gerber_zip.is_file()
+        pcb_txt = pcb_path.read_text(encoding="utf-8")
+        assert pcb_txt.startswith("(kicad_pcb (version 20221018)")
+        assert '(layer "Edge.Cuts")' in pcb_txt
+        assert "(gr_poly" in pcb_txt
+        assert audit["board_center_mm"] == [148.5, 105.0]
+        assert audit["front_artwork"]["preserved_interior_holes"] > 0
+        assert audit["front_artwork"]["hole_preservation_verified"] is True
+        assert audit["npth_bail_hole"]["min_copper_clearance_mm"] >= 0.40
+
+        with zipfile.ZipFile(gerber_zip, "r") as zf:
+            znames = zf.namelist()
+            for req_suf in ("-Edge_Cuts.gm1", "-F_Cu.gtl", "-F_Mask.gts", "-F_SilkS.gto", "-B_Cu.gbl", "-B_Mask.gbs", "-B_SilkS.gbo", "-NPTH.drl", "-job.gbrjob"):
+                assert any(n.endswith(req_suf) for n in znames), f"Missing {req_suf} in {znames}"
+            active_ext = {"enig_exposed_gold": "-F_Cu.gtl", "solder_mask_relief": "-F_Mask.gts", "silkscreen_art": "-F_SilkS.gto"}[finish]
+            for zn in znames:
+                body = zf.read(zn).decode("utf-8")
+                if zn.endswith((".gm1", ".gtl", ".gts", ".gto", ".gbl", ".gbs", ".gbo")):
+                    assert "%FSLAX46Y46*%" in body and "%MOMM*%" in body and "M02*" in body
+                    if zn.endswith(active_ext):
+                        assert "%LPD*%" in body and "%LPC*%" in body
+                elif zn.endswith(".drl"):
+                    assert "M48" in body and "METRIC" in body and "M30" in body
+
+
+def test_v5_1_0_3d_watertight_2manifold_stl_and_36_mcp_tools_redteam(tmp_path, monkeypatch):
+    """Test #49 (Wave 6A Test C) — Verify strictly watertight 2-manifold binary 3D .stl across all 3 modes
+    (duplex relief_talisman + bail hole, rounded_rect intaglio_mold, and X-mirrored 30mm wax_seal_stamp + handle),
+    core-only [fabrication] lazy-import isolation, and live 36-tool MCP 2026 validation."""
+    import builtins
+    from mcp_server import server as srv
+    from mcp_server.engines.export_stl_3d import verify_watertight_2manifold_stl
+
+    ws_db = ROOT / "dist" / "canon.sqlite"
+    if not ws_db.is_file():
+        if os.environ.get("REQUIRE_VERIFIED_CANON") == "1":
+            pytest.fail("REQUIRE_VERIFIED_CANON=1 set but dist/canon.sqlite missing")
+        pytest.skip("dist/canon.sqlite absent on bare clone")
+
+    monkeypatch.setattr(srv, "CANON_DB_PATH", ws_db)
+    monkeypatch.setattr(srv, "OUTPUT_SVG_DIR", tmp_path)
+
+    # 1. Mode 1: Duplex relief_talisman coin with bail hole & raised rim bezel
+    r_coin = srv.export_3d_talisman_stl(
+        entity_id="solomon:mars:06",
+        duplex_back_entity_id="agrippa:kamea:mars",
+        artifact_mode="relief_talisman",
+        diameter_mm=50.0,
+        bail_hole_mm=3.2,
+        rim_bezel_width_mm=1.4,
+    )
+    coin_bytes = Path(r_coin["stl_path"]).read_bytes()
+    v_coin = verify_watertight_2manifold_stl(coin_bytes)
+    assert len(coin_bytes) == 84 + 50 * v_coin["triangle_count"]
+    assert v_coin["watertight_2manifold_verified"] is True
+    assert v_coin["open_boundary_edges"] == 0
+    assert v_coin["non_manifold_edges"] == 0
+    assert v_coin["degenerate_faces"] == 0
+    assert v_coin["signed_volume_mm3"] > 1000.0
+    assert v_coin["euler_characteristic"] == 0  # Genus-1 torus due to bail through-hole (V - E + F = 2 - 2g = 0)
+
+    # 2. Mode 2: Rounded-rect intaglio_mold
+    r_mold = srv.export_3d_talisman_stl(
+        entity_id="geomancy:house_chart",
+        artifact_mode="intaglio_mold",
+        diameter_mm=48.0,
+        board_shape="rounded_rect",
+        corner_radius_mm=3.0,
+    )
+    mold_bytes = Path(r_mold["stl_path"]).read_bytes()
+    v_mold = verify_watertight_2manifold_stl(mold_bytes)
+    assert v_mold["watertight_2manifold_verified"] is True
+    assert v_mold["open_boundary_edges"] == 0 and v_mold["non_manifold_edges"] == 0 and v_mold["degenerate_faces"] == 0
+    assert v_mold["euler_characteristic"] == 2  # Genus-0 sphere topology (0 through-holes)
+
+    # 3. Mode 3: Wax seal stamp (default 30mm / 5mm base / 0.9mm intaglio + X->-X mirror + back handle boss)
+    r_wax = srv.export_3d_talisman_stl(
+        entity_id="pgm:stele:akephalos_pgm_v",
+        artifact_mode="wax_seal_stamp",
+        include_handle=True,
+        handle_height_mm=12.0,
+    )
+    wax_audit = r_wax["audit"]
+    assert wax_audit["parameters"]["diameter_mm"] == 30.0
+    assert wax_audit["parameters"]["base_thickness_mm"] == 5.0
+    assert wax_audit["parameters"]["relief_depth_mm"] == 0.9
+    assert wax_audit["mirrored_for_wax_impression"] is True
+    wax_bytes = Path(r_wax["stl_path"]).read_bytes()
+    v_wax = verify_watertight_2manifold_stl(wax_bytes)
+    assert v_wax["watertight_2manifold_verified"] is True
+    assert v_wax["open_boundary_edges"] == 0 and v_wax["non_manifold_edges"] == 0 and v_wax["degenerate_faces"] == 0
+    assert abs(v_wax["dimensions_mm"][2] - 17.0) < 0.05
+
+    # 4. Red-team parameter bounds & core-only [fabrication] lazy-import error check
+    with pytest.raises(ValueError):
+        srv.export_kicad_pcb_talisman("solomon:mars:06", diameter_mm=True)  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.export_3d_talisman_stl("solomon:mars:06", relief_depth_mm=float("nan"))
+    with pytest.raises(ValueError):
+        srv.evaluate_classical_election("jupiter", 35.0, 139.0, house_system="placidus")  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        srv.evaluate_behenian_star_election("Regulus", 35.0, 139.0, angle_mode="equatorial")  # type: ignore[arg-type]
+
+    lazy_code = (
+        "import importlib.abc, sys\n"
+        "class _BlockFab(importlib.abc.MetaPathFinder):\n"
+        "    def find_spec(self, fullname, path, target=None):\n"
+        "        if fullname.split('.')[0] in ('ezdxf', 'shapely', 'reportlab'):\n"
+        "            raise ImportError(f'blocked {fullname}')\n"
+        "        return None\n"
+        "sys.meta_path.insert(0, _BlockFab())\n"
+        "from mcp_server import server as srv\n"
+        "for fn in (srv._load_export_fabrication, srv._load_export_kicad_pcb, srv._load_export_stl_3d):\n"
+        "    try:\n"
+        "        fn()\n"
+        "        raise AssertionError('Expected RuntimeError')\n"
+        "    except RuntimeError as e:\n"
+        "        assert '[fabrication]' in str(e)\n"
+        "print('LAZY_OK')\n"
+    )
+    lazy_run = subprocess.run([sys.executable, "-c", lazy_code], cwd=str(ROOT), capture_output=True, text=True)
+    assert lazy_run.returncode == 0 and "LAZY_OK" in lazy_run.stdout, lazy_run.stderr

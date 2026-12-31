@@ -2,17 +2,21 @@ cff-version: 1.2.0
 message: "If you use this database, its renderers or the MCP server in academic work, please cite it as below."
 type: software
 title: "Hermetic Canon DB"
-version: "4.0.3"
+version: "6.0.0"
 license: Apache-2.0
 repository-code: "https://github.com/deepseekmaid/hermetic-canon-db"
-repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v4.0.3"
+repository-artifact: "https://github.com/deepseekmaid/hermetic-canon-db/releases/tag/v6.0.0"
 url: "https://github.com/deepseekmaid/hermetic-canon-db"
 abstract: >-
   A verifiable, licence-audited rule database of classical Western esoteric traditions
-  (35 SQLite core tables across five systems: Agrippa 1533, Dee Enochian 1580s,
-  Clavicula Salomonis 1889, Picatrix Latin MS, Old Norse runic), a deterministic
-  Text-to-Path SVG / DXF / 1:1 PDF fabrication suite, a Whole-Sign electional engine,
-  and a 25-tool anti-hallucination MCP server.
+  (68 SQLite core tables across nine systems and 31 primary witnesses: Agrippa 1533 Cologne Latin & 1651 English,
+  Dee Enochian 1580s, Clavicula Salomonis 1889 & Gollancz 1914, Picatrix Latin MS & Liber Hermetis de XV Stellis,
+  Old Norse runic, Classical Kabbalah (Sefer Yetzirah), Medieval & Astronomical Geomancy,
+  Renaissance Alchemy & Maier 1618 Atalanta Fugiens, and Greek & Coptic Magical Papyri (PGM)),
+  a deterministic Text-to-Path & 8-sublibrary single-line Ductus SVG / DXF / G-code / 1:1 PDF / KiCad ENIG PCB /
+  watertight 2-manifold 3D STL fabrication suite, a 100-plate & 68-table zero-CDN SQLite-WASM offline workbench (205 files),
+  an MIT-primary multi-house classical electional & fixed-star engine,
+  and a 45-tool MCP 2026 server (ToolAnnotations, SEP-1865 MCP Apps, stdio & stateless Streamable HTTP).
 authors:
   - name: "Hermetic Canon DB contributors"
 keywords:
@@ -24,12 +28,19 @@ keywords:
   - Picatrix
   - Clavicula Salomonis
   - runic inscriptions
+  - Sefer Yetzirah
+  - geomancy
+  - alchemy
+  - Atalanta Fugiens
+  - Greek Magical Papyri
   - SQLite
+  - WebAssembly
   - SVG
   - DXF
+  - KiCad
+  - STL
   - MCP
   - reproducible build
   - provenance
   - license audit
-date-released: "2026-12-15"
-
+date-released: "2026-12-30"
