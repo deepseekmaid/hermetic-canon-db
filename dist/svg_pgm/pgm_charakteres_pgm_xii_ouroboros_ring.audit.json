@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:charakteres:pgm_xii_ouroboros_ring",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "charakteres_pgm_xii_ouroboros_ring",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM XII.201-350 (Leiden P.Lugd.Bat. J 384 cols. VII-IX, TM 55954)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 1,
+  "charakter_count": 3,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "c6947433fa3ad63815ac4f1d100d4317f2f07bf447a4950db0b458f03f16398d",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

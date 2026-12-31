@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:stele:akephalos_pgm_v",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "stele_akephalos_pgm_v",
+  "witness_id": "kenyon_1893_british_museum_papyri",
+  "locator": "PGM V.96-172 / Kenyon 1893 pp. 68-70 pl. XLII (PD)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 4,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "0962fa7756df8982c683453b61246feb6f1e44e61a057873e101e4dbdb8049c2",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

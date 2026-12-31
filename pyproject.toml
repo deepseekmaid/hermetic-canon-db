@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hermetic-canon-db"
-version = "1.0.3"
-description = "Verifiable, license-audited classical Western esoteric rule database, deterministic SVG engines, Whole-Sign electional engine, and anti-hallucination MCP Server (v4.0.3)."
+version = "3.0.0"
+description = "Verifiable, license-audited classical Western esoteric rule database (9 traditions / 68 core tables / 31 primary witnesses), deterministic SVG & 8-Ductus engines, MIT-primary classical electional & astronomical-geomancy engine, 2D/PCB/3D fabrication suite, offline SQLite-WASM workbench, and 45-tool anti-hallucination MCP 2026 Server (v6.0.0)."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE", "LICENSE-DATA.md", "assets/fonts/OFL-1.1.txt"]
 authors = [{name = "deepseekmaid"}]
-keywords = ["hermeticism", "astrology", "svg", "sqlite", "mcp", "digital-humanities"]
+keywords = ["hermeticism", "astrology", "papyrology", "svg", "sqlite", "mcp", "digital-humanities", "fabrication", "kicad", "stl"]
 classifiers = [
     "Intended Audience :: Science/Research",
     "Programming Language :: Python :: 3",
@@ -21,7 +21,7 @@ classifiers = [
 requires-python = ">=3.10"
 dependencies = [
     "jsonschema>=4.20.0",
-    "pyswisseph>=2.10.3.2",
+    "astronomy-engine>=2.1.19",
     "mcp>=1.6.0",
     "pydantic>=2",
 ]
@@ -45,7 +45,10 @@ fabrication = [
     "reportlab>=4.2.0",
     "pillow>=10.0.0",
     "resvg-py>=0.5.0",
+    "shapely>=2.1.0",
 ]
+skyfield = ["skyfield>=1.49"]
+swisseph = ["pyswisseph>=2.10.3.2"]
 
 [tool.setuptools.packages.find]
 include = ["mcp_server*"]

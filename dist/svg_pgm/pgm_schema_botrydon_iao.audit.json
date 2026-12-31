@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:schema:botrydon_iao",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "botrydon_iao",
+  "witness_id": "kenyon_1893_british_museum_papyri",
+  "locator": "PGM V.304-369 / Kenyon 1893 p. 76 (P.Lond. I 46, PD)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 14,
+  "charakter_count": 2,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "0d9fbd646288da05244e693c70f81001673c4ca238f6096923bfcaa39f7e2610",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

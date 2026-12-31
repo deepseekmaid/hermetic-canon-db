@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/pgm_coptic_magical_texts.schema.json",
+  "title": "PGMCopticMagicalTexts",
+  "type": "array",
+  "minItems": 50,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "coptic_text_id",
+      "tradition_id",
+      "kyprianos_id",
+      "tm_id",
+      "shelfmark",
+      "dialect",
+      "dating_ce",
+      "ritual_category",
+      "coptic_excerpt",
+      "summary_en",
+      "summary_zh",
+      "locator",
+      "witness_id"
+    ],
+    "properties": {
+      "coptic_text_id": {
+        "type": "string",
+        "pattern": "^coptic:[a-z0-9_:-]+$"
+      },
+      "tradition_id": {
+        "const": "pgm_ancient_papyri"
+      },
+      "kyprianos_id": {
+        "type": "string",
+        "minLength": 2
+      },
+      "tm_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "shelfmark": {
+        "type": "string",
+        "minLength": 3
+      },
+      "dialect": {
+        "type": "string",
+        "enum": [
+          "Sahidic",
+          "Bohairic",
+          "Fayyumic",
+          "Akhmimic",
+          "Lycopolitan",
+          "Old Coptic"
+        ]
+      },
+      "dating_ce": {
+        "type": "string",
+        "minLength": 2
+      },
+      "ritual_category": {
+        "type": "string",
+        "enum": [
+          "healing_iatromagic",
+          "phylactery_amulet",
+          "angelic_invocation",
+          "agoge_attraction",
+          "thymokatochon_binding",
+          "divination_oracle",
+          "gnostic_liturgy",
+          "favor_charis"
+        ]
+      },
+      "coptic_excerpt": {
+        "type": "string",
+        "minLength": 12
+      },
+      "summary_en": {
+        "type": "string",
+        "minLength": 45
+      },
+      "summary_zh": {
+        "type": "string",
+        "minLength": 20
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 4
+      },
+      "witness_id": {
+        "const": "coptic_scriptorium_kyprianos"
+      }
+    }
+  }
+}

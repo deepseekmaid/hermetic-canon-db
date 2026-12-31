@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/alchemy_decknamen_concordance.schema.json",
+  "title": "RenaissanceAlchemyDecknamenConcordance",
+  "type": "array",
+  "minItems": 80,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "deckname_id",
+      "tradition_id",
+      "deckname_latin",
+      "deckname_en",
+      "deckname_zh",
+      "allegorical_domain",
+      "chemical_referent_en",
+      "chemical_referent_zh",
+      "modern_formula_or_substance",
+      "symbol_id",
+      "primary_excerpt_latin_or_de",
+      "disambiguation_note_en",
+      "disambiguation_note_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "deckname_id": {
+        "type": "string",
+        "pattern": "^alchemy:deckname:[a-z0-9_]+$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "renaissance_alchemy"
+      },
+      "deckname_latin": {
+        "type": "string",
+        "minLength": 2
+      },
+      "deckname_en": {
+        "type": "string",
+        "minLength": 2
+      },
+      "deckname_zh": {
+        "type": "string",
+        "minLength": 2
+      },
+      "allegorical_domain": {
+        "type": "string",
+        "enum": [
+          "zoological",
+          "mythological_royal",
+          "planetary_metallurgical",
+          "botanical_aqueous",
+          "philosophical_stage"
+        ]
+      },
+      "chemical_referent_en": {
+        "type": "string",
+        "minLength": 3
+      },
+      "chemical_referent_zh": {
+        "type": "string",
+        "minLength": 2
+      },
+      "modern_formula_or_substance": {
+        "type": "string",
+        "minLength": 2
+      },
+      "symbol_id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^alchemy:U\\+[0-9A-F]{4,5}$"
+      },
+      "primary_excerpt_latin_or_de": {
+        "type": "string",
+        "minLength": 15
+      },
+      "disambiguation_note_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "disambiguation_note_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "ruland_1612_lexicon_alchemiae",
+          "sommerhoff_1701_lexicon_chymicum",
+          "gessmann_1906_geheimsymbole"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 5
+      }
+    }
+  }
+}

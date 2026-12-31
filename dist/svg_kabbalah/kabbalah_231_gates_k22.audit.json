@@ -1,0 +1,17 @@
+{
+  "entity_id": "kabbalah:231_gates_k22",
+  "tradition_id": "kabbalah_sefer_yetzirah",
+  "diagram_type": "231_gates_k22",
+  "witness_id": "sefer_yetzirah_pd_hebrew",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "e03d454d2b446c3c2eb913367a13ca75e07e76f64c859f593135e9dc1e5e843b",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "vertex_count": 22,
+  "chord_count": 231
+}

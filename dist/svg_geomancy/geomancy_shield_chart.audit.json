@@ -1,0 +1,15 @@
+{
+  "entity_id": "geomancy:shield_chart",
+  "tradition_id": "medieval_geomancy",
+  "diagram_type": "shield_chart",
+  "witness_id": "eebo_pseudo_agrippa_1655_a26563",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "3fcb7700f490b180b71a593445c310ec18e70a7ab442e350d970384b330c699a",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

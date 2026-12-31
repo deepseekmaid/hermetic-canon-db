@@ -1,0 +1,506 @@
+[
+  {
+    "name_index": 1,
+    "latin_transliteration": "Vehu",
+    "psalm_osis_id": "Ps.3.4",
+    "angelic_suffix_variant": "Vehuiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 2,
+    "latin_transliteration": "Yeli",
+    "psalm_osis_id": "Ps.22.20",
+    "angelic_suffix_variant": "Jeliel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 3,
+    "latin_transliteration": "Sit",
+    "psalm_osis_id": "Ps.91.2",
+    "angelic_suffix_variant": "Sitael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 4,
+    "latin_transliteration": "Elem",
+    "psalm_osis_id": "Ps.6.5",
+    "angelic_suffix_variant": "Elemiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 5,
+    "latin_transliteration": "Mahash",
+    "psalm_osis_id": "Ps.34.5",
+    "angelic_suffix_variant": "Mahasiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 6,
+    "latin_transliteration": "Lelah",
+    "psalm_osis_id": "Ps.9.12",
+    "angelic_suffix_variant": "Lelahel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 7,
+    "latin_transliteration": "Aka",
+    "psalm_osis_id": "Ps.103.8",
+    "angelic_suffix_variant": "Achaiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 8,
+    "latin_transliteration": "Kahat",
+    "psalm_osis_id": "Ps.95.6",
+    "angelic_suffix_variant": "Cahetel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 9,
+    "latin_transliteration": "Hazi",
+    "psalm_osis_id": "Ps.25.6",
+    "angelic_suffix_variant": "Haziel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 10,
+    "latin_transliteration": "Alad",
+    "psalm_osis_id": "Ps.33.22",
+    "angelic_suffix_variant": "Aladiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 11,
+    "latin_transliteration": "Lav",
+    "psalm_osis_id": "Ps.18.47",
+    "angelic_suffix_variant": "Lauviah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 12,
+    "latin_transliteration": "Haha",
+    "psalm_osis_id": "Ps.10.1",
+    "angelic_suffix_variant": "Hahaiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 13,
+    "latin_transliteration": "Yezal",
+    "psalm_osis_id": "Ps.98.4",
+    "angelic_suffix_variant": "Iezalel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 14,
+    "latin_transliteration": "Mebah",
+    "psalm_osis_id": "Ps.9.10",
+    "angelic_suffix_variant": "Mebahel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 15,
+    "latin_transliteration": "Hari",
+    "psalm_osis_id": "Ps.94.22",
+    "angelic_suffix_variant": "Hariel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 16,
+    "latin_transliteration": "Heqam",
+    "psalm_osis_id": "Ps.88.2",
+    "angelic_suffix_variant": "Hakamiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 17,
+    "latin_transliteration": "Lav",
+    "psalm_osis_id": "Ps.8.2",
+    "angelic_suffix_variant": "Lauviah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: WLC Ps.8.2 corresponds to KJV/Vulgate Ps.8:1 (Kircher/Rudd); some late Lenain (1823) printings cite the refrain verse Ps.8.10 (KJV 8:9)."
+  },
+  {
+    "name_index": 18,
+    "latin_transliteration": "Kali",
+    "psalm_osis_id": "Ps.35.24",
+    "angelic_suffix_variant": "Caliel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: Kircher (1653) & Rudd pair #18 Caliel with Ps.35.24 ('Judge me, O YHWH my God'), whereas Lazare Lenain (1823, La Science Cabalistique) cites Ps.7.9 (WLC Ps.7.10)."
+  },
+  {
+    "name_index": 19,
+    "latin_transliteration": "Levu",
+    "psalm_osis_id": "Ps.40.2",
+    "angelic_suffix_variant": "Leuviah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: WLC Ps.40.2 corresponds to KJV/Lenain (1823) Ps.40:1 ('Qavoh qiviti YHWH / Expectans expectavi Dominum')."
+  },
+  {
+    "name_index": 20,
+    "latin_transliteration": "Pahal",
+    "psalm_osis_id": "Ps.120.2",
+    "angelic_suffix_variant": "Pahaliah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: Kircher (1653) & Lenain (1823) share WLC Ps.120.2 (Vulgate 119:2) with #41 Hahahel; several Renaissance tables cite Ps.120.1-2 jointly for #20 Pahaliah."
+  },
+  {
+    "name_index": 21,
+    "latin_transliteration": "Nelakh",
+    "psalm_osis_id": "Ps.31.15",
+    "angelic_suffix_variant": "Nelchael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 22,
+    "latin_transliteration": "Yeyay",
+    "psalm_osis_id": "Ps.121.5",
+    "angelic_suffix_variant": "Yeiayel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 23,
+    "latin_transliteration": "Melah",
+    "psalm_osis_id": "Ps.121.8",
+    "angelic_suffix_variant": "Melahel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 24,
+    "latin_transliteration": "Chahu",
+    "psalm_osis_id": "Ps.33.18",
+    "angelic_suffix_variant": "Haheuiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: Kircher (1653) & Lenain (1823) pair #24 Haheuiah with Ps.33.18 (shared with #64 Mehiel), while variant tables cite Ps.33.22."
+  },
+  {
+    "name_index": 25,
+    "latin_transliteration": "Netah",
+    "psalm_osis_id": "Ps.9.2",
+    "angelic_suffix_variant": "Nith-Haiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 26,
+    "latin_transliteration": "Haa",
+    "psalm_osis_id": "Ps.119.145",
+    "angelic_suffix_variant": "Haaiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 27,
+    "latin_transliteration": "Yerat",
+    "psalm_osis_id": "Ps.140.2",
+    "angelic_suffix_variant": "Yerathel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 28,
+    "latin_transliteration": "Shaah",
+    "psalm_osis_id": "Ps.71.12",
+    "angelic_suffix_variant": "Seheiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 29,
+    "latin_transliteration": "Reyi",
+    "psalm_osis_id": "Ps.54.6",
+    "angelic_suffix_variant": "Reiyel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 30,
+    "latin_transliteration": "Oma",
+    "psalm_osis_id": "Ps.71.5",
+    "angelic_suffix_variant": "Omael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 31,
+    "latin_transliteration": "Lekav",
+    "psalm_osis_id": "Ps.71.16",
+    "angelic_suffix_variant": "Lecabel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 32,
+    "latin_transliteration": "Vashar",
+    "psalm_osis_id": "Ps.33.4",
+    "angelic_suffix_variant": "Vasariah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 33,
+    "latin_transliteration": "Yechu",
+    "psalm_osis_id": "Ps.94.11",
+    "angelic_suffix_variant": "Yehuiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 34,
+    "latin_transliteration": "Lehach",
+    "psalm_osis_id": "Ps.131.3",
+    "angelic_suffix_variant": "Lehahiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 35,
+    "latin_transliteration": "Kavaq",
+    "psalm_osis_id": "Ps.116.1",
+    "angelic_suffix_variant": "Chavakiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 36,
+    "latin_transliteration": "Menad",
+    "psalm_osis_id": "Ps.26.8",
+    "angelic_suffix_variant": "Menadel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 37,
+    "latin_transliteration": "Ani",
+    "psalm_osis_id": "Ps.80.4",
+    "angelic_suffix_variant": "Aniel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 38,
+    "latin_transliteration": "Chaam",
+    "psalm_osis_id": "Ps.91.9",
+    "angelic_suffix_variant": "Haamiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 39,
+    "latin_transliteration": "Reha",
+    "psalm_osis_id": "Ps.30.11",
+    "angelic_suffix_variant": "Rehael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 40,
+    "latin_transliteration": "Yeyaz",
+    "psalm_osis_id": "Ps.88.15",
+    "angelic_suffix_variant": "Ieiazel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 41,
+    "latin_transliteration": "Hahah",
+    "psalm_osis_id": "Ps.120.2",
+    "angelic_suffix_variant": "Hahahel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Textual variant note: classical witnesses share Ps.120.2 with #20 Pahaliah."
+  },
+  {
+    "name_index": 42,
+    "latin_transliteration": "Mik",
+    "psalm_osis_id": "Ps.121.7",
+    "angelic_suffix_variant": "Mikael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 43,
+    "latin_transliteration": "Veval",
+    "psalm_osis_id": "Ps.88.14",
+    "angelic_suffix_variant": "Veuliah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 44,
+    "latin_transliteration": "Yelah",
+    "psalm_osis_id": "Ps.119.108",
+    "angelic_suffix_variant": "Yelahiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 45,
+    "latin_transliteration": "Seal",
+    "psalm_osis_id": "Ps.94.18",
+    "angelic_suffix_variant": "Sealiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 46,
+    "latin_transliteration": "Ari",
+    "psalm_osis_id": "Ps.145.9",
+    "angelic_suffix_variant": "Ariel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 47,
+    "latin_transliteration": "Asal",
+    "psalm_osis_id": "Ps.92.6",
+    "angelic_suffix_variant": "Asaliah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 48,
+    "latin_transliteration": "Miha",
+    "psalm_osis_id": "Ps.98.2",
+    "angelic_suffix_variant": "Mihael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 49,
+    "latin_transliteration": "Vehu",
+    "psalm_osis_id": "Ps.145.3",
+    "angelic_suffix_variant": "Vehuel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 50,
+    "latin_transliteration": "Dani",
+    "psalm_osis_id": "Ps.145.8",
+    "angelic_suffix_variant": "Daniel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Paired with Ps.145.8 (gracious and merciful) in Kircher (1652) and Lenain (1823)."
+  },
+  {
+    "name_index": 51,
+    "latin_transliteration": "Hachash",
+    "psalm_osis_id": "Ps.104.31",
+    "angelic_suffix_variant": "Hahasiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 52,
+    "latin_transliteration": "Amam",
+    "psalm_osis_id": "Ps.7.18",
+    "angelic_suffix_variant": "Imamiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 53,
+    "latin_transliteration": "Nana",
+    "psalm_osis_id": "Ps.119.75",
+    "angelic_suffix_variant": "Nanael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 54,
+    "latin_transliteration": "Nit",
+    "psalm_osis_id": "Ps.103.19",
+    "angelic_suffix_variant": "Nithael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 55,
+    "latin_transliteration": "Mebah",
+    "psalm_osis_id": "Ps.102.13",
+    "angelic_suffix_variant": "Mebahiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 56,
+    "latin_transliteration": "Poi",
+    "psalm_osis_id": "Ps.145.14",
+    "angelic_suffix_variant": "Poyel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 57,
+    "latin_transliteration": "Nemam",
+    "psalm_osis_id": "Ps.115.11",
+    "angelic_suffix_variant": "Nemamiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 58,
+    "latin_transliteration": "Yeyal",
+    "psalm_osis_id": "Ps.6.4",
+    "angelic_suffix_variant": "Yeialel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 59,
+    "latin_transliteration": "Harach",
+    "psalm_osis_id": "Ps.113.3",
+    "angelic_suffix_variant": "Harahel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 60,
+    "latin_transliteration": "Metsar",
+    "psalm_osis_id": "Ps.145.17",
+    "angelic_suffix_variant": "Mitzrael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 61,
+    "latin_transliteration": "Umav",
+    "psalm_osis_id": "Ps.113.2",
+    "angelic_suffix_variant": "Umabel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 62,
+    "latin_transliteration": "Yahah",
+    "psalm_osis_id": "Ps.119.159",
+    "angelic_suffix_variant": "Iah-Hel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 63,
+    "latin_transliteration": "Anau",
+    "psalm_osis_id": "Ps.100.2",
+    "angelic_suffix_variant": "Anauel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: Early Renaissance / Rudd tables link #63 Anauel to Ps.100.2 ('Serve YHWH with gladness'), whereas Lazare Lenain (1823) links #63 Anauel to Ps.2.11 ('Serve YHWH with fear')."
+  },
+  {
+    "name_index": 64,
+    "latin_transliteration": "Mechi",
+    "psalm_osis_id": "Ps.33.18",
+    "angelic_suffix_variant": "Mehiel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Textual variant note: classical witnesses share Ps.33.18 with #24 Haheuiah."
+  },
+  {
+    "name_index": 65,
+    "latin_transliteration": "Damav",
+    "psalm_osis_id": "Ps.90.13",
+    "angelic_suffix_variant": "Damabiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 66,
+    "latin_transliteration": "Menaq",
+    "psalm_osis_id": "Ps.38.22",
+    "angelic_suffix_variant": "Manakel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 67,
+    "latin_transliteration": "Aya",
+    "psalm_osis_id": "Ps.37.4",
+    "angelic_suffix_variant": "Eyael",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 68,
+    "latin_transliteration": "Chabu",
+    "psalm_osis_id": "Ps.106.1",
+    "angelic_suffix_variant": "Habuhiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 69,
+    "latin_transliteration": "Raah",
+    "psalm_osis_id": "Ps.16.5",
+    "angelic_suffix_variant": "Rochel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 70,
+    "latin_transliteration": "Yabam",
+    "psalm_osis_id": "Gen.1.1",
+    "angelic_suffix_variant": "Jabamiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652-1653); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet. Dual-lineage verse note: Kircher (1653, Oedipus Aegyptiacus) uniquely links #70 Jabamiah to Gen.1.1 ('Bereshit bara Elohim') rather than a Psalm; late French tables following Lenain (1823) alternatively list Ps.92.12 or Gen.1.1."
+  },
+  {
+    "name_index": 71,
+    "latin_transliteration": "Hayay",
+    "psalm_osis_id": "Ps.109.30",
+    "angelic_suffix_variant": "Haiaiel",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  },
+  {
+    "name_index": 72,
+    "latin_transliteration": "Mum",
+    "psalm_osis_id": "Ps.116.7",
+    "angelic_suffix_variant": "Mumiah",
+    "angelic_lineage_note": "Later 5-letter angelic expansion (-iah/-el) attested in Sefer Raziel HaMalakh (Amsterdam 1701), Reuchlin (1517), and Kircher (1652); strictly distinct from the primary 3-letter WLC Exod.14.19-21 triplet."
+  }
+]

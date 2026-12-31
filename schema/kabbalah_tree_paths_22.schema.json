@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Classical Kabbalah 22 Paths of Etz Chaim Across Gra, Ari/Lurianic & Kircher 1652 Topologies",
+  "type": "array",
+  "minItems": 22,
+  "maxItems": 22,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "path_number_32",
+      "letter_index",
+      "hebrew_letter",
+      "letter_class",
+      "gra_from_sephirah",
+      "gra_to_sephirah",
+      "gra_axis_kind",
+      "ari_from_sephirah",
+      "ari_to_sephirah",
+      "ari_axis_kind",
+      "kircher_from_sephirah",
+      "kircher_to_sephirah",
+      "kircher_axis_kind",
+      "topology_divergence_note",
+      "witness_id",
+      "kircher_witness_id",
+      "locator"
+    ],
+    "properties": {
+      "path_number_32": {
+        "type": "integer",
+        "minimum": 11,
+        "maximum": 32
+      },
+      "letter_index": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 22
+      },
+      "hebrew_letter": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1
+      },
+      "letter_class": {
+        "type": "string",
+        "enum": [
+          "mother_3",
+          "double_7",
+          "simple_12"
+        ]
+      },
+      "gra_from_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "gra_to_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "gra_axis_kind": {
+        "type": "string",
+        "enum": [
+          "horizontal_mother",
+          "vertical_double",
+          "diagonal_simple"
+        ]
+      },
+      "ari_from_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "ari_to_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "ari_axis_kind": {
+        "type": "string",
+        "enum": [
+          "horizontal_mother",
+          "vertical_double",
+          "diagonal_simple"
+        ]
+      },
+      "kircher_from_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "kircher_to_sephirah": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "kircher_axis_kind": {
+        "type": "string",
+        "enum": [
+          "horizontal_channel",
+          "vertical_channel",
+          "diagonal_channel"
+        ]
+      },
+      "topology_divergence_note": {
+        "type": "string",
+        "minLength": 20
+      },
+      "witness_id": {
+        "const": "sefer_yetzirah_pd_hebrew"
+      },
+      "kircher_witness_id": {
+        "const": "kircher_1652_oedipus_aegyptiacus"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 5
+      }
+    }
+  }
+}

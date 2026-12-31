@@ -1,0 +1,16 @@
+{
+  "entity_id": "kabbalah:shem_72_wheel",
+  "tradition_id": "kabbalah_sefer_yetzirah",
+  "diagram_type": "shem_72_wheel",
+  "witness_id": "openscriptures_morphhb_wlc",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "196f9b0979b39aef739f72b113215c99fc32f24305def092c1f36a4c4e89149c",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615",
+  "shem_72_count": 72
+}

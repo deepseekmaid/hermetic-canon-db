@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:schema:ouroboros_59_palindrome",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "ouroboros_59_palindrome",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM I.262-347 & PGM IV.1227 (TM 88396 / TM 64343)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 3,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "a0a81f221bbf28591258620724e020d039ffa17601678eb7401060c36d5be1f7",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

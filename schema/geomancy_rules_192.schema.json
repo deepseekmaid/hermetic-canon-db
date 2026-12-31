@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Medieval Geomancy 16x12 = 192 Figure-in-House Judgment Rules",
+  "type": "array",
+  "minItems": 192,
+  "maxItems": 192,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "figure_id",
+      "house_number",
+      "judgment_summary_en",
+      "judgment_summary_zh",
+      "dignity_polarity",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "figure_id": {
+        "type": "string",
+        "pattern": "^geomancy:[a-z_]+$"
+      },
+      "house_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12
+      },
+      "judgment_summary_en": {
+        "type": "string",
+        "minLength": 12
+      },
+      "judgment_summary_zh": {
+        "type": "string",
+        "minLength": 6
+      },
+      "dignity_polarity": {
+        "type": "string",
+        "enum": [
+          "favorable",
+          "unfavorable",
+          "mixed",
+          "neutral"
+        ]
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "eebo_pseudo_agrippa_1655_a26563",
+          "cattan_1591_geomancie"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

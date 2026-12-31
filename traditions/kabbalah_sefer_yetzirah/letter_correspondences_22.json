@@ -1,0 +1,634 @@
+[
+  {
+    "letter_index": 1,
+    "hebrew_letter": "א",
+    "letter_name": "Aleph",
+    "letter_class": "mother_3",
+    "gematria_standard": 1,
+    "gra_recension": {
+      "element": "Air (Avir)",
+      "season": "Temperate (Revayah)",
+      "body_part": "Chest (Geviyah)",
+      "phonetic_group": "Guttural (אהחע)"
+    },
+    "saadia_recension": {
+      "element": "Air (Ruach)",
+      "season": "Temperate",
+      "body_part": "Chest",
+      "phonetic_group": "Guttural"
+    },
+    "short_recension": {
+      "element": "Air (Avir)",
+      "season": "Temperate (Revayah)",
+      "body_part": "Chest (Geviyah)"
+    },
+    "recension_divergence_note": "All recensions agree on Aleph as the mediating Air/Temperate/Chest mother between Fire (Shin) and Water (Mem).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 3:1-5"
+  },
+  {
+    "letter_index": 2,
+    "hebrew_letter": "ב",
+    "letter_name": "Bet",
+    "letter_class": "double_7",
+    "gematria_standard": 2,
+    "gra_recension": {
+      "planet": "Moon (Levanah)",
+      "day": "Sunday (Yom Rishon)",
+      "portal": "Right Eye",
+      "opposite_pair": "Wisdom / Folly",
+      "direction": "Above"
+    },
+    "saadia_recension": {
+      "planet": "Saturn (Shabbetai)",
+      "day": "Sabbath (Shabbat)",
+      "portal": "Mouth (Peh)",
+      "opposite_pair": "Life / Death"
+    },
+    "short_recension": {
+      "planet": "Saturn (Shabbetai)",
+      "day": "Sabbath (Shabbat)",
+      "portal": "Mouth (Peh)",
+      "opposite_pair": "Life / Death"
+    },
+    "recension_divergence_note": "Major recension divergence: Short (MS K) & Saadia (MS C) pair Bet with Saturn, Sabbath, Mouth, and Life/Death (Chaldean descending order), whereas Gra (SY 4:8) assigns Bet to Moon, Sunday, Right Eye, and Wisdom/Folly.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 3,
+    "hebrew_letter": "ג",
+    "letter_name": "Gimel",
+    "letter_class": "double_7",
+    "gematria_standard": 3,
+    "gra_recension": {
+      "planet": "Mars (Maadim)",
+      "day": "Monday (Yom Sheni)",
+      "portal": "Right Ear",
+      "opposite_pair": "Wealth / Poverty",
+      "direction": "Below"
+    },
+    "saadia_recension": {
+      "planet": "Jupiter (Tzedeq)",
+      "day": "Sunday (Yom Rishon)",
+      "portal": "Right Eye",
+      "opposite_pair": "Peace / Evil (Harm)"
+    },
+    "short_recension": {
+      "planet": "Jupiter (Tzedeq)",
+      "day": "Sunday (Yom Rishon)",
+      "portal": "Right Eye",
+      "opposite_pair": "Peace / Evil (Harm)"
+    },
+    "recension_divergence_note": "Short & Saadia assign Gimel to Jupiter, Sunday, Right Eye, and Peace/Harm; Gra assigns Gimel to Mars, Monday, Right Ear, and Wealth/Poverty.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 4,
+    "hebrew_letter": "ד",
+    "letter_name": "Dalet",
+    "letter_class": "double_7",
+    "gematria_standard": 4,
+    "gra_recension": {
+      "planet": "Sun (Chammah)",
+      "day": "Tuesday (Yom Shelishi)",
+      "portal": "Right Nostril",
+      "opposite_pair": "Seed / Desolation",
+      "direction": "East"
+    },
+    "saadia_recension": {
+      "planet": "Mars (Maadim)",
+      "day": "Monday (Yom Sheni)",
+      "portal": "Left Eye",
+      "opposite_pair": "Wisdom / Folly"
+    },
+    "short_recension": {
+      "planet": "Mars (Maadim)",
+      "day": "Monday (Yom Sheni)",
+      "portal": "Left Eye",
+      "opposite_pair": "Wisdom / Folly"
+    },
+    "recension_divergence_note": "Short & Saadia assign Dalet to Mars, Monday, Left Eye, and Wisdom/Folly; Gra assigns Dalet to Sun, Tuesday, Right Nostril, and Seed/Desolation.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 5,
+    "hebrew_letter": "ה",
+    "letter_name": "He",
+    "letter_class": "simple_12",
+    "gematria_standard": 5,
+    "gra_recension": {
+      "zodiac": "Aries (Taleh)",
+      "month": "Nisan",
+      "organ": "Right Foot",
+      "faculty": "Sight (Reiyah)",
+      "diagonal": "East-Up"
+    },
+    "saadia_recension": {
+      "zodiac": "Aries (Taleh)",
+      "month": "Nisan",
+      "organ": "Liver (Kaved)",
+      "faculty": "Sight (Reiyah) / Speech (Dibbur)"
+    },
+    "short_recension": {
+      "zodiac": "Aries (Taleh)",
+      "month": "Nisan",
+      "organ": "Right Foot",
+      "faculty": "Speech (Sichah)"
+    },
+    "recension_divergence_note": "Zodiac (Aries (Taleh)) and Month (Nisan) agree across recensions; organ & faculty differ between Gra (Right Foot; Sight (Reiyah)), Short (Right Foot; Speech (Sichah)), and Saadia (Liver (Kaved); Sight (Reiyah) / Speech (Dibbur)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 6,
+    "hebrew_letter": "ו",
+    "letter_name": "Vav",
+    "letter_class": "simple_12",
+    "gematria_standard": 6,
+    "gra_recension": {
+      "zodiac": "Taurus (Shor)",
+      "month": "Iyyar",
+      "organ": "Right Kidney",
+      "faculty": "Hearing (Shemiah)",
+      "diagonal": "East-North"
+    },
+    "saadia_recension": {
+      "zodiac": "Taurus (Shor)",
+      "month": "Iyyar",
+      "organ": "Spleen (Techol)",
+      "faculty": "Hearing (Shemiah) / Thought (Hirhur)"
+    },
+    "short_recension": {
+      "zodiac": "Taurus (Shor)",
+      "month": "Iyyar",
+      "organ": "Right Kidney",
+      "faculty": "Thought (Hirhur)"
+    },
+    "recension_divergence_note": "Zodiac (Taurus (Shor)) and Month (Iyyar) agree across recensions; organ & faculty differ between Gra (Right Kidney; Hearing (Shemiah)), Short (Right Kidney; Thought (Hirhur)), and Saadia (Spleen (Techol); Hearing (Shemiah) / Thought (Hirhur)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 7,
+    "hebrew_letter": "ז",
+    "letter_name": "Zayin",
+    "letter_class": "simple_12",
+    "gematria_standard": 7,
+    "gra_recension": {
+      "zodiac": "Gemini (Teomim)",
+      "month": "Sivan",
+      "organ": "Left Foot",
+      "faculty": "Smell (Reichah)",
+      "diagonal": "East-Down"
+    },
+    "saadia_recension": {
+      "zodiac": "Gemini (Teomim)",
+      "month": "Sivan",
+      "organ": "Gall-bladder (Marah)",
+      "faculty": "Smell (Reichah) / Walking (Hillukh)"
+    },
+    "short_recension": {
+      "zodiac": "Gemini (Teomim)",
+      "month": "Sivan",
+      "organ": "Left Foot",
+      "faculty": "Walking (Hillukh)"
+    },
+    "recension_divergence_note": "Zodiac (Gemini (Teomim)) and Month (Sivan) agree across recensions; organ & faculty differ between Gra (Left Foot; Smell (Reichah)), Short (Left Foot; Walking (Hillukh)), and Saadia (Gall-bladder (Marah); Smell (Reichah) / Walking (Hillukh)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 8,
+    "hebrew_letter": "ח",
+    "letter_name": "Chet",
+    "letter_class": "simple_12",
+    "gematria_standard": 8,
+    "gra_recension": {
+      "zodiac": "Cancer (Sartan)",
+      "month": "Tammuz",
+      "organ": "Right Hand",
+      "faculty": "Speech (Sichah)",
+      "diagonal": "South-Up"
+    },
+    "saadia_recension": {
+      "zodiac": "Cancer (Sartan)",
+      "month": "Tammuz",
+      "organ": "Intestines (Me'ayim / Daqin)",
+      "faculty": "Speech (Dibbur) / Sight (Reiyah)"
+    },
+    "short_recension": {
+      "zodiac": "Cancer (Sartan)",
+      "month": "Tammuz",
+      "organ": "Right Hand",
+      "faculty": "Sight (Reiyah)"
+    },
+    "recension_divergence_note": "Zodiac (Cancer (Sartan)) and Month (Tammuz) agree across recensions; organ & faculty differ between Gra (Right Hand; Speech (Sichah)), Short (Right Hand; Sight (Reiyah)), and Saadia (Intestines (Me'ayim / Daqin); Speech (Dibbur) / Sight (Reiyah)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 9,
+    "hebrew_letter": "ט",
+    "letter_name": "Tet",
+    "letter_class": "simple_12",
+    "gematria_standard": 9,
+    "gra_recension": {
+      "zodiac": "Leo (Aryeh)",
+      "month": "Av",
+      "organ": "Left Kidney",
+      "faculty": "Taste (Leitah)",
+      "diagonal": "South-East"
+    },
+    "saadia_recension": {
+      "zodiac": "Leo (Aryeh)",
+      "month": "Av",
+      "organ": "Right Kidney (Kilyah Yemanit)",
+      "faculty": "Taste (Leitah) / Hearing (Shemiah)"
+    },
+    "short_recension": {
+      "zodiac": "Leo (Aryeh)",
+      "month": "Av",
+      "organ": "Left Kidney",
+      "faculty": "Hearing (Shemiah)"
+    },
+    "recension_divergence_note": "Zodiac (Leo (Aryeh)) and Month (Av) agree across recensions; organ & faculty differ between Gra (Left Kidney; Taste (Leitah)), Short (Left Kidney; Hearing (Shemiah)), and Saadia (Right Kidney (Kilyah Yemanit); Taste (Leitah) / Hearing (Shemiah)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 10,
+    "hebrew_letter": "י",
+    "letter_name": "Yod",
+    "letter_class": "simple_12",
+    "gematria_standard": 10,
+    "gra_recension": {
+      "zodiac": "Virgo (Betulah)",
+      "month": "Elul",
+      "organ": "Left Hand",
+      "faculty": "Coition (Tashmish)",
+      "diagonal": "South-Down"
+    },
+    "saadia_recension": {
+      "zodiac": "Virgo (Betulah)",
+      "month": "Elul",
+      "organ": "Left Kidney (Kilyah Semalit)",
+      "faculty": "Coition (Tashmish) / Action (Maaseh)"
+    },
+    "short_recension": {
+      "zodiac": "Virgo (Betulah)",
+      "month": "Elul",
+      "organ": "Left Hand",
+      "faculty": "Action (Maaseh)"
+    },
+    "recension_divergence_note": "Zodiac (Virgo (Betulah)) and Month (Elul) agree across recensions; organ & faculty differ between Gra (Left Hand; Coition (Tashmish)), Short (Left Hand; Action (Maaseh)), and Saadia (Left Kidney (Kilyah Semalit); Coition (Tashmish) / Action (Maaseh)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 11,
+    "hebrew_letter": "כ",
+    "letter_name": "Kaf",
+    "letter_class": "double_7",
+    "gematria_standard": 20,
+    "gra_recension": {
+      "planet": "Venus (Nogah)",
+      "day": "Wednesday (Yom Revii)",
+      "portal": "Left Eye",
+      "opposite_pair": "Life / Death",
+      "direction": "West"
+    },
+    "saadia_recension": {
+      "planet": "Sun (Chammah)",
+      "day": "Tuesday (Yom Shelishi)",
+      "portal": "Right Nostril",
+      "opposite_pair": "Wealth / Poverty"
+    },
+    "short_recension": {
+      "planet": "Sun (Chammah)",
+      "day": "Tuesday (Yom Shelishi)",
+      "portal": "Right Nostril",
+      "opposite_pair": "Wealth / Poverty"
+    },
+    "recension_divergence_note": "Short & Saadia assign Kaf to Sun, Tuesday, Right Nostril, and Wealth/Poverty; Gra assigns Kaf to Venus, Wednesday, Left Eye, and Life/Death.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 12,
+    "hebrew_letter": "ל",
+    "letter_name": "Lamed",
+    "letter_class": "simple_12",
+    "gematria_standard": 30,
+    "gra_recension": {
+      "zodiac": "Libra (Moznayim)",
+      "month": "Tishrei",
+      "organ": "Gall-bladder (Marah)",
+      "faculty": "Action (Maaseh)",
+      "diagonal": "West-Up"
+    },
+    "saadia_recension": {
+      "zodiac": "Libra (Moznayim)",
+      "month": "Tishrei",
+      "organ": "Stomach / Maw (Hemses / Qevah)",
+      "faculty": "Action (Maaseh) / Coition (Tashmish)"
+    },
+    "short_recension": {
+      "zodiac": "Libra (Moznayim)",
+      "month": "Tishrei",
+      "organ": "Gall-bladder",
+      "faculty": "Coition (Tashmish)"
+    },
+    "recension_divergence_note": "Zodiac (Libra (Moznayim)) and Month (Tishrei) agree across recensions; organ & faculty differ between Gra (Gall-bladder (Marah); Action (Maaseh)), Short (Gall-bladder; Coition (Tashmish)), and Saadia (Stomach / Maw (Hemses / Qevah); Action (Maaseh) / Coition (Tashmish)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 13,
+    "hebrew_letter": "מ",
+    "letter_name": "Mem",
+    "letter_class": "mother_3",
+    "gematria_standard": 40,
+    "gra_recension": {
+      "element": "Water (Mayim)",
+      "season": "Cold (Kor)",
+      "body_part": "Belly (Beten)",
+      "phonetic_group": "Labial (בומף)"
+    },
+    "saadia_recension": {
+      "element": "Water (Mayim)",
+      "season": "Cold",
+      "body_part": "Belly",
+      "phonetic_group": "Labial"
+    },
+    "short_recension": {
+      "element": "Water (Mayim)",
+      "season": "Cold (Kor)",
+      "body_part": "Belly (Beten)"
+    },
+    "recension_divergence_note": "All recensions agree on Mem as Water/Cold/Belly (the muted/humming mother).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 3:1-5"
+  },
+  {
+    "letter_index": 14,
+    "hebrew_letter": "נ",
+    "letter_name": "Nun",
+    "letter_class": "simple_12",
+    "gematria_standard": 50,
+    "gra_recension": {
+      "zodiac": "Scorpio (Aqrav)",
+      "month": "Cheshvan",
+      "organ": "Intestines (Daqin)",
+      "faculty": "Walking (Hillukh)",
+      "diagonal": "West-South"
+    },
+    "saadia_recension": {
+      "zodiac": "Scorpio (Aqrav)",
+      "month": "Cheshvan",
+      "organ": "Gullet / Gizzard (Qorqevan)",
+      "faculty": "Walking (Hillukh) / Smell (Reichah)"
+    },
+    "short_recension": {
+      "zodiac": "Scorpio (Aqrav)",
+      "month": "Cheshvan",
+      "organ": "Intestines",
+      "faculty": "Smell (Reichah)"
+    },
+    "recension_divergence_note": "Zodiac (Scorpio (Aqrav)) and Month (Cheshvan) agree across recensions; organ & faculty differ between Gra (Intestines (Daqin); Walking (Hillukh)), Short (Intestines; Smell (Reichah)), and Saadia (Gullet / Gizzard (Qorqevan); Walking (Hillukh) / Smell (Reichah)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 15,
+    "hebrew_letter": "ס",
+    "letter_name": "Samekh",
+    "letter_class": "simple_12",
+    "gematria_standard": 60,
+    "gra_recension": {
+      "zodiac": "Sagittarius (Qeshet)",
+      "month": "Kislev",
+      "organ": "Stomach (Qevah)",
+      "faculty": "Anger (Rogez)",
+      "diagonal": "West-Down"
+    },
+    "saadia_recension": {
+      "zodiac": "Sagittarius (Qeshet)",
+      "month": "Kislev",
+      "organ": "Right Hand (Yad Yamin)",
+      "faculty": "Anger (Rogez) / Sleep (Shenah)"
+    },
+    "short_recension": {
+      "zodiac": "Sagittarius (Qeshet)",
+      "month": "Kislev",
+      "organ": "Stomach",
+      "faculty": "Sleep (Shenah)"
+    },
+    "recension_divergence_note": "Zodiac (Sagittarius (Qeshet)) and Month (Kislev) agree across recensions; organ & faculty differ between Gra (Stomach (Qevah); Anger (Rogez)), Short (Stomach; Sleep (Shenah)), and Saadia (Right Hand (Yad Yamin); Anger (Rogez) / Sleep (Shenah)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 16,
+    "hebrew_letter": "ע",
+    "letter_name": "Ayin",
+    "letter_class": "simple_12",
+    "gematria_standard": 70,
+    "gra_recension": {
+      "zodiac": "Capricorn (Gedi)",
+      "month": "Tevet",
+      "organ": "Liver (Kaved)",
+      "faculty": "Laughter (Sechoq)",
+      "diagonal": "North-Up"
+    },
+    "saadia_recension": {
+      "zodiac": "Capricorn (Gedi)",
+      "month": "Tevet",
+      "organ": "Left Hand (Yad Semol)",
+      "faculty": "Laughter (Sechoq) / Anger (Rogez)"
+    },
+    "short_recension": {
+      "zodiac": "Capricorn (Gedi)",
+      "month": "Tevet",
+      "organ": "Liver",
+      "faculty": "Anger (Rogez)"
+    },
+    "recension_divergence_note": "Zodiac (Capricorn (Gedi)) and Month (Tevet) agree across recensions; organ & faculty differ between Gra (Liver (Kaved); Laughter (Sechoq)), Short (Liver; Anger (Rogez)), and Saadia (Left Hand (Yad Semol); Laughter (Sechoq) / Anger (Rogez)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 17,
+    "hebrew_letter": "פ",
+    "letter_name": "Pe",
+    "letter_class": "double_7",
+    "gematria_standard": 80,
+    "gra_recension": {
+      "planet": "Mercury (Kokhav)",
+      "day": "Thursday (Yom Chamishi)",
+      "portal": "Left Ear",
+      "opposite_pair": "Dominion / Servitude",
+      "direction": "North"
+    },
+    "saadia_recension": {
+      "planet": "Venus (Nogah)",
+      "day": "Wednesday (Yom Revii)",
+      "portal": "Left Nostril",
+      "opposite_pair": "Seed / Desolation"
+    },
+    "short_recension": {
+      "planet": "Venus (Nogah)",
+      "day": "Wednesday (Yom Revii)",
+      "portal": "Left Nostril",
+      "opposite_pair": "Seed / Desolation"
+    },
+    "recension_divergence_note": "Short & Saadia assign Pe to Venus, Wednesday, Left Nostril, and Seed/Desolation; Gra assigns Pe to Mercury, Thursday, Left Ear, and Dominion/Servitude.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 18,
+    "hebrew_letter": "צ",
+    "letter_name": "Tsadi",
+    "letter_class": "simple_12",
+    "gematria_standard": 90,
+    "gra_recension": {
+      "zodiac": "Aquarius (Deli)",
+      "month": "Shevat",
+      "organ": "Gullet (Qorqevan)",
+      "faculty": "Thought (Hirhur)",
+      "diagonal": "North-West"
+    },
+    "saadia_recension": {
+      "zodiac": "Aquarius (Deli)",
+      "month": "Shevat",
+      "organ": "Right Foot (Regel Yamin)",
+      "faculty": "Thought (Hirhur) / Taste (Leitah)"
+    },
+    "short_recension": {
+      "zodiac": "Aquarius (Deli)",
+      "month": "Shevat",
+      "organ": "Gullet",
+      "faculty": "Taste (Leitah)"
+    },
+    "recension_divergence_note": "Zodiac (Aquarius (Deli)) and Month (Shevat) agree across recensions; organ & faculty differ between Gra (Gullet (Qorqevan); Thought (Hirhur)), Short (Gullet; Taste (Leitah)), and Saadia (Right Foot (Regel Yamin); Thought (Hirhur) / Taste (Leitah)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 19,
+    "hebrew_letter": "ק",
+    "letter_name": "Qof",
+    "letter_class": "simple_12",
+    "gematria_standard": 100,
+    "gra_recension": {
+      "zodiac": "Pisces (Dagim)",
+      "month": "Adar",
+      "organ": "Spleen (Techol)",
+      "faculty": "Sleep (Shenah)",
+      "diagonal": "North-Down"
+    },
+    "saadia_recension": {
+      "zodiac": "Pisces (Dagim)",
+      "month": "Adar",
+      "organ": "Left Foot (Regel Semol)",
+      "faculty": "Sleep (Shenah) / Laughter (Sechoq)"
+    },
+    "short_recension": {
+      "zodiac": "Pisces (Dagim)",
+      "month": "Adar",
+      "organ": "Spleen",
+      "faculty": "Laughter (Sechoq)"
+    },
+    "recension_divergence_note": "Zodiac (Pisces (Dagim)) and Month (Adar) agree across recensions; organ & faculty differ between Gra (Spleen (Techol); Sleep (Shenah)), Short (Spleen; Laughter (Sechoq)), and Saadia (Left Foot (Regel Semol); Sleep (Shenah) / Laughter (Sechoq)).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 5:1-6"
+  },
+  {
+    "letter_index": 20,
+    "hebrew_letter": "ר",
+    "letter_name": "Resh",
+    "letter_class": "double_7",
+    "gematria_standard": 200,
+    "gra_recension": {
+      "planet": "Saturn (Shabbetai)",
+      "day": "Friday (Yom Shishi)",
+      "portal": "Left Nostril",
+      "opposite_pair": "Peace / War",
+      "direction": "South"
+    },
+    "saadia_recension": {
+      "planet": "Mercury (Kokhav)",
+      "day": "Thursday (Yom Chamishi)",
+      "portal": "Right Ear",
+      "opposite_pair": "Grace / Ugliness"
+    },
+    "short_recension": {
+      "planet": "Mercury (Kokhav)",
+      "day": "Thursday (Yom Chamishi)",
+      "portal": "Right Ear",
+      "opposite_pair": "Grace / Ugliness"
+    },
+    "recension_divergence_note": "Short & Saadia assign Resh to Mercury, Thursday, Right Ear, and Grace/Ugliness; Gra assigns Resh to Saturn, Friday, Left Nostril, and Peace/War.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  },
+  {
+    "letter_index": 21,
+    "hebrew_letter": "ש",
+    "letter_name": "Shin",
+    "letter_class": "mother_3",
+    "gematria_standard": 300,
+    "gra_recension": {
+      "element": "Fire (Esh)",
+      "season": "Heat (Chom)",
+      "body_part": "Head (Rosh)",
+      "phonetic_group": "Dental (זסשרץ)"
+    },
+    "saadia_recension": {
+      "element": "Fire (Esh)",
+      "season": "Heat",
+      "body_part": "Head",
+      "phonetic_group": "Dental"
+    },
+    "short_recension": {
+      "element": "Fire (Esh)",
+      "season": "Heat (Chom)",
+      "body_part": "Head (Rosh)"
+    },
+    "recension_divergence_note": "All recensions agree on Shin as Fire/Heat/Head (the hissing mother).",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 3:1-5"
+  },
+  {
+    "letter_index": 22,
+    "hebrew_letter": "ת",
+    "letter_name": "Tav",
+    "letter_class": "double_7",
+    "gematria_standard": 400,
+    "gra_recension": {
+      "planet": "Jupiter (Tzedeq)",
+      "day": "Shabbat",
+      "portal": "Mouth (Peh)",
+      "opposite_pair": "Grace / Ugliness",
+      "direction": "Holy Palace (Center)"
+    },
+    "saadia_recension": {
+      "planet": "Moon (Levanah)",
+      "day": "Friday (Yom Shishi)",
+      "portal": "Left Ear",
+      "opposite_pair": "Dominion / Servitude"
+    },
+    "short_recension": {
+      "planet": "Moon (Levanah)",
+      "day": "Friday (Yom Shishi)",
+      "portal": "Left Ear",
+      "opposite_pair": "Dominion / Servitude"
+    },
+    "recension_divergence_note": "Short & Saadia assign Tav to Moon, Friday, Left Ear, and Dominion/Servitude; Gra assigns Tav to Jupiter, Shabbat, Mouth, and Grace/Ugliness.",
+    "witness_id": "sefer_yetzirah_pd_hebrew",
+    "locator": "SY 4:1-11"
+  }
+]

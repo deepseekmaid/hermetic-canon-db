@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Classical Kabbalah Ten Sephiroth (Etz Chaim)",
+  "type": "array",
+  "minItems": 10,
+  "maxItems": 10,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "sephirah_number",
+      "hebrew_name",
+      "latin_transliteration",
+      "english_title",
+      "chinese_title",
+      "gematria_standard",
+      "gematria_milui_av",
+      "pillar",
+      "divine_name_hebrew",
+      "divine_name_translit",
+      "classical_sphere_hebrew",
+      "classical_sphere_translit",
+      "norm_x",
+      "norm_y",
+      "sy_verse_ref",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "sephirah_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 10
+      },
+      "hebrew_name": {
+        "type": "string",
+        "minLength": 2
+      },
+      "latin_transliteration": {
+        "type": "string",
+        "minLength": 3
+      },
+      "english_title": {
+        "type": "string",
+        "minLength": 3
+      },
+      "chinese_title": {
+        "type": "string",
+        "minLength": 2
+      },
+      "gematria_standard": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "gematria_milui_av": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "pillar": {
+        "type": "string",
+        "enum": [
+          "right_mercy",
+          "middle_equilibrium",
+          "left_severity"
+        ]
+      },
+      "divine_name_hebrew": {
+        "type": "string",
+        "minLength": 2
+      },
+      "divine_name_translit": {
+        "type": "string",
+        "minLength": 2
+      },
+      "classical_sphere_hebrew": {
+        "type": "string",
+        "minLength": 2
+      },
+      "classical_sphere_translit": {
+        "type": "string",
+        "minLength": 3
+      },
+      "norm_x": {
+        "type": "number",
+        "minimum": -1.0,
+        "maximum": 1.0
+      },
+      "norm_y": {
+        "type": "number",
+        "minimum": -1.0,
+        "maximum": 1.0
+      },
+      "sy_verse_ref": {
+        "type": "string",
+        "pattern": "^SY\\.1\\.[0-9]+$"
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "sefer_yetzirah_pd_hebrew",
+          "kircher_1652_oedipus_aegyptiacus"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 4
+      }
+    }
+  }
+}

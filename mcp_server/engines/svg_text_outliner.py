@@ -50,6 +50,8 @@ SCRIPT_FONT_MAP: dict[tuple[str, bool], str] = {
     ("hebrew", True): "NotoSerifHebrew-Bold.ttf",
     ("latin", False): "EBGaramond-Regular.ttf",
     ("latin", True): "EBGaramond-Bold.ttf",
+    ("greek", False): "EBGaramond-Regular.ttf",
+    ("greek", True): "EBGaramond-Bold.ttf",
     ("serif", False): "EBGaramond-Regular.ttf",
     ("serif", True): "EBGaramond-Bold.ttf",
     ("enochian", False): "EBGaramond-Regular.ttf",

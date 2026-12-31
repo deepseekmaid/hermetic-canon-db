@@ -1,0 +1,802 @@
+[
+  {
+    "entity_id": "solomon:book1:ch01",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 1,
+    "chapter_roman": "I",
+    "category": "planetary_days_and_hours",
+    "title": "Concerning the Divine Love Which Ought to Precede the Acquisition of This Knowledge",
+    "planetary_correspondence": "Order of Planetary Days, Hours, and Lunar Position",
+    "divine_names_invoked": [
+      "God of Israel",
+      "Lord of Wisdom"
+    ],
+    "summary_en": "Opening testament attributed to Solomon, Son of David, declaring that reverent awe, contrition of heart, and devout adoration must precede every operation, paired with strict observation of planetary days, hours, and lunar dignity, noting Lansdowne MS 1202 omits the closing clause of sentence one.",
+    "summary_zh": "开篇托名大卫之子所罗门立训：指出研习秘术之根基在于敬畏上主、痛悔谦卑与虔诚祈求，同时必须严密推算行星日、行星时及月亮黄道位置，并据马瑟斯校记指明兰斯当 1202 号写本省去了首句收尾分句。",
+    "excerpt_en": "Solomon, the Son of David, King of Israel, hath said that the beginning of our Key is to fear God, to adore Him, to honour Him with contrition of heart, to invoke Him in all matters which we wish to undertake.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Prov.1.7",
+        "mathers_citation": "Proverbs i. 7 (The fear of the Lord as the beginning of knowledge)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "1Kgs.3.9",
+        "mathers_citation": "1 Kings iii. 9 (Solomon's prayer for an understanding heart)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter I, p. 9"
+  },
+  {
+    "entity_id": "solomon:book1:ch02",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 2,
+    "chapter_roman": "II",
+    "category": "planetary_days_and_hours",
+    "title": "Of the Days, and Hours, and of the Virtues of the Planets",
+    "planetary_correspondence": "Chaldean Descending Order: Shabbathai (Saturn), Tzedeq (Jupiter), Madim (Mars), Shemesh (Sun), Nogah (Venus), Kokav (Mercury), Levanah (Moon)",
+    "divine_names_invoked": [
+      "Shabbathai",
+      "Tzedeq",
+      "Madim",
+      "Shemesh",
+      "Nogah",
+      "Kokav",
+      "Levanah"
+    ],
+    "summary_en": "Sets forth the twenty-four unequal planetary hours starting at sunrise in Chaldean descending order using Hebrew planetary names from Shabbathai down to Levanah, assigning specific practical domains to each sphere while noting Sloane MS 1307 and Add. MS 10862 omit paragraph one.",
+    "summary_zh": "详列自日出起算的二十四行星时迦勒底降序法则，逐一给出土星 Shabbathai 至太阴 Levanah 的希伯来星名与主司应验范畴（如木星主荣禄康宁、水星主辩才占验与寻失），并注明 Sloane 1307 与 Add. 10862 缺首段。",
+    "excerpt_en": "ShBThAI, Shabbathai, Saturn; beneath Saturn is TzDQ, Tzedeq, Jupiter; beneath Jupiter is MADIM, Madim, Mars; beneath Mars is ShMSh, Shemesh, the Sun; beneath the Sun is NVGH, Nogah, Venus; beneath Venus is KVKB, Kokav, Mercury; and beneath Mercury is LBNH, Levanah, the Moon.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter II, pp. 10-13"
+  },
+  {
+    "entity_id": "solomon:book1:ch03",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 3,
+    "chapter_roman": "III",
+    "category": "planetary_days_and_hours",
+    "title": "Concerning the Arts",
+    "planetary_correspondence": "Nine-day continence, fivefold disciple procession, and Figure 2 double-circle double-square geometry",
+    "divine_names_invoked": [
+      "IHVH",
+      "AHIH",
+      "ALIVN",
+      "ALH",
+      "AL",
+      "IH",
+      "AGLA",
+      "ADNI",
+      "Asher Eheieh"
+    ],
+    "summary_en": "Distinguishes uncircled trials from full ceremonial convocations requiring nine days of continence, ablutions, five instrument-bearing disciples, and the Figure 2 double circle circumscribed around two squares with four hexagrams, reciting six Psalms during circle construction.",
+    "summary_zh": "区分无需设圆之简法与必设法圆之大典：详述九日斋戒、五门徒捧器列队、图 2 双重同心圆嵌套双正方形与四角小圆的几何布局（方位分署 IHVH、AHIH、ALIVN、ALH 等圣名），划圆时须诵《诗篇》第 2、54、113、67、47、68 篇。",
+    "excerpt_en": "Between the East and the South the Supreme Name IHVH, Tetragrammaton; between the South and the West the Essential Tetragrammatic Name AHIH, Eheieh; between the West and the North the Name of Power ALIVN, Elion; and between the North and the East the Great Name ALH, Eloah.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.2.1",
+        "mathers_citation": "Psalm II"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.54.1",
+        "mathers_citation": "Psalm LIV"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.113.1",
+        "mathers_citation": "Psalm CXIII"
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Ps.67.1",
+        "mathers_citation": "Psalm LXVII"
+      },
+      {
+        "seq_order": 5,
+        "osis_id": "Ps.47.1",
+        "mathers_citation": "Psalm XLVII"
+      },
+      {
+        "seq_order": 6,
+        "osis_id": "Ps.68.1",
+        "mathers_citation": "Psalm LXVIII"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter III, pp. 14-19"
+  },
+  {
+    "entity_id": "solomon:book1:ch04",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 4,
+    "chapter_roman": "IV",
+    "category": "confession_and_penitence",
+    "title": "The Confession to Be Made by the Exorcist",
+    "planetary_correspondence": "Recited kneeling within the Circle prior to spirit invocation",
+    "divine_names_invoked": [
+      "Lord of Heaven and of Earth",
+      "Eternal God and Father of All Creatures"
+    ],
+    "summary_en": "Prescribes the kneeling penitential confession uttered softly inside the Circle by Master and Disciples, enumerating transgressions of thought, speech, five senses, and the Ten Commandments, closing with a petition for a renewed heart and spark of uncreated Divine Wisdom.",
+    "summary_zh": "录载主祭与门徒跪于法圆内低声合诵的悔罪总祷：逐项忏悔傲慢、贪婪、违背十诫及视听言动五官诸罪，祈求全能永生之父涤罪赐予新心，并以无上智慧之火驱散愚蒙黑夜。",
+    "excerpt_en": "O Lord of Heaven and of Earth, before Thee do I confess my sins, and lament them, cast down and humbled in thy presence... O Lord make me a new heart according unto Thy loving Kindness.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.51.1",
+        "mathers_citation": "Psalm li. (penitential plea for mercy and a clean heart)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter IV, pp. 20-21"
+  },
+  {
+    "entity_id": "solomon:book1:ch05",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 5,
+    "chapter_roman": "V",
+    "category": "conjurations_and_cursing",
+    "title": "Prayers and Conjurations",
+    "planetary_correspondence": "Ten Sephirotic Divine Names from Kether (Eheieh) down to Malkuth (Adonai Melekh)",
+    "divine_names_invoked": [
+      "Eheieh",
+      "Iod",
+      "Tetragrammaton Elohim",
+      "El",
+      "Elohim Gibor",
+      "Eloah Va-Daath",
+      "El Adonai Tzabaoth",
+      "Elohim Tzabaoth",
+      "Shaddai",
+      "El Chai",
+      "Adonai Melekh"
+    ],
+    "summary_en": "Delivers the primary Sephirotic Conjuration rehearsing the Divine Names attached to Kether through Malkuth alongside biblical patriarchs from Adam, Noah, and Abraham down to Moses and Joshua stopping the Sun, plus the Trisagion, Tabernacle Menorah, and Kerubim guarding Eden.",
+    "summary_zh": "收录按生命之树十原质次第展开的核心召请大咒：自凯瑟尔 Eheieh 至马尔库特 Adonai Melekh 逐级援引亚当、挪亚、亚伯拉罕、摩西分海及约书亚驻日等圣史，并呼召三圣哉颂、圣所七灯台、守卫生命树的基路伯与四字神名。",
+    "excerpt_en": "Qadosch, Qadosch, Qadosch, Adonai Elohim Tzabaoth... and by the Ten Angels who preside over the Ten Sephiroth, by whom God communicateth and extendeth His influence over lower things, which are Kether, Chokmah, Binah, Gedulah, Geburah, Tiphereth, Netzach, Hod, Yesod, and Malkuth.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Exod.3.14",
+        "mathers_citation": "Exodus iii. 14 (Eheieh Asher Eheieh)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Josh.10.12",
+        "mathers_citation": "Joshua x. 12 (Joshua staying the course of the Sun)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Isa.6.3",
+        "mathers_citation": "Isaiah vi. 3 (Qadosch, Qadosch, Qadosch, Adonai Elohim Tzabaoth)"
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Isa.40.12",
+        "mathers_citation": "Isaiah xl. 12 (measuring the heavens in the hollow of His hand)"
+      },
+      {
+        "seq_order": 5,
+        "osis_id": "Gen.3.24",
+        "mathers_citation": "Genesis iii. 24 (Kerub armed with flaming sword guarding the Tree of Life)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter V, pp. 22-25"
+  },
+  {
+    "entity_id": "solomon:book1:ch06",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 6,
+    "chapter_roman": "VI",
+    "category": "conjurations_and_cursing",
+    "title": "Stronger and More Potent Conjuration",
+    "planetary_correspondence": "Uncovered breast pentacles held in the left hand with the Knife of Art in the right",
+    "divine_names_invoked": [
+      "El",
+      "Shaddai",
+      "Elohim",
+      "Tzabaoth",
+      "Ain Soph",
+      "Primeumaton",
+      "Abaddon",
+      "Elion",
+      "Adonai",
+      "Patheon",
+      "Yesod",
+      "Yeshimon",
+      "Anabona",
+      "Hoa",
+      "Yiai"
+    ],
+    "summary_en": "Escalates invocation when spirits delay by uncovering the consecrated pentacles and striking the air with the Knife of Art, reciting the chain of Divine Names invoked in Jacob's ladder vision, the Burning Bush, the Plagues of Egypt, Sinai's stone tablets, David's victory over Goliath, and Solomon's dream.",
+    "summary_zh": "次级强力催召咒：若灵体迟疑未现，主祭左手揭衣露护符、右手持术艺之刀击空督战，历数雅各天梯、霍烈山荆棘火、埃及诸灾、西奈石版、大卫击杀歌利亚及所罗门梦得神智所凭依的诸圣名勒令即刻温和现形。",
+    "excerpt_en": "Here be the Symbols of Secret things, the standards, the ensigns, and the banners, of God the Conqueror; and the arms of the Almighty One, to compel the Aerial Potencies.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Gen.28.12",
+        "mathers_citation": "Genesis xxviii. 12 (Jacob's Ladder reaching Heaven)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Exod.3.2",
+        "mathers_citation": "Exodus iii. 2 (Moses at Horeb and the Burning Bush)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Exod.7.19",
+        "mathers_citation": "Exodus vii. 19 (ponds and rivers of Egypt turned to blood)"
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Exod.9.23",
+        "mathers_citation": "Exodus ix. 23 (great hail throughout Egypt)"
+      },
+      {
+        "seq_order": 5,
+        "osis_id": "Exod.10.13",
+        "mathers_citation": "Exodus x. 13 (plague of locusts over Egypt)"
+      },
+      {
+        "seq_order": 6,
+        "osis_id": "Exod.10.22",
+        "mathers_citation": "Exodus x. 22 (three days of thick darkness)"
+      },
+      {
+        "seq_order": 7,
+        "osis_id": "Exod.12.29",
+        "mathers_citation": "Exodus xii. 29 (smiting of the first-born at midnight)"
+      },
+      {
+        "seq_order": 8,
+        "osis_id": "Exod.14.21",
+        "mathers_citation": "Exodus xiv. 21 (dividing of the Red Sea)"
+      },
+      {
+        "seq_order": 9,
+        "osis_id": "Exod.31.18",
+        "mathers_citation": "Exodus xxxi. 18 (stone tables written by the finger of God)"
+      },
+      {
+        "seq_order": 10,
+        "osis_id": "1Sam.17.45",
+        "mathers_citation": "1 Samuel xvii. 45 (David delivered from Goliath)"
+      },
+      {
+        "seq_order": 11,
+        "osis_id": "1Kgs.3.12",
+        "mathers_citation": "1 Kings iii. 12 (Solomon receiving Ineffable Wisdom in sleep)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter VI, pp. 26-30"
+  },
+  {
+    "entity_id": "solomon:book1:ch07",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 7,
+    "chapter_roman": "VII",
+    "category": "pentagram_and_ring_prayers",
+    "title": "An Extremely Powerful Conjuration",
+    "planetary_correspondence": "Twenty-two Hebrew letter names, three Mother Letters (Aleph, Mem, Shin), and silver-plated Book of Sigils",
+    "divine_names_invoked": [
+      "Adonai",
+      "Aleph-Tau Twenty-Two Letters",
+      "Aleph Mem Shin"
+    ],
+    "summary_en": "Provides the supreme coercion rite, the fumigation with rue and assafoetida for contumacious spirits cursed by all twenty-two Hebrew letters and the three Mother Letters Aleph-Mem-Shin of Sefer Yetzirah, followed by sweet benzoin-storax appeasement, the formal License to Depart, and recitation of Genesis 1.",
+    "summary_zh": "最高威权召请、焚名惩戒与退灵仪轨：对抗命灵体以芸香阿魏焚烧其名，凭希伯来二十二字母与《形成之书》三母字母（Aleph、Mem、Shin）施咒；待其顺服后换焚安息香苏合香慰劳，宣读退灵许可辞并诵《创世记》第一章依次出圆。",
+    "excerpt_en": "In the Name of Adonai, the Eternal and Everlasting One, let each of you return unto his place; be there peace between us and you, and be ye ready to come when ye are called. After this he should recite the first chapter of Genesis, Berashith Bara Elohim.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Gen.1.1",
+        "mathers_citation": "Genesis i. 1 (Berashith Bara Elohim recited upon departure from Circle)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter VII, pp. 31-38"
+  },
+  {
+    "entity_id": "solomon:book1:ch08",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 8,
+    "chapter_roman": "VIII",
+    "category": "divine_names_and_pentacles",
+    "title": "Concerning the Medals or Pentacles, and the Manner of Constructing Them",
+    "planetary_correspondence": "Days and hours of Mercury with the Moon waxing in an aerial or terrestrial sign; Lansdowne 1203 Leo dawn supplement",
+    "divine_names_invoked": [
+      "Adonai",
+      "El",
+      "Agla",
+      "On",
+      "Aleph and Tau"
+    ],
+    "summary_en": "Establishes the foundational canon for constructing and consecrating all Pentacles on Wednesday in Mercury's hour while the Moon waxes in an airy or earthy sign, using gold, vermilion, and azure pigments, fumigating with frankincense, mastic, and aloes inside Figure 3 Circle while reciting eight Davidic Psalms.",
+    "summary_zh": "奠定护符制作与祝圣总规：须于水星日时且上弦月居风象或土象星座时动笔，主用金、朱砂红与天蓝三色，成符后于图 3 法圆内焚乳香、乳香脂与沉香，面向东方持符熏烟并虔诵大卫《诗篇》第 8、21、27、29、32、51、72、134 篇。",
+    "excerpt_en": "Having turned thy face towards the East, thou shalt hold the said Pentacles over the smoke of the Incense, and shalt repeat devoutly the following Psalms of David my Father: Psalms viii., xxi., xxvii., xxix., xxxii., li., lxxii., cxxxiv.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.8.1",
+        "mathers_citation": "Psalm viii. (English numbering noted by Mathers)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.21.1",
+        "mathers_citation": "Psalm xxi."
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.27.1",
+        "mathers_citation": "Psalm xxvii."
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Ps.29.1",
+        "mathers_citation": "Psalm xxix."
+      },
+      {
+        "seq_order": 5,
+        "osis_id": "Ps.32.1",
+        "mathers_citation": "Psalm xxxii."
+      },
+      {
+        "seq_order": 6,
+        "osis_id": "Ps.51.1",
+        "mathers_citation": "Psalm li."
+      },
+      {
+        "seq_order": 7,
+        "osis_id": "Ps.72.1",
+        "mathers_citation": "Psalm lxxii."
+      },
+      {
+        "seq_order": 8,
+        "osis_id": "Ps.134.1",
+        "mathers_citation": "Psalm cxxxiv."
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter VIII, pp. 39-41 (closing section from BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch09",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 9,
+    "chapter_roman": "IX",
+    "category": "stolen_goods_and_invisibility",
+    "title": "Of the Experiment Concerning Things Stolen, and How It Should Be Performed",
+    "planetary_correspondence": "Days and hours of the waxing Moon or Mercury (with Lansdowne MS 1203 sieve-and-basin / coscinomancy appendices)",
+    "divine_names_invoked": [
+      "Ateh Adonai Elohim",
+      "Qadosch Adonai Elohim Tzabaoth",
+      "Yod He Vau He",
+      "Iah"
+    ],
+    "summary_en": "Combines the Hebrew-derived theft-discovery prayer Ateh Adonai Elohim invoking the six-winged Seraphim and four-letter Tetragrammaton with two medieval coscinomancy appendices from Lansdowne MS 1203 utilizing a Figure 4 inscribed sieve, brass water basin stirred with laurel, and shears appealing to Daniel's deliverance.",
+    "summary_zh": "寻失追盗专章：前半为呼请六翼炽天使三圣哉颂与四字神名的希伯来源流祈祷（可配童子观象），后半采纳兰斯当 1203 号法文卷补录两则中世纪筛占术（图 4 字符铜盆月桂枝旋水观影与剪刀托筛呼引但以理出狮坑之祷）。",
+    "excerpt_en": "Ateh Adonai Elohim Asher Ha-Shamain Ve-Ha-Aretz... Thou Who art Iah, Iah, Iah, grant that by Thy power these Spirits may discover that which we require and which we hope to find, and may they show and declare unto us the persons who have committed the theft.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Isa.40.12",
+        "mathers_citation": "Isaiah xl. 12 (measuring Heaven and Earth in the hollow of Thy hand)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Isa.6.3",
+        "mathers_citation": "Isaiah vi. 3 (six-winged Living Creatures crying Qadosch, Qadosch, Qadosch)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Gen.3.24",
+        "mathers_citation": "Genesis iii. 24 (Kerubim guarding the Tree of Life)"
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Dan.6.23",
+        "mathers_citation": "Daniel vi. 22/23 (rescuing Daniel from the den of lions; WLC Dan.6.23)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter IX, pp. 42-44 (sieve appendices from BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch10",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 10,
+    "chapter_roman": "X",
+    "category": "stolen_goods_and_invisibility",
+    "title": "Of the Experiment of Invisibility, and How It Should Be Performed",
+    "planetary_correspondence": "First three hours of Mars with Moon waxing in Pisces; Lansdowne MS 1203 January Saturn wax-image variant",
+    "divine_names_invoked": [
+      "Elohi",
+      "Almiras",
+      "Saturiel",
+      "Harchiel",
+      "Daniel",
+      "Beniel",
+      "Assimonem",
+      "Metatron",
+      "Melekh"
+    ],
+    "summary_en": "Details the ceremonial invocation of Almiras, Master of Invisibility, and his ministers alongside a folklore appendix extracted by Mathers from Lansdowne MS 1203 describing a yellow wax effigy formed on a Saturday in January inscribed with Figures 5 and 6 and conjured under Metatron.",
+    "summary_zh": "隐身术试验专章：正文详述在规定行星时辰与法圆规制下召请隐身总领 Almiras 及其部属的祝词；章末采自阿尔勒传承法文卷（1203 号），载一月土星日时塑黄蜡人偶、刻写图 5 与图 6 字符并呼请梅塔特隆（Metatron）的民俗变体。",
+    "excerpt_en": "O thou Almiras, Master of Invisibility, with thy Ministers Cheros, Maitor, Tangedem, Transidim, Suvantos, Abelaios, Bored, Belamith, Castumi, Dabuel; I conjure ye by Him Who maketh Earth and Heaven to tremble.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter X, pp. 45-46 (wax figure appendix from BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch11",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 11,
+    "chapter_roman": "XI",
+    "category": "love_favor_and_experiments",
+    "title": "To Hinder a Sportsman from Killing Any Game",
+    "planetary_correspondence": "Friday in February (substituted by Mathers from BL Lansdowne MS 1203 in place of coercive chapters)",
+    "divine_names_invoked": [
+      "Figure 7 Lansdowne Elder-Stick Formula"
+    ],
+    "summary_en": "Short folk-charm chapter inserted by Mathers directly from BL Lansdowne MS 1203 in place of coercive medieval spells: hollows out both ends of a green elder stick to house Figure 7 parchment strips, fumigates it thrice on a Friday in February, and buries it beneath an elder tree.",
+    "summary_zh": "马瑟斯自普罗旺斯法文卷（1203 号）选译、用以替代旧本恶意咒法的民俗短章：取青接骨木杖掏空两端髓心，塞入写有图 7 字符的皮条并以髓封口，于二月周五焚香三熏后埋于接骨木下，置诸猎人途经小径以止杀猎。",
+    "excerpt_en": "Take a stick of green elder, from the two ends of which thou shalt clean out the pith... afterwards on a Friday in the month of February thou shalt fumigate the aforesaid stick with suitable incense thrice in the air.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XI, p. 47 (BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch12",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 12,
+    "chapter_roman": "XII",
+    "category": "love_favor_and_experiments",
+    "title": "How to Make the Magic Garters",
+    "planetary_correspondence": "25th of June before sunrise (midsummer solar dawn, from BL Lansdowne MS 1203)",
+    "divine_names_invoked": [
+      "Amech",
+      "Figure 8 Wayfaring Formula"
+    ],
+    "summary_en": "Wayfaring talismanic recipe drawn by Mathers from BL Lansdowne MS 1203: constructs tubular stag-skin garters inscribed internally with Figure 8 characters and filled with green mugwort gathered before dawn on June 25, washed in running brook water and paired with a holm-oak rod and stopping word Amech.",
+    "summary_zh": "源自阿博格纳扎尔法文写本（1203 号）的远行捷足腿带秘方：以鹿皮缝制双管腿带，内面书写图 8 字符并填装六月二十五日日出前采摘的青艾草，启用前于流水溪涧涤净系于膝上，执圣栎短杖书目的地于土，欲止步时呼 Amech 击空即停。",
+    "excerpt_en": "Take enough of the skin of a stag to make two hollow tubular Garters, but before stitching them up thou shalt write on the side of the skin which was next the flesh the words and characters shown in Figure 8.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XII, p. 48 (BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch13",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 13,
+    "chapter_roman": "XIII",
+    "category": "love_favor_and_experiments",
+    "title": "How to Make the Magic Carpet Proper for Interrogating the Intelligences",
+    "planetary_correspondence": "Full Moon in Capricorn during the hour of the Sun; nocturnal interrogation between midnight and daybreak",
+    "divine_names_invoked": [
+      "Agla",
+      "Tetragrammaton",
+      "Yod He Vau He",
+      "Michael",
+      "Raphael",
+      "Gabriel",
+      "Muriel",
+      "Raziel",
+      "Tzaphniel",
+      "Matmoniel",
+      "Recabustira"
+    ],
+    "summary_en": "Extracted from BL Lansdowne MS 1203: consecrates a new white wool carpet at Full Moon in Capricorn during the Sun's hour across four cardinal archangels under Agla, citing Elijah's mantle, Psalm 91:4, and Psalm 51 verse 8 alongside Figure 9 azure parchment and angel ministers Raziel, Tzaphniel, and Matmoniel.",
+    "summary_zh": "出自兰斯当法文单卷本（1203 号）的白羊毛问灵法毯专章：满月入摩羯座且逢太阳时于郊野设圆铺毯，向四方呼请四大天使与圣名 Agla，援引以利亚外衣、《诗篇》91:4 羽翼护佑及《诗篇》51 篇隐密处智慧经文，配图 9 天蓝羊皮符及秘使 Raziel、Tzaphniel、Matmoniel 求取解答。",
+    "excerpt_en": "Agla, Agla, Agla, Agla; O God Almighty Who art the Life of the Universe and Who rulest over the four divisions of its vast form by the strength and virtue of the Four Letters of Thy Holy Name Tetragrammaton... He shall hide thee under His Wings.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "2Kgs.2.14",
+        "mathers_citation": "2 Kings ii. 14 (Mantle of Elijah in the hands of Elisha)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.91.4",
+        "mathers_citation": "Psalm xci. 4 (He shall hide thee under His Wings)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.51.8",
+        "mathers_citation": "Psalm li. 6 KJV / WLC Ps.51.8 (in the hidden thing shalt Thou make me know wisdom)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XIII, pp. 49-50 (BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch14",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 14,
+    "chapter_roman": "XIV",
+    "category": "love_favor_and_experiments",
+    "title": "How to Render Thyself Master of a Treasure Possessed by the Spirits",
+    "planetary_correspondence": "Sunday before sunrise between July 10 and August 20 with the Moon in Leo",
+    "divine_names_invoked": [
+      "Adonai",
+      "Elohim",
+      "El",
+      "Eheieh Asher Eheieh",
+      "Tetragrammaton"
+    ],
+    "summary_en": "Taken from BL Lansdowne MS 1203: expounds subterranean earth-spirits guarding buried treasure and contains the canonical Adonai Elohim El Eheieh Asher Eheieh prayer later cross-referenced in Book II Chapter XXI for the seven-day consecration of the Magical Book, operating before dawn when the Moon transits Leo.",
+    "summary_zh": "录自兰斯当 1203 号写本的地栖灵护宝论与祝祷专章：阐释地栖灵体守护地下藏宝之理，择七月十日至八月二十日间月亮入狮子座的周日日出前设圆焚香，所载 Adonai Elohim El Eheieh Asher Eheieh 祈祷全文亦为第二卷第二十一章祝圣秘册所直接援用。",
+    "excerpt_en": "Adonai, Elohim, El, Eheieh Asher Eheieh, Prince of Princes, Existence of Existences, have mercy upon me, and cast Thine eyes upon Thy Servant, who invokes Thee most devoutedly, and supplicates Thee by Thy Holy and tremendous Name Tetragrammaton.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Exod.3.14",
+        "mathers_citation": "Exodus iii. 14 (Eheieh Asher Eheieh, Existence of Existences)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XIV, pp. 51-52 (BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book1:ch15",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 15,
+    "chapter_roman": "XV",
+    "category": "love_favor_and_experiments",
+    "title": "Of the Experiment of Seeking Favour and Love",
+    "planetary_correspondence": "Solar and Venerean hours with Moon increasing in Gemini; crossroads burial for one day and night",
+    "divine_names_invoked": [
+      "Adonai",
+      "Sator Arepo Tenet Opera Rotas",
+      "Iah",
+      "Enam",
+      "Kether-Malkuth Ten Sephiroth",
+      "Abraham Isaac Jacob",
+      "Shadrach Meshach Abednego"
+    ],
+    "summary_en": "Edited from BL Add. MS 10862 and collated with Sloane MS 1307 p. 76: prescribes the Oration to Adonai for grace and favor, wrapping the talisman in clean silk for twenty-four hours at four crossroads, and inscribing the SATOR palindrome followed by Iah, all ten Sephiroth, the three Patriarchs, and Hananiah's companions.",
+    "summary_zh": "据拉丁古本 BL Add. MS 10862 译出并参校意大利本 Sloane MS 1307 第 76 页：祈求恩宠与善缘时先诵 Adonai 光明祝辞，以净丝包裹埋于四岔路口一昼夜，并录载结合 SATOR 五词回文方阵、Iah、十原质全名、三圣祖及火窑三少年的合璧咒文。",
+    "excerpt_en": "Sator, Arepo, Tenet, Opera, Rotas, Iah, Iah, Iah, Enam, Iah, Iah, Iah, Kether, Chokmah, Binah, Gedulah, Geburah, Tiphereth, Netzach, Hod, Yesod, Malkuth, Abraham, Isaac, Jacob, Shadrach, Meshach, Abednego.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XV, p. 53 (BL Add. MS 10862 & Sloane MS 1307)"
+  },
+  {
+    "entity_id": "solomon:book1:ch16",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 16,
+    "chapter_roman": "XVI",
+    "category": "stolen_goods_and_invisibility",
+    "title": "How Operations of Mockery, Invisibility, and Deceit Should Be Prepared",
+    "planetary_correspondence": "First and eighth day-hours or third and seventh night-hours of Venus (attested across five BL codices)",
+    "divine_names_invoked": [
+      "God the Almighty Lord",
+      "Abac",
+      "Aldal",
+      "Iat",
+      "Hudac",
+      "Guthac",
+      "Guthor",
+      "Gomeh"
+    ],
+    "summary_en": "Attested in BL Add. MS 10862, Harley MS 3981, King's MS 288, Sloane MS 3091, and Sloane MS 1307 (noted by Mathers as absent from Lansdowne MS 1202, which breaks off Book I after Chapter VIII): outlines sensory-illusion preparations on virgin paper using the tenfold Abac-Aldal formula.",
+    "summary_zh": "保存于 Add. 10862、Harley 3981、King's 288、Sloane 3091 与 Sloane 1307 五部馆藏抄本（马瑟斯校记指出 Lansdowne 1202 第一卷自第八章后全缺）：阐述金星时辰在处女纸上书写并高声宣诵 Abac、Aldal 等十词感官幻术试验的预备规程。",
+    "excerpt_en": "Experiments relating to tricks, mockeries, and deceits, may be performed in many ways. When thou shalt wish to practise these experiments with regard to any person, thou shalt observe the day and the hour as we have already said.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XVI, p. 54 (5 BL MSS collation)"
+  },
+  {
+    "entity_id": "solomon:book1:ch17",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 17,
+    "chapter_roman": "XVII",
+    "category": "love_favor_and_experiments",
+    "title": "How Extraordinary Experiments and Operations Should Be Prepared",
+    "planetary_correspondence": "Elected planetary day and hour matched to the special purpose, bridged to Book II consecrations",
+    "divine_names_invoked": [
+      "Iod",
+      "Iah",
+      "Vau",
+      "Daleth",
+      "Tzabaoth",
+      "Zio",
+      "Amator",
+      "Creator",
+      "Adonai"
+    ],
+    "summary_en": "General methodological chapter governing extraordinary operations not covered under routine headings, requiring strict planetary timing, virgin paper, suffumigation, hyssop sprinkling, and the Prayer of Discernment invoking Iod, Iah, Vau, Daleth, Vau, Tzabaoth, Zio, and Adonai's Holy Seal.",
+    "summary_zh": "统摄非常规特殊试验的通则章：凡前章未单列之奇特行法，均须严守对应行星日时、备齐处女纸并依第二卷仪轨施熏香与牛膝草洒净，开法前诵念祈求辨别善恶之祷词，呼请 Iod、Iah、Vau、Daleth、Tzabaoth、Zio 与 Adonai 圣印证成。",
+    "excerpt_en": "O God Who hast created all things, and hast given unto us discernment to understand the good and the evil; through thy Holy Name, and through these Holy Names: Iod, Iah, Vau, Daleth, Vau, Tzabaoth, Zio, Amator, Creator.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XVII, p. 55"
+  },
+  {
+    "entity_id": "solomon:book1:ch18",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_number": 18,
+    "chapter_roman": "XVIII",
+    "category": "divine_names_and_pentacles",
+    "title": "Concerning the Holy Pentacles or Medals",
+    "planetary_correspondence": "Seven Planetary Metals & Colours across Forty-Four Pentacles (7 Saturn, 7 Jupiter, 7 Mars, 7 Sun, 5 Venus, 5 Mercury, 6 Moon)",
+    "divine_names_invoked": [
+      "IHVH",
+      "Adonai",
+      "Eheieh",
+      "El Shaddai",
+      "Agla",
+      "Elohim",
+      "Yiai",
+      "Metatron"
+    ],
+    "summary_en": "Culminating chapter of Book I synthesizing Lansdowne MSS 1202 and 1203 with Harley 3981, Sloane 3091, King's 288, and Add. 10862: defines planetary metal and color correspondences (Saturn lead and black through Moon silver and argentine) and catalogues Figure 1 plus all forty-four planetary Pentacles (Figures 11 to 54) with pointed Hebrew biblical versicles.",
+    "summary_zh": "第一卷压卷大章（合校 Lansdowne 1202、1203 及英法拉丁诸本）：确立七曜金属与色彩配属（土星铅黑、木星锡天蓝、火星铁红、太阳金黄、金星铜绿、水星杂金杂色、太阴银白），并逐一图录图 1 所罗门秘图及图 11 至图 54 全部四十四枚行星护符与希伯来圣经环铭。",
+    "excerpt_en": "Saturn ruleth over Lead; Jupiter over Tin; Mars over Iron; the Sun over Gold; Venus over Copper; Mercury over the mixture of Metals; and the Moon over Silver... Seven Pentacles consecrated to Saturn; Seven to Jupiter; Seven to Mars; Seven to the Sun; Five to Venus; Five to Mercury; Six to the Moon.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.72.9",
+        "mathers_citation": "Psalm lxxii. 9 (First Pentacle of Saturn, Fig. 11)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.72.8",
+        "mathers_citation": "Psalm lxxii. 8 (Second Pentacle of Saturn, Fig. 12)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Deut.6.4",
+        "mathers_citation": "Deuteronomy vi. 4 (Fourth Pentacle of Saturn inner triangle, Fig. 14)"
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Ps.109.18",
+        "mathers_citation": "Psalm cix. 18 (Fourth Pentacle of Saturn outer ring, Fig. 14)"
+      },
+      {
+        "seq_order": 5,
+        "osis_id": "Deut.10.17",
+        "mathers_citation": "Deuteronomy x. 17 (Fifth Pentacle of Saturn, Fig. 15)"
+      },
+      {
+        "seq_order": 6,
+        "osis_id": "Ps.18.8",
+        "mathers_citation": "Psalm xviii. 7 KJV / WLC Ps.18.8 (Seventh Pentacle of Saturn, Fig. 17)"
+      },
+      {
+        "seq_order": 7,
+        "osis_id": "Ps.112.3",
+        "mathers_citation": "Psalm cxii. 3 (Second & Fourth Pentacles of Jupiter, Figs. 19 & 21)"
+      },
+      {
+        "seq_order": 8,
+        "osis_id": "Ps.125.1",
+        "mathers_citation": "Psalm cxxv. 1 (Third Pentacle of Jupiter, Fig. 20)"
+      },
+      {
+        "seq_order": 9,
+        "osis_id": "Ezek.1.1",
+        "mathers_citation": "Ezekiel i. 1 (Fifth Pentacle of Jupiter, Fig. 22)"
+      },
+      {
+        "seq_order": 10,
+        "osis_id": "Ps.22.17",
+        "mathers_citation": "Psalm xxii. 16 KJV / WLC Ps.22.17 (Sixth Pentacle of Jupiter, Fig. 23)"
+      },
+      {
+        "seq_order": 11,
+        "osis_id": "Ps.113.7",
+        "mathers_citation": "Psalm cxiii. 7 (Seventh Pentacle of Jupiter, Fig. 24)"
+      },
+      {
+        "seq_order": 12,
+        "osis_id": "Ps.77.14",
+        "mathers_citation": "Psalm lxxvii. 13 KJV / WLC Ps.77.14 (Third Pentacle of Mars, Fig. 27)"
+      },
+      {
+        "seq_order": 13,
+        "osis_id": "Ps.110.5",
+        "mathers_citation": "Psalm cx. 5 (Fourth Pentacle of Mars, Fig. 28)"
+      },
+      {
+        "seq_order": 14,
+        "osis_id": "Ps.91.13",
+        "mathers_citation": "Psalm xci. 13 (Fifth Pentacle of Mars, Fig. 29)"
+      },
+      {
+        "seq_order": 15,
+        "osis_id": "Ps.37.15",
+        "mathers_citation": "Psalm xxxvii. 15 (Sixth Pentacle of Mars, Fig. 30)"
+      },
+      {
+        "seq_order": 16,
+        "osis_id": "Ps.105.32",
+        "mathers_citation": "Psalm cv. 32-33 (Seventh Pentacle of Mars, Fig. 31)"
+      },
+      {
+        "seq_order": 17,
+        "osis_id": "Ps.13.4",
+        "mathers_citation": "Psalm xiii. 3-4 KJV / WLC Ps.13.4-5 (Fourth Pentacle of the Sun, Fig. 35)"
+      },
+      {
+        "seq_order": 18,
+        "osis_id": "Ps.91.11",
+        "mathers_citation": "Psalm xci. 11-12 (Fifth Pentacle of the Sun, Fig. 36)"
+      },
+      {
+        "seq_order": 19,
+        "osis_id": "Ps.69.24",
+        "mathers_citation": "Psalm lxix. 23 KJV / WLC Ps.69.24 (Sixth Pentacle of the Sun, Fig. 37)"
+      },
+      {
+        "seq_order": 20,
+        "osis_id": "Ps.116.16",
+        "mathers_citation": "Psalm cxvi. 16-17 (Seventh Pentacle of the Sun, Fig. 38)"
+      },
+      {
+        "seq_order": 21,
+        "osis_id": "Song.8.6",
+        "mathers_citation": "Canticles viii. 6 (Second Pentacle of Venus, Fig. 40)"
+      },
+      {
+        "seq_order": 22,
+        "osis_id": "Gen.1.28",
+        "mathers_citation": "Genesis i. 28 (Third Pentacle of Venus, Fig. 41)"
+      },
+      {
+        "seq_order": 23,
+        "osis_id": "Gen.2.23",
+        "mathers_citation": "Genesis ii. 23-24 (Fourth Pentacle of Venus, Fig. 42)"
+      },
+      {
+        "seq_order": 24,
+        "osis_id": "Ps.22.15",
+        "mathers_citation": "Psalm xxii. 14 KJV / WLC Ps.22.15 (Fifth Pentacle of Venus, Fig. 43)"
+      },
+      {
+        "seq_order": 25,
+        "osis_id": "Ps.24.7",
+        "mathers_citation": "Psalm xxiv. 7 (Fifth Pentacle of Mercury, Fig. 48)"
+      },
+      {
+        "seq_order": 26,
+        "osis_id": "Ps.107.16",
+        "mathers_citation": "Psalm cvii. 16 (First Pentacle of the Moon, Fig. 49)"
+      },
+      {
+        "seq_order": 27,
+        "osis_id": "Ps.56.12",
+        "mathers_citation": "Psalm lvi. 11 KJV / WLC Ps.56.12 (Second Pentacle of the Moon, Fig. 50)"
+      },
+      {
+        "seq_order": 28,
+        "osis_id": "Ps.40.14",
+        "mathers_citation": "Psalm xl. 13 KJV / WLC Ps.40.14 (Third Pentacle of the Moon, Fig. 51)"
+      },
+      {
+        "seq_order": 29,
+        "osis_id": "Jer.17.18",
+        "mathers_citation": "Jeremiah xvii. 18 (Fourth Pentacle of the Moon, Fig. 52)"
+      },
+      {
+        "seq_order": 30,
+        "osis_id": "Ps.68.2",
+        "mathers_citation": "Psalm lxviii. 1 KJV / WLC Ps.68.2 (Fifth Pentacle of the Moon, Fig. 53)"
+      },
+      {
+        "seq_order": 31,
+        "osis_id": "Gen.7.11",
+        "mathers_citation": "Genesis vii. 11-12 (Sixth Pentacle of the Moon, Fig. 54)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book I, Chapter XVIII, pp. 56-70, Plates I-XIII"
+  }
+]

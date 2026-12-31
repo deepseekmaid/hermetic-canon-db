@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:charakteres:pgm_iv_mithras",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "charakteres_pgm_iv_mithras",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM IV.475-829 & 930-1114 (Paris Suppl. grec 574, TM 64343)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 2,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "eb06ad376fc3c023c4f7ea59d881419d6fd9d516a17b096a0e51583becf062dc",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

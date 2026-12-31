@@ -30,7 +30,11 @@
     "procedure_summary": "主祭于开法前九日须持戒斋戒、远离不洁与俗务，晨昏诵念忏悔与洁净祷文，并以谦卑之心祈求至高神明赦免过犯。",
     "consecration_excerpt_en": "O Lord God Almighty, be propitious unto me a miserable sinner, for I am not worthy to raise mine eyes unto heaven, because of the iniquity of my sins and the multitude of my faults.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.51.1", "mathers_citation": "Psalm li. (Miserere mei Deus)" }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.51.1",
+        "mathers_citation": "Psalm li. (Miserere mei Deus)"
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter IV"
@@ -50,9 +54,21 @@
     "procedure_summary": "行法前须于流水或密室温水浴盆中沐浴净身；宽衣时诵《诗篇》第 14、102、103 篇等，并以神圣之名祝圣浴水与盐，涤除身心浊气。",
     "consecration_excerpt_en": "Adonai, Agla, On, El, Tetragrammaton, Shema, Aresion, Anaphaxeton, Segilaton, Primeumaton: I exorcise Thee, O Creature of Water.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.14.1", "mathers_citation": "Psalm xiv." },
-      { "seq_order": 2, "osis_id": "Ps.102.1", "mathers_citation": "Psalm cii." },
-      { "seq_order": 3, "osis_id": "Ps.103.1", "mathers_citation": "Psalm ciii." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.14.1",
+        "mathers_citation": "Psalm xiv."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.102.1",
+        "mathers_citation": "Psalm cii."
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.103.1",
+        "mathers_citation": "Psalm ciii."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter V"
@@ -73,7 +89,11 @@
     "procedure_summary": "主祭内外法袍须用处女所纺白亚麻或白丝绸制成，胸前以术艺之针与红丝线绣制图 55 秘字符，配白革履与书有四神名的处女纸圣冠，着衣时诵《诗篇》第 15 篇。",
     "consecration_excerpt_en": "The exterior habiliments which the Master of the Art should wear ought to be of linen, as well as those which he weareth beneath them, and if he hath the means they should be of Silk. Inscribe Jehovah in front, Adonai behind, El on the right, and Elohim on the left.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.15.1", "mathers_citation": "Psalm xv." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.15.1",
+        "mathers_citation": "Psalm xv."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter VI"
@@ -94,7 +114,11 @@
     "procedure_summary": "规定白柄刀（水星日时且火星入白羊/天蝎锻造，用于切割法材）、黑柄刀（用于画圆与刻符）、术艺之剑、镰刀、短矛及榛木/接骨木魔杖与法杖的打造时辰、铭刻神名与祝圣祷文。",
     "consecration_excerpt_en": "Adonai, Most Holy, deign to bless and to consecrate this Wand, and this Staff, that they may obtain the necessary virtue, through Thee, O Most Holy Adonai, whose kingdom endureth unto the Ages of the Ages.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.2.1", "mathers_citation": "Psalm ii. (preparatory recitation of sacred power)" }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.2.1",
+        "mathers_citation": "Psalm ii. (preparatory recitation of sacred power)"
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter VIII"
@@ -152,8 +176,16 @@
     "procedure_summary": "于水星日时备妥香炉、清泉水、净盐与九草牛膝洒水拂，先分别驱邪祝圣净盐与清水，再投盐入水并诵《诗篇》第 102 与 54 篇，用以洒净法坛与全部器具。",
     "consecration_excerpt_en": "O God, Who art the Truth and the Life, deign to bless and sanctify this Creature of Salt, to serve unto us for help, protection, and assistance in this Art, experiment, and operation, and may it be a succour unto us.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.102.1", "mathers_citation": "Psalm cii." },
-      { "seq_order": 2, "osis_id": "Ps.54.1", "mathers_citation": "Psalm liv." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.102.1",
+        "mathers_citation": "Psalm cii."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.54.1",
+        "mathers_citation": "Psalm liv."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XI"
@@ -174,7 +206,11 @@
     "procedure_summary": "于水星日时以处女蜂蜡与少女纺制灯芯制作圣烛，以新燧石击出未曾俗用之净火点燃，并以神名祝圣火与光明，用于法圆照明与燃香诵咒。",
     "consecration_excerpt_en": "He should make candles of virgin wax in the day and hour of Mercury, the wicks should have been made by a young girl, and the candles should be made when the Moon is on the increase, of the weight of half a pound each.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.150.1", "mathers_citation": "Psalms of Praise (Mathers Ch. XII cites Psalm cli. in Vulgate/LXX tradition; mapped to Masoretic final praise Ps.150.1)" }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.150.1",
+        "mathers_citation": "Psalms of Praise (Mathers Ch. XII cites Psalm cli. in Vulgate/LXX tradition; mapped to Masoretic final praise Ps.150.1)"
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XII"
@@ -214,7 +250,11 @@
     "procedure_summary": "区分处女羊皮纸（Virgin）与未生羊皮纸（Unborn）；须用刻有图 87 神名的术艺白柄刀裁制刮净，诵《诗篇》第 72 篇并经熏香洒水祝圣，专供绘制所罗门护符与契约。",
     "consecration_excerpt_en": "Virgin paper, or card, is that which is new, pure, clean, and exorcised, never having served for any other purpose. Virgin parchment is necessary in many Magical Operations, and should be properly prepared and consecrated through Adonai, Elohi (Figure 87).",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.72.1", "mathers_citation": "Psalm lxxii." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.72.1",
+        "mathers_citation": "Psalm lxxii."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XVII"
@@ -234,7 +274,11 @@
     "procedure_summary": "塑像与圣烛所用之蜡须取自初酿蜂巢之净蜡，净土须徒手掘取不沾铁器，揉和成膏后诵《诗篇》第 131 篇并施洒净熏香祝圣。",
     "consecration_excerpt_en": "The Earth should be dug up with thine own hands, and reduced to a paste, without touching it with any instrument whatever, so that it be not defiled thereby. The Wax should be taken from bees which have only made it for the first time.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.131.1", "mathers_citation": "Psalm cxxxi." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.131.1",
+        "mathers_citation": "Psalm cxxxi."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XVIII"
@@ -254,8 +298,16 @@
     "procedure_summary": "刺绣法袍之钢针与镌刻金属护符之刻刀须于木星日时打造完成，诵《诗篇》第 3、9 篇及钢铁祝圣咒文，熏香洒水后以丝绸包裹收存。",
     "consecration_excerpt_en": "Thou shalt make such instruments in the day and hour of Jupiter, and when it is finished thou shalt say: I conjure thee, O Instrument of Steel, by God the Father Almighty, by the Virtue of the Heavens, of the Stars, and of the Angels who preside over them.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.3.1", "mathers_citation": "Psalm iii." },
-      { "seq_order": 2, "osis_id": "Ps.9.1", "mathers_citation": "Psalm ix." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.3.1",
+        "mathers_citation": "Psalm iii."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.9.1",
+        "mathers_citation": "Psalm ix."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XIX"
@@ -275,12 +327,248 @@
     "procedure_summary": "一切祝圣完毕之法具与护符均须以非黑非灰之纯丝绸包裹收存；绸上书写图 90 神名与字符，施熏香洒水并诵《诗篇》第 82、72、134、64 篇，同香料静置七日后启用。",
     "consecration_excerpt_en": "Take, then, silk of any colour except black or grey, whereon write the words and Characters in Figure 90. Perfume it with incense of good odour, sprinkle it, and recite Psalms lxxxii., lxxii., cxxxiv., lxiv. After this thou shalt put it aside for seven days with sweet spices.",
     "verse_refs": [
-      { "seq_order": 1, "osis_id": "Ps.82.1", "mathers_citation": "Psalm lxxxii." },
-      { "seq_order": 2, "osis_id": "Ps.72.1", "mathers_citation": "Psalm lxxii." },
-      { "seq_order": 3, "osis_id": "Ps.134.1", "mathers_citation": "Psalm cxxxiv." },
-      { "seq_order": 4, "osis_id": "Ps.64.1", "mathers_citation": "Psalm lxiv." }
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.82.1",
+        "mathers_citation": "Psalm lxxxii."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.72.1",
+        "mathers_citation": "Psalm lxxii."
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.134.1",
+        "mathers_citation": "Psalm cxxxiv."
+      },
+      {
+        "seq_order": 4,
+        "osis_id": "Ps.64.1",
+        "mathers_citation": "Psalm lxiv."
+      }
     ],
     "witness_id": "mathers_1889_key_of_solomon",
     "locator": "Mathers 1889, Book II, Chapter XX"
+  },
+  {
+    "entity_id": "solomon:book2:master_self_governance",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "II",
+    "category": "purification_and_fasting",
+    "title": "In What Manner the Master of the Art Should Keep, Rule, and Govern Himself",
+    "planetary_correspondence": "Three-day preparatory vigil leading up to the elected planetary hour",
+    "materials": [
+      "Dedicated transcription paper, exorcised pen, and ink",
+      "Private cabinet or secluded chamber unseen by outsiders",
+      "Prepared bath of exorcised water and clean white linen towel"
+    ],
+    "procedure_summary": "规定主祭个人持戒与五时祷念仪轨：摒绝俗务杂念并手录召请咒文后，于密室裸身入驱邪净水沐浴，祈引出埃及过红海之洁净恩典，随后连守三日清净斋戒，每日依晨一、午二、晡三、暮四、寝前五之递增次数诵念三十二神名祷文。",
+    "consecration_excerpt_en": "O Most Powerful and Ineffable God, Who madest Thy people pass dryshod through the Red Sea when they came up out of the Land of Egypt, grant unto me grace that I may be purified and regenerated from all my past sins by this Water.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Exod.14.22",
+        "mathers_citation": "Exodus xiv. 22 (Israel passing dryshod through the Red Sea)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter II, pp. 75-76"
+  },
+  {
+    "entity_id": "solomon:book2:companions_and_disciples",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "III",
+    "category": "companions_and_oaths",
+    "title": "How the Companions or Disciples of the Master of the Art Ought to Regulate and Govern Themselves",
+    "planetary_correspondence": "Odd-numbered retinue of three, five, seven, or nine obligated assistants",
+    "materials": [
+      "Exorcised water and aromatic suffumigations of the Art",
+      "White linen vestments matching the Master",
+      "Consecrated pentacles veiled in silk upon each breast"
+    ],
+    "procedure_summary": "确立从者盟誓与洗礼规制：凡入圆辅祭之门徒以三人为宜（亦可取五、七、九之奇数），须立誓绝对服从主祭号令，由主祭自顶至踵浇灌祝圣净水并同守三日斋戒，胸佩丝绸覆护之护符；若无门徒则可依法祝圣忠犬或童子随侍。",
+    "consecration_excerpt_en": "Be ye regenerate, cleansed, and purified, in the Name of the Ineffable, Great, and Eternal God, from all your iniquities, and may the virtue of the Most High descend upon you and abide with you always.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter III, pp. 77-79"
+  },
+  {
+    "entity_id": "solomon:book2:places_of_operation",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "VII",
+    "category": "circle_and_space",
+    "title": "Of Places Wherein We May Conveniently Execute the Experiments and Operations of the Art",
+    "planetary_correspondence": "Nocturnal silence or elected planetary hour in a bounded enclosure",
+    "materials": [
+      "Secluded outdoor site (lakeside, forest, cavern, crossroads) or purified inner chamber",
+      "Suffumigations, exorcised water, and hyssop sprinkler"
+    ],
+    "procedure_summary": "考辨施法择地与净坛路径：首选远离人烟之湖畔、深林、岩洞或夜间四岔路口，次选经严格净化的室内密室；场地须四围有树篱或垣墙遮蔽，亲手扫除洁净时诵《诗篇》第 2、67、54 篇并洒水熏香，往赴法场途中低声默诵护身神名祷文。",
+    "consecration_excerpt_en": "Thou shalt thyself cleanse it thoroughly and render it neat and pure, and while doing this thou shalt recite Psalms ii., lxvii., and liv. After this thou shalt perfume it with the odours and suffumigations of the Art, and shalt sprinkle it with the water and the hyssop.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.2.1",
+        "mathers_citation": "Psalm ii."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.67.1",
+        "mathers_citation": "Psalm lxvii."
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Ps.54.1",
+        "mathers_citation": "Psalm liv."
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter VII, pp. 83-84"
+  },
+  {
+    "entity_id": "solomon:book2:precepts_of_the_art",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XIII",
+    "category": "circle_and_space",
+    "title": "Concerning the Precepts of the Art",
+    "planetary_correspondence": "Nine-day preparatory completion and four-quarter pentacle ostension",
+    "materials": [
+      "Consecrated Holy Pentacles uncovered toward the four quarters",
+      "Petitions written clearly upon virgin card or virgin paper"
+    ],
+    "procedure_summary": "源自大英图书馆最早拉丁底本 BL Add. MS 10862 的独有仪轨总纲：主祭完成九日斋戒与诸器祝圣后入圆安顿门徒，以 Elohim、Adonai、Agla 三圣名严诫众人不得越位，向四方揭衣展示神圣护符慑服灵王，并将书写于处女纸卡上的祈愿置诸圆外呈递。",
+    "consecration_excerpt_en": "I exhort you by these Holy Names of God, Elohim, Adonai, Agla, that none of you now presume to move or cross over from your appointed stations. This being said, let the Magus and his Disciples uncover the Holy Pentacles and show them towards each quarter.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XIII, pp. 95-96 (BL Add. MS 10862)"
+  },
+  {
+    "entity_id": "solomon:book2:pen_of_swallow_and_crow",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XV",
+    "category": "ink_and_blood_rites",
+    "title": "Of the Pen of the Swallow and of the Crow",
+    "planetary_correspondence": "Special avian quills paired with planetary pentacle inscriptions",
+    "materials": [
+      "Wing feather plucked from a swallow or a crow",
+      "Consecrated Knife of the Art for shaping the nib",
+      "Pen and ink of the Art for inscribing the name Anaireton (Figure 86)"
+    ],
+    "procedure_summary": "记载燕羽笔与鸦羽笔之采制祝圣（对应第一卷木星第二护符等特殊书写规定）：拔羽前呼请大天使米迦勒及天军统帅 Midael、Mirael 助阵，以术艺之刀削尖笔锋，于笔杆侧面铭写图 86 圣名 Anaireton，并覆诵《诗篇》第 133 与 117 篇。",
+    "consecration_excerpt_en": "After this thou shalt point and complete the pen with the Knife of the Art, and with the pen and ink of the art thou shalt write upon its side the Name, Anaireton (see Figure 86), and thou shalt say over it the following Psalms: cxxxiii.; cxvii.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Ps.133.1",
+        "mathers_citation": "Psalm cxxxiii."
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Ps.117.1",
+        "mathers_citation": "Psalm cxvii."
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XV, p. 98"
+  },
+  {
+    "entity_id": "solomon:book2:animal_blood_exorcism",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XVI",
+    "category": "ink_and_blood_rites",
+    "title": "Of the Blood of the Bat, Pigeon, and Other Animals",
+    "planetary_correspondence": "Historical grimoire ink medium explicitly cautioned against by Mathers 1889",
+    "materials": [
+      "Historical manuscript specification: winged creature blood Ink medium",
+      "Consecrated Needle of the Art and small glass or earthen receptacle",
+      "Aromatic suffumigation for ritual sealing"
+    ],
+    "procedure_summary": "客观文献学考录：欧洲近世抄本在此章记载以《诸天之书》（Sepher Ha-Shamaiim）天使名及亚当赋名百兽之典故驱邪采血入墨的古法（用于火星第七护符等特殊书写），马瑟斯在 1889 版页末专门附加强烈编者按语，警示学人切勿实操动物血墨而应以祈祷、护符与熏香代之。",
+    "consecration_excerpt_en": "By these Most Holy Names, and the other Names of Angels which are written in the Book Assamaian, I conjure thee... by God the True, God the Holy, the God Who hath created thee, and by Adam, Who hath imposed thy true name upon thee and upon all other animated beings.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Gen.2.19",
+        "mathers_citation": "Genesis ii. 19 (Adam imposing names upon every living creature)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XVI, p. 99"
+  },
+  {
+    "entity_id": "solomon:book2:characters_and_magical_book",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XXI",
+    "category": "book_and_pentacle_consecration",
+    "title": "Concerning Characters, and the Consecration of the Magical Book",
+    "planetary_correspondence": "Seven-day planetary consecration cycle commencing on Saturday",
+    "materials": [
+      "Virgin paper codex opening with the Great Pentacle on its first leaf",
+      "Small table draped in white linen surrounded by a white curtain",
+      "Continually burning suspended lamp and seven planetary incenses"
+    ],
+    "procedure_summary": "汇校书写防谬准则与《灵名祷文秘册》（出自 BL Lansdowne MS 1203）祝圣大典：凡书写秘字符须首冠图 91 Eheieh Asher Eheieh、尾缀图 92 Ain Soph；秘册绘大护符于扉页，置白幔小桌悬灯长明，自周六土星日起连续七昼夜按当日主星焚香跪诵 Adonai Elohim 祝祷并宣召天使名录。",
+    "consecration_excerpt_en": "Write at the beginning the Name Eheieh Asher Eheieh (Figure 91), and at the end the name Ain Soph (Figure 92)... Repeat the same ceremony for seven days, beginning with Saturday, and perfuming the Book each day with the Incense proper to the Planet ruling the day and hour.",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Exod.3.14",
+        "mathers_citation": "Exodus iii. 14 (Eheieh Asher Eheieh at head of characters)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XXI, pp. 106-107 (collating BL Lansdowne MS 1203)"
+  },
+  {
+    "entity_id": "solomon:book2:historical_spirit_oblations",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XXII",
+    "category": "historical_animal_offerings",
+    "title": "Concerning Sacrifices to the Spirits, and How They Should Be Made",
+    "planetary_correspondence": "Seven planetary woods: Saturn juniper-pine, Jupiter box-oak, Mars cornel-cedar, Sun laurel, Venus myrtle, Mercury hazel, Moon willow",
+    "materials": [
+      "Planetary firewood matched to the invoked sphere (juniper, box, cedar, laurel, myrtle, hazel, willow)",
+      "White linen cloths laid outside the Circle perimeter",
+      "Fresh bread, sparkling wine, and clear fountain water vessel"
+    ],
+    "procedure_summary": "客观文献学考录第二卷终章之历史献祭分类与行星薪木对应表：区分火祭与圆外酒食陈设，明定七曜专属薪材（土星杜松松木、木星黄杨橡木、火星山茱萸雪松、太阳月桂、金星桃金娘、水星榛木、太阴柳木），并于入圆前在界外白布陈设新饼、美酒与清泉水，熏香洒净后收束全书跋语。",
+    "consecration_excerpt_en": "When it is necessary, with all the proper Ceremonies, to make Sacrifices of fire, they should be made of wood which hath some quality referring especially unto the Spirits invoked; as juniper or pine unto the Spirits of Saturn; box, or oak, unto those of Jupiter; cornel, or cedar, unto those of Mars; laurel unto those of the Sun; myrtle unto those of Venus; hazel unto those of Mercury; and willow unto those of the Moon.",
+    "verse_refs": [],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Chapter XXII, pp. 108-109"
+  },
+  {
+    "entity_id": "solomon:book2:ancient_fragment_and_qabalistical_invocation",
+    "tradition_id": "solomon_clavicula_1889",
+    "chapter_roman": "XXIII",
+    "category": "book_and_pentacle_consecration",
+    "title": "Ancient Fragment of the Key of Solomon and the Qabalistical Invocation of Solomon",
+    "planetary_correspondence": "Ten Sephiroth, Thirty-Two Paths of Yetzirah, and Seventy-Two Names on Thirty-Six Talismans",
+    "materials": [
+      "Thirty-Six Talismans divided into four YHVH series of nine (Rod of Aaron, Cup of Joseph, Sword of David, Shekel of Gold)",
+      "Plate XV Mystical Alphabets (Celestial, Malachim, Passing of the River)"
+    ],
+    "procedure_summary": "1889 原版卷末附录残篇与《所罗门卡巴拉召请颂》（页 110–115）：以十原质正逆阶梯统摄十级天使团与五族象征，训诫罗波安「敬畏阿多奈乃智慧之始」，规定将七十二神名分刻于三十六枚双面护符（按四字神名分为亚伦开花杖、约瑟杯、大卫剑与金舍客勒四组），并以自马尔库特升至凯瑟尔的三圣哉颂收束全卷。",
+    "consecration_excerpt_en": "Do thou, O my son Roboam, remember, that the Fear of Adonai is only the beginning of Wisdom... I have done great things by the virtue of the Schema Hamphorasch, and by the Thirty-two Paths of Yetzirah... Qadosch, Qadosch, Qadosch, Shaddai, Adonai, Yod Chavah, Eheieh Asher Eheieh!",
+    "verse_refs": [
+      {
+        "seq_order": 1,
+        "osis_id": "Prov.9.10",
+        "mathers_citation": "Proverbs ix. 10 (The Fear of Adonai is the beginning of Wisdom)"
+      },
+      {
+        "seq_order": 2,
+        "osis_id": "Exod.14.19",
+        "mathers_citation": "Exodus xiv. 19-21 (Seventy-Two Names of the Schema Hamphorasch)"
+      },
+      {
+        "seq_order": 3,
+        "osis_id": "Isa.6.3",
+        "mathers_citation": "Isaiah vi. 3 (Qadosch, Qadosch, Qadosch)"
+      }
+    ],
+    "witness_id": "mathers_1889_key_of_solomon",
+    "locator": "Mathers 1889, Book II, Terminal Appendix [XXIII], pp. 110-115"
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.deepseekmaid/hermetic-canon-db",
+  "title": "Hermetic Canon DB",
+  "description": "Read-only 9-tradition esoteric corpus, MIT ephemeris, SVG & 2D/PCB/3D fabrication MCP.",
+  "version": "3.0.0",
+  "repository": {
+    "url": "https://github.com/deepseekmaid/hermetic-canon-db",
+    "source": "github"
+  },
+  "websiteUrl": "https://deepseekmaid.github.io/hermetic-canon-db/",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "hermetic-canon-db",
+      "version": "3.0.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "HERMETIC_CANON_DB",
+          "description": "Optional path to read-only canon.sqlite (auto-resolved from ./dist or XDG cache if unset).",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "HERMETIC_SVG_OUT",
+          "description": "Optional output directory for deterministic SVG, Stroke-IR, DXF, PDF, KiCad PCB, and 3D STL.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

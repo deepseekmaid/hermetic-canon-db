@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/alchemy_symbols_123.schema.json",
+  "title": "AlchemySymbols123",
+  "type": "array",
+  "minItems": 123,
+  "maxItems": 123,
+  "items": {
+    "type": "object",
+    "required": [
+      "symbol_id",
+      "codepoint",
+      "char",
+      "unicode_name",
+      "latin_name",
+      "english_name",
+      "chinese_name",
+      "category",
+      "agrippa_planet",
+      "sommerhoff_ref",
+      "l2_23_069r3_note",
+      "witness_id"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "symbol_id": {
+        "type": "string",
+        "pattern": "^alchemy:U\\+(1F7[0-6][0-9A-F]|1F77[0-3]|2609|263D|263F|2640|2642|2643|2644)$"
+      },
+      "codepoint": {
+        "type": "string",
+        "pattern": "^U\\+(1F7[0-6][0-9A-F]|1F77[0-3]|2609|263D|263F|2640|2642|2643|2644)$"
+      },
+      "char": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1
+      },
+      "unicode_name": {
+        "type": "string",
+        "minLength": 3
+      },
+      "latin_name": {
+        "type": "string",
+        "minLength": 2
+      },
+      "english_name": {
+        "type": "string",
+        "minLength": 2
+      },
+      "chinese_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "elements_and_tria_prima",
+          "planetary_metals",
+          "acids_and_waters",
+          "salts_and_minerals",
+          "substances_and_compounds",
+          "apparatus_and_vessels",
+          "processes_and_operations",
+          "measures_and_time"
+        ]
+      },
+      "agrippa_planet": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "sun",
+          "moon",
+          "mercury",
+          "venus",
+          "mars",
+          "jupiter",
+          "saturn",
+          null
+        ]
+      },
+      "sommerhoff_ref": {
+        "type": "string",
+        "minLength": 2
+      },
+      "l2_23_069r3_note": {
+        "type": "string"
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "sommerhoff_1701_lexicon_chymicum",
+          "ruland_1612_lexicon_alchemiae"
+        ]
+      }
+    }
+  }
+}

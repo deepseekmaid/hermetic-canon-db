@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/picatrix_planetary_image.schema.json",
+  "title": "PicatrixBook2Ch10PlanetaryImages",
+  "type": "array",
+  "minItems": 45,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "image_id",
+      "tradition_id",
+      "planet",
+      "image_index_in_planet",
+      "attributed_sage",
+      "latin_excerpt",
+      "iconography_en",
+      "iconography_zh",
+      "recommended_stone_or_metal",
+      "ritual_purpose_en",
+      "ritual_purpose_zh",
+      "witness_id",
+      "agrippa_parallel_locator",
+      "locator"
+    ],
+    "properties": {
+      "image_id": {
+        "type": "string",
+        "pattern": "^picatrix:planet_img:(saturn|jupiter|mars|sun|venus|mercury|moon):[0-9]{2}$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "picatrix_latin_ms"
+      },
+      "planet": {
+        "type": "string",
+        "enum": [
+          "saturn",
+          "jupiter",
+          "mars",
+          "sun",
+          "venus",
+          "mercury",
+          "moon"
+        ]
+      },
+      "image_index_in_planet": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "attributed_sage": {
+        "type": "string",
+        "minLength": 2
+      },
+      "latin_excerpt": {
+        "type": "string",
+        "minLength": 20
+      },
+      "iconography_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "iconography_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "recommended_stone_or_metal": {
+        "type": "string",
+        "minLength": 2
+      },
+      "ritual_purpose_en": {
+        "type": "string",
+        "minLength": 20
+      },
+      "ritual_purpose_zh": {
+        "type": "string",
+        "minLength": 10
+      },
+      "witness_id": {
+        "type": "string",
+        "const": "ms_krakow_bj793_picatrix"
+      },
+      "agrippa_parallel_locator": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/pgm_homeromanteion_216.schema.json",
+  "title": "PGMHomeromanteion216",
+  "type": "array",
+  "minItems": 216,
+  "maxItems": 216,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "throw_index",
+      "tradition_id",
+      "die_1",
+      "die_2",
+      "die_3",
+      "greek_dice_label",
+      "attestation_status",
+      "papyrus_witness_note",
+      "epic_source",
+      "epic_book",
+      "epic_line",
+      "epic_locus",
+      "greek_hexameter",
+      "english_butler_pd",
+      "oracular_gist_en",
+      "oracular_gist_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "throw_index": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 216
+      },
+      "tradition_id": {
+        "const": "pgm_ancient_papyri"
+      },
+      "die_1": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "die_2": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "die_3": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      },
+      "greek_dice_label": {
+        "type": "string",
+        "pattern": "^[αβγδεϛ]{3}$"
+      },
+      "attestation_status": {
+        "type": "string",
+        "enum": [
+          "extant_complete",
+          "extant_fragmentary_restored",
+          "papyrus_lacuna"
+        ]
+      },
+      "papyrus_witness_note": {
+        "type": "string",
+        "minLength": 8
+      },
+      "epic_source": {
+        "type": "string",
+        "enum": [
+          "Iliad",
+          "Odyssey",
+          "unknown_lacuna"
+        ]
+      },
+      "epic_book": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 24
+      },
+      "epic_line": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 1000
+      },
+      "epic_locus": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "greek_hexameter": {
+        "type": "string",
+        "minLength": 8
+      },
+      "english_butler_pd": {
+        "type": "string",
+        "minLength": 12
+      },
+      "oracular_gist_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "oracular_gist_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "idp_dclp_pgm_epidoc",
+          "kenyon_1893_british_museum_papyri",
+          "first1kgreek_homer_tlg0012",
+          "butler_1898_1900_homer_pd"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 5
+      }
+    }
+  }
+}

@@ -23,7 +23,7 @@ jobs:
       - run: python -m compileall -q scripts mcp_server tests
       - name: Test a clean checkout and check for changes
         run: |
-          pytest -v tests/test_end_to_end_pipeline.py
+          pytest -v tests/
           status=$(git status --porcelain)
           test -z "$status" || { printf "%s\n" "$status"; exit 1; }
       - run: python scripts/build_all_canon.py --fetch-upstream --all-books --strict-canon --with-visual-qa
@@ -31,7 +31,12 @@ jobs:
       - run: python scripts/ritual_stroke_ir.py --self-test
       - run: python scripts/ductus_glyphs.py --self-test
       - run: python scripts/render_sigillum_dei_svg.py --self-test --require-outline
+      - run: python mcp_server/electional_engine.py --self-test
       - run: python scripts/export_fabrication.py --self-test
+      - run: python scripts/export_kicad_pcb.py --self-test
+      - run: python scripts/export_stl_3d.py --self-test
       - run: python scripts/render_ductus_animation.py --self-test
+      - run: python mcp_server/greek_isopsephy.py --self-test
+      - run: python scripts/render_pgm_svg.py --self-test --require-outline
       - run: python mcp_server/semantic_compiler.py --self-test
-      - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/test_end_to_end_pipeline.py
+      - run: REQUIRE_VERIFIED_CANON=1 pytest -v tests/

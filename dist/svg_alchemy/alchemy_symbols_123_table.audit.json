@@ -1,0 +1,16 @@
+{
+  "entity_id": "alchemy:symbols_123_table",
+  "tradition_id": "renaissance_alchemy",
+  "diagram_type": "symbols_123_table",
+  "witness_id": "ruland_1612_lexicon_alchemiae",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "symbol_count": 123,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "6aa5c2e7f39b97d62fd8ce4034990ec05760e0f8a2ecc32847bbb02eb3bff9a4",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}

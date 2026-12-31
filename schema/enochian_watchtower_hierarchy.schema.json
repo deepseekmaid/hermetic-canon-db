@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "John Dee Materialized Watchtower 400-Entity Dual-Lineage Hierarchy Schema",
+  "type": "array",
+  "minItems": 400,
+  "maxItems": 400,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "entity_key",
+      "tradition_id",
+      "recension_id",
+      "tower",
+      "quadrant_id",
+      "hierarchy_tier",
+      "role_slot",
+      "canonical_name",
+      "ruling_union_prefix",
+      "prefixed_name",
+      "coords_json",
+      "touches_1587_patch",
+      "lineage_provenance",
+      "post_1888_synthesis_note",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "entity_key": {
+        "type": "string",
+        "minLength": 8
+      },
+      "tradition_id": {
+        "const": "dee_enochian_1580s"
+      },
+      "recension_id": {
+        "type": "string",
+        "enum": [
+          "1584_original",
+          "1587_raphael_recensed"
+        ]
+      },
+      "tower": {
+        "type": "string",
+        "enum": [
+          "air",
+          "water",
+          "earth",
+          "fire"
+        ]
+      },
+      "quadrant_id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "enum": [
+          "TL",
+          "TR",
+          "BL",
+          "BR",
+          null
+        ]
+      },
+      "hierarchy_tier": {
+        "type": "string",
+        "enum": [
+          "three_holy_names",
+          "great_king",
+          "six_seniors",
+          "calvary_cross_calling",
+          "calvary_cross_commanding",
+          "kerubic_angel",
+          "servient_angel"
+        ]
+      },
+      "role_slot": {
+        "type": "string",
+        "minLength": 3
+      },
+      "canonical_name": {
+        "type": "string",
+        "minLength": 3
+      },
+      "ruling_union_prefix": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "prefixed_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "coords_json": {
+        "type": "string",
+        "minLength": 4
+      },
+      "touches_1587_patch": {
+        "type": "integer",
+        "enum": [
+          0,
+          1
+        ]
+      },
+      "lineage_provenance": {
+        "const": "dee_kelley_1584_manuscript"
+      },
+      "post_1888_synthesis_note": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "bl_sloane_ms_3191_dee",
+          "eebo_casaubon_1659_a37357"
+        ]
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 5
+      }
+    }
+  }
+}

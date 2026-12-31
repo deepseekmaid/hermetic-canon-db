@@ -35,6 +35,8 @@ except ImportError:  # pragma: no cover
 
 REQUIRED_RUNIC_49 = "ᚠᚢᚣᚦᚨᚩᚪᚫᚬᚭᚱᚲᚳᚴᚷᚹᚺᚻᚼᚽᚾᚿᛁᛃᛄᛅᛆᛇᛈᛉᛋᛌᛏᛐᛒᛓᛖᛗᛘᛙᛚᛜᛝᛞᛟᛠᛡᛦᛧ"
 REQUIRED_RUNIC_50 = REQUIRED_RUNIC_49 + "᛬"
+REQUIRED_STUNGNAR_8 = "ᚤᛂᚡᛑᚵᛔᚯᛕ"
+REQUIRED_RUNIC_58 = REQUIRED_RUNIC_50 + REQUIRED_STUNGNAR_8
 
 RUNIC_DUCTUS: dict[str, dict[str, Any]] = {
     "ᚠ": {
@@ -344,6 +346,67 @@ RUNIC_DUCTUS: dict[str, dict[str, Any]] = {
         "main_staves": [],
         "twigs": [((0.50, 0.34), (0.50, 0.38)), ((0.50, 0.62), (0.50, 0.66))],
     },
+    # Wave 6B: 8 Medieval Dotted Runes (Stungnar Rúnir) with explicit stung_dots
+    "ᚤ": {
+        "name": "Stunginn Úr (Medieval y)",
+        "main_staves": [((0.26, 0.08), (0.26, 0.92))],
+        "twigs": [((0.26, 0.12), (0.74, 0.38)), ((0.74, 0.38), (0.74, 0.92))],
+        "stung_dots": [(0.50, 0.56)],
+    },
+    "ᛂ": {
+        "name": "Stunginn Íss (Medieval e)",
+        "main_staves": [((0.50, 0.08), (0.50, 0.92))],
+        "twigs": [],
+        "stung_dots": [(0.50, 0.50)],
+    },
+    "ᚡ": {
+        "name": "Stungit Fé (Medieval v)",
+        "main_staves": [((0.30, 0.08), (0.30, 0.92))],
+        "twigs": [((0.30, 0.42), (0.82, 0.12)), ((0.30, 0.68), (0.78, 0.38))],
+        "stung_dots": [(0.54, 0.40)],
+    },
+    "ᛑ": {
+        "name": "Stunginn Týr (Medieval d)",
+        "main_staves": [((0.50, 0.08), (0.50, 0.92))],
+        "twigs": [((0.50, 0.10), (0.20, 0.38)), ((0.50, 0.10), (0.80, 0.38))],
+        "stung_dots": [(0.50, 0.54)],
+    },
+    "ᚵ": {
+        "name": "Stunginn Kaun (Medieval g)",
+        "main_staves": [((0.34, 0.08), (0.34, 0.92))],
+        "twigs": [((0.34, 0.46), (0.80, 0.14))],
+        "stung_dots": [(0.58, 0.24)],
+    },
+    "ᛔ": {
+        "name": "Stunginn Bjarkan (Medieval p)",
+        "main_staves": [((0.28, 0.08), (0.28, 0.92))],
+        "twigs": [
+            ((0.28, 0.12), (0.74, 0.30)),
+            ((0.74, 0.30), (0.28, 0.50)),
+            ((0.28, 0.50), (0.74, 0.70)),
+            ((0.74, 0.70), (0.28, 0.88)),
+        ],
+        "stung_dots": [(0.48, 0.31), (0.48, 0.69)],
+    },
+    "ᚯ": {
+        "name": "Ø-Rune (Medieval ø/ö/œ)",
+        "main_staves": [((0.30, 0.08), (0.30, 0.92))],
+        "twigs": [((0.30, 0.20), (0.78, 0.44)), ((0.30, 0.48), (0.78, 0.72))],
+        "stung_dots": [(0.52, 0.46)],
+    },
+    "ᛕ": {
+        "name": "Open-P Bjarkan (Medieval open p)",
+        "main_staves": [((0.50, 0.08), (0.50, 0.92))],
+        "twigs": [
+            ((0.50, 0.30), (0.22, 0.12)),
+            ((0.22, 0.12), (0.22, 0.36)),
+            ((0.50, 0.30), (0.78, 0.12)),
+            ((0.78, 0.12), (0.78, 0.36)),
+            ((0.50, 0.70), (0.22, 0.88)),
+            ((0.50, 0.70), (0.78, 0.88)),
+        ],
+        "stung_dots": [(0.50, 0.50)],
+    },
 }
 
 
@@ -352,9 +415,9 @@ def get_rune_ductus(
     twig_ductus_mode: str = "converging_downcut",
     mirror_x: bool = False,
 ) -> dict[str, Any]:
-    """Return normalized main_staves and twigs for a rune in the requested ductus mode."""
+    """Return normalized main_staves, twigs, and stung_dots for a rune in the requested ductus mode."""
     if ch not in RUNIC_DUCTUS:
-        raise ValueError(f"Unsupported runic character in 50-glyph ductus library: {ch!r}")
+        raise ValueError(f"Unsupported runic character in 58-glyph ductus library: {ch!r}")
     if twig_ductus_mode not in ("converging_downcut", "outward_branch"):
         raise ValueError(f"Unsupported twig_ductus_mode: {twig_ductus_mode!r}")
 
@@ -371,12 +434,14 @@ def get_rune_ductus(
         if twig_ductus_mode == "converging_downcut" and p1[1] < p0[1]:
             p0, p1 = p1, p0
         twigs.append((p0, p1))
+    stung_dots = [_xform_pt(pt) for pt in spec.get("stung_dots", [])]
 
     return {
         "char": ch,
         "name": spec["name"],
         "main_staves": staves,
         "twigs": twigs,
+        "stung_dots": stung_dots,
         "twig_ductus_mode": twig_ductus_mode,
         "mirror_x": mirror_x,
     }
@@ -1216,13 +1281,181 @@ def layout_single_stroke_latin_arc(
     }
 
 
+
+# ---------------------------------------------------------------------------
+# 6. Medieval & Renaissance Geomancy 16 Figures Single-Line Ductus Sub-Library
+#    4 rows Top-to-Bottom: Fire (y=0.14) -> Air (y=0.38) -> Water (y=0.62) -> Earth (y=0.86)
+#    Single dot (1): 1 closed 4-segment micro-circle centered at x=0.50
+#    Double dots (2): left (x=0.30) -> right (x=0.70) pair of closed 4-segment micro-circles
+# ---------------------------------------------------------------------------
+GEOMANCY_16_ROWS: dict[str, tuple[int, int, int, int]] = {
+    "via": (1, 1, 1, 1),
+    "populus": (2, 2, 2, 2),
+    "conjunctio": (2, 1, 1, 2),
+    "carcer": (1, 2, 2, 1),
+    "fortuna_major": (2, 2, 1, 1),
+    "fortuna_minor": (1, 1, 2, 2),
+    "acquisitio": (2, 1, 2, 1),
+    "amissio": (1, 2, 1, 2),
+    "laetitia": (1, 2, 2, 2),
+    "tristitia": (2, 2, 2, 1),
+    "puella": (1, 2, 1, 1),
+    "puer": (1, 1, 2, 1),
+    "albus": (2, 2, 1, 2),
+    "rubeus": (2, 1, 2, 2),
+    "caput_draconis": (2, 1, 1, 1),
+    "cauda_draconis": (1, 1, 1, 2),
+}
+
+_GEOMANCY_ROW_Y = (0.14, 0.38, 0.62, 0.86)
+_GEOMANCY_ROW_NAMES = ("fire", "air", "water", "earth")
+
+
+def _micro_circle_4seg(cx: float, cy: float, r: float = 0.055) -> list[tuple[float, float]]:
+    return [
+        (round(cx + r, 4), round(cy, 4)),
+        (round(cx, 4), round(cy + r, 4)),
+        (round(cx - r, 4), round(cy, 4)),
+        (round(cx, 4), round(cy - r, 4)),
+        (round(cx + r, 4), round(cy, 4)),
+    ]
+
+
+def _build_geomancy_16_ductus() -> dict[str, dict[str, Any]]:
+    lib: dict[str, dict[str, Any]] = {}
+    for slug, rows in GEOMANCY_16_ROWS.items():
+        strokes: list[dict[str, Any]] = []
+        for row_idx, (cnt, y_norm, elem) in enumerate(zip(rows, _GEOMANCY_ROW_Y, _GEOMANCY_ROW_NAMES)):
+            xs = (0.50,) if cnt == 1 else (0.30, 0.70)
+            for dot_idx, x_norm in enumerate(xs, start=1):
+                pts = _micro_circle_4seg(x_norm, y_norm)
+                strokes.append(
+                    {
+                        "row_index": row_idx,
+                        "row_element": elem,
+                        "dot_index": dot_idx,
+                        "center_norm": (x_norm, y_norm),
+                        "points": pts,
+                        "stroke_role": "geomantic_dot",
+                    }
+                )
+        lib[slug] = {
+            "slug": slug,
+            "rows": rows,
+            "point_sum": sum(rows),
+            "strokes": strokes,
+        }
+    return lib
+
+
+GEOMANCY_16_DUCTUS: dict[str, dict[str, Any]] = _build_geomancy_16_ductus()
+
+
+def _normalize_geomancy_slug(figure_name: str) -> str:
+    if not isinstance(figure_name, str) or not figure_name.strip():
+        raise ValueError(f"figure_name 必须为非空字符串: {figure_name!r}")
+    s = figure_name.strip().lower()
+    if s.startswith("geomancy:"):
+        s = s.split(":", 1)[1]
+    s = s.replace("-", "_").replace(" ", "_")
+    while "__" in s:
+        s = s.replace("__", "_")
+    if s not in GEOMANCY_16_DUCTUS:
+        raise ValueError(f"未知土占卦象名: {figure_name!r}（合法 16 卦: {sorted(GEOMANCY_16_DUCTUS)}）")
+    return s
+
+
+def layout_geomantic_figure(
+    figure_name: str,
+    cx: float,
+    cy: float,
+    box_w: float,
+    box_h: float,
+) -> dict[str, Any]:
+    """Layout one of the 16 canonical geomantic figures as Top-to-Bottom single-line geomantic_dot strokes."""
+    for nm, v in (("cx", cx), ("cy", cy), ("box_w", box_w), ("box_h", box_h)):
+        if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(float(v)):
+            raise ValueError(f"{nm} 必须为有限数值（禁止 bool/NaN/Inf）: {v!r}")
+    if float(box_w) <= 0.0 or float(box_h) <= 0.0:
+        raise ValueError(f"box_w 与 box_h 必须 > 0: box_w={box_w}, box_h={box_h}")
+
+    slug = _normalize_geomancy_slug(figure_name)
+    spec = GEOMANCY_16_DUCTUS[slug]
+    x0 = float(cx) - float(box_w) / 2.0
+    y0 = float(cy) - float(box_h) / 2.0
+    bw, bh = float(box_w), float(box_h)
+    r_px = max(1.8, min(bw * 0.11, bh * 0.075))
+
+    strokes_out: list[dict[str, Any]] = []
+    centers: list[list[float]] = []
+    for st in spec["strokes"]:
+        nx, ny = st["center_norm"]
+        px = x0 + nx * bw
+        py = y0 + ny * bh
+        pts = [
+            (round(px + r_px, 2), round(py, 2)),
+            (round(px, 2), round(py + r_px, 2)),
+            (round(px - r_px, 2), round(py, 2)),
+            (round(px, 2), round(py - r_px, 2)),
+            (round(px + r_px, 2), round(py, 2)),
+        ]
+        d_str = f"M {pts[0][0]:.2f},{pts[0][1]:.2f} " + " ".join(
+            f"L {x:.2f},{y:.2f}" for x, y in pts[1:]
+        ) + " Z"
+        strokes_out.append(
+            {
+                "d": d_str,
+                "start_pt": [pts[0][0], pts[0][1]],
+                "end_pt": [pts[-1][0], pts[-1][1]],
+                "stroke_role": "geomantic_dot",
+                "ductus_provenance": "traditional_algorithmic",
+                "note": f"Geomancy {slug} row {st['row_index'] + 1} ({st['row_element']}) dot {st['dot_index']}",
+                "row_index": st["row_index"],
+                "center": [round(px, 2), round(py, 2)],
+            }
+        )
+        centers.append([round(px, 2), round(py, 2)])
+
+    return {
+        "slug": slug,
+        "rows": list(spec["rows"]),
+        "point_sum": spec["point_sum"],
+        "writing_direction": "top_to_bottom",
+        "unit_tangent_vec": [0.0, 1.0],
+        "glyph_centers": centers,
+        "strokes": strokes_out,
+    }
+
+
+from mcp_server.engines.alchemical_ductus_123 import (
+    ALCHEMICAL_123_DUCTUS,
+    layout_alchemical_symbol,
+    resolve_alchemical_codepoint,
+)
+
+
+from mcp_server.engines.pgm_greek_ductus import (
+    GREEK_27_DUCTUS,
+    PGM_CHARAKTERES_DUCTUS,
+    coarse_grid_signature,
+    layout_greek_epigraphic_arc,
+    layout_greek_epigraphic_word,
+    layout_ouroboros_ring,
+    layout_pgm_charakter,
+    resolve_pgm_charakter_id,
+)
+
 def run_self_test() -> None:
-    # 1. Verify 50-glyph Runic library
-    missing_runes = [ch for ch in REQUIRED_RUNIC_50 if ch not in RUNIC_DUCTUS]
+    # 1. Verify 58-glyph Runic library (50 base + 8 Medieval Stungnar Rúnir, 58/58 unique)
+    missing_runes = [ch for ch in REQUIRED_RUNIC_58 if ch not in RUNIC_DUCTUS]
     assert not missing_runes, f"Missing runic glyphs: {missing_runes}"
-    assert len(RUNIC_DUCTUS) >= 50
-    for ch in REQUIRED_RUNIC_50:
+    assert len(RUNIC_DUCTUS) == 58, f"Expected 58 runic glyphs, got {len(RUNIC_DUCTUS)}"
+    runic_sigs: set[tuple[Any, ...]] = set()
+    for ch in REQUIRED_RUNIC_58:
         d_conv = get_rune_ductus(ch, twig_ductus_mode="converging_downcut")
+        sig = (tuple(d_conv["main_staves"]), tuple(d_conv["twigs"]), tuple(d_conv["stung_dots"]))
+        assert sig not in runic_sigs, f"Duplicate runic geometry detected on {ch!r}"
+        runic_sigs.add(sig)
         for p0, p1 in d_conv["main_staves"]:
             assert 0.10 <= p0[0] <= 0.90 and 0.10 <= p1[0] <= 0.90, f"X out of bounds in {ch}"
             assert 0.05 <= p0[1] <= 0.95 and 0.05 <= p1[1] <= 0.95, f"Y out of bounds in {ch}"
@@ -1231,6 +1464,10 @@ def run_self_test() -> None:
             assert 0.10 <= p0[0] <= 0.90 and 0.10 <= p1[0] <= 0.90, f"Twig X out of bounds in {ch}"
             assert 0.05 <= p0[1] <= 0.95 and 0.05 <= p1[1] <= 0.95, f"Twig Y out of bounds in {ch}"
             assert p1[1] >= p0[1], f"converging_downcut twig in {ch} goes upward: {p0}->{p1}"
+        for dx, dy in d_conv["stung_dots"]:
+            assert 0.10 <= dx <= 0.90 and 0.05 <= dy <= 0.95, f"stung_dot out of bounds in {ch}"
+        if ch in REQUIRED_STUNGNAR_8:
+            assert len(d_conv["stung_dots"]) >= 1, f"Stunginn rune {ch} missing stung_dots"
 
     # 2. Verify 27-letter Hebrew STAM library
     missing_heb = [ch for ch in REQUIRED_HEBREW_27 if ch not in HEBREW_STAM_DUCTUS]
@@ -1298,9 +1535,57 @@ def run_self_test() -> None:
     lat_arc = layout_single_stroke_latin_arc("SIGILLUM DEI AEMETH", cx=500.0, cy=500.0, radius=380.0, font_size=28.0)
     assert lat_arc["writing_direction"] == "clockwise" and lat_arc["arc_coverage_ratio"] <= 0.92
 
+    # 6. Verify 16 canonical Geomancy single-line ductus figures (16/16 unique, top-to-bottom)
+    assert len(GEOMANCY_16_DUCTUS) == 16
+    geo_sigs = {repr(v["strokes"]) for v in GEOMANCY_16_DUCTUS.values()}
+    assert len(geo_sigs) == 16, "Duplicate Geomancy figure geometry found"
+    for slug in GEOMANCY_16_DUCTUS:
+        lay = layout_geomantic_figure(slug, cx=100.0, cy=100.0, box_w=40.0, box_h=80.0)
+        assert lay["writing_direction"] == "top_to_bottom"
+        assert len(lay["strokes"]) == sum(GEOMANCY_16_ROWS[slug])
+        ys = [c[1] for c in lay["glyph_centers"]]
+        assert ys == sorted(ys), f"Geomancy {slug} violated top-to-bottom order: {ys}"
+        assert all(s["stroke_role"] == "geomantic_dot" for s in lay["strokes"])
+
+
+    # 7. Verify 123 canonical Alchemical single-line ductus symbols (123/123 unique, 0 >= U+1F774, affine-safe)
+    assert len(ALCHEMICAL_123_DUCTUS) == 123, f"Expected 123 alchemical symbols, got {len(ALCHEMICAL_123_DUCTUS)}"
+    alch_sigs = {repr(v["strokes"]) for v in ALCHEMICAL_123_DUCTUS.values()}
+    assert len(alch_sigs) == 123, "Duplicate Alchemical symbol geometry found"
+    for cp_key, spec in ALCHEMICAL_123_DUCTUS.items():
+        cp_val = int(cp_key[2:], 16)
+        assert cp_val < 0x1F774, f"Modern dwarf planet / astrological codepoint forbidden: {cp_key}"
+        lay = layout_alchemical_symbol(cp_key, cx=120.0, cy=120.0, size=48.0)
+        assert len(lay["strokes"]) >= 1
+        for st in lay["strokes"]:
+            assert " A " not in st["d"] and not st["d"].startswith("A "), f"Elliptical arc forbidden in {cp_key}"
+            assert st["stroke_role"] in ("alchemical_stroke", "alchemical_circle")
+    assert layout_alchemical_symbol("alchemy:U+1F741", 100.0, 100.0, 40.0)["l2_23_069r3_note"]
+
+    # 8. Verify 27 Greek epigraphic letters/numerals & 24 attested PGM Charakteres (0.05 coarse-grid unique)
+    assert len(GREEK_27_DUCTUS) == 27, f"Expected 27 Greek epigraphic glyphs, got {len(GREEK_27_DUCTUS)}"
+    grk_coarse = {coarse_grid_signature(v["strokes"], 0.05) for v in GREEK_27_DUCTUS.values()}
+    assert len(grk_coarse) == 27, f"Duplicate Greek 0.05 coarse-grid geometry: {len(grk_coarse)}/27"
+    gw = layout_greek_epigraphic_word("ΑΒΡΑΣΑΞϚϘϠ", cx=400.0, cy=100.0, font_size=26.0)
+    assert gw["writing_direction"] == "ltr" and len(gw["glyph_centers"]) == 10
+    assert gw["glyph_centers"][1][0] > gw["glyph_centers"][0][0]
+    garc = layout_greek_epigraphic_arc("ΙΑΕΩΒΑΦΡΕΝΕΜΟΥΝ", cx=400.0, cy=400.0, radius=240.0, font_size=18.0)
+    assert garc["writing_direction"] == "clockwise" and len(garc["glyph_centers"]) == 15
+
+    assert len(PGM_CHARAKTERES_DUCTUS) == 24, f"Expected 24 PGM Charakteres, got {len(PGM_CHARAKTERES_DUCTUS)}"
+    ch_coarse = {coarse_grid_signature(v["strokes"], 0.05) for v in PGM_CHARAKTERES_DUCTUS.values()}
+    assert len(ch_coarse) == 24, f"Duplicate PGM Charakter 0.05 coarse-grid geometry: {len(ch_coarse)}/24"
+    for cid, cspec in PGM_CHARAKTERES_DUCTUS.items():
+        assert cspec["ringlet_count"] >= 1
+        cl = layout_pgm_charakter(cid, cx=200.0, cy=200.0, size=50.0)
+        roles = {st["stroke_role"] for st in cl["strokes"]}
+        assert "charakter_stroke" in roles and "charakter_ringlet" in roles
+
     print(
         f"[PASS] ductus_glyphs.py self-test passed "
-        f"(Runic={len(RUNIC_DUCTUS)}, Hebrew STAM={len(HEBREW_STAM_DUCTUS)}, Hershey={len(HERSHEY_SINGLE_LINE)}, Enochian={len(ENOCHIAN_21_DUCTUS)})."
+        f"(Runic={len(RUNIC_DUCTUS)}, Hebrew STAM={len(HEBREW_STAM_DUCTUS)}, Hershey={len(HERSHEY_SINGLE_LINE)}, "
+        f"Enochian={len(ENOCHIAN_21_DUCTUS)}, Geomancy={len(GEOMANCY_16_DUCTUS)}, Alchemy={len(ALCHEMICAL_123_DUCTUS)}, "
+        f"Greek={len(GREEK_27_DUCTUS)}, PGM_Charakteres={len(PGM_CHARAKTERES_DUCTUS)})."
     )
 
 

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/agrippa_planetary_seal_character.schema.json",
+  "title": "Agrippa1533Book2Ch22WoodcutSealsAndCharacters21",
+  "type": "array",
+  "minItems": 21,
+  "maxItems": 21,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "seal_id",
+      "tradition_id",
+      "planet",
+      "kamea_entity_id",
+      "artifact_kind",
+      "associated_hebrew_name",
+      "associated_transliteration",
+      "gematria_value",
+      "latin_1533_rubric",
+      "structural_description_en",
+      "structural_description_zh",
+      "primitives",
+      "primitives_sha256",
+      "woodcut_folio_1533",
+      "witness_id",
+      "english_witness_id",
+      "locator"
+    ],
+    "properties": {
+      "seal_id": {
+        "type": "string",
+        "pattern": "^agrippa:woodcut_1533:(saturn|jupiter|mars|sun|venus|mercury|moon):(planetary_seal|intelligence_character|spirit_character)$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "agrippa_1533"
+      },
+      "planet": {
+        "type": "string",
+        "enum": [
+          "saturn",
+          "jupiter",
+          "mars",
+          "sun",
+          "venus",
+          "mercury",
+          "moon"
+        ]
+      },
+      "kamea_entity_id": {
+        "type": "string",
+        "pattern": "^agrippa:kamea:(saturn|jupiter|mars|sun|venus|mercury|moon)$"
+      },
+      "artifact_kind": {
+        "type": "string",
+        "enum": [
+          "planetary_seal",
+          "intelligence_character",
+          "spirit_character"
+        ]
+      },
+      "associated_hebrew_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "associated_transliteration": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "gematria_value": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "latin_1533_rubric": {
+        "type": "string",
+        "minLength": 10
+      },
+      "structural_description_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "structural_description_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "primitives": {
+        "type": "array",
+        "minItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type"
+          ],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "path",
+                "circle"
+              ]
+            },
+            "d": {
+              "type": "string",
+              "minLength": 5
+            },
+            "cx": {
+              "type": "number",
+              "minimum": -1.0,
+              "maximum": 1.0
+            },
+            "cy": {
+              "type": "number",
+              "minimum": -1.0,
+              "maximum": 1.0
+            },
+            "r": {
+              "type": "number",
+              "exclusiveMinimum": 0.0,
+              "maximum": 1.0
+            },
+            "stroke_role": {
+              "type": "string",
+              "enum": [
+                "agrippa_woodcut_seal",
+                "agrippa_spirit_character",
+                "ringlet"
+              ]
+            },
+            "label_note": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        }
+      },
+      "primitives_sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "woodcut_folio_1533": {
+        "type": "string",
+        "minLength": 4
+      },
+      "witness_id": {
+        "type": "string",
+        "const": "agrippa_1533_cologne_latin"
+      },
+      "english_witness_id": {
+        "type": "string",
+        "const": "eebo_agrippa_1651_a26565"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sefer Yetzirah 22 Hebrew Letter Multi-Recension Correspondences",
+  "type": "array",
+  "minItems": 22,
+  "maxItems": 22,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "letter_index",
+      "hebrew_letter",
+      "letter_name",
+      "letter_class",
+      "gematria_standard",
+      "gra_recension",
+      "saadia_recension",
+      "short_recension",
+      "recension_divergence_note",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "letter_index": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 22
+      },
+      "hebrew_letter": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 1
+      },
+      "letter_name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "letter_class": {
+        "type": "string",
+        "enum": [
+          "mother_3",
+          "double_7",
+          "simple_12"
+        ]
+      },
+      "gematria_standard": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 400
+      },
+      "gra_recension": {
+        "type": "object",
+        "minProperties": 1
+      },
+      "saadia_recension": {
+        "type": "object",
+        "minProperties": 1
+      },
+      "short_recension": {
+        "type": "object",
+        "minProperties": 1
+      },
+      "recension_divergence_note": {
+        "type": "string",
+        "minLength": 1
+      },
+      "witness_id": {
+        "const": "sefer_yetzirah_pd_hebrew"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

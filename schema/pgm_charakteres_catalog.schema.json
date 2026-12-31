@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/pgm_charakteres_catalog.schema.json",
+  "title": "PGMCharakteresCatalog",
+  "type": "array",
+  "minItems": 24,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "charakter_id",
+      "tradition_id",
+      "name_en",
+      "name_zh",
+      "attestation_spell_id",
+      "shelfmark",
+      "pgm_locator",
+      "stem_stroke_count",
+      "ringlet_count",
+      "geometry_sha256",
+      "ritual_usage_en",
+      "ritual_usage_zh",
+      "witness_id"
+    ],
+    "properties": {
+      "charakter_id": {
+        "type": "string",
+        "pattern": "^pgm:charakter:[0-9]{2}$"
+      },
+      "tradition_id": {
+        "const": "pgm_ancient_papyri"
+      },
+      "name_en": {
+        "type": "string",
+        "minLength": 5
+      },
+      "name_zh": {
+        "type": "string",
+        "minLength": 4
+      },
+      "attestation_spell_id": {
+        "type": "string",
+        "pattern": "^pgm:[a-z0-9_:-]+$"
+      },
+      "shelfmark": {
+        "type": "string",
+        "minLength": 4
+      },
+      "pgm_locator": {
+        "type": "string",
+        "minLength": 4
+      },
+      "stem_stroke_count": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "ringlet_count": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "geometry_sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "ritual_usage_en": {
+        "type": "string",
+        "minLength": 20
+      },
+      "ritual_usage_zh": {
+        "type": "string",
+        "minLength": 10
+      },
+      "witness_id": {
+        "type": "string",
+        "enum": [
+          "idp_dclp_pgm_epidoc",
+          "kenyon_1893_british_museum_papyri"
+        ]
+      }
+    }
+  }
+}

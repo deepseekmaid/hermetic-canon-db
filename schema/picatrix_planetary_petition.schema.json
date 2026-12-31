@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hermetic-canon.local/schema/picatrix_planetary_petition.schema.json",
+  "title": "PicatrixBook3Ch7PlanetaryPetitions7",
+  "type": "array",
+  "minItems": 7,
+  "maxItems": 7,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "petition_id",
+      "tradition_id",
+      "planet",
+      "planetary_names_invoked",
+      "vestment_color",
+      "censer_material",
+      "suffumigation_recipe_latin",
+      "suffumigation_summary_en",
+      "suffumigation_summary_zh",
+      "oration_latin_incipit",
+      "petition_domains_en",
+      "petition_domains_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "petition_id": {
+        "type": "string",
+        "pattern": "^picatrix:petition:(saturn|jupiter|mars|sun|venus|mercury|moon)$"
+      },
+      "tradition_id": {
+        "type": "string",
+        "const": "picatrix_latin_ms"
+      },
+      "planet": {
+        "type": "string",
+        "enum": [
+          "saturn",
+          "jupiter",
+          "mars",
+          "sun",
+          "venus",
+          "mercury",
+          "moon"
+        ]
+      },
+      "planetary_names_invoked": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+          "type": "string",
+          "minLength": 2
+        }
+      },
+      "vestment_color": {
+        "type": "string",
+        "minLength": 3
+      },
+      "censer_material": {
+        "type": "string",
+        "minLength": 3
+      },
+      "suffumigation_recipe_latin": {
+        "type": "string",
+        "minLength": 20
+      },
+      "suffumigation_summary_en": {
+        "type": "string",
+        "minLength": 25
+      },
+      "suffumigation_summary_zh": {
+        "type": "string",
+        "minLength": 14
+      },
+      "oration_latin_incipit": {
+        "type": "string",
+        "minLength": 20
+      },
+      "petition_domains_en": {
+        "type": "string",
+        "minLength": 20
+      },
+      "petition_domains_zh": {
+        "type": "string",
+        "minLength": 10
+      },
+      "witness_id": {
+        "type": "string",
+        "const": "ms_krakow_bj793_picatrix"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

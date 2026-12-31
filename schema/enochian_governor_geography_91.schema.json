@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "John Dee Liber Scientiae 91 Governors Classical Ptolemaic Geography Companion Schema",
+  "type": "array",
+  "minItems": 91,
+  "maxItems": 91,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "governor_number",
+      "tradition_id",
+      "governor_name",
+      "aethyr_number",
+      "manuscript_region",
+      "toponym_status",
+      "ptolemaic_province_latin",
+      "ptolemy_book_ref",
+      "modern_region_equiv",
+      "approx_lat",
+      "approx_lon",
+      "philological_note_en",
+      "philological_note_zh",
+      "witness_id",
+      "locator"
+    ],
+    "properties": {
+      "governor_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 91
+      },
+      "tradition_id": {
+        "const": "dee_enochian_1580s"
+      },
+      "governor_name": {
+        "type": "string",
+        "minLength": 7,
+        "maxLength": 7
+      },
+      "aethyr_number": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 30
+      },
+      "manuscript_region": {
+        "type": "string",
+        "minLength": 2
+      },
+      "toponym_status": {
+        "type": "string",
+        "enum": [
+          "ptolemaic_classical_attested",
+          "ptolemaic_renaissance_orthographic_variant",
+          "dee_angelic_chorographic_unmapped"
+        ]
+      },
+      "ptolemaic_province_latin": {
+        "type": "string",
+        "minLength": 3
+      },
+      "ptolemy_book_ref": {
+        "type": "string",
+        "minLength": 4
+      },
+      "modern_region_equiv": {
+        "type": "string",
+        "minLength": 3
+      },
+      "approx_lat": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": -90.0,
+        "maximum": 90.0
+      },
+      "approx_lon": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": -180.0,
+        "maximum": 180.0
+      },
+      "philological_note_en": {
+        "type": "string",
+        "minLength": 40
+      },
+      "philological_note_zh": {
+        "type": "string",
+        "minLength": 25
+      },
+      "witness_id": {
+        "const": "bl_sloane_ms_3191_dee"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "entity_id": "pgm:schema:vowel_square_7x7",
+  "tradition_id": "pgm_ancient_papyri",
+  "diagram_type": "vowel_square_7x7",
+  "witness_id": "idp_dclp_pgm_epidoc",
+  "locator": "PGM XIII.734-1077 (Leiden P.Lugd.Bat. J 395, TM 64446)",
+  "theme": "wax_parchment",
+  "outlined": true,
+  "text_mode": "outlined",
+  "text_element_count": 0,
+  "text_tag_count": 0,
+  "greek_unit_count": 49,
+  "charakter_count": 4,
+  "text_bboxes": [],
+  "arc_coverage_ratio": 0.0,
+  "svg_sha256": "e544dda447b6544add75e8ece770c5b742200f775529611e93bbef0df234a235",
+  "font_manifest_sha256": "1dfc110ed62016c7e6f62a4f6dc779593e47c9f8d77e257bf823b2f867e8c615"
+}
